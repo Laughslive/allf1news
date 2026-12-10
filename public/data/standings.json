@@ -2,7 +2,7 @@
   "_help": "Edit this file to update the Standings box on the home page. Set final to false during a season.",
   "season": 2026,
   "final": true,
-  "note": "Third and fourth in the teams' table are provisional while McLaren considers challenging Lando Norris's Abu Dhabi penalty.",
+  "note": "Third and fourth in the teams' table are provisional: McLaren has asked the stewards to review Lando Norris's Abu Dhabi penalty.",
   "drivers": [
     { "name": "Kimi Antonelli", "team": "Mercedes", "points": 442 },
     { "name": "Max Verstappen", "team": "Red Bull", "points": 341 },
