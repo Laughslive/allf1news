@@ -110,6 +110,28 @@ async function fetchFeed(source) {
   }
 }
 
+// For stories whose feed has no picture, use the article's own share picture (og:image),
+// the same one that shows when the link is posted on social media.
+async function findShareImage(url) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 10000);
+  try {
+    const res = await fetch(url, { signal: ctrl.signal, redirect: "follow", headers: { "User-Agent": "Mozilla/5.0 (compatible; AllF1NewsBot/1.0; +https://allf1news.com)", Accept: "text/html" } });
+    if (!res.ok) return "";
+    const html = (await res.text()).slice(0, 300000);
+    for (const key of ["og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"]) {
+      const re1 = new RegExp(`<meta[^>]+(?:property|name)=["']${key}["'][^>]*content=["']([^"']+)["']`, "i");
+      const re2 = new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["']${key}["']`, "i");
+      const m = html.match(re1) || html.match(re2);
+      if (m) {
+        const img = new URL(decode(m[1]), url).href;
+        if (/^https?:\/\//.test(img) && !/logo|favicon|default|placeholder/i.test(img)) return img;
+      }
+    }
+    return "";
+  } catch { return ""; } finally { clearTimeout(timer); }
+}
+
 async function main() {
   let previous = [];
   try { previous = JSON.parse(await readFile(OUT, "utf8")).items || []; } catch {}
@@ -124,8 +146,19 @@ async function main() {
   for (const it of fresh) {
     const prev = byId.get(it.id);
     const future = it.date && new Date(it.date) > Date.now() + 36e5; // bogus future dates
-    byId.set(it.id, { ...prev, ...it, date: (!future && it.date) || prev?.date || nowIso });
+    byId.set(it.id, { ...prev, ...it, image: it.image || prev?.image || "", date: (!future && it.date) || prev?.date || nowIso });
   }
+
+  // fill in missing pictures (newest first, at most 60 per run, 6 at a time)
+  const needImage = [...byId.values()].filter((it) => !it.image && !it.noImage && it.type !== "video")
+    .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 60);
+  for (let i = 0; i < needImage.length; i += 6) {
+    await Promise.all(needImage.slice(i, i + 6).map(async (it) => {
+      const img = await findShareImage(it.link);
+      if (img) it.image = img; else it.noImage = true; // don't keep retrying articles without one
+    }));
+  }
+  if (needImage.length) console.log(`Share pictures: found ${needImage.filter((it) => it.image).length} of ${needImage.length}`);
 
   const cutoff = Date.now() - MAX_AGE_DAYS * 864e5;
   const items = [...byId.values()]
