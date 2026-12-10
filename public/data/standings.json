@@ -1,0 +1,31 @@
+{
+  "_help": "Edit this file to update the Standings box on the home page. Set final to false during a season.",
+  "season": 2026,
+  "final": true,
+  "note": "Third and fourth in the teams' table are provisional while McLaren considers challenging Lando Norris's Abu Dhabi penalty.",
+  "drivers": [
+    { "name": "Kimi Antonelli", "team": "Mercedes", "points": 442 },
+    { "name": "Max Verstappen", "team": "Red Bull", "points": 341 },
+    { "name": "George Russell", "team": "Mercedes", "points": 294 },
+    { "name": "Lando Norris", "team": "McLaren", "points": 284 },
+    { "name": "Lewis Hamilton", "team": "Ferrari", "points": 283 },
+    { "name": "Charles Leclerc", "team": "Ferrari", "points": 262 },
+    { "name": "Oscar Piastri", "team": "McLaren", "points": 200 },
+    { "name": "Isack Hadjar", "team": "Red Bull", "points": 130 },
+    { "name": "Liam Lawson", "team": "Racing Bulls", "points": 91 },
+    { "name": "Pierre Gasly", "team": "Alpine", "points": 54 }
+  ],
+  "teams": [
+    { "name": "Mercedes", "points": 736 },
+    { "name": "Ferrari", "points": 545 },
+    { "name": "Red Bull", "points": 485 },
+    { "name": "McLaren", "points": 484 },
+    { "name": "Racing Bulls", "points": 116 },
+    { "name": "Alpine", "points": 89 },
+    { "name": "Haas", "points": 32 },
+    { "name": "Audi", "points": 29 },
+    { "name": "Williams", "points": 16 },
+    { "name": "Aston Martin", "points": 7 },
+    { "name": "Cadillac", "points": 0 }
+  ]
+}
