@@ -46,4 +46,4 @@ If we change this policy, we'll update the date at the top of this page.
 
 ## Contact
 
-Questions about this policy? Email [contact@allf1news.com](mailto:contact@allf1news.com).
+Questions about this policy? Email [allf1news@protonmail.com](mailto:allf1news@protonmail.com).
