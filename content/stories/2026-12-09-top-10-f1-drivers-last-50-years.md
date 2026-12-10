@@ -2,7 +2,7 @@
 title: "The 10 greatest F1 drivers of the last 50 years, ranked"
 date: 2026-12-09
 summary: Senna over Hamilton, Alonso above his trophy count, and the one rival Michael Schumacher never wanted to see in his mirrors. Our ranking of the best Formula 1 drivers since 1976.
-author: All F1 News Staff
+author: Michael Lee
 ---
 
 Fifty years. Hundreds of drivers. Only ten spots. Rankings like this start arguments, and that's the point. Here's ours, with one rule: we judged drivers on how good they were, not only on how many trophies they collected. Luck, timing and the car you happen to be sitting in decide a lot of championships. They don't decide who the best drivers were.
