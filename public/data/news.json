@@ -1,9 +1,109 @@
 {
- "updated": "2026-12-10T17:55:27.626Z",
+ "updated": "2026-12-10T23:47:40.931Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/",
+   "title": "Kelly Piquet celebrates birthday with Max Verstappen as well as one surprise F1 star",
+   "link": "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/",
+   "summary": "Kelly Piquet celebrated her birthday in Monaco this week, and while four-time world champion Max Verstappen was there as expected and part of the celebrations, so was one of his fellow F1 stars.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/017ac3f71a12794ada147eb108b936f05bb6468f.jpg",
+   "date": "2026-12-10T21:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
+   "title": "McLaren have just sold their 2027 F1 car for $9m and it's not even been unveiled yet",
+   "link": "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
+   "summary": "McLaren's F1 car for the 2027 F1 season has already been sold before it has even been revealed.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3339f916a18c11c8cca1a4c79e207c1c6db9b16b.png",
+   "date": "2026-12-10T20:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094088/f1-insider-ralf-schumacher-aston-martin-analysis-lawrence-stroll/",
+   "title": "F1 insider claims Aston Martin under Lawrence Stroll is a 'reign of fear'",
+   "link": "https://www.gpfans.com/en/f1-news/1094088/f1-insider-ralf-schumacher-aston-martin-analysis-lawrence-stroll/",
+   "summary": "Former F1 driver turned broadcaster Ralf Schumacher has claimed that Aston Martin will not be successful unless current owner Lawrence Stroll takes a more hands-off approach, claiming that there is a 'reign of fear' at…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d3d2bb8f22ccc3c37bddaf43875f1dcba205490c.jpg",
+   "date": "2026-12-10T19:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/liam-lawson-daytona-24-hours-interest",
+   "title": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement",
+   "link": "https://www.planetf1.com/news/liam-lawson-daytona-24-hours-interest",
+   "summary": "Liam Lawson has his eyes set on future challenges outside Formula 1, following in Max Verstappen's footsteps.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08134843/liam-lawson-racing-bulls-abu-dhabi-planetf1-120x120.jpg",
+   "date": "2026-12-10T19:02:45.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
+   "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Eleven seasons, four consecutive drivers’ championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows exactly what will leave the biggest void when…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg",
+   "date": "2026-12-10T19:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094073/lewis-hamilton-kim-kardashian-ferrari-f1-relationship-start-family-approval/",
+   "title": "Kim Kardashian reveals key moment she wanted relationship with Lewis Hamilton",
+   "link": "https://www.gpfans.com/en/f1-news/1094073/lewis-hamilton-kim-kardashian-ferrari-f1-relationship-start-family-approval/",
+   "summary": "Kim Kardashian has revealed one of the major reasons she started a romantic relationship with Lewis Hamilton.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5e567ca9c63b13787b047b58244aa920a73488c1.png",
+   "date": "2026-12-10T18:33:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
+   "title": "Red Bull reveal striking Max Verstappen Daytona livery",
+   "link": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
+   "summary": "Max Verstappen will debut at the 24 Hours of Daytona in January with a bespoke Red Bull-themed livery for his Mercedes-AMG GT3. The post Red Bull reveal striking Max Verstappen Daytona livery appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Daytona-300x169.webp",
+   "date": "2026-12-10T18:02:24.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=wE0eOWTJi3E",
+   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
+   "link": "https://www.youtube.com/watch?v=wE0eOWTJi3E",
+   "summary": "At the start of 2026, we asked the grid to give us their predictions for the season ahead. Fast forward to the Abu Dhabi Grand Prix, the drivers look back at their bingo cards to see whether their predictions came true!…",
+   "image": "https://i4.ytimg.com/vi/wE0eOWTJi3E/hqdefault.jpg",
+   "date": "2026-12-10T18:00:39.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin-sergio-perez-retirement-plan",
+   "title": "Jonathan Wheatley joins Aston Martin; Perez retirement plan; Verstappen Daytona complication – roundup",
+   "link": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin-sergio-perez-retirement-plan",
+   "summary": "Your latest F1 news roundup is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10175452/jonathan-wheatley-aston-martin-silverstone-2026-planetf1-120x120.jpg",
+   "date": "2026-12-10T17:59:29.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
    "title": "Why Aston Martin turned to Wheatley",
@@ -82,6 +182,17 @@
    "type": "news"
   },
   {
+   "id": "https://f1i.com/news/580171-aston-martin-recruits-jonathan-wheatley-as-team-principal-for-2027.html",
+   "title": "Aston Martin recruits Jonathan Wheatley as team principal from 2027",
+   "link": "https://f1i.com/news/580171-aston-martin-recruits-jonathan-wheatley-as-team-principal-for-2027.html",
+   "summary": "Aston Martin F1 is hitting the reset button in spectacular fashion, with the Silverstone-based outfit finally confirming that... The post Aston Martin recruits Jonathan Wheatley as team principal from 2027 appeared…",
+   "image": "https://f1i.com/wp-content/uploads/2026/03/jonathan-wheatley.jpg",
+   "date": "2026-12-10T17:34:08.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.planetf1.com/news/mclaren-auction-2027",
    "title": "McLaren sell 2027 F1 car for $9 million before it races",
    "link": "https://www.planetf1.com/news/mclaren-auction-2027",
@@ -119,7 +230,7 @@
    "title": "Wheatley to become Aston Martin team principal",
    "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
    "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76a5/live/65bf1260-f4a8-11f1-8a37-6ddfb44ce7fc.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg",
    "date": "2026-12-10T17:02:49.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
