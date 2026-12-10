@@ -3,7 +3,7 @@ title: Contact
 description: Contact All F1 News about news tips, corrections, adding your site, or advertising.
 ---
 
-The quickest way to reach us is by email: [contact@allf1news.com](mailto:contact@allf1news.com)
+The quickest way to reach us is by email: [allf1news@protonmail.com](mailto:allf1news@protonmail.com)
 
 ## We'd like to hear about
 
