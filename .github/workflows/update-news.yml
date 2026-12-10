@@ -4,7 +4,7 @@ on:
   schedule:
     # every hour. Deploys go straight to Cloudflare (Direct Upload), so they
     # do NOT count toward Cloudflare Pages' 500 builds/month account limit.
-    - cron: "23 * * * *"
+    - cron: "17 * * * *"
   push:
     branches: [main]
   workflow_dispatch: {}   # lets you run it by hand from the Actions tab
