@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4663282132252896" crossorigin="anonymous"></script>
+<!-- Google Analytics: to turn on, paste this site's tag from analytics.google.com here -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All F1 News: Formula 1 headlines in one place</title>
+<meta name="description" content="The latest Formula 1 news from across the web in one place, plus our own race reports and analysis. Updated every hour.">
+<link rel="canonical" href="https://allf1news.com/">
+<meta property="og:title" content="All F1 News">
+<meta property="og:description" content="Formula 1 headlines from across the web, in one place.">
+<meta property="og:url" content="https://allf1news.com/">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@1,800&family=Saira:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #F3F3F1;
+    --black: #0B0B0D;
+    --red: #E8112D;
+    --white: #FFFFFF;
+    --mist: #17171B;
+    --line: #2A2A30;
+    --muted: #A0A0A8;
+    --display: "Saira Condensed", "Arial Narrow", sans-serif;
+    --body: "Saira", system-ui, sans-serif;
+    --check: repeating-conic-gradient(var(--white) 0 25%, var(--black) 0 50%);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--black); color: var(--ink); font: 400 17px/1.5 var(--body); }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+
+  /* ---------- masthead ---------- */
+  .toplinks { border-bottom: 1px solid var(--line); }
+  .toplinks .wrap { display: flex; gap: 18px; justify-content: flex-end; padding-top: 8px; padding-bottom: 8px; }
+  .toplinks a { color: var(--ink); text-decoration: none; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; }
+  .toplinks a:hover { color: var(--red); }
+
+  .mast { position: relative; background: var(--black); border-bottom: 5px solid var(--red); margin-bottom: 14px; overflow: hidden; }
+  .mast::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 0; }
+  .checks { height: 12px; background: var(--check) 0 0 / 12px 12px; }
+  .mast .wrap { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 16px; padding-top: 26px; padding-bottom: 22px; }
+  .mast h1 { margin: 0; }
+  .logo { display: flex; align-items: center; gap: .18em; text-decoration: none; font: italic 800 clamp(48px, 10vw, 128px)/.86 var(--display); text-transform: uppercase; letter-spacing: -.015em; }
+  .logo .flag { width: .78em; height: .78em; flex: none; margin-right: .1em; transform: skewX(-12deg);
+    background: var(--check) 0 0 / .26em .26em; border: .04em solid var(--white); }
+  .logo .w1, .logo .w3 { color: var(--white); }
+  .logo .w2 { color: var(--red); }
+  .speed { display: block; height: 6px; margin-top: 14px; max-width: 520px;
+    background: linear-gradient(90deg, var(--red) 0 60%, transparent 60% 64%, var(--red) 64% 78%, transparent 78% 81%, var(--red) 81% 88%, transparent 88%); transform: skewX(-20deg); }
+  .mast-side { text-align: right; padding-bottom: 6px; max-width: 270px; }
+  .mast-side p { margin: 0; font-weight: 600; font-size: 15px; line-height: 1.35; }
+  .mast-side .updated { margin-top: 8px; font-weight: 400; color: var(--muted); font-size: 14px; }
+
+  /* ---------- controls ---------- */
+  .bar { position: sticky; top: 0; z-index: 5; background: var(--black); border-bottom: 1px solid var(--line); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding-top: 12px; padding-bottom: 12px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tab { font: 600 14px var(--body); text-transform: uppercase; letter-spacing: .05em; border: 2px solid var(--ink); background: transparent; color: var(--ink); border-radius: 4px; padding: 6px 14px; cursor: pointer; transform: skewX(-10deg); }
+  .tab > span { display: inline-block; transform: skewX(10deg); }
+  .tab[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
+  .search { margin-left: auto; flex: 1 1 220px; max-width: 340px; }
+  .search input { width: 100%; font: 400 16px var(--body); padding: 8px 12px; border: 2px solid var(--line); border-radius: 4px; background: var(--mist); color: var(--ink); }
+  .search input:focus { border-color: var(--ink); outline: none; }
+  .sources { flex-basis: 100%; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: thin; }
+  .src { flex: none; font: 400 14px var(--body); border: 1px solid var(--line); background: var(--mist); color: var(--ink); border-radius: 999px; padding: 3px 11px; cursor: pointer; white-space: nowrap; }
+  .src[aria-pressed="true"] { border-color: var(--white); background: var(--white); color: var(--black); }
+
+  /* ---------- layout ---------- */
+  main.wrap { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 44px; padding-top: 28px; padding-bottom: 60px; }
+  h2.section { font: italic 800 26px/1 var(--display); text-transform: uppercase; margin: 0 0 12px; padding-left: 12px; border-left: 5px solid var(--red); }
+
+  /* lead story */
+  .lead { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; padding-bottom: 28px; margin-bottom: 8px; border-bottom: 3px solid var(--red); }
+  .lead .ph { aspect-ratio: 16/10; }
+  .lead h3 { font: 700 clamp(25px, 3.1vw, 36px)/1.1 var(--body); margin: 6px 0 12px; letter-spacing: -.01em; }
+  .lead p { margin: 0 0 12px; color: #D2D2D6; }
+
+  .ph { text-decoration: none; background: var(--mist) center/cover no-repeat; border-radius: 4px; overflow: hidden; }
+  .ph.empty { display: grid; place-items: center; color: var(--white); font: italic 800 30px var(--display);
+    background: linear-gradient(135deg, var(--red) 0 46%, var(--mist) 46%); }
+  .meta { font-size: 14px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .meta .from { font-weight: 700; color: var(--ink); text-decoration: none; text-transform: uppercase; letter-spacing: .04em; font-size: 13px; }
+  .meta .from:hover { color: var(--red); }
+  .tag-video { background: var(--red); color: #fff; font-weight: 700; font-size: 11px; padding: 1px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: .05em; }
+
+  /* story list */
+  .list { list-style: none; margin: 0; padding: 0; }
+  .story { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .story .ph { aspect-ratio: 16/10; }
+  .story h3 { font: 600 19px/1.25 var(--body); margin: 3px 0 6px; }
+  .story p { margin: 0; color: #B9B9C0; font-size: 15px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .title-link, .story > a, .lead > a { text-decoration: none; }
+  .title-link:hover h3, .title-link:focus-visible h3 { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+
+  .more { display: block; margin: 26px auto 0; font: 700 15px var(--body); text-transform: uppercase; letter-spacing: .06em; background: var(--red); color: #fff; border: 0; border-radius: 4px; padding: 12px 26px; cursor: pointer; }
+  .empty-state { padding: 40px 0; color: var(--muted); }
+  .empty-state strong { color: var(--ink); display: block; font-size: 19px; margin-bottom: 4px; }
+
+  /* sidebar */
+  aside > section + section { margin-top: 36px; }
+  aside .stack { list-style: none; margin: 0; padding: 0; }
+  aside .stack li { padding: 13px 0; border-bottom: 1px solid var(--line); }
+  aside .stack a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 17px; line-height: 1.3; }
+  aside .stack a:hover { color: var(--red); }
+  aside .stack time { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
+  aside .all { display: inline-block; margin-top: 12px; color: var(--ink); font-weight: 700; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .standings { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .standings caption { text-align: left; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: 13px; color: var(--muted); padding: 4px 0 8px; }
+  .standings td { padding: 6px 4px; border-bottom: 1px solid var(--line); }
+  .standings td:first-child { width: 28px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .standings td:last-child { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .standings tr:first-child td { color: var(--white); }
+  .standings tr:first-child td:first-child { color: var(--red); }
+  .stand-tabs { display: flex; gap: 6px; margin-bottom: 6px; }
+  .stand-tabs button { font: 600 13px var(--body); text-transform: uppercase; letter-spacing: .05em; background: transparent; color: var(--muted); border: 0; border-bottom: 3px solid transparent; padding: 4px 2px; margin-right: 10px; cursor: pointer; }
+  .stand-tabs button[aria-pressed="true"] { color: var(--ink); border-color: var(--red); }
+  .note { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+
+  footer { background: #070708; border-top: 1px solid var(--line); color: #C4C4CA; font-size: 14px; }
+  footer .checks { height: 8px; background-size: 8px 8px; opacity: .9; }
+  footer .wrap { padding-top: 26px; padding-bottom: 34px; display: grid; gap: 8px; }
+  footer strong { color: var(--white); font: italic 800 24px var(--display); text-transform: uppercase; }
+  footer a { color: var(--ink); text-decoration-color: var(--red); }
+  footer small { color: var(--muted); font-size: 12px; max-width: 760px; }
+
+  @media (max-width: 960px) {
+    main.wrap { grid-template-columns: 1fr; }
+    .mast-side { display: none; }
+    .mast .wrap { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .lead { grid-template-columns: 1fr; }
+    .story { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; }
+    .story h3 { font-size: 17px; }
+    .story p { display: none; }
+    .search { max-width: none; margin-left: 0; flex-basis: 100%; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .logo > span { animation: in .5s cubic-bezier(.2,.9,.3,1) both; }
+    .logo > span:nth-child(2) { animation-delay: .05s; }
+    .logo > span:nth-child(3) { animation-delay: .1s; }
+    .logo > span:nth-child(4) { animation-delay: .15s; }
+    .speed { animation: in .6s .2s cubic-bezier(.2,.9,.3,1) both; }
+    @keyframes in { from { transform: translateX(-30%); opacity: 0; } }
+  }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"All F1 News","alternateName":"AFN","url":"https://allf1news.com/"},{"@type":"Organization","name":"All F1 News","url":"https://allf1news.com/","logo":"https://allf1news.com/logo.svg"}]}</script>
+</head>
+<body>
+<nav class="toplinks" aria-label="Site"><div class="wrap"><a href="/stories/">Stories</a><a href="/about">About</a><a href="/contact">Contact</a></div></nav>
+
+<header class="mast">
+  <div class="checks" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <h1><a class="logo" href="/" aria-label="All F1 News, home"><span class="flag" aria-hidden="true"></span><span class="w1">All</span><span class="w2">F1</span><span class="w3">News</span></a></h1>
+      <span class="speed" aria-hidden="true"></span>
+    </div>
+    <div class="mast-side">
+      <p>Formula 1 headlines from across the web, plus our own race reports and analysis.</p>
+      <p class="updated" id="updated"></p>
+    </div>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Filter stories">
+  <div class="wrap">
+    <div class="tabs" role="group" aria-label="Show">
+      <button class="tab" data-type="all" aria-pressed="true"><span>Everything</span></button>
+      <button class="tab" data-type="news" aria-pressed="false"><span>News</span></button>
+      <button class="tab" data-type="video" aria-pressed="false"><span>Video</span></button>
+    </div>
+    <label class="search">
+      <input id="q" type="search" placeholder="Search drivers, teams, races" aria-label="Search headlines">
+    </label>
+    <div class="sources" id="sources" role="group" aria-label="Sources"></div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+  <section aria-labelledby="latest">
+    <h2 class="section" id="latest">Latest</h2>
+    <div id="lead"></div>
+    <ul class="list" id="list"></ul>
+    <button class="more" id="more" hidden>Show more stories</button>
+  </section>
+
+  <aside>
+    <section aria-labelledby="stories-h" id="stories-box" hidden>
+      <h2 class="section" id="stories-h">Our stories</h2>
+      <ul class="stack" id="stories"></ul>
+      <a class="all" href="/stories/">All stories</a>
+    </section>
+    <section aria-labelledby="stand-h" id="stand-box" hidden>
+      <h2 class="section" id="stand-h">Standings</h2>
+      <div class="stand-tabs" role="group" aria-label="Championship">
+        <button data-champ="drivers" aria-pressed="true">Drivers</button>
+        <button data-champ="teams" aria-pressed="false">Teams</button>
+      </div>
+      <table class="standings"><caption id="stand-cap"></caption><tbody id="stand-body"></tbody></table>
+      <p class="note" id="stand-note"></p>
+    </section>
+  </aside>
+</main>
+
+<footer>
+  <div class="checks" aria-hidden="true"></div>
+  <div class="wrap">
+    <strong>All F1 News</strong>
+    <span>Run a Formula 1 site and want your headlines listed? See our <a href="/contact">Contact</a> page.</span>
+    <span><a href="/stories/">Stories</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy policy</a></span>
+    <small>All F1 News is an independent fan news site. It is not affiliated with Formula 1, the FIA or any team. F1 and Formula 1 are trademarks of Formula One Licensing B.V. Headlines link to and belong to their publishers.</small>
+  </div>
+</footer>
+
+<script>
+const PAGE = 20;
+const state = { items: [], type: "all", source: null, q: "", shown: PAGE, standings: null, champ: "drivers" };
+const $ = (id) => document.getElementById(id);
+const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = (u = "") => /^https?:\/\//i.test(u) ? u : "#";
+
+function ago(iso) {
+  const s = (Date.now() - new Date(iso)) / 1000;
+  if (s < 3600) return `${Math.max(1, Math.round(s / 60))} min ago`;
+  if (s < 86400) return `${Math.round(s / 3600)} hr ago`;
+  if (s < 86400 * 7) { const d = Math.round(s / 86400); return `${d} day${d > 1 ? "s" : ""} ago`; }
+  return new Date(iso).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+}
+
+function photo(it) {
+  return it.image
+    ? `<div class="ph" style="background-image:url('${esc(safeUrl(it.image))}')" role="img" aria-label=""></div>`
+    : `<div class="ph empty" aria-hidden="true">F1</div>`;
+}
+function meta(it) {
+  return `<div class="meta">
+    <a class="from" href="${esc(safeUrl(it.sourceUrl || it.link))}" target="_blank" rel="noopener">${esc(it.source)}</a>
+    ${it.type === "video" ? '<span class="tag-video">Video</span>' : ""}
+    <time datetime="${esc(it.date)}">${ago(it.date)}</time>
+  </div>`;
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return state.items.filter((it) =>
+    (state.type === "all" || it.type === state.type) &&
+    (!state.source || it.source === state.source) &&
+    (!q || `${it.title} ${it.summary} ${it.source}`.toLowerCase().includes(q)));
+}
+
+function render() {
+  const items = filtered();
+  const [lead, ...rest] = items;
+  $("lead").innerHTML = lead ? `
+    <article class="lead">
+      <a class="title-link" href="${esc(safeUrl(lead.link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${photo(lead)}</a>
+      <div>
+        ${meta(lead)}
+        <a class="title-link" href="${esc(safeUrl(lead.link))}" target="_blank" rel="noopener"><h3>${esc(lead.title)}</h3></a>
+        <p>${esc(lead.summary)}</p>
+      </div>
+    </article>` : `<div class="empty-state"><strong>No stories match that.</strong>Try a different driver or team, or clear the filters.</div>`;
+
+  $("list").innerHTML = rest.slice(0, state.shown).map((it) => `
+    <li class="story">
+      <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${photo(it)}</a>
+      <div>
+        ${meta(it)}
+        <a class="title-link" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener"><h3>${esc(it.title)}</h3></a>
+        <p>${esc(it.summary)}</p>
+      </div>
+    </li>`).join("");
+  $("more").hidden = rest.length <= state.shown;
+}
+
+function renderSources() {
+  const names = [...new Set(state.items.map((i) => i.source))].sort();
+  $("sources").innerHTML = names.map((n) =>
+    `<button class="src" aria-pressed="${state.source === n}" data-src="${esc(n)}">${esc(n)}</button>`).join("");
+}
+
+document.querySelector(".tabs").addEventListener("click", (e) => {
+  const b = e.target.closest(".tab"); if (!b) return;
+  state.type = b.dataset.type; state.shown = PAGE;
+  document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", t === b));
+  render();
+});
+$("sources").addEventListener("click", (e) => {
+  const b = e.target.closest(".src"); if (!b) return;
+  state.source = state.source === b.dataset.src ? null : b.dataset.src; state.shown = PAGE;
+  renderSources(); render();
+});
+$("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+$("more").addEventListener("click", () => { state.shown += PAGE; render(); });
+
+// ---------- our stories ----------
+function renderStories(list) {
+  if (!list.length) return;
+  $("stories").innerHTML = list.map((s) => `<li><a href="/stories/${encodeURIComponent(s.slug)}">${esc(s.title)}</a><time datetime="${esc(s.date)}">${new Date(s.date + "T12:00:00Z").toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" })}</time></li>`).join("");
+  $("stories-box").hidden = false;
+}
+
+// ---------- standings ----------
+function renderStandings() {
+  const st = state.standings; if (!st) return;
+  const rows = (state.champ === "drivers" ? st.drivers : st.teams) || [];
+  $("stand-cap").textContent = `${st.season} ${state.champ === "drivers" ? "Drivers'" : "Constructors'"} Championship${st.final ? ", final" : ""}`;
+  $("stand-body").innerHTML = rows.slice(0, 10).map((r, i) =>
+    `<tr><td>${i + 1}</td><td>${esc(r.name)}${r.team ? ` <span style="color:var(--muted);font-size:13px">${esc(r.team)}</span>` : ""}</td><td>${esc(r.points)}</td></tr>`).join("");
+  $("stand-note").textContent = st.note || "";
+  $("stand-box").hidden = false;
+}
+document.querySelector(".stand-tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  state.champ = b.dataset.champ;
+  document.querySelectorAll(".stand-tabs button").forEach((t) => t.setAttribute("aria-pressed", t === b));
+  renderStandings();
+});
+
+// ---------- load data ----------
+async function load() {
+  const get = async (path, fallback) => {
+    try { const r = await fetch(path, { cache: "no-cache" }); if (!r.ok) throw 0; return await r.json(); }
+    catch { return fallback; }
+  };
+  const [news, stories, standings] = await Promise.all([
+    get("/data/news.json", { items: [] }), get("/data/stories.json", { stories: [] }), get("/data/standings.json", null)]);
+  state.items = news.items || [];
+  if (news.updated) $("updated").textContent = `Updated ${ago(news.updated)}`;
+  if (!state.items.length) {
+    $("lead").innerHTML = `<div class="empty-state"><strong>The first headlines are on their way.</strong>Stories appear here after the next hourly update.</div>`;
+  } else { renderSources(); render(); }
+  renderStories(stories.stories || []);
+  state.standings = standings; renderStandings();
+}
+load();
+</script>
+</body>
+</html>
