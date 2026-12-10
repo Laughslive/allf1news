@@ -62,6 +62,8 @@ export function markdown(md) {
     if (/^\|.*\|$/.test(line.trim())) { flushPara(); flushList(); (table ||= []).push(line.trim()); continue; }
     flushTable();
     if (!line.trim()) { flushPara(); flushList(); continue; }
+    if (/^<!--.*-->$/.test(line.trim())) continue; // notes to yourself, never shown
+    if ((m = line.trim().match(/^!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/))) { flushPara(); flushList(); out.push(`<figure><img src="${esc(m[2])}" alt="${esc(m[1].replace(/\s*Photo:.*$/i, ""))}" loading="lazy"><figcaption>${inline(m[1])}</figcaption></figure>`); continue; }
     const yt = youtube(line);
     if (yt) { flushPara(); flushList(); out.push(yt); continue; }
     if ((m = line.match(/^(#{1,3})\s+(.*)$/))) { flushPara(); flushList(); const n = Math.min(m[1].length + 1, 4); out.push(`<h${n}>${inline(m[2])}</h${n}>`); continue; }
