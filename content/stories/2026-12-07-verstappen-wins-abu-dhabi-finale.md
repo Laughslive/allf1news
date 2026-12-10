@@ -2,7 +2,7 @@
 title: Verstappen saves his best for last with penultimate-lap Abu Dhabi win
 date: 2026-12-07
 summary: Max Verstappen charged from fourth on the grid to pass Oscar Piastri with a lap and a half to go, taking a record sixth Abu Dhabi victory in his final race with engineer Gianpiero Lambiase.
-author: All F1 News Staff
+author: Michael Lee
 ---
 
 The championship had been settled for more than a month, but nobody told Max Verstappen. The Red Bull driver started the season finale at Yas Marina from fourth on the grid and won it on the penultimate lap, diving past Oscar Piastri at Turn 9 to take the chequered flag 1.672 seconds clear.
