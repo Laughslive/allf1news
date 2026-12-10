@@ -2,7 +2,7 @@
 title: "Kimi Antonelli's record year: how a 20-year-old conquered F1's new era"
 date: 2026-12-08
 summary: Ten wins, 442 points and the youngest title in Formula 1 history. A look back at the season that made Kimi Antonelli champion and returned Mercedes to the top.
-author: All F1 News Staff
+author: Michael Lee
 ---
 
 Formula 1 tore up its rulebook for 2026, with all-new power units, aerodynamics and chassis. The driver who made the most of it was one who had only one season of F1 behind him.
