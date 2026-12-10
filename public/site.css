@@ -1,6 +1,6 @@
 /* Shared styles for About, Contact, Privacy and Stories pages */
 :root {
-  --ink: #F3F3F1; --black: #0B0B0D; --red: #E8112D; --white: #FFFFFF;
+  --ink: #F3F3F1; --black: #0B0B0D; --red: #E8112D; --white: #FFFFFF; --yellow: #FFD100;
   --mist: #17171B; --line: #2A2A30; --muted: #A0A0A8;
   --display: "Saira Condensed", "Arial Narrow", sans-serif;
   --body: "Saira", system-ui, sans-serif;
@@ -15,16 +15,17 @@ img { max-width: 100%; display: block; }
 .toplinks { border-bottom: 1px solid var(--line); font-size: 14px; }
 .toplinks .wrap { display: flex; gap: 18px; justify-content: flex-end; padding-top: 8px; padding-bottom: 8px; }
 .toplinks a { color: var(--ink); text-decoration: none; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; }
-.toplinks a:hover { color: var(--red); }
+.toplinks a:hover { color: var(--yellow); }
 
-.mast { background: var(--black); border-bottom: 4px solid var(--red); position: relative; margin-bottom: 18px; }
-.mast::after { content: ""; position: absolute; left: 0; right: 0; bottom: -14px; height: 10px;
+.mast { background: var(--black); border-bottom: 4px solid var(--red); box-shadow: 0 3px 0 var(--yellow); position: relative; margin-bottom: 18px; }
+.mast::after { content: ""; position: absolute; left: 0; right: 0; bottom: -17px; height: 10px;
   background: repeating-conic-gradient(var(--white) 0 25%, var(--black) 0 50%) 0 0 / 10px 10px; }
 .mast.mini .wrap { padding-top: 16px; padding-bottom: 14px; }
 .logo { display: inline-flex; align-items: center; gap: .22em; text-decoration: none; font: italic 800 clamp(30px, 5vw, 48px)/1 var(--display); text-transform: uppercase; letter-spacing: -.01em; }
+.logo > span:not(.flag) { display: inline-block; transform: skewX(-10deg); }
 .logo .w1, .logo .w3 { color: var(--white); }
 .logo .w2 { color: var(--red); }
-.logo .flag { width: .9em; height: .9em; transform: skewX(-12deg); margin-right: .12em;
+.logo .flag { width: .9em; height: .9em; transform: skewX(-22deg); margin-right: .12em;
   background: repeating-conic-gradient(var(--white) 0 25%, var(--black) 0 50%) 0 0 / .3em .3em; border: 2px solid var(--white); }
 
 .page { padding-top: 34px; padding-bottom: 70px; }
@@ -33,12 +34,12 @@ img { max-width: 100%; display: block; }
 .prose h2 { font: 700 24px/1.25 var(--body); margin: 34px 0 10px; }
 .prose h3 { font: 700 20px/1.3 var(--body); margin: 26px 0 8px; }
 .prose p, .prose li { color: #DADAD6; }
-.prose blockquote { margin: 22px 0; padding: 4px 0 4px 18px; border-left: 4px solid var(--red); font-size: 20px; color: var(--ink); }
+.prose blockquote { margin: 22px 0; padding: 4px 0 4px 18px; border-left: 4px solid var(--yellow); font-size: 20px; color: var(--ink); }
 .prose table { border-collapse: collapse; width: 100%; font-size: 16px; margin: 18px 0; }
 .prose th, .prose td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
 .prose th { color: var(--muted); font-weight: 600; text-transform: uppercase; font-size: 13px; letter-spacing: .05em; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 30px 0; }
-.kicker { color: var(--muted); font-size: 14px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+.kicker { color: var(--yellow); font-size: 14px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
 .story .hero { border-radius: 6px; margin: 8px 0 22px; width: 100%; }
 .prose figure { margin: 22px 0 26px; }
 .prose figure img { width: 100%; border-radius: 6px; }
@@ -61,7 +62,7 @@ img { max-width: 100%; display: block; }
 
 footer { background: #070708; border-top: 1px solid var(--line); color: #C4C4CA; font-size: 14px; }
 footer .wrap { padding-top: 26px; padding-bottom: 34px; display: grid; gap: 8px; }
-footer strong { color: var(--white); font: italic 800 22px var(--display); text-transform: uppercase; }
+footer strong { color: var(--yellow); font: italic 800 22px var(--display); text-transform: uppercase; }
 footer a { color: var(--ink); }
 footer small { color: var(--muted); font-size: 12px; max-width: 760px; }
 
