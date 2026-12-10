@@ -40,6 +40,9 @@ img { max-width: 100%; display: block; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 30px 0; }
 .kicker { color: var(--muted); font-size: 14px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
 .story .hero { border-radius: 6px; margin: 8px 0 22px; width: 100%; }
+.prose figure { margin: 22px 0 26px; }
+.prose figure img { width: 100%; border-radius: 6px; }
+.prose figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; line-height: 1.4; }
 .video { position: relative; aspect-ratio: 16/9; margin: 22px 0; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 6px; }
 .back { margin-top: 40px; font-weight: 600; }
