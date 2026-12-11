@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-11T19:47:42.954Z",
+ "updated": "2026-12-11T20:47:43.921Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/",
+   "title": "Mercedes set to sign Sky F1 pundit to join Kimi Antonelli's inner circle",
+   "link": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/",
+   "summary": "Sky Sports F1 pundit Matteo Bobbi is reportedly set to join Kimi Antonelli's inner circle next season, with Mercedes also snapping up the Italian racer.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/17e3dd3779961599f625bf74ba40620ad12356a6.jpg",
+   "date": "2026-12-11T20:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/oscar-piastri-f1-2026-jacques-villeneuve",
+   "title": "Oscar Piastri receives ‘too little, too late’ verdict on F1 2026 resurgence",
+   "link": "https://www.planetf1.com/news/oscar-piastri-f1-2026-jacques-villeneuve",
+   "summary": "Oscar Piastri stumbled out of the blocks, but ended 2026 strong.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/19082321/oscar-piastri-mclaren-brazil-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-11T20:31:05.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/",
    "title": "Christian Horner's F1 exile takes 'remarkable' turn",
@@ -3005,7 +3027,7 @@
   },
   {
    "id": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
-   "title": "McLaren's bid to overturn penalty that cost team $10m being heard today",
+   "title": "McLaren's bid to overturn penalty that cost team $10m heard on Friday",
    "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
    "summary": "McLaren have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7428541.jpg?20261209092829",
