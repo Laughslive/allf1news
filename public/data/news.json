@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T15:47:46.358Z",
+ "updated": "2026-12-11T16:17:42.022Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Seven-time Formula 1 champion Lewis Hamilton has explained that his eye-catching entrance at the Italian Grand Prix, behind the wheel of his Ferrari F40, involved only a very short drive. Hamilton arrived for Thursday…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg",
+   "date": "2026-12-11T16:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
    "title": "Newey replacement confirmed as Verstappen team-mate slams Hamilton - F1 News Today",
