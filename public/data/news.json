@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-11T12:47:45.012Z",
+ "updated": "2026-12-11T13:17:42.095Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
+   "title": "Max Verstappen reignites George Russell feud with fresh dig",
+   "link": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
+   "summary": "Max Verstappen has questioned the level of competition George Russell provided for his Mercedes teammate during Kimi Antonelli's maiden F1 title-winning campaign",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1455480_hires_0.jpg?width=1200",
+   "date": "2026-12-11T13:15:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-miss-gianpiero-lambiase-red-bull-departure",
+   "title": "What GP Lambiase will miss about ‘true athlete’ Max Verstappen",
+   "link": "https://www.planetf1.com/news/max-verstappen-miss-gianpiero-lambiase-red-bull-departure",
+   "summary": "Max Verstappen and GianPiero Lambiase are no longer the 'old married couple' of driver-engineer duos.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11115938/max-verstappen-gianpiero-lambiase-abu-dhabi-grid-120x120.jpg",
+   "date": "2026-12-11T12:49:43.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/",
    "title": "Alpine in 'discussions' over last-minute change to F1 2027 driver lineup",
