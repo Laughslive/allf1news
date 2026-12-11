@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T20:47:43.921Z",
+ "updated": "2026-12-11T21:47:43.057Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094137/f1-liam-lawson-racing-bulls-lewis-hamilton-advice-straight-braking-father/",
+   "title": "Liam Lawson admits taking Lewis Hamilton advice: 'Fly off at the end of the straight'",
+   "link": "https://www.gpfans.com/en/f1-news/1094137/f1-liam-lawson-racing-bulls-lewis-hamilton-advice-straight-braking-father/",
+   "summary": "Liam Lawson has opened up on how unconventional Lewis Hamilton advice helped him become an F1 driver.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/03079c4092eb5b9081d115860e819d191ee7fab7.jpg",
+   "date": "2026-12-11T21:29:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/",
    "title": "Mercedes set to sign Sky F1 pundit to join Kimi Antonelli's inner circle",
