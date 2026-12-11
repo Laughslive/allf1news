@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-11T06:17:49.420Z",
+ "updated": "2026-12-11T06:47:41.861Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
+   "title": "Newey replacement confirmed as Verstappen team-mate slams Hamilton - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
+   "summary": "Aston Martin have confirmed that Adrian Newey has been replaced as team principal, with former Red Bull sporting director and Audi boss Jonathan Wheatley joining the team to take over the role.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b74696435c8c5441e0850e199ade31c6c7cd0e0a.jpg",
+   "date": "2026-12-11T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/mclaren-right-of-review-slam-dunk-penalty-or-did-the-stewards-make-a-mistake",
    "title": "McLaren Right of Review: Slam-dunk penalty or did the stewards make a mistake?",
