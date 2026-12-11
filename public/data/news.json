@@ -1,16 +1,38 @@
 {
- "updated": "2026-12-11T13:17:42.095Z",
+ "updated": "2026-12-11T13:47:43.844Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
   {
+   "id": "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/",
+   "title": "Sergio Perez lays bare his F1 retirement plan with ‘last chapter’ pledge",
+   "link": "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/",
+   "summary": "Cadillac’s Sergio Perez has said that his contract with the American team will be his “last chapter” in Formula 1. Sergio Perez has outlined the details of what will be his “final chapter” in F1, signalling that his…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/10/Sergio-Perez-F1-Mexico-City-GP-300x169.webp",
+   "date": "2026-12-11T13:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
+   "title": "Bearman acknowledges ‘obvious’ shared goal ahead of Ferrari junior battle",
+   "link": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
+   "summary": "Ferrari will have two of its junior drivers alongside each other at Haas in F1 2027.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08165607/oliver-bearman-rafael-camara-f1-2026-grid-photo-planetf1-120x120.jpg",
+   "date": "2026-12-11T13:28:51.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
    "title": "Max Verstappen reignites George Russell feud with fresh dig",
    "link": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
    "summary": "Max Verstappen has questioned the level of competition George Russell provided for his Mercedes teammate during Kimi Antonelli's maiden F1 title-winning campaign",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1455480_hires_0.jpg?width=1200",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458774_hires.jpg?width=1200",
    "date": "2026-12-11T13:15:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
