@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-11T19:17:48.074Z",
+ "updated": "2026-12-11T19:47:42.954Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/",
+   "title": "Christian Horner's F1 exile takes 'remarkable' turn",
+   "link": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/",
+   "summary": "It seems incredible, but a second season without Christian Horner in F1 appears now to be a very real possibility.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/25a2d5b9ac5d55a3015b039cc8c13543ff876a4f.jpg",
+   "date": "2026-12-11T19:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
+   "link": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
+   "date": "2026-12-11T19:36:56.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/pvYpJd-H7So",
    "title": "Rafael Camara Wins Overtake Of The Month! 🤩",
