@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:17:47.407Z",
+ "updated": "2026-12-11T00:47:46.837Z",
  "failed": [
   "The Race",
   "RaceFans"
@@ -201,6 +201,17 @@
    "date": "2026-12-10T17:34:08.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
+   "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified by WMSC",
+   "link": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
+   "summary": "The FIA World Motor Sport Council has officially confirmed the return to V8 power units in Formula 1 in 2030, as well as approving global expansion for NASCAR and IndyCar.Following the announcement that an agreement had…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltb09b4bfb19e6c807/6b1b44963cb596910b81430c/GettyImages-2308218151.jpg?environment=live",
+   "date": "2026-12-10T17:32:00.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -432,6 +443,28 @@
    "date": "2026-12-10T15:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
+   "title": "F1 2026 driver grades: Antonelli earns A+, but where does teammate Russell rank?",
+   "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
+   "summary": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757180_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T14:33:49.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
+   "title": "Ferrari champions? Horner at Alpine? Revisiting our bold F1 predictions",
+   "link": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
+   "summary": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752369_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T14:33:49.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -839,6 +872,39 @@
    "date": "2026-12-10T09:54:32.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
+   "title": "Max Verstappen's Abu Dhabi win makes it clear: He's the man to beat in F1 in 2027",
+   "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
+   "summary": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756395_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T09:48:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
+   "title": "Verstappen vows not to touch Red Bull's 2026 car 'ever again'",
+   "link": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
+   "summary": "Despite finishing his season with a victory, Max Verstappen was delighted at the prospect of never having to drive this year's Red Bull again.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756772_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T09:48:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
+   "title": "Verstappen 'proud' to fulfill promise to win Abu Dhabi GP to honour late uncle",
+   "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
+   "summary": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756311_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T09:48:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -1824,17 +1890,6 @@
    "type": "news"
   },
   {
-   "id": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
-   "title": "F1 2026 driver grades: Antonelli earns A+, but where does teammate Russell rank?",
-   "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
-   "summary": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757180_1296x729_16%2D9.jpg",
-   "date": "2026-12-09T09:25:25.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
    "id": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
    "title": "Damon Hill changes stance on Max Verstappen in Abu Dhabi win verdict",
    "link": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
@@ -2288,39 +2343,6 @@
    "date": "2026-12-08T15:36:20.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
-   "title": "Max Verstappen's Abu Dhabi win makes it clear: He's the man to beat in F1 in 2027",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
-   "summary": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756395_1296x729_16%2D9.jpg",
-   "date": "2026-12-08T15:32:09.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
-   "title": "Verstappen vows not to touch Red Bull's 2026 car 'ever again'",
-   "link": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
-   "summary": "Despite finishing his season with a victory, Max Verstappen was delighted at the prospect of never having to drive this year's Red Bull again.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756772_1296x729_16%2D9.jpg",
-   "date": "2026-12-08T15:32:09.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
-   "title": "Verstappen 'proud' to fulfill promise to win Abu Dhabi GP to honour late uncle",
-   "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
-   "summary": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756311_1296x729_16%2D9.jpg",
-   "date": "2026-12-08T15:32:09.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
