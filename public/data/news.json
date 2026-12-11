@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-10T23:47:40.931Z",
+ "updated": "2026-12-11T00:17:47.407Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
+   "title": "Rival F1 boss weighs in on Lando Norris penalty situation",
+   "link": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
+   "summary": "What do you do?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10155218/IMAGE-WITH-COLOUR-NEON-44-120x120.jpg",
+   "date": "2026-12-10T23:59:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/",
    "title": "Kelly Piquet celebrates birthday with Max Verstappen as well as one surprise F1 star",
