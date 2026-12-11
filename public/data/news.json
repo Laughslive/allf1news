@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-11T07:47:40.766Z",
+ "updated": "2026-12-11T08:17:43.186Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/11/sports-quiz-week-womens-world-cup-luke-littler-joshua-fury-football-boxing-darts-golf-basketball",
+   "title": "Sports quiz of the week: Luke Littler, Joshua v Fury and the Women’s World Cup",
+   "link": "https://www.theguardian.com/sport/2026/dec/11/sports-quiz-week-womens-world-cup-luke-littler-joshua-fury-football-boxing-darts-golf-basketball",
+   "summary": "Have you followed the big stories in football, boxing, darts, golf, basketball and motor sport?",
+   "image": "https://i.guim.co.uk/img/media/0b4fb86520aafde99a13c68f819c70d464481bc5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=01f6851e985ba9d02fae311f694f91f8",
+   "date": "2026-12-11T08:00:09.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
+   "title": "Lewis Hamilton’s collision course with Elon Musk sets a much-needed example for us | Emma John",
+   "link": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
+   "summary": "It’s tempting to feel sceptical in mirror-maze of hypocrisy, but F1 star has presented an invitation well worth taking up Motor racing has never been a particularly relatable sport. Overtaking traffic like Kimi…",
+   "image": "https://i.guim.co.uk/img/media/aaf095676f8be01f62c27c8ca364de067feaa8ca/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=316c92282a06e8df0bced007d1405e3b",
+   "date": "2026-12-11T08:00:09.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/sky-f1-2026-darts-channel",
+   "title": "Sky F1 taken off air after Abu Dhabi Grand Prix as darts takes centre stage",
+   "link": "https://www.planetf1.com/news/sky-f1-2026-darts-channel",
+   "summary": "The change has been made just days after the 2026 season finale.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11074737/martin-brundle-nico-rosberg-sky-f1-2026-season-120x120.jpg",
+   "date": "2026-12-11T07:59:25.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094039/helmet-marko-responds-lewis-hamilton-red-bull-young-drivers-criticism/",
+   "title": "Helmut Marko hits back at Lewis Hamilton after scathing Red Bull dig",
+   "link": "https://www.gpfans.com/en/f1-news/1094039/helmet-marko-responds-lewis-hamilton-red-bull-young-drivers-criticism/",
+   "summary": "Helmut Marko has hit back at Lewis Hamilton and his criticism of how Red Bull have handled their young drivers in F1 over the years.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/15a2de705abe9938d9cb6d05e9e1d34bc1fb07d9.jpg",
+   "date": "2026-12-11T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/11/mclaren-is-first-racing-team-to-exceed-a-billion-dollars-in-revenue-brown/",
    "title": "McLaren is first racing team to exceed a billion dollars in revenue – Brown | Formula 1",
