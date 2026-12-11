@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-11T16:17:42.022Z",
+ "updated": "2026-12-11T16:47:43.256Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580199-steiner-tells-piastri-to-plot-his-escape-from-mclaren.html",
+   "title": "Steiner tells Piastri to plot his escape from McLaren",
+   "link": "https://f1i.com/news/580199-steiner-tells-piastri-to-plot-his-escape-from-mclaren.html",
+   "summary": "Oscar Piastri watched a golden shot at salvaging his winless 2026 campaign slip through his fingers under the...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1461137_HiRes-scaled.jpg",
+   "date": "2026-12-11T16:46:57.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094152/sky-sports-f1-officially-gets-new-name-darts-coverage-takes-over/",
+   "title": "Sky Sports F1 officially gets new name as coverage of another sport takes over channel",
+   "link": "https://www.gpfans.com/en/f1-news/1094152/sky-sports-f1-officially-gets-new-name-darts-coverage-takes-over/",
+   "summary": "Sky Sports F1 officially has a new name, with F1's dedicated coverage having been replaced by darts.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/17e3dd3779961599f625bf74ba40620ad12356a6.jpg",
+   "date": "2026-12-11T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/11/ex-f1-star-ferrari-opinion/",
+   "title": "Ex-F1 star issues ‘firm hand’ warning to Ferrari over rules of engagement",
+   "link": "https://www.motorsportweek.com/2026/12/11/ex-f1-star-ferrari-opinion/",
+   "summary": "Could Ferrari have been tougher on Lewis Hamilton and Charles Leclerc? This ex-F1 star thinks so.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Charles-Leclerc--300x169.webp",
+   "date": "2026-12-11T16:44:04.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
+   "title": "Oscar Piastri urged to start exploring options away from McLaren",
+   "link": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
+   "summary": "Guenther Steiner believes Oscar Piastri should already be putting himself on the F1 driver market despite being contracted to McLaren",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459501_hires.jpg?width=1200",
+   "date": "2026-12-11T16:35:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/the-painful-lessons-for-russell-at-the-bottom-of-the-cycle/10882259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "The painful lessons for Russell at the \"bottom of the cycle\"",
+   "link": "https://www.autosport.com/f1/news/the-painful-lessons-for-russell-at-the-bottom-of-the-cycle/10882259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "If George Russell had been a gold miner in 19th century California, the past year would have seen him trudge through mountains of rock and dirt with little to show for it. Mercedes' superior W17 promised untold riches…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NV56/s6/george-russell-mercedes.jpg",
+   "date": "2026-12-11T16:30:03.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
