@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-11T08:47:40.349Z",
+ "updated": "2026-12-11T09:15:25.162Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
+   "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
+   "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
+   "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
+   "image": "https://www.crash.net/sites/default/files/2026-12/2308535614.jpg?width=1200",
+   "date": "2026-12-11T09:02:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094036/f1-champion-jacques-villeneuve-charles-leclerc-lewis-hamilton-political-games/",
    "title": "F1 champion claims Leclerc 'doesn't know how to react' to Hamilton's political games",
@@ -2051,17 +2062,6 @@
    "date": "2026-12-09T08:23:49.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
-   "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
-   "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
-   "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
-   "image": "https://www.crash.net/sites/default/files/2026-12/2308535614.jpg?width=1200",
-   "date": "2026-12-09T08:21:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   },
   {
