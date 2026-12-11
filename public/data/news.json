@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-11T12:17:41.707Z",
+ "updated": "2026-12-11T12:47:45.012Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/",
+   "title": "Alpine in 'discussions' over last-minute change to F1 2027 driver lineup",
+   "link": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/",
+   "summary": "Alpine are reportedly considering making changes to their F1 2027 driver lineup after an impressive ending to the season for Irishman Alex Dunne.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b131e03aa9b64cc599551f7b2258d3102594b72c.jpg",
+   "date": "2026-12-11T12:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fia-gala-zhou-guanyu-host",
+   "title": "FIA makes announcement as F1 reserve driver lands surprise presenting role",
+   "link": "https://www.planetf1.com/news/fia-gala-zhou-guanyu-host",
+   "summary": "\"I knew I had to be involved.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11122403/zhou-guanyu-cadillac-f1-2026-abu-dhabi-test-120x120.jpg",
+   "date": "2026-12-11T12:35:14.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/288094-was-michael-schumacher-faster-than-a-fighter-jet.html",
+   "title": "Was Michael Schumacher faster than a fighter jet?",
+   "link": "https://f1i.com/images/288094-was-michael-schumacher-faster-than-a-fighter-jet.html",
+   "summary": "On this day in 2003, to mark 100 years of manned flight and also the 50th anniversary of...",
+   "image": "https://f1i.com/wp-content/uploads/2017/12/f1-ferrari-f2003-ga-vs-eurofighter-typhoon-grosseto-italy-2003-michael-schumacher-with-h.jpg",
+   "date": "2026-12-11T12:30:55.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
    "title": "Honda F1 chief addresses exit amid F1 2026 admission",
@@ -634,7 +667,7 @@
   },
   {
    "id": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
-   "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified by WMSC",
+   "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified",
    "link": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
    "summary": "The FIA World Motor Sport Council has officially confirmed the return to V8 power units in Formula 1 in 2030, as well as approving global expansion for NASCAR and IndyCar.Following the announcement that an agreement had…",
    "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltb09b4bfb19e6c807/6b1b44963cb596910b81430c/GettyImages-2308218151.jpg?environment=live",
