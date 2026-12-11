@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-11T09:15:25.162Z",
+ "updated": "2026-12-11T09:47:41.544Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+   "title": "V8 power unit framework approved by FIA for 2030",
+   "link": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2280340096.webp",
+   "date": "2026-12-11T09:47:41.493Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
+   "title": "McLaren to present new evidence in bid to overturn costly Lando Norris penalty",
+   "link": "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
+   "summary": "McLaren is set to present previously unseen onboard footage to the FIA stewards as they attempt to reclaim third place in the 2026 F1 constructors' championship",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460289_hires_0.jpg?width=1200",
+   "date": "2026-12-11T09:35:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+   "link": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-12-11T09:31:08.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren \"all in\" on Mercedes V8 engines for F1 2030",
+   "link": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQ1z30/s6/george-russell-mercedes-oscar-.jpg",
+   "date": "2026-12-11T09:26:18.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580176-brown-reveals-mclaren-first-team-to-hit-1-billion-in-revenue.html",
+   "title": "Brown reveals McLaren first team to hit $1 billion in revenue!",
+   "link": "https://f1i.com/news/580176-brown-reveals-mclaren-first-team-to-hit-1-billion-in-revenue.html",
+   "summary": "Zak Brown has revealed that McLaren Racing has officially shattered motorsport's ultimate financial barrier in 2026, becoming the... The post Brown reveals McLaren first team to hit $1 billion in revenue! appeared first…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/GP2313_135640SMG_6140-1200x800-5b2df79.jpg",
+   "date": "2026-12-11T09:09:45.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
    "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
@@ -39,7 +94,7 @@
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/11/sports-quiz-week-womens-world-cup-luke-littler-joshua-fury-football-boxing-darts-golf-basketball",
-   "title": "Sports quiz of the week: Luke Littler, Joshua v Fury and the Women’s World Cup",
+   "title": "Sports quiz of the week: Luke Littler, Joshua v Fury and Women’s World Cup",
    "link": "https://www.theguardian.com/sport/2026/dec/11/sports-quiz-week-womens-world-cup-luke-littler-joshua-fury-football-boxing-darts-golf-basketball",
    "summary": "Have you followed the big stories in football, boxing, darts, golf, basketball and motor sport?",
    "image": "https://i.guim.co.uk/img/media/0b4fb86520aafde99a13c68f819c70d464481bc5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=01f6851e985ba9d02fae311f694f91f8",
