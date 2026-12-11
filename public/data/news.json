@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-11T11:48:00.139Z",
+ "updated": "2026-12-11T12:17:41.707Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
+   "title": "Honda F1 chief addresses exit amid F1 2026 admission",
+   "link": "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
+   "summary": "\"It weighed heavily on my heart to step down at the moment when we haven't delivered the performance you all expect and deserve...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09144213/fernando-alonso-aston-martin-honda-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-11T12:07:09.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112340/1/how-jonathan-wheatley-will-fit-alongside-adrian-newey-aston-martins-new",
+   "title": "How Jonathan Wheatley will fit in alongside Adrian Newey in Aston Martin’s new leadership structure",
+   "link": "https://www.crash.net/f1/news/1112340/1/how-jonathan-wheatley-will-fit-alongside-adrian-newey-aston-martins-new",
+   "summary": "Adrian Newey has explained Aston Martin's senior management restructure as he prepares to return to his original role as managing technical partner",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1450031_hires.jpg?width=1200",
+   "date": "2026-12-11T12:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari/",
+   "title": "F1 World Champion gives blunt verdict on Lewis Hamilton’s Ferrari power play",
+   "link": "https://www.motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari/",
+   "summary": "F1 champion Jacques Villeneuve believes Charles Leclerc left the door open for Lewis Hamilton to take control of the internal hierarchy at Ferrari during a tense 2026 campaign. The post F1 World Champion gives blunt…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/XPB_1375622_HiRes-300x169.jpg",
+   "date": "2026-12-11T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP",
+   "link": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Could Kimi Antonelli have taken an 11th grand prix victory in his championship-winning 2026 Formula 1 campaign at the Abu Dhabi finale last weekend? The Mercedes driver really would have had his chance if the two…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QEMy6/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "date": "2026-12-11T11:50:59.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580189-tko-group-holdings-slams-the-brakes-on-formula-1-takeover-chatter.html",
+   "title": "TKO Group Holdings slams the brakes on Formula 1 takeover chatter",
+   "link": "https://f1i.com/news/580189-tko-group-holdings-slams-the-brakes-on-formula-1-takeover-chatter.html",
+   "summary": "Wall Street’s latest blockbuster sports-media rumor related to Formula 1 barely made it out of the pit lane...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/2293663660-1201x800-5b2df79-1.jpg",
+   "date": "2026-12-11T11:48:36.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
