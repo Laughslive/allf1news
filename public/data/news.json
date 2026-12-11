@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T17:17:43.398Z",
+ "updated": "2026-12-11T17:47:41.892Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094131/cadillac-star-sergio-perez-announces-f1-retirement-date/",
+   "title": "Cadillac star Sergio Perez announces F1 retirement date",
+   "link": "https://www.gpfans.com/en/f1-news/1094131/cadillac-star-sergio-perez-announces-f1-retirement-date/",
+   "summary": "Cadillac star Sergio Perez has revealed that he plans to retire from F1 at the end of the 2029 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7199463730a9095f7b035a10dfd264fc1fedfe80.jpg",
+   "date": "2026-12-11T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
    "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
