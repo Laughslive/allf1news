@@ -1,10 +1,76 @@
 {
- "updated": "2026-12-11T16:47:43.256Z",
+ "updated": "2026-12-11T17:17:43.398Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
+   "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
+   "link": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
+   "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/McLaren%20MCL41.webp",
+   "date": "2026-12-11T17:17:43.383Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
+   "link": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time world champion. Lambiase and Verstappen…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
+   "date": "2026-12-11T17:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/11/damon-hill-max-verstappen-f1-abu-dhabi/",
+   "title": "Damon Hill offers new perspective on Max Verstappen after F1 Abu Dhabi vic tory",
+   "link": "https://www.motorsportweek.com/2026/12/11/damon-hill-max-verstappen-f1-abu-dhabi/",
+   "summary": "Max Verstappen delivered an impressive performance at the final F1 race of the season in Abu Dhabi. His performance even led Damon Hill to admit that Verstappen \"won me over\". The post Damon Hill offers new perspective…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Damon-Hill-300x169.webp",
+   "date": "2026-12-11T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/colton-herta-explains-cadillac-f1-reserve-rejection",
+   "title": "Colton Herta explains why he rejected Cadillac F1 reserve role",
+   "link": "https://www.planetf1.com/news/colton-herta-explains-cadillac-f1-reserve-rejection",
+   "summary": "Colton Herta did reject the Cadillac F1 2027 reserve role, and he has explained why.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/08/10154708/colton-herta-cadillac-hungary-2026-planetf1-120x120.jpg",
+   "date": "2026-12-11T16:59:49.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+   "title": "How to watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
+   "link": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+   "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200",
+   "date": "2026-12-11T16:55:35.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
+   "title": "FIA demands Russian motorsport federation close offices in occupied Ukraine",
+   "link": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
+   "summary": "The Russian Automobile Federation has been given three months to close its offices in Ukrainian territory after the FIA ruled that its presence breached the governing body's statutes and International Sporting Code",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1374089_hires.jpg?width=1200",
+   "date": "2026-12-11T16:55:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580199-steiner-tells-piastri-to-plot-his-escape-from-mclaren.html",
    "title": "Steiner tells Piastri to plot his escape from McLaren",
