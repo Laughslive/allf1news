@@ -9,7 +9,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://allf1news.com";
 const PUB = join(ROOT, "public");
 // Google Analytics: paste this site's Measurement ID (G-...) here to turn it on.
-const GA_ID = "";
+const GA_ID = "G-DLWWJYC7NP";
 const ga = GA_ID ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');</script>
 ` : "";
