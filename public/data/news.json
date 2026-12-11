@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T00:47:46.837Z",
+ "updated": "2026-12-11T02:17:51.873Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/rafael-camara-lewis-hamilton-qatar-grand-prix",
+   "title": "Rafael Camara reveals Lewis Hamilton assist after Qatar exhaustion",
+   "link": "https://www.planetf1.com/news/rafael-camara-lewis-hamilton-qatar-grand-prix",
+   "summary": "Rafael Camara explained his interaction with Lewis Hamilton following a gruelling Qatar Grand Prix.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/25113557/lewis-hamilton-ferrari-las-vegas-2026-planetf1-2-120x120.jpg",
+   "date": "2026-12-11T02:02:33.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
    "title": "Rival F1 boss weighs in on Lando Norris penalty situation",
