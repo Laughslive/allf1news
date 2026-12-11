@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-11T07:17:42.174Z",
+ "updated": "2026-12-11T07:47:40.766Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/11/mclaren-is-first-racing-team-to-exceed-a-billion-dollars-in-revenue-brown/",
+   "title": "McLaren is first racing team to exceed a billion dollars in revenue – Brown | Formula 1",
+   "link": "https://www.racefans.net/2026/12/11/mclaren-is-first-racing-team-to-exceed-a-billion-dollars-in-revenue-brown/",
+   "summary": "McLaren has become \"the first racing team to have ever hit a billion dollars in revenue\", according to CEO Zak Brown.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-10-15-37-59-1-2265352023.jpg",
+   "date": "2026-12-11T07:15:18.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094101/tko-issue-official-statement-reported-28-billion-dollar-f1-takeover/",
    "title": "TKO issue statement on reported $28bn F1 takeover",
