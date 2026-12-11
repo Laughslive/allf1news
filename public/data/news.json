@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T18:47:43.588Z",
+ "updated": "2026-12-11T19:17:48.074Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/pvYpJd-H7So",
+   "title": "Rafael Camara Wins Overtake Of The Month! 🤩",
+   "link": "https://www.youtube.com/shorts/pvYpJd-H7So",
+   "summary": "In only his fourth Grand Prix, Rafael Camara secures the Crypto.com Overtake of the Month victory for November & December after this stunning double-overtake in Abu Dhabi! 😮‍💨💨 For more F1® videos, visit…",
+   "image": "https://i1.ytimg.com/vi/pvYpJd-H7So/hqdefault.jpg",
+   "date": "2026-12-11T19:00:05.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094125/f1-legend-adrian-newey-statement-replaced-aston-martin-team-principal/",
    "title": "F1 legend Adrian Newey issues statement on being replaced as Aston Martin team principal",
