@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T02:17:51.873Z",
+ "updated": "2026-12-11T06:17:49.420Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/mclaren-right-of-review-slam-dunk-penalty-or-did-the-stewards-make-a-mistake",
+   "title": "McLaren Right of Review: Slam-dunk penalty or did the stewards make a mistake?",
+   "link": "https://www.planetf1.com/news/mclaren-right-of-review-slam-dunk-penalty-or-did-the-stewards-make-a-mistake",
+   "summary": "\"That's nonsense...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/04121314/lando-norris-mclaren-fia-logo-malaysia-2026-planetf1-120x120.jpg",
+   "date": "2026-12-11T06:01:02.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/rafael-camara-lewis-hamilton-qatar-grand-prix",
    "title": "Rafael Camara reveals Lewis Hamilton assist after Qatar exhaustion",
