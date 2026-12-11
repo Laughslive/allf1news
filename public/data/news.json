@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-11T14:17:44.942Z",
+ "updated": "2026-12-11T15:17:41.969Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+   "title": "Inside the operation to photograph F1’s season finale",
+   "link": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+   "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/GettyImages-2250534290.webp",
+   "date": "2026-12-11T15:17:41.937Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
+   "link": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "When Max Verstappen said his Red Bull Formula 1 car felt like it was \"made of paper\" after qualifying for September's Italian Grand Prix, he was trying to articulate a technical issue which had been vexing him and the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-11T15:09:19.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
+   "link": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Isack Hadjar has never been shy about wearing his heart on his sleeve inside a Formula 1 cockpit, but closing out his first season at Red Bull has given the 22-year-old time to reflect on the moments his temper crossed…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg",
+   "date": "2026-12-11T15:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
+   "title": "Kim Kardashian addresses controversial Martin Brundle snub at Monaco Grand Prix",
+   "link": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
+   "summary": "Kim Kardashian has explained why she avoided an interview with Martin Brundle during her first F1 appearance, insisting she did not want to take the spotlight away from Lewis Hamilton",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
+   "date": "2026-12-11T15:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/",
+   "title": "How to watch the 2026 FIA Prize Giving Gala live: Kimi Antonelli set for F1 trophy at last",
+   "link": "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/",
+   "summary": "Kimi Antonelli will finally get his hands on the Formula 1 World Championship trophy on Saturday night, as the 2026 FIA Prize Giving Gala celebrates the biggest names in motorsport.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f2be83ed02a157f526d958e4047eac59360e0bfb.jpg",
+   "date": "2026-12-11T14:50:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
    "title": "Formula 2 makes new engine announcement after Abu Dhabi GP",
@@ -243,6 +298,17 @@
    "summary": "Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11105657/lewis-hamilton-charles-leclerc-ferrari-f1-2026-barcelona-grand-prix-press-conference-120x120.jpg",
    "date": "2026-12-11T11:03:19.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/top-10-most-expensive-f1-cars-auction",
+   "title": "Revealed: Top 10 most expensive F1 cars ever to be sold at auction",
+   "link": "https://www.planetf1.com/features/top-10-most-expensive-f1-cars-auction",
+   "summary": "What we wouldn't give to own one of these iconic F1 cars...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/05/26104819/most-expensive-f1-cars-auction-planetf1-120x120.jpg",
+   "date": "2026-12-11T11:00:52.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
