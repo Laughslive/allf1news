@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-11T11:17:44.706Z",
+ "updated": "2026-12-11T11:48:00.139Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari's Charles Leclerc says becoming a father has had no effect on his driving, and believes the old idea that it makes Formula 1 drivers slower belongs to a more dangerous era. The Monegasque driver and his wife…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgNgGY/s6/charles-leclerc-ferrari-a10882197-b704-2.jpg",
+   "date": "2026-12-11T11:31:14.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094098/aston-martin-urged-split-honda-adrian-newey-project-backed-ralf-schumacher/",
+   "title": "Aston Martin urged to split with Honda as Adrian Newey project backed",
+   "link": "https://www.gpfans.com/en/f1-news/1094098/aston-martin-urged-split-honda-adrian-newey-project-backed-ralf-schumacher/",
+   "summary": "Ralf Schumacher has backed Adrian Newey to deliver at Aston Martin, but the former F1 star has urged the team to split with Honda after a tremendously difficult campaign.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/83fb2e479c97a1022c08725e5de19f042efd4b3b.png",
+   "date": "2026-12-11T11:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
+   "link": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver and F1 pundit Jolyon Palmer has admitted he was not sure Lewis Hamilton would win another grand prix, after the Briton's difficult first season with Ferrari. Asked for his highlight of the 2026…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXw1WOY/s6/lewis-hamilton-ferrari-a10882192-b704-2.jpg",
+   "date": "2026-12-11T11:19:08.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
    "title": "Norris has been a great Champion – and doubtless will be again",
@@ -13,6 +47,28 @@
    "date": "2026-12-11T11:17:44.673Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
+   "title": "F1 team principals: How long has each team boss been in charge?",
+   "link": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
+   "summary": "Only one team principal in F1 has been in post since before 2022...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/01/14111546/toto-wolff-british-gp-paddock-mercedes-planetf1-120x120.jpg",
+   "date": "2026-12-11T11:15:13.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/11/jonathan-wheatley-aston-martin-f1/",
+   "title": "Who is Jonathan Wheatley, Aston Martin’s new F1 Team Principal?",
+   "link": "https://www.motorsportweek.com/2026/12/11/jonathan-wheatley-aston-martin-f1/",
+   "summary": "Jonathan Wheatley is set to join Aston Martin for the 2027 F1 season after spending a year on the sidelines after his Audi stint. The post Who is Jonathan Wheatley, Aston Martin’s new F1 Team Principal? appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jonathan-Wheatley-F1-Aston--300x169.webp",
+   "date": "2026-12-11T11:13:11.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   },
   {
@@ -46,6 +102,17 @@
    "date": "2026-12-11T10:33:10.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580182-silent-coup-villeneuve-says-hamilton-outplayed-leclerc-at-ferrari.html",
+   "title": "Silent coup: Villeneuve says Hamilton outplayed Leclerc at Ferrari",
+   "link": "https://f1i.com/news/580182-silent-coup-villeneuve-says-hamilton-outplayed-leclerc-at-ferrari.html",
+   "summary": "Jacques Villeneuve believes that Charles Leclerc significantly underestimated Lewis Hamilton in 2026, insisting the seven-time world champion has... The post Silent coup: Villeneuve says Hamilton outplayed Leclerc at…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1434355_1200px.jpg",
+   "date": "2026-12-11T10:26:52.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -842,7 +909,7 @@
   },
   {
    "id": "https://f1i.com/news/580161-the-fia-officially-greenlights-2030-return-to-v8-engines.html",
-   "title": "The FIA officially greenlights 2030 return to v8 engines",
+   "title": "The FIA officially greenlights F1's 2030 return to V8 engines",
    "link": "https://f1i.com/news/580161-the-fia-officially-greenlights-2030-return-to-v8-engines.html",
    "summary": "Formula 1’s long-awaited return to V8 power is officially locked in. The FIA’s World Motor Sport Councli has...",
    "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_635470_HiRes-scaled.jpg",
