@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-11T13:47:43.844Z",
+ "updated": "2026-12-11T14:17:44.942Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
+   "title": "Formula 2 makes new engine announcement after Abu Dhabi GP",
+   "link": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
+   "summary": "It is the end of an era in Formula 2 and 3...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11133345/formula-2-race-start-qatar-2026-planetf1-120x120.jpg",
+   "date": "2026-12-11T14:08:39.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
+   "link": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Haas Formula 1 team principal Guenther Steiner urged Oscar Piastri to put himself on the driver market, arguing that McLaren's strategy in Abu Dhabi cost him a first win of the season. Piastri finished second at…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg",
+   "date": "2026-12-11T14:07:33.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580192-newey-details-wheatleys-new-role-with-aston-martin.html",
+   "title": "Newey details Wheatley’s new role with Aston Martin",
+   "link": "https://f1i.com/news/580192-newey-details-wheatleys-new-role-with-aston-martin.html",
+   "summary": "Adrian Newey has mapped out the exact division of power inside Aston Martin’s revamped Formula 1 hierarchy following...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta.to_946640518_18651766369021046_4140140268044765776_n.jpg",
+   "date": "2026-12-11T14:07:24.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/",
    "title": "Sergio Perez lays bare his F1 retirement plan with ‘last chapter’ pledge",
