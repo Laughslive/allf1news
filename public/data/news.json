@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-11T09:47:41.544Z",
+ "updated": "2026-12-11T10:17:43.152Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094076/kimi-antonelli-surprise-kardashians-appearance-how-lewis-hamilton-influenced-it-towelgate/",
+   "title": "Kimi Antonelli makes surprise Kardashians appearance and how Lewis Hamilton influenced it",
+   "link": "https://www.gpfans.com/en/f1-news/1094076/kimi-antonelli-surprise-kardashians-appearance-how-lewis-hamilton-influenced-it-towelgate/",
+   "summary": "Kimi Antonelli is finally set to collect his F1 world championship trophy at the FIA's prize-giving ceremony in Shanghai this weekend, but before he does, he's also made a surprise appearance elsewhere - an episode of…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/df3b5b69895b2c11a8d6b46e0ef103cca9171c49.jpg",
+   "date": "2026-12-11T09:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
+   "title": "Max Verstappen takes fresh shot at George Russell after Antonelli defeat",
+   "link": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
+   "summary": "Max Verstappen and George Russell do not see eye-to-eye.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10170630/max-verstappen-red-bull-george-russell-mercedes-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-11T09:55:44.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/11/kimi-antonelli-mercedes-f1-inner-circle/",
+   "title": "Kimi Antonelli strengthens Mercedes position with new inner circle addition",
+   "link": "https://www.motorsportweek.com/2026/12/11/kimi-antonelli-mercedes-f1-inner-circle/",
+   "summary": "Andrea Kimi Antonelli is set to add a new member to his inner circle at Mercedes in Formula 1.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-300x169.webp",
+   "date": "2026-12-11T09:48:02.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
    "title": "V8 power unit framework approved by FIA for 2030",
@@ -2333,7 +2366,7 @@
   },
   {
    "id": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
-   "title": "Date set for McLaren's bid to overturn Norris penalty that cost them $10m",
+   "title": "McLaren's bid to overturn penalty that cost team $10m being heard today",
    "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
    "summary": "McLaren have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7428541.jpg?20261209092829",
