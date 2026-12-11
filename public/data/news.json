@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T17:47:41.892Z",
+ "updated": "2026-12-11T18:17:42.466Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-breakthrough-f1-2026-driver-ratings",
+   "title": "Lewis Hamilton breakthrough as driver season ratings revealed – round-up",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-breakthrough-f1-2026-driver-ratings",
+   "summary": "Lewis Hamilton was handed a boost by Fred Vasseur, and our F1 2026 season scores are in.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11163346/3G9GBAA-1-120x120.jpg",
+   "date": "2026-12-11T17:55:27.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094131/cadillac-star-sergio-perez-announces-f1-retirement-date/",
    "title": "Cadillac star Sergio Perez announces F1 retirement date",
@@ -15,6 +26,17 @@
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=jVLBTdbMxzs",
+   "title": "Kimi Antonelli’s Journey To F1 Champion, Animated | Narrated By Marco Antonelli",
+   "link": "https://www.youtube.com/watch?v=jVLBTdbMxzs",
+   "summary": "From bambino… to world-beater. Kimi Antonelli broke records in the 2026 F1 season, becoming the youngest World Champion in F1 history and the first Italian Champion in 73 years. From his early days making waves in the…",
+   "image": "https://i3.ytimg.com/vi/jVLBTdbMxzs/hqdefault.jpg",
+   "date": "2026-12-11T17:35:18.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
   },
   {
    "id": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
