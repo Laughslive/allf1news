@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-11T15:17:41.969Z",
+ "updated": "2026-12-11T15:47:46.358Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
+   "title": "Newey replacement confirmed as Verstappen team-mate slams Hamilton - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
+   "summary": "Aston Martin have confirmed that Adrian Newey has been replaced as team principal, with former Red Bull sporting director and Audi boss Jonathan Wheatley joining the team to take over the role.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b74696435c8c5441e0850e199ade31c6c7cd0e0a.jpg",
+   "date": "2026-12-11T15:32:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
+   "title": "FIA orders Russia to close offices in occupied Ukraine",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
+   "summary": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-11T15:31:48.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
+   "title": "Mexico incident adds an edge to the latest on-track battle",
+   "link": "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
+   "summary": "Ollie Bearman has explained why he refused to give Nico Hulkenberg a millimetre of space more than the rules demand in a tense Abu Dhabi battle.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10133211/IMAGE-WITH-COLOUR-NEON-43-120x120.jpg",
+   "date": "2026-12-11T15:27:15.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions",
+   "title": "Way-too-early predictions for F1 2027: Ferrari will go winless, Russell revival",
+   "link": "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions",
+   "summary": "The 2026 F1 season just ended five days ago, but we're already beginning looking to 2027 by making our way-too-early predictions for next year.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758219_2_1296x729_16%2D9.jpg",
+   "date": "2026-12-11T15:24:32.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580195-hamilton-maps-out-his-winter-blueprint-for-2027-ferrari-title-charge.html",
+   "title": "Hamilton maps out his winter blueprint for 2027 Ferrari title charge",
+   "link": "https://f1i.com/news/580195-hamilton-maps-out-his-winter-blueprint-for-2027-ferrari-title-charge.html",
+   "summary": "Twelve months ago, Lewis Hamilton walked out of his maiden campaign in Ferrari red looking bruised and battered...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/hamilton-5.jpg",
+   "date": "2026-12-11T15:24:28.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
    "title": "Inside the operation to photograph F1’s season finale",
@@ -124,6 +179,28 @@
    "date": "2026-12-11T13:15:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
+   "title": "F1 2026 driver grades: Antonelli earns A+, but where does teammate Russell rank?",
+   "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
+   "summary": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757180_1296x729_16%2D9.jpg",
+   "date": "2026-12-11T12:59:27.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
+   "title": "Ferrari champions? Horner at Alpine? Revisiting our bold F1 predictions",
+   "link": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
+   "summary": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752369_1296x729_16%2D9.jpg",
+   "date": "2026-12-11T12:59:27.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -575,17 +652,6 @@
    "date": "2026-12-11T06:51:38.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
-   "title": "Newey replacement confirmed as Verstappen team-mate slams Hamilton - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
-   "summary": "Aston Martin have confirmed that Adrian Newey has been replaced as team principal, with former Red Bull sporting director and Audi boss Jonathan Wheatley joining the team to take over the role.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b74696435c8c5441e0850e199ade31c6c7cd0e0a.jpg",
-   "date": "2026-12-11T06:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -1051,28 +1117,6 @@
    "type": "news"
   },
   {
-   "id": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
-   "title": "F1 2026 driver grades: Antonelli earns A+, but where does teammate Russell rank?",
-   "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
-   "summary": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757180_1296x729_16%2D9.jpg",
-   "date": "2026-12-10T14:33:49.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
-   "title": "Ferrari champions? Horner at Alpine? Revisiting our bold F1 predictions",
-   "link": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
-   "summary": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752369_1296x729_16%2D9.jpg",
-   "date": "2026-12-10T14:33:49.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
    "id": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
    "link": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1485,28 +1529,6 @@
    "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
    "summary": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
    "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756395_1296x729_16%2D9.jpg",
-   "date": "2026-12-10T09:48:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
-   "title": "Verstappen vows not to touch Red Bull's 2026 car 'ever again'",
-   "link": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
-   "summary": "Despite finishing his season with a victory, Max Verstappen was delighted at the prospect of never having to drive this year's Red Bull again.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756772_1296x729_16%2D9.jpg",
-   "date": "2026-12-10T09:48:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
-   "title": "Verstappen 'proud' to fulfill promise to win Abu Dhabi GP to honour late uncle",
-   "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
-   "summary": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756311_1296x729_16%2D9.jpg",
    "date": "2026-12-10T09:48:28.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
@@ -3616,6 +3638,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
+   "title": "Verstappen vows not to touch Red Bull's 2026 car 'ever again'",
+   "link": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
+   "summary": "Despite finishing his season with a victory, Max Verstappen was delighted at the prospect of never having to drive this year's Red Bull again.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756772_1296x729_16%2D9.jpg",
+   "date": "2026-12-07T12:45:00.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
    "id": "https://www.crash.net/f1/news/1112246/1/charles-leclerc-makes-telling-statement-over-mounting-pressure-ferrari",
    "title": "Charles Leclerc makes telling statement over mounting pressure at Ferrari",
    "link": "https://www.crash.net/f1/news/1112246/1/charles-leclerc-makes-telling-statement-over-mounting-pressure-ferrari",
@@ -4192,6 +4225,17 @@
    "date": "2026-12-06T15:45:22.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
+   "title": "Verstappen 'proud' to fulfill promise to win Abu Dhabi GP to honour late uncle",
+   "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
+   "summary": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756311_1296x729_16%2D9.jpg",
+   "date": "2026-12-06T15:43:44.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
