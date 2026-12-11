@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-11T18:17:42.466Z",
+ "updated": "2026-12-11T18:47:43.588Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094125/f1-legend-adrian-newey-statement-replaced-aston-martin-team-principal/",
+   "title": "F1 legend Adrian Newey issues statement on being replaced as Aston Martin team principal",
+   "link": "https://www.gpfans.com/en/f1-news/1094125/f1-legend-adrian-newey-statement-replaced-aston-martin-team-principal/",
+   "summary": "Adrian Newey has issued a statement on why it was right for Aston Martin to replace him as team principal heading into 2027.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bdaa5e4de43f8e5a9f20d8f247c196b19e53dfdc.jpg",
+   "date": "2026-12-11T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=r8I-z77bQzA",
+   "title": "The Story of the 2026 F1 Season",
+   "link": "https://www.youtube.com/watch?v=r8I-z77bQzA",
+   "summary": "The 2026 Formula 1 season had it all; a new era of regulations, dramatic battles, unexpected twists, and the meteoric rise of a young driver etching his name in history. Take a look back at the unforgettable moments in…",
+   "image": "https://i3.ytimg.com/vi/r8I-z77bQzA/hqdefault.jpg",
+   "date": "2026-12-11T18:30:28.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/60u78SUSP1s",
+   "title": "Kimi's Predictions Were Spot On! 👏",
+   "link": "https://www.youtube.com/shorts/60u78SUSP1s",
+   "summary": "What did Kimi Antonelli predict would happen during the 2026 F1 season? Watch the full edit on YouTube now. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
+   "image": "https://i3.ytimg.com/vi/60u78SUSP1s/hqdefault.jpg",
+   "date": "2026-12-11T18:12:39.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-breakthrough-f1-2026-driver-ratings",
    "title": "Lewis Hamilton breakthrough as driver season ratings revealed – round-up",
@@ -2215,6 +2248,17 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=8nMB5cFFooU",
+   "title": "LIVE: 2026 FIA Awards",
+   "link": "https://www.youtube.com/watch?v=8nMB5cFFooU",
+   "summary": "Join us from Shanghai, China for the 2026 FIA Awards! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
+   "image": "https://i1.ytimg.com/vi/8nMB5cFFooU/hqdefault.jpg",
+   "date": "2026-12-09T17:06:05.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
   },
   {
    "id": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
