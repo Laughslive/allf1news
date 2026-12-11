@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-11T06:47:41.861Z",
+ "updated": "2026-12-11T07:17:42.174Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094101/tko-issue-official-statement-reported-28-billion-dollar-f1-takeover/",
+   "title": "TKO issue statement on reported $28bn F1 takeover",
+   "link": "https://www.gpfans.com/en/f1-news/1094101/tko-issue-official-statement-reported-28-billion-dollar-f1-takeover/",
+   "summary": "TKO Group Holdings has issued a statement after being linked with a stunning takeover of F1.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/984fcb28dcdc295bf998a850d8c40871b43e30a0.jpg",
+   "date": "2026-12-11T07:15:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/adrian-newey-jonathan-wheatley-aston-martin-reaction",
+   "title": "First Adrian Newey reaction as Aston Martin makes Jonathan Wheatley announcement",
+   "link": "https://www.planetf1.com/news/adrian-newey-jonathan-wheatley-aston-martin-reaction",
+   "summary": "Adrian Newey is to relinquish the role of team principal at Aston Martin.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11063904/adrian-newey-aston-martin-honda-f1-2026-hungarian-grand-prix-120x120.jpg",
+   "date": "2026-12-11T06:51:38.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
    "title": "Newey replacement confirmed as Verstappen team-mate slams Hamilton - F1 News Today",
