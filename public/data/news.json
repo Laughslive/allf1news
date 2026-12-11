@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-11T10:17:43.152Z",
+ "updated": "2026-12-11T10:47:40.857Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
+   "link": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstappen breaks down a grand prix. Speaking…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881513-b707-2.jpg",
+   "date": "2026-12-11T10:40:16.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lewis Hamilton has claimed that Ferrari would have become world champions in the 2026 Formula 1 season if it boasted a power unit like Mercedes. The Silver Arrows secured its ninth constructors’ title and finished 191…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zo432/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2026-12-11T10:33:10.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Isack Hadjar reveals family sacrifice behind his F1 career: 'Didn't make them suffer to be average'",
+   "link": "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Most Formula 1 breakthroughs trace back to motorsport dynasties or corporate war chests. Isack Hadjar’s began with a Paris family of four - none of them from racing - willing to bend their entire lives around a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10882106-b707-2.jpg",
+   "date": "2026-12-11T10:26:20.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/11/social-media-f2-and-f3-replace-mecachrome-with-oreca-as-engine-supplier/",
+   "title": "Social Media: F2 and F3 replace Mecachrome with ORECA as engine supplier | Brief",
+   "link": "https://www.racefans.net/2026/12/11/social-media-f2-and-f3-replace-mecachrome-with-oreca-as-engine-supplier/",
+   "summary": "Formula 2 replaces Mecachrome as engine supplier from 2027",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-11-10-24-36-1-SI202609120691.jpg",
+   "date": "2026-12-11T10:25:20.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
+   "title": "F1 takeover by WWE owner reports shut down as ‘categorically false’",
+   "link": "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
+   "summary": "TKO Group Holdings has insisted that no discussions have taken place over a potential acquisition of Formula 1 from Liberty Media.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460344_hires.jpg?width=1200",
+   "date": "2026-12-11T10:25:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094076/kimi-antonelli-surprise-kardashians-appearance-how-lewis-hamilton-influenced-it-towelgate/",
    "title": "Kimi Antonelli makes surprise Kardashians appearance and how Lewis Hamilton influenced it",
@@ -149,7 +204,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/sky-f1-2026-darts-channel",
-   "title": "Sky F1 taken off air after Abu Dhabi Grand Prix as darts takes centre stage",
+   "title": "Sky F1 goes off air after Abu Dhabi Grand Prix as darts takes centre stage",
    "link": "https://www.planetf1.com/news/sky-f1-2026-darts-channel",
    "summary": "The change has been made just days after the 2026 season finale.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11074737/martin-brundle-nico-rosberg-sky-f1-2026-season-120x120.jpg",
