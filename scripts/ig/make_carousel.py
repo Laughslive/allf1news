@@ -1,13 +1,16 @@
-"""Builds an Instagram carousel of the newest F1 headlines for @allf1_news.
+"""Builds one Instagram post (a single 1080x1350 image) for @allf1_news.
 
-Reads public/data/news.json, picks up to 5 new stories (not posted before),
-matches each to a team and a free Wikimedia Commons photo (scripts/ig/photos.json),
-and writes 1080x1350 JPEG slides plus manifest.json to public/ig/<post_id>/.
+Picks the BIGGEST story: headlines are grouped into stories (the same news
+from several outlets), and the story covered by the most outlets wins.
+Stories with coverage newer than the last post come first; if nothing new
+came in, the biggest story from the last 48 hours not yet posted is used.
 
-State (posted story ids, photo rotation) lives in ig/state.json.
-Prints the post id on the last line, or "SKIP" when there is nothing new.
+Matches the story to a team/driver and a free Wikimedia Commons photo
+(scripts/ig/photos.json) and writes 1.jpg + manifest.json to public/ig/<post_id>/,
+plus public/ig/latest.json, which the Cloudflare timer reads at post time.
 
-Usage: python3 scripts/ig/make_carousel.py [--min 3] [--max 5] [--photo-dir DIR]
+State (posted stories, photo rotation) lives in ig/state.json.
+Prints the post id on the last line, or "SKIP" when there is nothing to post.
 """
 import argparse, datetime, hashlib, io, json, os, re, sys, time, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
@@ -177,34 +180,66 @@ def words(t):
     return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if w not in STOP and len(w) > 2}
 
 
-def pick_stories(items, posted, n_max):
-    chosen, per_source = [], {}
+def parse_date(it):
+    try:
+        return datetime.datetime.fromisoformat(it["date"].replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def same_story(a, b):
+    o = len(a & b)
+    return o >= 4 or (o >= 3 and o >= 0.4 * (min(len(a), len(b)) or 1))
+
+
+# Outlets whose headline we prefer to show when several cover the same story
+SOURCE_RANK = ["Formula1.com", "Autosport", "The Race", "Motorsport.com", "RaceFans", "Sky Sports F1",
+               "BBC Sport", "PlanetF1", "Crash.net", "RacingNews365", "GPFans", "F1i", "Motorsport Week"]
+
+
+def pick_biggest(items, state, hours=48):
     now = datetime.datetime.now(datetime.timezone.utc)
-    for it in items:  # news.json is newest first
-        if it.get("type") != "news" or it["id"] in posted:
+    last_post = state.get("last_post_time")
+    last_post = datetime.datetime.fromisoformat(last_post) if last_post else now - datetime.timedelta(hours=6)
+    posted_ids = set(state.get("posted", []))
+    posted_words = [set(w) for w in state.get("posted_words", [])]
+
+    clusters = []
+    for it in items:  # newest first
+        if it.get("type") != "news":
             continue
-        try:
-            age_h = (now - datetime.datetime.fromisoformat(it["date"].replace("Z", "+00:00"))).total_seconds() / 3600
-        except Exception:
-            continue
-        if age_h > 12:
+        dt = parse_date(it)
+        if not dt or (now - dt).total_seconds() > hours * 3600:
             continue
         title = re.sub(r"\s+", " ", it["title"]).strip()
         if len(title) < 25:
             continue
-        if per_source.get(it["source"], 0) >= 2:
-            continue
         ws = words(title)
-        def same(c):
-            o = len(ws & words(c["title"]))
-            return o >= 4 or (o >= 3 and o >= 0.4 * min(len(ws), len(words(c["title"])) or 1))
-        if any(same(c) for c in chosen):
-            continue  # same story from another outlet
-        chosen.append({**it, "title": title})
-        per_source[it["source"]] = per_source.get(it["source"], 0) + 1
-        if len(chosen) >= n_max:
-            break
-    return chosen
+        it = {**it, "title": title, "_w": ws, "_dt": dt}
+        for c in clusters:
+            if any(same_story(ws, x["_w"]) for x in c):
+                c.append(it)
+                break
+        else:
+            clusters.append([it])
+
+    def is_posted(c):
+        return any(x["id"] in posted_ids for x in c) or any(same_story(x["_w"], pw) for x in c for pw in posted_words)
+
+    def size(c):
+        return len({x["source"] for x in c})
+
+    def newest(c):
+        return max(x["_dt"] for x in c)
+
+    fresh = [c for c in clusters if not is_posted(c) and newest(c) > last_post]
+    pool = fresh or [c for c in clusters if not is_posted(c)]
+    if not pool:
+        return None, []
+    best = max(pool, key=lambda c: (size(c), newest(c)))
+    rank = {n: i for i, n in enumerate(SOURCE_RANK)}
+    rep = min(best, key=lambda x: (rank.get(x["source"], 99), -x["_dt"].timestamp()))
+    return rep, best
 
 
 def choose_photo(team, photos, state, used, driver=None):
@@ -232,12 +267,12 @@ def story_slide(story, photo_img, p, n, total):
     PH = 700
     img.paste(cover_crop(photo_img, W, PH, 0.62), (0, 0))
     d = ImageDraw.Draw(img)
-    # counter pill top-left
-    fc = font(F_BOLD, 26)
-    label = f"{n}/{total}"
-    lw = d.textlength(label, font=fc) + 36
-    d.rounded_rectangle([30, 30, 30 + lw, 78], radius=24, fill=(0, 0, 0))
-    d.text((48, 38), label, font=fc, fill=WHITE)
+    if n and total and total > 1:  # counter pill top-left (carousels only)
+        fc = font(F_BOLD, 26)
+        label = f"{n}/{total}"
+        lw = d.textlength(label, font=fc) + 36
+        d.rounded_rectangle([30, 30, 30 + lw, 78], radius=24, fill=(0, 0, 0))
+        d.text((48, 38), label, font=fc, fill=WHITE)
     draw_credit(img, p, PH)
     d.rectangle([0, PH, W, PH + 10], fill=RED)
     d.rectangle([0, PH + 10, W, PH + 16], fill=YELLOW)
@@ -348,68 +383,71 @@ def caption(stories, photos_used, when_et):
     return "\n".join(lines)[:2150]
 
 
+def single_caption(story, others, p):
+    lines = [story["title"], ""]
+    more = sorted({x["source"] for x in others if x["source"] != story["source"]})
+    lines.append(f"via {story['source']}" + (f", also covered by {', '.join(more[:4])}" if more else "") + ".")
+    lines += ["Full story: link in bio 👉 allf1news.com", ""]
+    lic = LICENSE_URL.get(p["license"], "")
+    lines.append(f"📷 {p['author']} via Wikimedia Commons, {p['license']}" + (" (cropped)" if p["license"] != "CC0" else "") + (f" – {lic}" if lic else ""))
+    tags = ["#F1", "#Formula1", "#F1News"]
+    t = TEAM_TAGS.get(story.get("team") or "")
+    if t:
+        tags.append(t)
+    lines += ["", " ".join(tags)]
+    return "\n".join(lines)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--min", type=int, default=3)
-    ap.add_argument("--max", type=int, default=5)
     ap.add_argument("--photo-dir", default=os.path.join(ROOT, ".ig-photo-cache"))
     a = ap.parse_args()
 
     news = json.load(open(os.path.join(ROOT, "public/data/news.json")))
     photos = json.load(open(os.path.join(ROOT, "scripts/ig/photos.json")))
     state_path = os.path.join(ROOT, "ig/state.json")
-    state = json.load(open(state_path)) if os.path.exists(state_path) else {"posted": [], "rotation": {}}
-    posted = set(state.get("posted", []))
+    state = json.load(open(state_path)) if os.path.exists(state_path) else {}
 
-    stories = pick_stories(news["items"], posted, a.max)
-    if len(stories) < a.min:
-        print(f"Only {len(stories)} new stories; not posting.", file=sys.stderr)
+    story, cluster = pick_biggest(news["items"], state)
+    if not story:
+        print("No unposted story in the last 48 hours; not posting.", file=sys.stderr)
         print("SKIP")
         return
+    print(f"Biggest story ({len({x['source'] for x in cluster})} outlets): {story['title']}", file=sys.stderr)
 
     now_et = datetime.datetime.now(ZoneInfo("America/New_York"))
-    hour = now_et.strftime("%I").lstrip("0") + ("am" if now_et.hour < 12 else "pm")
-    when_et = now_et.strftime("%a %b ") + str(now_et.day) + " · " + hour + " ET"
     post_id = now_et.strftime("%Y%m%d-%H%M")
     out_dir = os.path.join(ROOT, "public/ig", post_id)
     os.makedirs(out_dir, exist_ok=True)
 
-    used, slides, photos_used = set(), [], []
-    for s in stories:
-        s["team"] = team_of(s["title"])
-        drv = driver_of(s["title"])
-        for _ in range(4):
-            p = choose_photo(s["team"], photos, state, used, drv)
-            im = load_photo(p, a.photo_dir)
-            if im is not None:
-                break
-        else:
-            print("Could not download photos; not posting.", file=sys.stderr)
-            print("SKIP")
-            return
-        s["_photo"], s["_img"] = p, im
-        photos_used.append(p)
+    story["team"] = team_of(story["title"])
+    drv = driver_of(story["title"])
+    used = set()
+    for _ in range(4):
+        p = choose_photo(story["team"], photos, state, used, drv)
+        im = load_photo(p, a.photo_dir)
+        if im is not None:
+            break
+    else:
+        print("Could not download a photo; not posting.", file=sys.stderr)
+        print("SKIP")
+        return
 
-    total = len(stories)
-    imgs = [cover_slide(stories, stories[0]["_img"], stories[0]["_photo"], when_et)]
-    imgs += [story_slide(s, s["_img"], s["_photo"], i, total) for i, s in enumerate(stories, 1)]
-    files = []
-    for i, im in enumerate(imgs, 1):
-        fn = f"{i}.jpg"
-        im.save(os.path.join(out_dir, fn), "JPEG", quality=88, optimize=False)
-        files.append(f"{SITE}/ig/{post_id}/{fn}")
-
-    manifest = {"id": post_id, "images": files, "caption": caption(stories, photos_used, when_et),
-                "stories": [{"id": s["id"], "title": s["title"], "source": s["source"], "team": s["team"], "photo": s["_photo"]["file"]} for s in stories]}
-    manifest["created"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    story_slide(story, im, p, None, None).save(os.path.join(out_dir, "1.jpg"), "JPEG", quality=90, optimize=False)
+    created = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    manifest = {"id": post_id, "created": created, "images": [f"{SITE}/ig/{post_id}/1.jpg"],
+                "caption": single_caption(story, cluster, p),
+                "story": {"id": story["id"], "title": story["title"], "source": story["source"], "link": story["link"],
+                          "team": story["team"], "outlets": sorted({x["source"] for x in cluster}), "photo": p["file"]}}
     json.dump(manifest, open(os.path.join(out_dir, "manifest.json"), "w"), ensure_ascii=False, indent=1)
-    # the Cloudflare timer reads this file at the next post time and publishes the carousel
-    json.dump({"id": post_id, "created": manifest["created"], "manifest": f"{SITE}/ig/{post_id}/manifest.json"},
+    json.dump({"id": post_id, "created": created, "manifest": f"{SITE}/ig/{post_id}/manifest.json"},
               open(os.path.join(ROOT, "public/ig/latest.json"), "w"))
 
-    # state is saved now; the workflow only commits it after a successful post
-    state["posted"] = ([s["id"] for s in stories] + state.get("posted", []))[:600]
+    # the whole story (every outlet's version) counts as posted
+    state["posted"] = ([x["id"] for x in cluster] + state.get("posted", []))[:800]
+    state["posted_words"] = ([sorted(story["_w"])] + state.get("posted_words", []))[:60]
     state["last_post"] = post_id
+    state["last_post_time"] = created
     os.makedirs(os.path.dirname(state_path), exist_ok=True)
     json.dump(state, open(state_path, "w"), ensure_ascii=False, indent=1)
     print(post_id)
