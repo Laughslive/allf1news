@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-12T10:47:39.882Z",
+ "updated": "2026-12-12T11:17:39.832Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/oliver-bearman-acknowledges-clear-goals-ahead-of-ferrari-junior-fight/",
+   "title": "Oliver Bearman acknowledges clear goals ahead of Ferrari junior fight",
+   "link": "https://www.motorsportweek.com/2026/12/12/oliver-bearman-acknowledges-clear-goals-ahead-of-ferrari-junior-fight/",
+   "summary": "With Oliver Bearman and Rafael Camara both being Ferrari juniors, they share one clear goal. Oliver Bearman has acknowledged that he and new Haas teammate Rafael Camara both have “the same target” when it comes to the…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oliver-Bearman-F1-Ferrari-300x169.webp",
+   "date": "2026-12-12T11:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/",
+   "title": "FIA's controversial rule change strengthens Ben Sulayem hold on presidency",
+   "link": "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/",
+   "summary": "The FIA made a decisive move on Saturday during its annual General Assembly in Shanghai by completely removing the age limit for individuals holding governance roles within the motorsport federation.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5339be7f0d6bccc827affc554084d9c28b263f4d.jpg",
+   "date": "2026-12-12T10:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580216-verstappen-praises-antonelli-title-run-torches-russell-again.html",
+   "title": "Verstappen praises Antonelli title run, torches Russell… again",
+   "link": "https://f1i.com/news/580216-verstappen-praises-antonelli-title-run-torches-russell-again.html",
+   "summary": "Even in the off-season, Max Verstappen rarely misses a chance to turn up the heat on an old...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1442243_1200px.jpg",
+   "date": "2026-12-12T10:51:31.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/mercedes-f1-v8-verdict",
    "title": "Mercedes issues F1 V8 return verdict as FIA announcement made",
@@ -5491,40 +5524,6 @@
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sounds/play/p0pmlb1r?at_medium=RSS&at_campaign=rss",
-   "title": "F1: Chequered Flag",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pmlb1r?at_medium=RSS&at_campaign=rss",
-   "summary": "We look back on Kimi Antonelli’s incredible rise to become F1’s youngest ever champion.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmlb62.jpg",
-   "date": "2026-11-12T11:03:00.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50354613/kimi-antonelli-f1-champion-why-trophy-2026",
-   "title": "Antonelli is F1 champion. So where is his trophy?",
-   "link": "https://www.espn.com/f1/story/_/id/50354613/kimi-antonelli-f1-champion-why-trophy-2026",
-   "summary": "Kimi Antonelli is F1 world champion, but he won't get his trophy until December. Why does the sport still deny its champions their crowning moment?",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1102%2Fr1739986_1296x729_16%2D9.jpg",
-   "date": "2026-11-08T08:07:18.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50384560/1980-f1-world-champion-alan-jones-dies-aged-80",
-   "title": "1980 F1 world champion Alan Jones dies aged 80",
-   "link": "https://www.espn.com/f1/story/_/id/50384560/1980-f1-world-champion-alan-jones-dies-aged-80",
-   "summary": "Alan Jones, the 1980 Formula One world champion, has died, aged 80.",
-   "image": "",
-   "date": "2026-11-05T03:49:30.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
