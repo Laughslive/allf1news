@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-12T09:47:40.305Z",
+ "updated": "2026-12-12T10:17:40.339Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+   "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+   "link": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+   "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2306858042.webp",
+   "date": "2026-12-12T10:17:40.321Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/lewis-hamilton-makes-bold-ferrari-f1-claim/",
+   "title": "‘We would have won the championship’: Lewis Hamilton makes bold Ferrari engine F1 claim",
+   "link": "https://www.motorsportweek.com/2026/12/12/lewis-hamilton-makes-bold-ferrari-f1-claim/",
+   "summary": "Lewis Hamilton believes Ferrari would have wrapped up the F1 title in 2026 if only it had gotten its power unit right. The post ‘We would have won the championship’: Lewis Hamilton makes bold Ferrari engine F1 claim…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-F1-1-300x169.webp",
+   "date": "2026-12-12T10:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/fia-reveals-95-million-mclaren-right-of-review-decision/",
+   "title": "FIA reveals $95 million McLaren Right of Review Decision",
+   "link": "https://www.motorsportweek.com/2026/12/12/fia-reveals-95-million-mclaren-right-of-review-decision/",
+   "summary": "The FIA has revealed the outcome of the Right of Review submitted by McLaren following Lando Norris' costly post-race penalty at the F1 Abu Dhabi GP. The post FIA reveals $95 million McLaren Right of Review Decision…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-Abu-Dhabi-F1-300x169.webp",
+   "date": "2026-12-12T09:48:23.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
    "title": "OFFICIAL: FIA announce McLaren protest verdict after Abu Dhabi Grand Prix",
@@ -42,7 +75,7 @@
    "id": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
    "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
    "link": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
-   "summary": "McLaren's bid to review Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
+   "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757",
    "date": "2026-12-12T09:06:00.000Z",
    "source": "Sky Sports",
@@ -64,7 +97,7 @@
    "id": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
    "link": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted…",
+   "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship. Norris finished fourth at Yas…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-12T09:03:53.000Z",
    "source": "Autosport",
@@ -546,7 +579,7 @@
   },
   {
    "id": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
-   "title": "Inside the operation to photograph F1’s season finale",
+   "title": "Inside the operation to photograph an F1 season finale",
    "link": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
    "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/GettyImages-2250534290.webp",
@@ -5489,39 +5522,6 @@
    "summary": "Kimi Antonelli seems destined for Formula 1 greatness after winning his first world title, writes Andrew Benson.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6698/live/f3d07d40-d654-11f1-93e1-3b657b665bcf.jpg",
    "date": "2026-11-02T01:47:30.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cv62y1e6wly6o?at_medium=RSS&at_campaign=rss",
-   "title": "Antonelli becomes world champion as Verstappen wins in Mexico",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cv62y1e6wly6o?at_medium=RSS&at_campaign=rss",
-   "summary": "Kimi Antonelli becomes the youngest world champion in Formula 1 history as Max Verstappen wins the Mexico City Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1694/live/d0cd8590-d64a-11f1-b441-2b33b063138f.jpg",
-   "date": "2026-11-01T23:20:54.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cjy56wkdk3nko?at_medium=RSS&at_campaign=rss",
-   "title": "Antonelli heads list of F1's youngest champions",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cjy56wkdk3nko?at_medium=RSS&at_campaign=rss",
-   "summary": "As Kimi Antonelli becomes F1's youngest world champion, we look at how his achievement compares with some of the drivers who previously held the record.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c8/live/7dea6970-d00e-11f1-b441-2b33b063138f.png",
-   "date": "2026-11-01T22:28:28.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c98rzkv5y115o?at_medium=RSS&at_campaign=rss",
-   "title": "How much do you know about F1 champion Antonelli?",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c98rzkv5y115o?at_medium=RSS&at_campaign=rss",
-   "summary": "Kimi Antonelli has been crowned Formula 1 world champion - how well do you know the Mercedes driver?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03ec/live/7a9b0a60-ce2c-11f1-a64c-550be9e3c66b.png",
-   "date": "2026-11-01T22:25:21.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
