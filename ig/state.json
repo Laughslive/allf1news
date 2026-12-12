@@ -1,5 +1,14 @@
 {
  "posted": [
+  "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
+  "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
+  "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant",
+  "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty",
+  "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
+  "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
+  "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
   "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
   "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
@@ -11,5 +20,19 @@
   "mclaren": 2,
   "generic": 1
  },
- "last_post": "20261212-0928"
+ "last_post": "manual-mclaren-verdict",
+ "posted_words": [
+  [
+   "bull",
+   "mclaren",
+   "red",
+   "rejected",
+   "retains",
+   "review",
+   "right",
+   "standings",
+   "third"
+  ]
+ ],
+ "last_post_time": "2026-12-12T14:51:53+00:00"
 }
