@@ -1,10 +1,87 @@
 {
- "updated": "2026-12-12T11:17:39.832Z",
+ "updated": "2026-12-12T11:47:39.571Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/496340-stewart-wins-on-f1-debut-with-lotus.html",
+   "title": "Stewart wins on F1 debut with… Lotus!",
+   "link": "https://f1i.com/images/496340-stewart-wins-on-f1-debut-with-lotus.html",
+   "summary": "The 1964 Rand Grand Prix, a non-championship F1 race held at Kyalami on this day 61 years ago,...",
+   "image": "https://f1i.com/wp-content/uploads/2023/12/IMG_5757.jpg",
+   "date": "2026-12-12T11:45:45.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "McLaren questions consistency in response to rejected right of review",
+   "link": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-12T11:40:02.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren raises two questions in response to right of review rejection",
+   "link": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1LX2/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-12T11:37:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/mclaren-fia-penalty-verdict",
+   "title": "Final FIA decision under major McLaren scrutiny after $95m penalty",
+   "link": "https://www.planetf1.com/news/mclaren-fia-penalty-verdict",
+   "summary": "McLaren wants answers...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12112235/IMAGE-WITH-COLOUR-NEON-46-120x120.jpg",
+   "date": "2026-12-12T11:28:11.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+   "title": "FIA rejects McLaren bid to overturn Norris penalty",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+   "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+   "date": "2026-12-12T11:27:56.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
+   "title": "McLaren responds to FIA rejection of F1 Right to Review",
+   "link": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
+   "summary": "McLaren has responded to the FIA’s decision to deny its right to review Lando Norris’ penalty at the Formula 1 Abu Dhabi Grand Prix. Norris’ post-race penalty cost McLaren $95 million in the Constructors’ Championship…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/McLaren-300x169.webp",
+   "date": "2026-12-12T11:25:54.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied",
+   "title": "McLaren wants “two fundamental questions” answered after penalty review denied",
+   "link": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied",
+   "summary": "McLaren has issued a response to the FIA rejecting its penalty review",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459735_hires.jpg?width=1200",
+   "date": "2026-12-12T11:18:42.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/12/oliver-bearman-acknowledges-clear-goals-ahead-of-ferrari-junior-fight/",
    "title": "Oliver Bearman acknowledges clear goals ahead of Ferrari junior fight",
@@ -5446,83 +5523,6 @@
    "date": "2026-11-19T14:01:28.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50472044/max-verstappen-privacy-las-vegas-grand-prix-formula-1",
-   "title": "Verstappen dismisses biometric plan: 'People don't need to know my heart rate'",
-   "link": "https://www.espn.com/f1/story/_/id/50472044/max-verstappen-privacy-las-vegas-grand-prix-formula-1",
-   "summary": "Max Verstappen has said he will not give permission to Formula 1 and its new partner Whoop to broadcast his biometric data during races.",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748009_1296x729_16%2D9.jpg",
-   "date": "2026-11-19T13:27:24.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/videos/ckreg8vpvd8yo?at_medium=RSS&at_campaign=rss",
-   "title": "How does a Formula 1 helmet get made?",
-   "link": "https://www.bbc.co.uk/sport/formula1/videos/ckreg8vpvd8yo?at_medium=RSS&at_campaign=rss",
-   "summary": "How is a Formula 1 helmet produced? F1 broadcaster and podcast host Inga Stracke is shown the highly developed process on a tour around the Schuberth factory in Schio, northern Italy.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9de/live/a1eb5980-e33a-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-11-18T15:22:26.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50512349/liam-lawson-f1-comeback",
-   "title": "The rebuild and redemption of Liam Lawson, F1's comeback kid",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50512349/liam-lawson-f1-comeback",
-   "summary": "Liam Lawson is in his fifth F1 season but has never raced a full year with the same team, yet his staying power has proved stronger than ever in 2026.",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1117%2Fr1747214_1296x729_16%2D9.jpg",
-   "date": "2026-11-18T14:11:06.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/49515865/f1-2027-driver-lineups-lewis-hamilton-max-verstappen-seat-contract",
-   "title": "F1 2027 driver lineups: From Hamilton to Verstappen, who has a seat - and who's out of contract?",
-   "link": "https://www.espn.com/f1/story/_/id/49515865/f1-2027-driver-lineups-lewis-hamilton-max-verstappen-seat-contract",
-   "summary": "The 2026 rule changes threw Formula 1 into a new era of challenges and uncertainty, but the real moments of unpredictability are still to come.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0814%2Fr1701677_1296x729_16%2D9.jpg",
-   "date": "2026-11-17T07:11:36.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50389094/liam-lawson-arvid-lindblad-racing-bulls-formula-1",
-   "title": "Lawson and Lindblad to continue at Racing Bulls for 2027",
-   "link": "https://www.espn.com/f1/story/_/id/50389094/liam-lawson-arvid-lindblad-racing-bulls-formula-1",
-   "summary": "Liam Lawson will stay in Formula 1 alongside teammate Arvid Lindblad at Racing Bulls in 2027, ending weeks of speculation about the New Zealander's future.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1112%2Fr1744731_1296x729_16%2D9.jpg",
-   "date": "2026-11-17T07:11:36.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50442406/qatar-abu-dhabi-imola-f1-2026",
-   "title": "F1 season set to finish in Middle East as Imola backup plan ruled out",
-   "link": "https://www.espn.com/f1/story/_/id/50442406/qatar-abu-dhabi-imola-f1-2026",
-   "summary": "Formula 1 has told Imola it will not be required to hold a season-ending race, meaning the plan to finish 2026 in Qatar and Abh Dhabi is now set in stone.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1207%2Fr1586144_1296x729_16%2D9.jpg",
-   "date": "2026-11-13T11:02:39.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
-   "title": "The man behind Monaco's missing diamond",
-   "link": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Jaguar Racing's former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1's biggest mysteries.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b8f/live/e1f046f0-de01-11f1-93e1-3b657b665bcf.jpg",
-   "date": "2026-11-13T07:28:46.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
