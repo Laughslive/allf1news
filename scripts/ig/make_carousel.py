@@ -35,6 +35,11 @@ TEAMS = {
     "audi": ["audi", "sauber", "hulkenberg", "hülkenberg", "bortoleto", "binotto", "wheatley"],
     "cadillac": ["cadillac", "bottas", "perez", "pérez", "lowdon"],
 }
+DRIVERS = {"norris": "mclaren", "piastri": "mclaren", "leclerc": "ferrari", "hamilton": "ferrari", "verstappen": "redbull",
+           "hadjar": "redbull", "russell": "mercedes", "antonelli": "mercedes", "alonso": "aston", "stroll": "aston",
+           "gasly": "alpine", "colapinto": "alpine", "albon": "williams", "sainz": "williams", "lawson": "racingbulls",
+           "lindblad": "racingbulls", "bearman": "haas", "ocon": "haas", "hulkenberg": "audi", "bortoleto": "audi",
+           "bottas": "cadillac", "perez": "cadillac"}
 LICENSE_URL = {"CC BY 4.0": "creativecommons.org/licenses/by/4.0", "CC BY-SA 4.0": "creativecommons.org/licenses/by-sa/4.0", "CC0": "creativecommons.org/publicdomain/zero/1.0"}
 TEAM_TAGS = {"mclaren": "#McLaren", "ferrari": "#Ferrari", "redbull": "#RedBullRacing", "mercedes": "#Mercedes", "aston": "#AstonMartin",
              "alpine": "#AlpineF1", "williams": "#Williams", "racingbulls": "#RacingBulls", "haas": "#HaasF1", "audi": "#AudiF1", "cadillac": "#CadillacF1"}
@@ -140,8 +145,22 @@ def load_photo(p, photo_dir):
 
 
 # ---------- story picking ----------
+def plain(t):
+    return t.lower().replace("ü", "u").replace("é", "e").replace("á", "a")
+
+
+def driver_of(text):
+    t = plain(text)
+    best, pos = None, 10**9
+    for d in DRIVERS:
+        m = re.search(r"\b" + d + r"\b", t)
+        if m and m.start() < pos:
+            best, pos = d, m.start()
+    return best
+
+
 def team_of(title):
-    t = title.lower()
+    t = plain(title)
     best, pos = None, 10**9
     for team, words in TEAMS.items():
         for w in words:
@@ -188,8 +207,15 @@ def pick_stories(items, posted, n_max):
     return chosen
 
 
-def choose_photo(team, photos, state, used):
-    pool = [p for p in photos if p["team"] == (team or "generic") and p["file"] not in used]
+def choose_photo(team, photos, state, used, driver=None):
+    pool = []
+    if driver and DRIVERS.get(driver) == team:
+        pool = [p for p in photos if p["team"] == team and driver_of(p["file"]) == driver and p["file"] not in used]
+    if not pool:
+        pool = [p for p in photos if p["team"] == (team or "generic") and p["file"] not in used
+                and (not driver or driver_of(p["file"]) in (None, driver))]
+    if not pool:
+        pool = [p for p in photos if p["team"] == (team or "generic") and p["file"] not in used]
     if not pool:
         pool = [p for p in photos if p["team"] == "generic" and p["file"] not in used] or photos
     rot = state.setdefault("rotation", {})
@@ -351,8 +377,9 @@ def main():
     used, slides, photos_used = set(), [], []
     for s in stories:
         s["team"] = team_of(s["title"])
+        drv = driver_of(s["title"])
         for _ in range(4):
-            p = choose_photo(s["team"], photos, state, used)
+            p = choose_photo(s["team"], photos, state, used, drv)
             im = load_photo(p, a.photo_dir)
             if im is not None:
                 break
