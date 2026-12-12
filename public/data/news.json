@@ -1,10 +1,54 @@
 {
- "updated": "2026-12-12T14:47:45.178Z",
+ "updated": "2026-12-12T15:17:40.505Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
+   "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item. Trading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", which will be found in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
+   "date": "2026-12-12T15:05:01.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/rafael-camara-reveals-lewis-hamilton-help-after-qatar-exhaustion/",
+   "title": "Rafael Camara reveals Lewis Hamilton help after Qatar exhaustion",
+   "link": "https://www.motorsportweek.com/2026/12/12/rafael-camara-reveals-lewis-hamilton-help-after-qatar-exhaustion/",
+   "summary": "Haas rookie and Ferrari junior driver Rafael Camara told how Lewis Hamilton came to check on him after intense Qatar Grand Prix. The post Rafael Camara reveals Lewis Hamilton help after Qatar exhaustion appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Untitled-design-1-1-300x169.webp",
+   "date": "2026-12-12T15:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
+   "title": "FIA President handed surprise award by Toto Wolff with special message",
+   "link": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
+   "summary": "The FIA President was handing many awards out in Shanghai, but received one of his own.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12144012/mohammed-ben-sulayem-fia-mercedes-garage-planetf1-120x120.jpg",
+   "date": "2026-12-12T14:54:12.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094180/kimi-antonelli-crowned-f1-world-champion-trophy-2026-shanghai-fia/",
+   "title": "Kimi Antonelli officially crowned as F1's youngest ever world champion",
+   "link": "https://www.gpfans.com/en/f1-news/1094180/kimi-antonelli-crowned-f1-world-champion-trophy-2026-shanghai-fia/",
+   "summary": "Kimi Antonelli has officially been crowned as the youngest ever world champion in F1 history.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/32e93bc12e1a44f201282ee92ed7674e03c11f6d.jpg",
+   "date": "2026-12-12T14:50:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
    "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
@@ -5479,50 +5523,6 @@
    "date": "2026-12-03T09:50:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
-   "title": "Verstappen to make debut at Daytona 24-hour race",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
-   "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3493/live/1a395250-ee73-11f1-b90e-97940d1d4fba.jpg",
-   "date": "2026-12-02T17:31:31.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season",
-   "title": "Max Verstappen to race Daytona 24 Hours after wrapping up F1 season",
-   "link": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season",
-   "summary": "Red Bull’s former champion to race GT3 endurance event Nurburgring 24 Hours bid dashed by mechanical failure Max Verstappen, the four-times Formula One world champion, will make his Daytona 24 Hours debut next month…",
-   "image": "https://i.guim.co.uk/img/media/7bb5c94d54426c3c92c279ca27184da7284a572e/1063_130_2681_2145/master/2681.jpg?width=140&quality=85&auto=format&fit=max&s=c96b264bdea5d894d181a18fa5203136",
-   "date": "2026-12-02T16:46:58.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
-   "title": "Qatar showcased Mercedes culture -- and more bad luck for George Russell",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
-   "summary": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1753216_1296x729_16%2D9.jpg",
-   "date": "2026-12-02T12:43:58.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-   "title": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
-   "link": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-   "summary": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1753225_1296x729_16%2D9.jpg",
-   "date": "2026-11-30T13:16:27.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
