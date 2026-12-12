@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T19:17:48.632Z",
+ "updated": "2026-12-12T20:17:40.068Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/oscar-piastri-no-illusion-f1-2027-turnaround",
+   "title": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form",
+   "link": "https://www.planetf1.com/news/oscar-piastri-no-illusion-f1-2027-turnaround",
+   "summary": "After a title challenge in 2025, Oscar Piastri fell off the boil for a portion of the F1 2026 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12104942/oscar-piastri-abu-dhabi-test-paddock-entry-planetf1-120x120.jpg",
+   "date": "2026-12-12T20:04:04.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094156/christian-horner-ferrari-intervention-backfires-unpleasant-outburst-verdict/",
+   "title": "Christian Horner's Ferrari intervention backfires after 'unpleasant outburst'",
+   "link": "https://www.gpfans.com/en/f1-news/1094156/christian-horner-ferrari-intervention-backfires-unpleasant-outburst-verdict/",
+   "summary": "When former Red Bull boss Christian Horner appeared to inadvertently (so he later claimed) throw his name into the mix to become Ferrari boss earlier this year, it caused a big storm for the Scuderia and team principal…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-12T19:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
    "title": "Lando Norris penalty verdict revealed as McLaren issues statement – round-up",
@@ -5501,28 +5523,6 @@
    "date": "2026-12-06T08:58:08.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
-   "link": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-06T08:19:21.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-   "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
-   "date": "2026-12-05T18:09:12.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
