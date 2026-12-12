@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-12T06:17:45.547Z",
+ "updated": "2026-12-12T06:47:40.938Z",
  "failed": [
   "The Race",
-  "RaceFans"
+  "RaceFans",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/",
+   "title": "Christian Horner's 'remarkable F1 turn' as Adrian Newey issues statement - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/",
+   "summary": "Adrian Newey has issued a statement on why it was right for Aston Martin to replace him as team principal heading into 2027.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a62aaff5a4e3a998d6f6e3b6683a7c92587014f5.jpg",
+   "date": "2026-12-12T06:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi",
    "title": "Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season",
