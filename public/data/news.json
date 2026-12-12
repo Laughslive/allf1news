@@ -1,11 +1,22 @@
 {
- "updated": "2026-12-12T06:47:40.938Z",
+ "updated": "2026-12-12T07:17:44.853Z",
  "failed": [
   "The Race",
   "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
+   "title": "Lawrence Stroll casts Adrian Newey verdict after Jonathan Wheatley appointed team principal",
+   "link": "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
+   "summary": "Jonathan Wheatley is to succeed Adrian Newey as Aston Martin team principal.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11091634/lawrence-stroll-adrian-newey-aston-martin-f1-2026-singapore-grand-prix-120x120.jpg",
+   "date": "2026-12-12T07:03:42.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/",
    "title": "Christian Horner's 'remarkable F1 turn' as Adrian Newey issues statement - F1 News Today",
