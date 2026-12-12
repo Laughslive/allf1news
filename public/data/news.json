@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T17:47:39.777Z",
+ "updated": "2026-12-12T18:15:23.023Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
+   "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc. The seven-time champion finished ahead of Leclerc in the drivers'…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
+   "date": "2026-12-12T18:00:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094154/f1-max-verstappen-red-bull-title-2027-kimi-anotnelli-mercedes-ferrari-mclaren/",
    "title": "Max Verstappen gives verdict on his biggest F1 title threat in 2027",
@@ -5512,17 +5523,6 @@
    "date": "2026-12-05T16:03:37.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli",
-   "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale. Hadjar led every segment of qualifying to hold…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-05T15:15:00.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
