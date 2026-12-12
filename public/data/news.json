@@ -1,10 +1,76 @@
 {
- "updated": "2026-12-12T13:47:40.520Z",
+ "updated": "2026-12-12T14:17:40.973Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
+   "link": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Oscar Piastri found a new way to save weight at the end of what was a mixed Formula 1 season for the Australian, by cutting off a team member's beard. The McLaren driver posted photos on Instagram from Yas Marina…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDBPe0/s6/oscar-piastri-mclaren-a10882440-b708-2.jpg",
+   "date": "2026-12-12T14:05:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
+   "title": "Tyson Fury’s father makes bold statement in motorsport vs boxing debate",
+   "link": "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
+   "summary": "Combat sports or motorsport?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12130310/IMAGE-WITH-COLOUR-NEON-47-120x120.jpg",
+   "date": "2026-12-12T14:04:22.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+   "link": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg",
+   "date": "2026-12-12T14:00:02.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
+   "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2026-12-12T14:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/",
+   "title": "McLaren will use Mercedes V8 engines for F1 2030 season, says CEO Zak Brown",
+   "link": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/",
+   "summary": "McLaren Formula 1 CEO Zak Brown is confident his team will retain its Mercedes engine deal for the 2030 season, when the sport will return to V8s. Although the German manufacturer will drop at least one customer team…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Zak-Brown-F1-300x169.webp",
+   "date": "2026-12-12T14:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
+   "title": "Lewis Hamilton demands investigation in untelevised Ferrari team radio",
+   "link": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
+   "summary": "Lewis Hamilton expressed his frustration over Ferrari strategy once more during the F1 season-ending Abu Dhabi Grand Prix as untelevised team radio began to surface after the race.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/806f14b91c8df5f0bf731655841e343acdc8c36b.jpg",
+   "date": "2026-12-12T13:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Isack Hadjar reflects on the “shame” of his 2025 F1 debut crash: “My world collapsed”",
@@ -18,7 +84,7 @@
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
-   "title": "Max Verstappen absent from FIA gala for second consecutive year",
+   "title": "Max Verstappen absent from FIA gala for personal reasons",
    "link": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
    "summary": "Max Verstappen was absent from the FIA Prize Giving Gala in Shanghai for the second year running on Saturday.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/51d1ecbbb6407e44e725bfb61acaf417f6cbead8.jpg",
@@ -5457,72 +5523,6 @@
    "date": "2026-11-29T17:55:49.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck",
-   "title": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes",
-   "link": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck",
-   "summary": "Mercedes secure one-two with dominant display at Lusail Piastri third, Verstappen fourth and Norris in fifth The title is long gone for George Russell but the British driver must now be simply counting the days until he…",
-   "image": "https://i.guim.co.uk/img/media/6ed6baa7a60c5d5814a3fff59ec5d8fd7054ad8f/489_0_7181_5745/master/7181.jpg?width=140&quality=85&auto=format&fit=max&s=f50a4de8fbadfaf5ddf3cdc9b777fae7",
-   "date": "2026-11-29T17:48:11.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live",
-   "title": "Qatar Grand Prix: George Russell takes F1 pole from Kimi Antonelli – as it happened",
-   "link": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live",
-   "summary": "Russell faster by 0.128 in Mercedes front-row lockout Lando Norris third with Oscar Piastri fourth Oscar Piastri chatting to Ted Kravitz. Says McLaren are on the right path, but still work to be done. He will be having…",
-   "image": "https://i.guim.co.uk/img/media/4b43aa9f214c52b80ffbb91384b9ef24bd66cf71/3_0_3232_2586/master/3232.jpg?width=140&quality=85&auto=format&fit=max&s=518fdd75b7c03e2180736c6bd5ff05fc",
-   "date": "2026-11-28T19:42:40.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
-   "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
-   "link": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
-   "summary": "Russell dominates to beat teammate into second Piastri fourth, Hadjar fifth, Verstappen sixth George Russell had insisted he wanted to to do his talking on track after a fractious war of words with Max Verstappen and…",
-   "image": "https://i.guim.co.uk/img/media/4f7f12b06605cb8f25e8f96041293018f2b6ef02/313_0_3999_3199/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=a6f621ecb1c35b9fb0d976f8c1180d72",
-   "date": "2026-11-28T19:41:59.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/27/ferrari-lewis-hamilton-charles-leclerc-qatar-grand-prix-f1",
-   "title": "Fiery Hamilton-Leclerc lineup casts doubt on Ferrari functioning in a title fight",
-   "link": "https://www.theguardian.com/sport/2026/nov/27/ferrari-lewis-hamilton-charles-leclerc-qatar-grand-prix-f1",
-   "summary": "Costly on-track clashes have caused tensions to simmer and team need recent talks to tell at Sunday’s Qatar Grand Prix There is an unmistakable air of deja vu heading into the Qatar Grand Prix and with it an intense…",
-   "image": "https://i.guim.co.uk/img/media/2af2ff0e201590d42784fc640a65d7cbe8bdeec6/219_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=a94fe0aa39cbdd79137ecab7c4cdb3ba",
-   "date": "2026-11-27T17:06:40.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50472137/ferrari-charles-leclerc-lewis-hamilton-las-vegas-grand-prix-formula-1",
-   "title": "Leclerc and Hamilton situation 'unmanageable,' says Ferrari boss",
-   "link": "https://www.espn.com/f1/story/_/id/50472137/ferrari-charles-leclerc-lewis-hamilton-las-vegas-grand-prix-formula-1",
-   "summary": "Fred Vasseur has admitted Charles Leclerc and Lewis Hamilton's situation is becoming \"unmanageable\" and hinted at regret at making them teammates in the first place.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749521_1296x729_16%2D9.jpg",
-   "date": "2026-11-27T02:14:17.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50472141/lewis-hamilton-ferrari-las-vegas-grand-prix-formula-1",
-   "title": "Hamilton: No.1 at Ferrari would have boosted 8th world title hopes",
-   "link": "https://www.espn.com/f1/story/_/id/50472141/lewis-hamilton-ferrari-las-vegas-grand-prix-formula-1",
-   "summary": "Lewis Hamilton has said he believes he could have won a record eighth world championship this season if Ferrari had prioritised him over teammate Charles Leclerc.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1123%2Fr1750084_1296x729_16%2D9.jpg",
-   "date": "2026-11-27T02:14:17.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
