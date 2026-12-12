@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T01:17:53.878Z",
+ "updated": "2026-12-12T04:17:40.620Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
+   "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
+   "link": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
+   "summary": "The FIA has unveiled a new affordable racing kart in a bid to more than halve the cost of purchasing a ready-to-race kart, with F1 world champion Kimi Antonelli appointed as an ambassador for the project",
+   "image": "https://www.crash.net/sites/default/files/2026-12/261211_fia_aga_2026_jd31426.jpg?width=1200",
+   "date": "2026-12-12T04:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
    "title": "FIA awards 2026: How to watch, full schedule and who will be there",
