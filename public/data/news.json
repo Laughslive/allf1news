@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T20:17:40.068Z",
+ "updated": "2026-12-12T20:47:41.272Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094177/oscar-piastri-mclaren-f1-transfer-warning-guenther-steiner/",
+   "title": "Oscar Piastri urged to quit McLaren in stunning F1 transfer warning",
+   "link": "https://www.gpfans.com/en/f1-news/1094177/oscar-piastri-mclaren-f1-transfer-warning-guenther-steiner/",
+   "summary": "Oscar Piastri has been told to prepare the pathway for an exit from the McLaren F1 team.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8aae658d23bc88395492813733cf7111d686f94f.jpg",
+   "date": "2026-12-12T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/oscar-piastri-no-illusion-f1-2027-turnaround",
    "title": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form",
@@ -5512,17 +5523,6 @@
    "date": "2026-12-06T09:40:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-   "link": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock. One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
-   "date": "2026-12-06T08:58:08.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
