@@ -1,10 +1,120 @@
 {
- "updated": "2026-12-12T08:17:40.421Z",
+ "updated": "2026-12-12T09:17:40.161Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant",
+   "title": "FIA rejects crucial McLaren penalty appeal as new evidence “not significant”",
+   "link": "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant",
+   "summary": "The FIA has rejected McLaren’s appeal to overturn Lando Norris penalty",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460658_hires.jpg?width=1200",
+   "date": "2026-12-12T09:08:20.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+   "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
+   "link": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+   "summary": "McLaren's bid to review Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757",
+   "date": "2026-12-12T09:06:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+   "title": "Watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
+   "link": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+   "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200",
+   "date": "2026-12-12T09:05:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+   "link": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-12T09:03:53.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren's Abu Dhabi right of review rejected",
+   "link": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-12T09:01:47.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty",
+   "title": "FIA makes final decision on $95million Lando Norris penalty",
+   "link": "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty",
+   "summary": "The FIA has had its final say.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11104022/lando-norris-mclaren-fia-logo-abu-dhabi-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-12T09:00:31.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
+   "title": "F1 Abu Dhabi 2021: What happened in controversy involving Lewis Hamilton, Max Verstappen and Michael Masi?",
+   "link": "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
+   "summary": "Five years ago, the 2021 F1 season ended in controversial circumstances as Max Verstappen clinched his maiden drivers' title. This is what happened in Abu Dhabi...",
+   "image": "https://www.crash.net/sites/default/files/pa/3011576.0064.jpg?width=1200",
+   "date": "2026-12-12T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/",
+   "title": "MotoGP race times changed to avoid clashing with F1 in 2027",
+   "link": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/",
+   "summary": "Liberty Media have reportedly restructured the MotoGP championship to avoid clashes with F1 in the 2027 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/fff051eeccba17e27de7f14e869980543706f328.jpg",
+   "date": "2026-12-12T08:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+   "title": "F1 2027 regulation changes: Race distance, engine tweaks and more",
+   "link": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+   "summary": "The F1 2027 regulations have been agreed, with changes on the sporting and technical side.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11150511/3G9P3Y9-1-120x120.jpg",
+   "date": "2026-12-12T08:52:59.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580206-herta-officially-abandons-f1-dream-that-door-is-closed.html",
+   "title": "Herta officially abandons F1 dream: ‘That door is closed’",
+   "link": "https://f1i.com/news/580206-herta-officially-abandons-f1-dream-that-door-is-closed.html",
+   "summary": "For years, Colton Herta’s career carried the weight of an unfinished European experiment – a persistent pursuit of...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1416821_1200px.jpg",
+   "date": "2026-12-12T08:37:21.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094155/lewis-hamilton-comeback-ferrari-2026-praise-italian-media/",
    "title": "Lewis Hamilton renaissance stuns Ferrari insider: 'He's found himself again'",
@@ -278,17 +388,6 @@
    "date": "2026-12-11T16:59:49.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
-   "title": "How to watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
-   "link": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
-   "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200",
-   "date": "2026-12-11T16:55:35.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   },
   {
