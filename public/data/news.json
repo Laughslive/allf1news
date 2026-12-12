@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T04:17:40.620Z",
+ "updated": "2026-12-12T06:17:45.547Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi",
+   "title": "Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season",
+   "link": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi",
+   "summary": "A role with Mercedes awaits too.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11131746/kimi-antonelli-mercedes-sky-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
+   "date": "2026-12-12T06:01:19.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
    "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
