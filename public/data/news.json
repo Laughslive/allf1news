@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T10:17:40.339Z",
+ "updated": "2026-12-12T10:47:39.882Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/mercedes-f1-v8-verdict",
+   "title": "Mercedes issues F1 V8 return verdict as FIA announcement made",
+   "link": "https://www.planetf1.com/news/mercedes-f1-v8-verdict",
+   "summary": "Mercedes made a dominant start to Formula 1's new era, but V8s are coming.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11151441/kimi-antonelli-mercedes-abu-dhabi-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-12T10:43:36.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
+   "link": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "A look at Isack Hadjar’s results since Formula 1’s summer break shows two podium finishes and just one other top-five result. Those cold statistics, however, do not come close to reflecting how impressively fast the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Xn2/s6/isack-hadjar-red-bull-racing.jpg",
+   "date": "2026-12-12T10:39:55.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
    "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
@@ -40,7 +62,7 @@
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
-   "title": "OFFICIAL: FIA announce McLaren protest verdict after Abu Dhabi Grand Prix",
+   "title": "OFFICIAL: FIA announce McLaren protest verdict after Abu Dhabi GP",
    "link": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
    "summary": "The result of the Abu Dhabi Grand Prix - and by extension, the 2026 championship standings - will not be changed after an attempted McLaren appeal.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/60b09677cada81c621c191c2abad6c7a6cbe0c2a.jpg",
@@ -5503,28 +5525,6 @@
    "sourceUrl": "https://www.espn.com/f1/",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.bbc.co.uk/iplayer/episode/m0032vkv?at_medium=RSS&at_campaign=rss",
-   "title": "The Chequered Flag Podcast",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0032vkv?at_medium=RSS&at_campaign=rss",
-   "summary": "Expert analysis of every twist and turn of the F1 season.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pktcyp.png",
-   "date": "2026-11-02T06:00:00.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6m2dj7ze9v2o?at_medium=RSS&at_campaign=rss",
-   "title": "How Antonelli 'blew everyone away' to make F1 history",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6m2dj7ze9v2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Kimi Antonelli seems destined for Formula 1 greatness after winning his first world title, writes Andrew Benson.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6698/live/f3d07d40-d654-11f1-93e1-3b657b665bcf.jpg",
-   "date": "2026-11-02T01:47:30.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
   }
  ]
 }
