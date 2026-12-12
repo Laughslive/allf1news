@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-11T21:47:43.057Z",
+ "updated": "2026-12-12T01:17:53.878Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "title": "FIA awards 2026: How to watch, full schedule and who will be there",
+   "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "summary": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1101%2Fr1739806_1296x729_16%2D9.jpg",
+   "date": "2026-12-11T22:39:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094137/f1-liam-lawson-racing-bulls-lewis-hamilton-advice-straight-braking-father/",
    "title": "Liam Lawson admits taking Lewis Hamilton advice: 'Fly off at the end of the straight'",
