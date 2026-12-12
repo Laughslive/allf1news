@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T17:17:40.749Z",
+ "updated": "2026-12-12T17:47:39.777Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094154/f1-max-verstappen-red-bull-title-2027-kimi-anotnelli-mercedes-ferrari-mclaren/",
+   "title": "Max Verstappen gives verdict on his biggest F1 title threat in 2027",
+   "link": "https://www.gpfans.com/en/f1-news/1094154/f1-max-verstappen-red-bull-title-2027-kimi-anotnelli-mercedes-ferrari-mclaren/",
+   "summary": "Max Verstappen has opened up on who he thinks will be his biggest rivals for the 2027 F1 drivers' championship.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/10facae1d25c56eef01e6bcea5c7f7f7879634da.jpg",
+   "date": "2026-12-12T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/12/liam-lawson-racing-bulls-contract-pressure-f1/",
    "title": "Liam Lawson opens up about Racing Bulls contract renewal pressure in F1",
@@ -5510,17 +5521,6 @@
    "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale. Hadjar led every segment of qualifying to hold…",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg",
    "date": "2026-12-05T15:15:00.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
-   "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-05T11:39:23.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
