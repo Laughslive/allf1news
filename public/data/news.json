@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T12:17:40.186Z",
+ "updated": "2026-12-12T12:47:42.402Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
+   "title": "McLaren question FIA in statement after controversial Lando Norris penalty verdict",
+   "link": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
+   "summary": "McLaren have released a statement after their right of review application against Lando Norris' Abu Dhabi Grand Prix penalty was denied.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4103fd2762c4e6e0ff48b3232617e1ff3732d355.png",
+   "date": "2026-12-12T12:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/honda-f1-2027-software-update-abu-dhabi",
+   "title": "Honda clarifies F1 2027 update fast-tracked to Abu Dhabi",
+   "link": "https://www.planetf1.com/news/honda-f1-2027-software-update-abu-dhabi",
+   "summary": "Honda cautioned a theory regarding its F1 2027 update fast-tracked for Abu Dhabi.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/01112805/fernando-alonso-aston-martin-honda-qatar-2026-planetf1-120x120.jpg",
+   "date": "2026-12-12T12:22:42.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
    "title": "What struck me most about Antonelli just hours after his title win",
@@ -5499,28 +5521,6 @@
    "summary": "BBC Sport's Chequered Flag podcast guests do not believe Ferrari drivers Lewis Hamilton and Charles Leclerc have \"cleared the air\" after another collision.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bdde/live/1f39d0e0-e69e-11f1-99b6-a35a62fa4264.jpg",
    "date": "2026-11-22T18:02:42.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-george-russell-las-vegas-gp-formula-one",
-   "title": "Max Verstappen says George Russell is ‘so far below my level’ after Vegas win",
-   "link": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-george-russell-las-vegas-gp-formula-one",
-   "summary": "Red Bull driver delighted rival crashed out of grand prix Leclerc and Hamilton relationship is ‘unmanageable’ Max Verstappen escalated his feud with George Russell after a stunning victory at the Las Vegas Grand Prix…",
-   "image": "https://i.guim.co.uk/img/media/7b058d455219210daab6a78fc0833fcf02ef0168/0_206_2336_1868/master/2336.jpg?width=140&quality=85&auto=format&fit=max&s=c3423fea95e45aa02d278a2a3c00b5a2",
-   "date": "2026-11-22T11:49:11.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/iplayer/episode/m0032wdz?at_medium=RSS&at_campaign=rss",
-   "title": "The Chequered Flag Podcast",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0032wdz?at_medium=RSS&at_campaign=rss",
-   "summary": "Harry Benjamin, Abbi Pulling and Rebecca Clancy review the Las Vegas GP.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppbhlp.png",
-   "date": "2026-11-21T10:00:00.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
