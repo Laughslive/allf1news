@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T18:15:23.023Z",
+ "updated": "2026-12-12T18:47:44.878Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/",
+   "title": "Cadillac chief issues statement after F1 driver exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/",
+   "summary": "TWG Motorsports COO Jill Gregory has opened up on Colton Herta's departure from the organisation.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1b548ae689e459efc5fe7af99f09b4224fccb43f.jpg",
+   "date": "2026-12-12T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
@@ -5510,17 +5521,6 @@
    "summary": "Red Bull youngster alongside Kimi Antonelli Russell third, Verstappen fourth, McLarens disappoint Sky’s buildup has been focused on the midfield and below, a reflection of the relatively low stakes. But now we turn to…",
    "image": "https://i.guim.co.uk/img/media/7d0b9a7026405e320d471065f5cc76fd27d473a0/125_0_2262_1809/master/2262.jpg?width=140&quality=85&auto=format&fit=max&s=dd9d034e8567ca60ad1062b998249533",
    "date": "2026-12-05T16:04:07.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp",
-   "title": "Isack Hadjar dominates to claim maiden F1 pole position at Abu Dhabi GP",
-   "link": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp",
-   "summary": "Red Bull driver outpaces Antonelli and Russell ‘To clinch pole on final attempt, I’m very happy’ The broad grin said it all for Isack Hadjar as the young Frenchman relished his maiden Formula One pole position, secured…",
-   "image": "https://i.guim.co.uk/img/media/a25c9b3f1e3f5231d3aecf51dd0554b4decf10f5/472_0_4982_3985/master/4982.jpg?width=140&quality=85&auto=format&fit=max&s=9b60d94202b798ba5de9dc344da1ec4e",
-   "date": "2026-12-05T16:03:37.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
