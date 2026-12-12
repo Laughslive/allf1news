@@ -1,0 +1,15 @@
+{
+ "posted": [
+  "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
+  "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
+  "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
+ ],
+ "rotation": {
+  "ferrari": 2,
+  "mclaren": 2,
+  "generic": 1
+ },
+ "last_post": "20261212-0928"
+}

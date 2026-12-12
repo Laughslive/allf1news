@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-12T14:17:40.973Z",
+ "updated": "2026-12-12T14:28:35.317Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
+   "title": "Leclerc laughs off one of Formula 1’s oldest myths",
+   "link": "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
+   "summary": "For decades, one of Formula 1’s favorite armchair theories held that the moment a driver welcomes a baby...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/SnapInsta.to_770884216_18619325851062318_1245833231174637284_n-scaled.jpg",
+   "date": "2026-12-12T14:24:41.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=8nMB5cFFooU",
+   "title": "LIVE: 2026 FIA Awards",
+   "link": "https://www.youtube.com/watch?v=8nMB5cFFooU",
+   "summary": "Join us from Shanghai, China for the 2026 FIA Awards! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
+   "image": "https://i1.ytimg.com/vi/8nMB5cFFooU/hqdefault.jpg",
+   "date": "2026-12-12T14:15:04.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/CTqVSvFCos4",
+   "title": "Kimi Antonelli, your 2026 World Drivers' Champion! 🤩",
+   "link": "https://www.youtube.com/shorts/CTqVSvFCos4",
+   "summary": "Kimi Antonelli receives the World Drivers' Championship Trophy at the FIA Awards in Shanghai. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
+   "image": "https://i4.ytimg.com/vi/CTqVSvFCos4/hqdefault.jpg",
+   "date": "2026-12-12T14:09:19.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
@@ -905,6 +938,17 @@
    "date": "2026-12-11T15:17:41.937Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
+   "title": "Kimi Antonelli finally lifts F1 world championship trophy at FIA gala in Shanghai",
+   "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
+   "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/screenshot-2026-12-12-at-14.16.49.png?width=1200",
+   "date": "2026-12-11T15:11:18.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   },
   {
@@ -2886,17 +2930,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "link": "https://www.youtube.com/watch?v=8nMB5cFFooU",
-   "summary": "Join us from Shanghai, China for the 2026 FIA Awards! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
-   "image": "https://i1.ytimg.com/vi/8nMB5cFFooU/hqdefault.jpg",
-   "date": "2026-12-09T17:06:05.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   },
   {
    "id": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
@@ -5488,39 +5521,6 @@
    "summary": "Australian finishes third for second in a row at Qatar Grand Prix Driver ‘definitely’ back after trying season, says McLaren boss Oscar Piastri was pronounced to be “definitely back” by his McLaren team boss after the…",
    "image": "https://i.guim.co.uk/img/media/b524f710aea07483b4a0e7f71056454a4756233b/0_156_2633_2105/master/2633.jpg?width=140&quality=85&auto=format&fit=max&s=d439c9ec62df640d21e1c901c99de2ec",
    "date": "2026-11-29T23:29:43.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/iplayer/episode/m0032wf2?at_medium=RSS&at_campaign=rss",
-   "title": "The Chequered Flag Podcast",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0032wf2?at_medium=RSS&at_campaign=rss",
-   "summary": "Harry Benjamin, Abbi Pulling and Andrew Benson analyse how the Qatar GP unfolded",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqk52m.png",
-   "date": "2026-11-29T23:00:00.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50530095/qatar-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-   "title": "Qatar Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
-   "link": "https://www.espn.com/f1/story/_/id/50530095/qatar-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-   "summary": "Formula 1 heads to Qatar for the second leg of its final triple header of the 2026 season.",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1121%2Fr1748880_1296x729_16%2D9.jpg",
-   "date": "2026-11-29T18:07:18.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
-   "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
-   "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
-   "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz…",
-   "image": "https://i.guim.co.uk/img/media/c444a236ffaf6517c5e49fb2d6d5712b4aae947e/1_0_5731_4584/master/5731.jpg?width=140&quality=85&auto=format&fit=max&s=352a395d8c3374c2c7d53d867ff5ced3",
-   "date": "2026-11-29T17:55:49.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
