@@ -1,11 +1,43 @@
 {
- "updated": "2026-12-12T07:47:40.188Z",
+ "updated": "2026-12-12T08:17:40.421Z",
  "failed": [
   "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094155/lewis-hamilton-comeback-ferrari-2026-praise-italian-media/",
+   "title": "Lewis Hamilton renaissance stuns Ferrari insider: 'He's found himself again'",
+   "link": "https://www.gpfans.com/en/f1-news/1094155/lewis-hamilton-comeback-ferrari-2026-praise-italian-media/",
+   "summary": "Lewis Hamilton may not have won an eighth F1 world title yet at Ferrari, but he is winning hearts and minds in Italy.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2b6cd8d06c926a60c9230c1482f70e7bbb7f113b.jpg",
+   "date": "2026-12-12T08:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
+   "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory",
+   "link": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
+   "summary": "Ferrari ended on a harmonious note after several Lewis Hamilton and Charles Leclerc clashes in 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/06224915/charles-leclerc-lewis-hamilton-ferrari-mexico-2026-planetf1-120x120.jpg",
+   "date": "2026-12-12T08:11:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy",
+   "title": "How F1 has changed in the five years since the 2021 Abu Dhabi GP controversy",
+   "link": "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy",
+   "summary": "What has changed in F1 since the 2021 Abu Dhabi Grand Prix five years ago today.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1126175_hires.jpg?width=1200",
+   "date": "2026-12-12T08:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094142/max-verstappen-takes-shot-george-russell-kimi-antonelli-title-reference/",
    "title": "Max Verstappen takes fresh shot at F1 rival George Russell with Kimi Antonelli title reference",
