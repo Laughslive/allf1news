@@ -1,11 +1,22 @@
 {
- "updated": "2026-12-12T07:17:44.853Z",
+ "updated": "2026-12-12T07:47:40.188Z",
  "failed": [
   "The Race",
   "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094142/max-verstappen-takes-shot-george-russell-kimi-antonelli-title-reference/",
+   "title": "Max Verstappen takes fresh shot at F1 rival George Russell with Kimi Antonelli title reference",
+   "link": "https://www.gpfans.com/en/f1-news/1094142/max-verstappen-takes-shot-george-russell-kimi-antonelli-title-reference/",
+   "summary": "Max Verstappen just cannot help himself when it comes to George Russell, with the four-time world champion taking another dig at his F1 rival.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/94e6dca887aaf11b0e7d556565c0f2184119f684.jpg",
+   "date": "2026-12-12T07:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
    "title": "Lawrence Stroll casts Adrian Newey verdict after Jonathan Wheatley appointed team principal",
