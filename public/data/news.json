@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-12T12:47:42.402Z",
+ "updated": "2026-12-12T13:17:48.105Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
+   "title": "Max Verstappen absent from FIA gala for second consecutive year",
+   "link": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
+   "summary": "Max Verstappen was absent from the FIA Prize Giving Gala in Shanghai for the second year running on Saturday.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/51d1ecbbb6407e44e725bfb61acaf417f6cbead8.jpg",
+   "date": "2026-12-12T13:15:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/f1-fast-track-nikola-tsolov-formula-2-winner",
+   "title": "F1 Fast Track: Nikola Tsolov crowned despite Alex Dunne late surge",
+   "link": "https://www.planetf1.com/features/f1-fast-track-nikola-tsolov-formula-2-winner",
+   "summary": "Alex Dunne is champion, but Nikola Tsolov does not go away empty-handed.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11120820/nikola-tsolov-racing-bulls-mexico-city-2026-planetf1-120x120.jpg",
+   "date": "2026-12-12T13:04:29.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
+   "link": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Life as the 2026 Formula 1 world champion has kept Kimi Antonelli busy since the season came to an end, but this hasn't stopped him from squeeaing in some screen time on the biggest game of the year. A picture has gone…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arEJor2/s6/andrea-kimi-antonelli-mercedes-a10882438-b708-2.jpg",
+   "date": "2026-12-12T12:57:19.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
+   "title": "Norris Abu Dhabi penalty stands as McLaren petition dismissed",
+   "link": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
+   "summary": "McLaren's new evidence against Lando Norris' penalty at the Abu Dhabi Grand Prix has been dismissed over lack of significance.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt14a28d747f992631/6b1d46f07e35bb3cfd834bb9/GettyImages-2308534761.jpg?environment=live",
+   "date": "2026-12-12T12:56:57.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
+   "title": "McLaren accepts FIA dismissal, but wants two questions answered",
+   "link": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
+   "summary": "McLaren has formally accepted the FIA’s dismissal of its Right of Review petition over Lando Norris’ five-second Abu...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/2308399467-1201x800-5b2df79-1.jpg",
+   "date": "2026-12-12T12:49:22.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
    "title": "McLaren question FIA in statement after controversial Lando Norris penalty verdict",
@@ -113,6 +168,17 @@
    "date": "2026-12-12T11:25:54.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
+   "title": "McLaren failed in their appeal over Norris penalty, Red Bull stay third",
+   "link": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
+   "summary": "McLaren have been in unsuccessful in their appeal against Lando Norris' five-second penalty in the Abu Dhabi Grand Prix, meaning Red Bull retain third place in the 2026 Constructors' Championship.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756345_1296x729_16%2D9.jpg",
+   "date": "2026-12-12T11:25:49.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5457,72 +5523,6 @@
    "date": "2026-11-26T18:35:23.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50562576/verstappen-russell-feud-f1-las-vegas",
-   "title": "Max Verstappen, George Russell's latest war of words unlikely to stay in Vegas",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50562576/verstappen-russell-feud-f1-las-vegas",
-   "summary": "The long-standing Max Verstappen-George Russell feud boiled over in Las Vegas, where the victorious Dutchman took delight in his rival's misfortune.",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749630_1296x729_16%2D9.jpg",
-   "date": "2026-11-24T08:42:35.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50472110/max-verstappen-george-russell-las-vegas-grand-prix-formula-1",
-   "title": "Verstappen mocks 'complete joke' Russell at Las Vegas GP as feud intensifies",
-   "link": "https://www.espn.com/f1/story/_/id/50472110/max-verstappen-george-russell-las-vegas-grand-prix-formula-1",
-   "summary": "Max Verstappen ridiculed George Russell after the Las Vegas Grand Prix, laughing at the Mercedes driver's late mistake and branding his 2026 season a \"complete joke.\"",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749498_1296x729_16%2D9.jpg",
-   "date": "2026-11-24T08:42:35.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50472136/max-verstappen-mario-kart-las-vegas-grand-prix-formula-1",
-   "title": "Verstappen: Las Vegas Grand Prix was like 'Mario Kart'",
-   "link": "https://www.espn.com/f1/story/_/id/50472136/max-verstappen-mario-kart-las-vegas-grand-prix-formula-1",
-   "summary": "In a career spanning 25 years in go-karts, Formula 3 and Formula 1, Max Verstappen said he has only ever experienced a race as chaotic as the 2026 Las Vegas Grand Prix while playing Nintendo's Mario Kart.",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749518_1296x729_16%2D9.jpg",
-   "date": "2026-11-24T08:42:34.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/23/max-verstappen-red-bull-f1-formula-one-las-vegas-grand-prix",
-   "title": "‘This isn’t F1’: Max Verstappen criticises overtake-heavy Las Vegas Grand Prix",
-   "link": "https://www.theguardian.com/sport/2026/nov/23/max-verstappen-red-bull-f1-formula-one-las-vegas-grand-prix",
-   "summary": "Red Bull driver says race ‘isn’t how it should be’ Race in Nevada featured 352 overtakes Max Verstappen has said his outstanding victory at the Las Vegas Grand Prix on Saturday was not really true to the spirit of…",
-   "image": "https://i.guim.co.uk/img/media/50980177b99291c35838098a2f5d724182c83600/512_123_2749_2199/master/2749.jpg?width=140&quality=85&auto=format&fit=max&s=de23809fcbfb7218b1fa9af19af9b86e",
-   "date": "2026-11-23T12:01:32.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss",
-   "title": "'Russell is living rent free in Verstappen's head!'",
-   "link": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport's Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b81d/live/ce793ff0-e69e-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-11-22T18:05:40.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/videos/c9772n2kg5d1o?at_medium=RSS&at_campaign=rss",
-   "title": "'No-one believes they have cleared the air' - Ferrari duo collide again",
-   "link": "https://www.bbc.co.uk/sport/formula1/videos/c9772n2kg5d1o?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport's Chequered Flag podcast guests do not believe Ferrari drivers Lewis Hamilton and Charles Leclerc have \"cleared the air\" after another collision.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bdde/live/1f39d0e0-e69e-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-11-22T18:02:42.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
