@@ -1,0 +1,65 @@
+name: Instagram carousel
+
+# Started by the Cloudflare timer (allf1news-hourly-timer) about 30 minutes
+# before each Instagram post time. It refreshes the news, builds the carousel
+# slides into public/ig/<id>/ and publishes the site. The timer then posts the
+# carousel to @allf1_news at the post time.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news        # same group as "Update F1 news", so deploys never overlap
+  cancel-in-progress: false
+
+jobs:
+  carousel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow and fonts
+        run: |
+          pip install --quiet pillow
+          sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
+      - name: Fetch feeds
+        run: node scripts/fetch-feeds.mjs
+      - name: Build pages, stories and sitemap
+        run: node scripts/build-pages.mjs
+      - name: Build Instagram carousel
+        id: make
+        run: |
+          OUT=$(python3 scripts/ig/make_carousel.py | tail -n 1)
+          echo "Carousel: $OUT"
+          echo "id=$OUT" >> "$GITHUB_OUTPUT"
+      - name: Commit news and Instagram state
+        run: |
+          git add public ig/state.json 2>/dev/null || git add public
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git config user.name "allf1news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Update site + Instagram carousel ${{ steps.make.outputs.id }}"
+          git pull --rebase
+          git push
+      - name: Publish to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 pages deploy public --project-name allf1news --branch main --commit-dirty=true
+      - name: Check the slides are live
+        if: steps.make.outputs.id != 'SKIP'
+        run: |
+          ID="${{ steps.make.outputs.id }}"
+          for i in $(seq 1 18); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "https://allf1news.com/ig/$ID/1.jpg?check=$i")
+            if [ "$code" = "200" ]; then echo "Slides are live: https://allf1news.com/ig/$ID/"; exit 0; fi
+            sleep 10
+          done
+          echo "Slides did not appear on allf1news.com"; exit 1
