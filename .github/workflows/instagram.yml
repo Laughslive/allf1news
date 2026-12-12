@@ -1,9 +1,10 @@
-name: Instagram carousel
+name: Instagram Reel
 
 # Started by the Cloudflare timer (allf1news-hourly-timer) about 30 minutes
-# before each Instagram post time. It refreshes the news, builds the carousel
-# slides into public/ig/<id>/ and publishes the site. The timer then posts the
-# carousel to @allf1_news at the post time.
+# before each Instagram post time. It refreshes the news, picks the biggest
+# story, builds a 3-frame Reel (photo + headline, AI summary or fallback,
+# link in bio) into public/ig/<id>/ and publishes the site. The timer then
+# posts the Reel to @allf1_news at the post time.
 on:
   workflow_dispatch: {}
 
@@ -25,15 +26,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Pillow and fonts
+      - name: Install Pillow, fonts and ffmpeg
         run: |
           pip install --quiet pillow
+          sudo apt-get update -qq > /dev/null
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
+          command -v ffmpeg || sudo apt-get install -y -qq ffmpeg > /dev/null
+          ffmpeg -version | head -1
       - name: Fetch feeds
         run: node scripts/fetch-feeds.mjs
       - name: Build pages, stories and sitemap
         run: node scripts/build-pages.mjs
-      - name: Build Instagram carousel
+      - name: Build Instagram Reel
         id: make
         run: |
           OUT=$(python3 scripts/ig/make_carousel.py | tail -n 1)
@@ -58,8 +62,8 @@ jobs:
         run: |
           ID="${{ steps.make.outputs.id }}"
           for i in $(seq 1 18); do
-            code=$(curl -s -o /dev/null -w "%{http_code}" "https://allf1news.com/ig/$ID/1.jpg?check=$i")
-            if [ "$code" = "200" ]; then echo "Slides are live: https://allf1news.com/ig/$ID/"; exit 0; fi
+            code=$(curl -s -o /dev/null -w "%{http_code}" "https://allf1news.com/ig/$ID/reel.mp4?check=$i")
+            if [ "$code" = "200" ]; then echo "Reel is live: https://allf1news.com/ig/$ID/reel.mp4"; exit 0; fi
             sleep 10
           done
-          echo "Slides did not appear on allf1news.com"; exit 1
+          echo "Reel did not appear on allf1news.com"; exit 1
