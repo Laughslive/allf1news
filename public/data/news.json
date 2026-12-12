@@ -1,10 +1,54 @@
 {
- "updated": "2026-12-12T15:47:41.171Z",
+ "updated": "2026-12-12T16:17:41.755Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580230-hamilton-insists-better-power-unit-would-have-crowned-ferrari.html",
+   "title": "Hamilton insists better power unit would have crowned Ferrari",
+   "link": "https://f1i.com/news/580230-hamilton-insists-better-power-unit-would-have-crowned-ferrari.html",
+   "summary": "Just days after the curtain closed on Formula 1’s 2026 campaign, Lewis Hamilton is already rewriting the narrative...",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1439638_1200px.jpg",
+   "date": "2026-12-12T16:12:40.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
+   "link": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Mercedes Formula 1 boss Toto Wolff was supposed to pick up a trophy at the FIA Awards in Shanghai. First, though, he had something to hand over himself: a used piston from the Mercedes engine that powered George Russell…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
+   "date": "2026-12-12T16:00:47.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
+   "link": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "1997 Formula 1 champion Jacques Villeneuve believes Max Verstappen's end to the 2026 season should worry the rest of the Formula 1 grid going into 2027. The Red Bull driver won five of the final eight grands prix…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
+   "date": "2026-12-12T16:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/lawrence-stroll-praises-important-aston-martin-appointment/",
+   "title": "Lawrence Stroll praises ‘important’ Aston Martin appointment",
+   "link": "https://www.motorsportweek.com/2026/12/12/lawrence-stroll-praises-important-aston-martin-appointment/",
+   "summary": "Lawrence Stroll has offered his verdict on the 'strong leadership' appointment of Jonathon Wheatley as Formula 1 team principal to Aston Martin. The post Lawrence Stroll praises ‘important’ Aston Martin appointment…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lawrence-Stroll-300x169.webp",
+   "date": "2026-12-12T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094166/f1-red-bull-return-yuki-tsunoda-plans-indycar-formula-e/",
    "title": "Red Bull star plots stunning F1 comeback: 'I'm still only aiming for it'",
@@ -15,6 +59,17 @@
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/isMmbMCiwIk",
+   "title": "Kimi 🤝 Trophies in China",
+   "link": "https://www.youtube.com/shorts/isMmbMCiwIk",
+   "summary": "Kimi Antonelli lifts the Drivers' Championship trophy in Shanghai at the FIA Awards, in the same country as where he won his first Grand Prix in F1 🏆 For more F1® videos, visit: https://www.Formula1.com Visit our…",
+   "image": "https://i2.ytimg.com/vi/isMmbMCiwIk/hqdefault.jpg",
+   "date": "2026-12-12T15:40:14.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
   },
   {
    "id": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
@@ -5468,61 +5523,6 @@
    "date": "2026-12-04T15:19:52.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix",
-   "title": "Max Verstappen and Gianpiero Lambiase: F1 says farewell to one of its iconic driver-engineer duos",
-   "link": "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix",
-   "summary": "One of Formula 1's most successful and recognisable driver-engineer partnerships will come to an end at Sunday's Abu Dhabi Grand Prix, when Max Verstappen races for the final time with Gianpiero Lambiase in his ear.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1755058_2_1296x729_16%2D9.jpg",
-   "date": "2026-12-04T14:53:03.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix",
-   "title": "Hamilton vs. Russell vs. Norris: F1 battles still to play for at Abu Dhabi GP season finale",
-   "link": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix",
-   "summary": "All the battles left to play for at F1's 2026 season finale in Abu Dhabi.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754389_1296x729_16%2D9.jpg",
-   "date": "2026-12-04T14:53:03.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
-   "title": "Andrew Benson Q&A: Send us your questions",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png",
-   "date": "2026-12-04T14:10:57.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
-   "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship –…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-04T14:06:20.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673254/kimi-antonelli-max-verstappen-drivers-dinner-abu-dhabi-grand-prix-formula-1",
-   "title": "Antonelli offers to pick up F1 drivers' annual dinner tab: 'It's my turn'",
-   "link": "https://www.espn.com/f1/story/_/id/50673254/kimi-antonelli-max-verstappen-drivers-dinner-abu-dhabi-grand-prix-formula-1",
-   "summary": "Kimi Antonelli has volunteered to foot the bill at the traditional end-of-season drivers' dinner in Abu Dhabi on Thursday evening, encouraging his colleagues to \"go full push\" when ordering from the menu.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1755017_1296x729_16%2D9.jpg",
-   "date": "2026-12-04T09:36:11.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
