@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T13:17:48.105Z",
+ "updated": "2026-12-12T13:47:40.520Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Isack Hadjar reflects on the “shame” of his 2025 F1 debut crash: “My world collapsed”",
+   "link": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Before Isack Hadjar became a Red Bull Racing polesitter, his Formula 1 career began with one of the cruellest starts in modern grand prix history. Speaking on Anas Bukhash’s #ABtalks podcast, the 22-year-old revisited…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyZr0/s6/isack-hadjar-red-bull-racing-a10882098-b707-2.jpg",
+   "date": "2026-12-12T13:35:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
    "title": "Max Verstappen absent from FIA gala for second consecutive year",
@@ -14,6 +25,17 @@
    "date": "2026-12-12T13:15:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
+   "title": "McLaren accepts FIA dismissal, but wants two questions answered",
+   "link": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
+   "summary": "McLaren has formally accepted the FIA’s dismissal of its Right of Review petition over Lando Norris’ five-second Abu...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/2308399467-1201x800-5b2df79-1.jpg",
+   "date": "2026-12-12T13:08:22.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -47,17 +69,6 @@
    "date": "2026-12-12T12:56:57.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
-   "title": "McLaren accepts FIA dismissal, but wants two questions answered",
-   "link": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
-   "summary": "McLaren has formally accepted the FIA’s dismissal of its Right of Review petition over Lando Norris’ five-second Abu...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308399467-1201x800-5b2df79-1.jpg",
-   "date": "2026-12-12T12:49:22.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5512,17 +5523,6 @@
    "date": "2026-11-27T02:14:17.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/26/ill-do-my-talking-on-the-track-says-russell-after-verstappen-jibe",
-   "title": "George Russell cools Max Verstappen feud by admitting: ‘It was quite amusing’",
-   "link": "https://www.theguardian.com/sport/2026/nov/26/ill-do-my-talking-on-the-track-says-russell-after-verstappen-jibe",
-   "summary": "‘I don’t want to have poor relationships with people’ Dutchman said Mercedes driver was ‘below my level’ George Russell has insisted he has no interest in continuing his feud with Max Verstappen, describing it as…",
-   "image": "https://i.guim.co.uk/img/media/890da9673f60eb96ca8d28655fe67ad956b487f6/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=e756c22989d4c7646436684d5390f051",
-   "date": "2026-11-26T18:35:23.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
