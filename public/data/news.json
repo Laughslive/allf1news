@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T18:47:44.878Z",
+ "updated": "2026-12-12T19:17:48.632Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
+   "title": "Lando Norris penalty verdict revealed as McLaren issues statement – round-up",
+   "link": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
+   "summary": "Your Saturday news round-up is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12121254/lando-norris-abu-dhabi-pit-lane-planetf1-120x120.jpg",
+   "date": "2026-12-12T19:02:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
+   "link": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them. On Anas Bukhash’s #ABtalks podcast, the 22-year-old Red Bull Racing driver offered a strikingly…",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg",
+   "date": "2026-12-12T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/",
    "title": "Cadillac chief issues statement after F1 driver exit",
@@ -193,6 +215,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "title": "FIA awards 2026: How to watch, full schedule and who will be there",
+   "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "summary": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1101%2Fr1739806_1296x729_16%2D9.jpg",
+   "date": "2026-12-12T15:21:13.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+   "title": "Antonelli finally collects F1 title trophy as Verstappen misses FIA gala",
+   "link": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+   "summary": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758993_1296x729_16%2D9.jpg",
+   "date": "2026-12-12T15:21:13.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
    "id": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
    "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -358,6 +402,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
+   "title": "McLaren lose $9m as bid to overturn Norris penalty fails, Red Bull remain 3rd",
+   "link": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
+   "summary": "McLaren have been in unsuccessful in their appeal against Lando Norris' five-second penalty in the Abu Dhabi Grand Prix, meaning Red Bull retain third place in the 2026 Constructors' Championship.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756345_1296x729_16%2D9.jpg",
+   "date": "2026-12-12T13:57:11.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
    "id": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
    "title": "Lewis Hamilton demands investigation in untelevised Ferrari team radio",
    "link": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
@@ -427,7 +482,7 @@
    "id": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
    "title": "Norris Abu Dhabi penalty stands as McLaren petition dismissed",
    "link": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
-   "summary": "McLaren's new evidence against Lando Norris' penalty at the Abu Dhabi Grand Prix has been dismissed over lack of significance.",
+   "summary": "McLaren’s new evidence against Lando Norris’ penalty at the Abu Dhabi Grand Prix has been dismissed for lack of significance.",
    "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt14a28d747f992631/6b1d46f07e35bb3cfd834bb9/GettyImages-2308534761.jpg?environment=live",
    "date": "2026-12-12T12:56:57.000Z",
    "source": "RACER",
@@ -542,17 +597,6 @@
    "date": "2026-12-12T11:25:54.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
-   "title": "McLaren failed in their appeal over Norris penalty, Red Bull stay third",
-   "link": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
-   "summary": "McLaren have been in unsuccessful in their appeal against Lando Norris' five-second penalty in the Abu Dhabi Grand Prix, meaning Red Bull retain third place in the 2026 Constructors' Championship.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756345_1296x729_16%2D9.jpg",
-   "date": "2026-12-12T11:25:49.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -872,17 +916,6 @@
    "date": "2026-12-12T04:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
-   "title": "FIA awards 2026: How to watch, full schedule and who will be there",
-   "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
-   "summary": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1101%2Fr1739806_1296x729_16%2D9.jpg",
-   "date": "2026-12-11T22:39:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -2651,6 +2684,17 @@
    "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
    "summary": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
    "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756395_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T09:48:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
+   "title": "Verstappen 'proud' to fulfill promise to win Abu Dhabi GP to honour late uncle",
+   "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
+   "summary": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756311_1296x729_16%2D9.jpg",
    "date": "2026-12-10T09:48:28.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
@@ -5350,17 +5394,6 @@
    "type": "news"
   },
   {
-   "id": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
-   "title": "Verstappen 'proud' to fulfill promise to win Abu Dhabi GP to honour late uncle",
-   "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1",
-   "summary": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756311_1296x729_16%2D9.jpg",
-   "date": "2026-12-06T15:43:44.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
    "id": "https://f1i.com/news/579885-a-promise-kept-verstappen-dedicates-abu-dhabi-win-to-late-uncle.html",
    "title": "A promise kept: Verstappen dedicates Abu Dhabi win to late uncle",
    "link": "https://f1i.com/news/579885-a-promise-kept-verstappen-dedicates-abu-dhabi-win-to-late-uncle.html",
@@ -5490,39 +5523,6 @@
    "date": "2026-12-05T18:09:12.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
-   "link": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
-   "date": "2026-12-05T17:59:23.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
-   "link": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\"…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-   "date": "2026-12-05T16:22:31.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
-   "title": "F1 season finale: Isack Hadjar claims maiden pole for Abu Dhabi Grand Prix – as it happened",
-   "link": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
-   "summary": "Red Bull youngster alongside Kimi Antonelli Russell third, Verstappen fourth, McLarens disappoint Sky’s buildup has been focused on the midfield and below, a reflection of the relatively low stakes. But now we turn to…",
-   "image": "https://i.guim.co.uk/img/media/7d0b9a7026405e320d471065f5cc76fd27d473a0/125_0_2262_1809/master/2262.jpg?width=140&quality=85&auto=format&fit=max&s=dd9d034e8567ca60ad1062b998249533",
-   "date": "2026-12-05T16:04:07.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
