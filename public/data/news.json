@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T11:47:39.571Z",
+ "updated": "2026-12-12T12:17:40.186Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+   "title": "What struck me most about Antonelli just hours after his title win",
+   "link": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+   "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mexico/GettyImages-2303048687.webp",
+   "date": "2026-12-12T12:17:40.153Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/12/sergio-perez-red-bull-unique/",
+   "title": "Sergio Perez hints at F1 rehabilitation with pointed Red Bull remarks",
+   "link": "https://www.motorsportweek.com/2026/12/12/sergio-perez-red-bull-unique/",
+   "summary": "Sergio Perez has to been able to fully show his best in his comeback year, but believes he has helped give insight into the operation of Red Bull. The post Sergio Perez hints at F1 rehabilitation with pointed Red Bull…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Sergio-Perez-Abu-Dhabi-300x169.webp",
+   "date": "2026-12-12T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/496340-stewart-wins-on-f1-debut-with-lotus.html",
    "title": "Stewart wins on F1 debut with… Lotus!",
@@ -43,7 +65,7 @@
    "title": "Final FIA decision under major McLaren scrutiny after $95m penalty",
    "link": "https://www.planetf1.com/news/mclaren-fia-penalty-verdict",
    "summary": "McLaren wants answers...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12112235/IMAGE-WITH-COLOUR-NEON-46-120x120.jpg",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12114522/lando-norris-mclaren-abu-dhabi-2026-planetf1-3-120x120.jpg",
    "date": "2026-12-12T11:28:11.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
@@ -205,7 +227,7 @@
   },
   {
    "id": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
-   "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
+   "title": "McLaren bemoan 'unanswered questions' as Norris penalty review rejected",
    "link": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
    "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757",
@@ -5501,28 +5523,6 @@
    "date": "2026-11-21T10:00:00.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50320342/max-verstappen-f1-kimi-antonelli-exclusive",
-   "title": "Verstappen to ESPN: Antonelli's records won't motivate me to stay in F1",
-   "link": "https://www.espn.com/f1/story/_/id/50320342/max-verstappen-f1-kimi-antonelli-exclusive",
-   "summary": "Max Verstappen has insisted he doesn't need Kimi Antonelli chasing his records to motivate him to stay in Formula 1, saying only he will make the decision to walk away.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1116%2Fr1746627_1296x729_16%2D9.jpg",
-   "date": "2026-11-20T17:33:04.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50432818/max-verstappen-red-bull-f1-future",
-   "title": "Max Verstappen on F1 retirement, Le Mans and learning to lose: 'Stress a bit less'",
-   "link": "https://www.espn.com/f1/story/_/id/50432818/max-verstappen-red-bull-f1-future",
-   "summary": "Max Verstappen spoke to ESPN on his racing ambition and life beyond Formula 1.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1005%2Fr1726235_1296x729_16%2D9.jpg",
-   "date": "2026-11-19T14:01:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
