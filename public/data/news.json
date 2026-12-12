@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-12T14:28:35.317Z",
+ "updated": "2026-12-12T14:47:45.178Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
+   "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
+   "link": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
+   "summary": "Champions, at last.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12142733/IMAGE-WITH-COLOUR-NEON-49-120x120.jpg",
+   "date": "2026-12-12T14:30:34.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
    "title": "Leclerc laughs off one of Formula 1’s oldest myths",
@@ -91,6 +102,17 @@
    "date": "2026-12-12T14:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
+   "title": "Kimi Antonelli finally lifts F1 world championship trophy at FIA gala in Shanghai",
+   "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
+   "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/screenshot-2026-12-12-at-14.16.49.png?width=1200",
+   "date": "2026-12-12T14:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   },
   {
@@ -938,17 +960,6 @@
    "date": "2026-12-11T15:17:41.937Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-   "title": "Kimi Antonelli finally lifts F1 world championship trophy at FIA gala in Shanghai",
-   "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-   "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/screenshot-2026-12-12-at-14.16.49.png?width=1200",
-   "date": "2026-12-11T15:11:18.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   },
   {
@@ -5512,17 +5523,6 @@
    "date": "2026-11-30T13:16:27.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026",
-   "title": "‘In tune’ Oscar Piastri takes positive steps after second straight F1 podium finish",
-   "link": "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026",
-   "summary": "Australian finishes third for second in a row at Qatar Grand Prix Driver ‘definitely’ back after trying season, says McLaren boss Oscar Piastri was pronounced to be “definitely back” by his McLaren team boss after the…",
-   "image": "https://i.guim.co.uk/img/media/b524f710aea07483b4a0e7f71056454a4756233b/0_156_2633_2105/master/2633.jpg?width=140&quality=85&auto=format&fit=max&s=d439c9ec62df640d21e1c901c99de2ec",
-   "date": "2026-11-29T23:29:43.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
