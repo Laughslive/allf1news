@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T16:17:41.755Z",
+ "updated": "2026-12-12T16:47:40.942Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094157/f1-toto-wolff-mercedes-2027-red-bull-ferrari-mclaren-not-confiendent-championship/",
+   "title": "Toto Wolff makes worrying Mercedes admission despite 2026 F1 title double",
+   "link": "https://www.gpfans.com/en/f1-news/1094157/f1-toto-wolff-mercedes-2027-red-bull-ferrari-mclaren-not-confiendent-championship/",
+   "summary": "Mercedes F1 boss Toto Wolff has revealed he doesn't have high hopes his team can repeat their 2026 title heroics.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d7c48458e2340066a07ae905d8fae9a8b2a8d41f.jpg",
+   "date": "2026-12-12T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-fia-absent",
+   "title": "Max Verstappen misses FIA gala as absence explained",
+   "link": "https://www.planetf1.com/news/max-verstappen-fia-absent",
+   "summary": "Where was he?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12163339/IMAGE-WITH-COLOUR-NEON-50-120x120.jpg",
+   "date": "2026-12-12T16:34:40.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580230-hamilton-insists-better-power-unit-would-have-crowned-ferrari.html",
    "title": "Hamilton insists better power unit would have crowned Ferrari",
@@ -142,7 +164,7 @@
    "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
    "link": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
    "summary": "Champions, at last.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12142733/IMAGE-WITH-COLOUR-NEON-49-120x120.jpg",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12162628/WhatsApp-Image-2026-12-12-at-16.21.36-120x120.jpeg",
    "date": "2026-12-12T14:30:34.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
@@ -238,7 +260,7 @@
   },
   {
    "id": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-   "title": "Kimi Antonelli finally lifts F1 world championship trophy at FIA gala in Shanghai",
+   "title": "Kimi Antonelli finally lifts F1 world championship as Max Verstappen misses FIA gala",
    "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
    "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
    "image": "https://www.crash.net/sites/default/files/2026-12/screenshot-2026-12-12-at-14.16.49.png?width=1200",
@@ -5501,28 +5523,6 @@
    "date": "2026-12-04T16:46:36.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
-   "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-04T16:16:24.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-   "title": "Norris heads Verstappen in Abu Dhabi practice",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-   "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
-   "date": "2026-12-04T15:19:52.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
