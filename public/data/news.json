@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-12T09:17:40.161Z",
+ "updated": "2026-12-12T09:47:40.305Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
+   "title": "OFFICIAL: FIA announce McLaren protest verdict after Abu Dhabi Grand Prix",
+   "link": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
+   "summary": "The result of the Abu Dhabi Grand Prix - and by extension, the 2026 championship standings - will not be changed after an attempted McLaren appeal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/60b09677cada81c621c191c2abad6c7a6cbe0c2a.jpg",
+   "date": "2026-12-12T09:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580211-fia-stewards-reject-mclarens-abu-dhabi-gp-right-of-review.html",
+   "title": "FIA stewards reject McLaren's Abu Dhabi GP right of review",
+   "link": "https://f1i.com/news/580211-fia-stewards-reject-mclarens-abu-dhabi-gp-right-of-review.html",
+   "summary": "McLaren’s final bid to salvage third place in the 2026 Formula 1 Constructors’ Championship has failed, after FIA...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_376958_1200px.jpg",
+   "date": "2026-12-12T09:23:24.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant",
    "title": "FIA rejects crucial McLaren penalty appeal as new evidence “not significant”",
@@ -53,7 +75,7 @@
    "id": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "McLaren's Abu Dhabi right of review rejected",
    "link": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted…",
+   "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship. Norris finished fourth at Yas…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg",
    "date": "2026-12-12T09:01:47.000Z",
    "source": "Motorsport.com",
@@ -5500,17 +5522,6 @@
    "summary": "Kimi Antonelli has been crowned Formula 1 world champion - how well do you know the Mercedes driver?",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03ec/live/7a9b0a60-ce2c-11f1-a64c-550be9e3c66b.png",
    "date": "2026-11-01T22:25:21.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c0rdvxdwwwwo?at_medium=RSS&at_campaign=rss",
-   "title": "Antonelli - the boy 'born in a garage' who became world champion",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c0rdvxdwwwwo?at_medium=RSS&at_campaign=rss",
-   "summary": "Kimi Antonelli was a natural driver at the age of three, according to his dad. Here's how he developed to become the F1 champion at the age of 20.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c15/live/b16a1f00-94a6-11f1-afe9-fb1a837ec5d9.jpg",
-   "date": "2026-11-01T22:25:01.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
