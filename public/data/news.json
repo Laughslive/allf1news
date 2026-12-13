@@ -1,12 +1,34 @@
 {
- "updated": "2026-12-13T21:17:40.521Z",
+ "updated": "2026-12-13T21:47:44.427Z",
  "failed": [
   "The Race"
  ],
  "items": [
   {
+   "id": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
+   "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
+   "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
+   "summary": "Several staff members had quit F1 team in protest Partnership ended after divisions made public Aston Martin terminated a commercial and engineering deal with the Israeli drone maker Ondas on Sunday night following the…",
+   "image": "https://i.guim.co.uk/img/media/cb69e2172b5911aa9435e170a4e0a7845ac3e54f/330_0_3987_3190/master/3987.jpg?width=140&quality=85&auto=format&fit=max&s=60b27e82028271acb8f5aabcaf2c8922",
+   "date": "2026-12-13T21:27:26.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+   "title": "Aston Martin ditch sponsor that supplies Israeli army",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+   "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+   "date": "2026-12-13T21:14:00.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
    "id": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
-   "title": "Aston Martin terminates controversial sponsorship deal with Israel-linked defence firm",
+   "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
    "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
    "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
@@ -5493,28 +5515,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-   "link": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
-   "date": "2026-12-07T15:00:47.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=AZ_fHCThJtE",
-   "title": "Radio Rewind | 2026 Abu Dhabi Grand Prix | Lenovo",
-   "link": "https://www.youtube.com/watch?v=AZ_fHCThJtE",
-   "summary": "For the final time in 2026, we're eavesdropping on driver and team chatter as a tactical thriller unfolded in Abu Dhabi. For more F1® videos, visit: https://www.Formula1.com Visit our store…",
-   "image": "https://i2.ytimg.com/vi/AZ_fHCThJtE/hqdefault.jpg",
-   "date": "2026-12-07T15:00:07.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
