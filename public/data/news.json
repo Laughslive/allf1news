@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T18:17:44.900Z",
+ "updated": "2026-12-13T18:47:39.711Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/",
+   "title": "Max Verstappen Mercedes transfer revelation teased by Dutch F1 insider",
+   "link": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/",
+   "summary": "Top Dutch F1 insider Jack Plooij has dropped an intriguing hint about a Max Verstappen transfer revelation which he says WILL be made public soon.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cc4733a04d6420d1b2ee67cb055b1e643084f716.jpg",
+   "date": "2026-12-13T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/",
+   "title": "Lando Norris excited for better racing with future F1 regulations",
+   "link": "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/",
+   "summary": "Lando Norris excited to go 'a bit more back to normality' with new F1 regulations after the 2026 season's end.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-300x169.webp",
+   "date": "2026-12-13T18:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fia-lewis-hamilton-jenson-button",
    "title": "Major FIA change confirmed as Jenson Button makes Lewis Hamilton claim – round-up",
@@ -5493,28 +5515,6 @@
    "date": "2026-12-07T12:40:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579963-krack-confirms-aston-martin-exit-after-five-seasons-in-silverstone.html",
-   "title": "Krack confirms Aston Martin exit after five seasons in Silverstone",
-   "link": "https://f1i.com/news/579963-krack-confirms-aston-martin-exit-after-five-seasons-in-silverstone.html",
-   "summary": "Aston Martin chief trackside officer Mike Krack is parting ways with the Silverstone outfit, bringing an end to...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2226141288.jpg",
-   "date": "2026-12-07T12:39:04.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
-   "title": "'Not touching this car again!' - Verstappen skipping post-season test",
-   "link": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
-   "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\".",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7427102.jpg?20261207135605",
-   "date": "2026-12-07T12:35:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
