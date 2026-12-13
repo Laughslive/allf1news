@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-13T06:47:40.052Z",
+ "updated": "2026-12-13T07:17:40.342Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094164/racing-bulls-f1-liam-lawson-qualifying-pace-2026/",
+   "title": "Racing Bulls address Liam Lawson problem: 'He acknowledges it'",
+   "link": "https://www.gpfans.com/en/f1-news/1094164/racing-bulls-f1-liam-lawson-qualifying-pace-2026/",
+   "summary": "Liam Lawson will be focusing on improving his qualifying performance during the F1 winter break.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/827b57cb9762f17f1b5155af7f80c7475978ea38.jpg",
+   "date": "2026-12-13T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
+   "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
+   "summary": "Lewis Hamilton and Jenson Button were McLaren teammates.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04141605/Lewis-Hamilton-F1-Abu-Dhabi-GP-2-120x120.jpg",
+   "date": "2026-12-13T07:08:31.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
    "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
@@ -5500,28 +5523,6 @@
    "date": "2026-12-06T15:45:22.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579885-a-promise-kept-verstappen-dedicates-abu-dhabi-win-to-late-uncle.html",
-   "title": "A promise kept: Verstappen dedicates Abu Dhabi win to late uncle",
-   "link": "https://f1i.com/news/579885-a-promise-kept-verstappen-dedicates-abu-dhabi-win-to-late-uncle.html",
-   "summary": "When Max Verstappen crossed the Yas Marina finish line 1.672 seconds ahead of Oscar Piastri on Sunday evening,...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612060412-scaled.jpg",
-   "date": "2026-12-06T15:23:46.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
-   "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-06T15:07:39.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
