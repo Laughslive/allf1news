@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-13T09:17:47.385Z",
+ "updated": "2026-12-13T09:47:44.090Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/martin-brundle-fernando-alonso-aston-martin-honda-better",
+   "title": "Martin Brundle makes Fernando Alonso F1 2027 wish with ‘tear in my eye’",
+   "link": "https://www.planetf1.com/news/martin-brundle-fernando-alonso-aston-martin-honda-better",
+   "summary": "Martin Brundle set out his Fernando Alonso wish for F1 2027 with a \"tear in my eye.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12134317/fernando-alonso-aston-martin-martin-brundle-qatar-2026-planetf1-120x120.jpg",
+   "date": "2026-12-13T09:25:38.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+   "link": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
+   "date": "2026-12-13T09:15:24.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580234-still-sinking-in-antonelli-officially-collects-2026-f1-trophy.html",
+   "title": "Still sinking in: Antonelli officially collects 2026 F1 trophy",
+   "link": "https://f1i.com/news/580234-still-sinking-in-antonelli-officially-collects-2026-f1-trophy.html",
+   "summary": "When the silver-and-gold hardware of Formula 1 finally rested in Andrea Kimi Antonelli’s hands on Saturday night in...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1450421_1200px.jpg",
+   "date": "2026-12-13T09:12:04.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
@@ -5489,39 +5522,6 @@
    "date": "2026-12-06T17:28:06.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
-   "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16df/live/302110f0-eff7-11f1-94e8-f5fc2bd6120d.jpg",
-   "date": "2026-12-06T16:58:02.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579910-lambiase-talked-verstappen-out-of-retiring-from-abu-dhabi-gp.html",
-   "title": "Lambiase ‘talked’ Verstappen out of retiring from Abu Dhabi GP",
-   "link": "https://f1i.com/news/579910-lambiase-talked-verstappen-out-of-retiring-from-abu-dhabi-gp.html",
-   "summary": "Max Verstappen has credited outgoing race engineer Gianpiero Lambiase with talking him down from the brink of retirement... The post Lambiase ‘talked’ Verstappen out of retiring from Abu Dhabi GP appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612060395-scaled.jpg",
-   "date": "2026-12-06T16:49:14.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026",
-   "title": "Fernando Alonso brands Aston Martin F1 car “borderline unsafe” in 2026",
-   "link": "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026",
-   "summary": "Fernando Alonso did not hold back on his criticism of Aston Martin’s car after Abu Dhabi",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460235_hires.jpg?width=1200",
-   "date": "2026-12-06T16:48:21.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
