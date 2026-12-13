@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-13T07:17:40.342Z",
+ "updated": "2026-12-13T08:17:40.285Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
+   "title": "Max Verstappen beaten by non-F1 star in greatest driver debate",
+   "link": "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
+   "summary": "Who is the greatest driver in the world?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/16145351/max-verstappen-red-bull-f1-2026-singapore-grand-prix-press-conference-120x120.jpg",
+   "date": "2026-12-13T08:12:27.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+   "title": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
+   "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+   "summary": "Staff asked to promote weapon’s manfacturer used by IDF Ondas’s logo seen on Alonso and Stroll’s cars in final races A number of staff have left Formula One’s Aston Martin after being asked to promote their new…",
+   "image": "https://i.guim.co.uk/img/media/7271cd882d890d75776f44717331e293f0fc67c1/0_0_1594_1275/master/1594.jpg?width=140&quality=85&auto=format&fit=max&s=fafd4c0ddb9255ef9915935ae5fbde43",
+   "date": "2026-12-13T08:00:03.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/",
+   "title": "George Russell facing Mercedes exit as F1 insider claims no way back",
+   "link": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/",
+   "summary": "Former Haas F1 team principal Guenther Steiner has warned that George Russell may be replaced by Mercedes boss Toto Wolff.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6bf8ef35a3ab09343adb89a939fa5c46fb20dc5e.jpg",
+   "date": "2026-12-13T07:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094164/racing-bulls-f1-liam-lawson-qualifying-pace-2026/",
    "title": "Racing Bulls address Liam Lawson problem: 'He acknowledges it'",
@@ -5490,39 +5522,6 @@
    "date": "2026-12-06T16:10:58.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
-   "link": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-06T16:09:32.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579905-mclaren-stands-behind-piastris-abu-dhabi-pit-calls-we-nailed-it.html",
-   "title": "McLaren stands behind Piastri’s Abu Dhabi pit calls: ‘We nailed it’",
-   "link": "https://f1i.com/news/579905-mclaren-stands-behind-piastris-abu-dhabi-pit-calls-we-nailed-it.html",
-   "summary": "McLaren team principal Andrea Stella has defended his pit wall’s tactical execution at the Abu Dhabi Grand Prix,...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1457398_1200px.jpg",
-   "date": "2026-12-06T15:54:25.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
-   "title": "Max Verstappen wins final F1 race of 2026 season in gripping Abu Dhabi GP – as it happened",
-   "link": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
-   "summary": "Starting from fourth on the grid, the four-time champion closed out the campaign with an epic drive It’s a day when the constructor’s championship will take the focus, the battle for third is on. 1 Mercedes 709pts 2…",
-   "image": "https://i.guim.co.uk/img/media/e36e7aab3d8b6c12c8c2e8cd1dff5594e1a0986b/419_0_4913_3931/master/4913.jpg?width=140&quality=85&auto=format&fit=max&s=9fae90ea05ae78c35559c0b20757ed37",
-   "date": "2026-12-06T15:45:22.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
