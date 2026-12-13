@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-13T14:47:47.838Z",
+ "updated": "2026-12-13T15:17:41.607Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
+   "title": "‘Frustration, pain, tears’: Hadjar unfiltered look back at his rise",
+   "link": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
+   "summary": "Sitting in the pressurized hot seat alongside Max Verstappen at Red Bull Racing has broken many young drivers,...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1166532_1200px.jpg",
+   "date": "2026-12-13T15:09:37.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/",
+   "title": "The best [worst] travel stories from Motorsport Week in 2026",
+   "link": "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/",
+   "summary": "Attending Formula 1 races in 2026 has been nothing short of a privilege. Travelling to them, however, has been somewhat challenging at times. The post The best [worst] travel stories from Motorsport Week in 2026…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-Paddock-300x169.webp",
+   "date": "2026-12-13T15:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094185/f1-testing-2027-bahrain-schedule-dates-session-times/",
    "title": "F1 testing 2027: Schedule, dates and session times for Bahrain",
@@ -53,7 +74,7 @@
    "id": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
    "title": "Phenom? Generational talent? Where does Antonelli stand?",
    "link": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
-   "summary": "He's already established himself as a top talent in Formula 1, but with one title already in the books, how far can Kimi Antonelli go?",
+   "summary": "He’s already established himself as a top talent in Formula 1, but with one title already in the books, how far can Kimi Antonelli go?",
    "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blteb13e37230858f23/6b1ea0c4047e2eb48137e460/GettyImages-2308839420.jpg?environment=live",
    "date": "2026-12-13T13:15:00.000Z",
    "source": "RACER",
@@ -5496,29 +5517,6 @@
    "date": "2026-12-07T09:58:06.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/",
-   "title": "Hamilton is “talking nonsense” by saying people are starving, Musk responds | Formula 1",
-   "link": "https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/",
-   "summary": "\"Lewis Hamilton randomly thinks that people are starving,\" said Elon Musk after the Formula 1 driver called for more humanitarian aid to reach Gaza.",
-   "image": "",
-   "date": "2026-12-07T09:50:16.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
-   "title": "The all-time F1 winners' list after the 2026 Abu Dhabi Grand Prix",
-   "link": "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
-   "summary": "The all-time winners' list in F1",
-   "image": "https://www.crash.net/sites/default/files/2026-04/xpb_480596_hires.jpg?width=1200",
-   "date": "2026-12-07T09:49:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
