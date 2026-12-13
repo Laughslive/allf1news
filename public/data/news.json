@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-13T12:17:41.221Z",
+ "updated": "2026-12-13T12:47:44.074Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/580251-cheeky-banter-wolff-teases-fia-president-with-oily-v6-piston-gift.html",
+   "title": "Cheeky banter: Wolff teases FIA president with oily V6 piston gift",
+   "link": "https://f1i.com/images/580251-cheeky-banter-wolff-teases-fia-president-with-oily-v6-piston-gift.html",
+   "summary": "Before collecting Mercedes’ gleaming Constructors’ Championship trophy at Saturday’s FIA prize-giving gala in Shanghai, team principal Toto Wolff... The post Cheeky banter: Wolff teases FIA president with oily V6 piston…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-wolff-fia.jpg",
+   "date": "2026-12-13T12:45:08.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/13/ricardo-rosset-a-bad-pay-driver-its-a-short-debate/",
    "title": "Ricardo Rosset: A bad pay driver? ‘It’s a short debate’",
@@ -5508,17 +5520,6 @@
    "date": "2026-12-06T20:36:44.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/iplayer/episode/m0032wf3?at_medium=RSS&at_campaign=rss",
-   "title": "The Chequered Flag Podcast",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0032wf3?at_medium=RSS&at_campaign=rss",
-   "summary": "A remarkable performance in Abu Dhabi helped shape a fascinating strategic race",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0prtzmx.png",
-   "date": "2026-12-06T20:00:00.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
