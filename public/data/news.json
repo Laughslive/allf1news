@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-13T13:47:41.000Z",
+ "updated": "2026-12-13T14:17:52.465Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+   "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
+   "link": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+   "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/FIA_Awards_2026/2309504004.webp",
+   "date": "2026-12-13T14:17:51.508Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/527751-michael-schumachers-surprise-liger-test.html",
    "title": "Michael Schumacher in a Ligier? It happened...",
@@ -5507,17 +5519,6 @@
    "date": "2026-12-07T09:26:12.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/feature/1112231/1/max-verstappen-just-showed-everyone-who-clear-f1-2027-favourite",
-   "title": "Max Verstappen just showed everyone who the clear F1 2027 favourite is",
-   "link": "https://www.crash.net/f1/feature/1112231/1/max-verstappen-just-showed-everyone-who-clear-f1-2027-favourite",
-   "summary": "Max Verstappen has reminded everyone who the man to beat in F1 is, writes Lewis Larkam.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/si202612060402.jpg?width=1200",
-   "date": "2026-12-07T08:56:04.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
