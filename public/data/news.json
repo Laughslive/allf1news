@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-13T12:47:44.074Z",
+ "updated": "2026-12-13T13:17:50.451Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
+   "title": "Lance Stroll grilled on potential Esteban Ocon role at Aston Martin",
+   "link": "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
+   "summary": "What next for Aston Martin?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13130243/IMAGE-WITH-COLOUR-NEON-53-120x120.jpg",
+   "date": "2026-12-13T13:15:15.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
+   "link": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg",
+   "date": "2026-12-13T13:00:01.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094186/max-verstappen-f1-title-2027-statistics-jolyon-palmer/",
+   "title": "The terrifying stat which makes 'beast' Verstappen favourite for F1 2027 title",
+   "link": "https://www.gpfans.com/en/f1-news/1094186/max-verstappen-f1-title-2027-statistics-jolyon-palmer/",
+   "summary": "Max Verstappen was forced to play second fiddle to Kimi Antonelli in 2026, but F1 insider Jolyon Palmer believes 2027 could be a very different story.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cc158760329b44a8785c1acd8ade8f0396b0a821.jpg",
+   "date": "2026-12-13T12:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/580251-cheeky-banter-wolff-teases-fia-president-with-oily-v6-piston-gift.html",
    "title": "Cheeky banter: Wolff teases FIA president with oily V6 piston gift",
@@ -5486,40 +5518,6 @@
    "date": "2026-12-07T08:47:39.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/magazine/579929-team-talk-sundays-season-finale-in-yas-marina.html",
-   "title": "Team Talk: Sunday's season finale in Yas Marina",
-   "link": "https://f1i.com/magazine/579929-team-talk-sundays-season-finale-in-yas-marina.html",
-   "summary": "Catch up with what all the teams and drivers had to say following round 23 of the 2026 Formula...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460304_1200px.jpg",
-   "date": "2026-12-07T07:30:29.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/",
-   "title": "Leclerc says he never ‘noticed so much fuss around Ferrari’ before 2026 | Formula 1",
-   "link": "https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/",
-   "summary": "Charles Leclerc says the media attention around Ferrari has been unusually high this season, following his clashes with Lewis Hamilton.",
-   "image": "",
-   "date": "2026-12-07T07:15:56.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren considering right of review request after Norris penalty",
-   "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-06T20:36:44.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
