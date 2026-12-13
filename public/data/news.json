@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-13T16:17:41.010Z",
+ "updated": "2026-12-13T16:47:50.212Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094190/kim-kardashian-lewis-hamilton-intimate-question-what-has-changed/",
+   "title": "Kim Kardashian reveals Lewis Hamilton's intimate question: 'What has changed?'",
+   "link": "https://www.gpfans.com/en/f1-news/1094190/kim-kardashian-lewis-hamilton-intimate-question-what-has-changed/",
+   "summary": "Kim Kardashian has opened up about how her long-standing friendship with F1 legend Lewis Hamilton blossomed into a romantic relationship.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bfd6b14dbcca072842c9028379a32adb1342d03c.jpg",
+   "date": "2026-12-13T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/carlos-sainz-james-vowles-williams/",
+   "title": "Carlos Sainz defends James Vowles despite torrid 2026 F1 season for Williams",
+   "link": "https://www.motorsportweek.com/2026/12/13/carlos-sainz-james-vowles-williams/",
+   "summary": "Carlos Sainz is adamant that everyone at Williams has a point to prove after a largely disappointing 2026 F1 season for the team. The post Carlos Sainz defends James Vowles despite torrid 2026 F1 season for Williams…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Sainz-Vowles-F1-300x169.webp",
+   "date": "2026-12-13T16:32:32.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580260-russell-draws-strength-and-inspiration-from-niki-lauda-at-fia-gala.html",
+   "title": "Russell draws strength and inspiration from Niki Lauda at FIA Gala",
+   "link": "https://f1i.com/news/580260-russell-draws-strength-and-inspiration-from-niki-lauda-at-fia-gala.html",
+   "summary": "Standing amid the glitz of Saturday night’s FIA prize-giving gala in Shanghai, watching his 20-year-old Mercedes teammate hoist... The post Russell draws strength and inspiration from Niki Lauda at FIA Gala appeared…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/M139655_2017_United_States_Grand_Prix__Sunday_Steve_Etherington.jpg",
+   "date": "2026-12-13T16:26:19.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "The story behind F1's world championship trophy",
@@ -5484,39 +5518,6 @@
    "date": "2026-12-07T11:31:18.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579957-mekies-reveals-red-bulls-concerns-over-crucial-norris-verdict.html",
-   "title": "Mekies reveals Red Bull’s concerns over crucial Norris verdict",
-   "link": "https://f1i.com/news/579957-mekies-reveals-red-bulls-concerns-over-crucial-norris-verdict.html",
-   "summary": "Laurent Mekies says he was always expecting a lengthy wait before the Abu Dhabi Grand Prix stewards delivered...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612060404-scaled.jpg",
-   "date": "2026-12-07T11:24:41.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
-   "title": "Ferrari need 'reset' following 'anonymous' end to season",
-   "link": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
-   "summary": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-07T11:13:41.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112238/1/lewis-hamilton-makes-bit-fun-admission-over-ferrari-team-orders-abu-dhabi-gp",
-   "title": "Lewis Hamilton makes ‘bit of fun’ admission over Ferrari team orders at Abu Dhabi GP",
-   "link": "https://www.crash.net/f1/news/1112238/1/lewis-hamilton-makes-bit-fun-admission-over-ferrari-team-orders-abu-dhabi-gp",
-   "summary": "Lewis Hamilton has explained Ferrari's team orders experiment with Charles Leclerc and how the pair were given the freedom to race at the Abu Dhabi Grand Prix",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460255_hires.jpg?width=1200",
-   "date": "2026-12-07T10:45:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
