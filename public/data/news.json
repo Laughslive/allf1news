@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T08:47:41.611Z",
+ "updated": "2026-12-13T09:17:47.385Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+   "link": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
+   "date": "2026-12-13T09:11:32.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries",
+   "title": "Lando Norris can't wait to ditch current F1 engines: “I hate batteries”",
+   "link": "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries",
+   "summary": "Lando Norris is looking forward to the future F1 engine regulations.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460289_hires.jpg?width=1200",
+   "date": "2026-12-13T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094176/ferrari-luce-mistake-colour-benedetto-vigna-boss-blue/",
    "title": "Ferrari admit embarrassing strategy blunder after fan fury",
@@ -5500,28 +5522,6 @@
    "date": "2026-12-06T16:48:21.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-   "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
-   "link": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-   "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426329.jpg?20261206164001",
-   "date": "2026-12-06T16:40:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579816-abu-dhabi-gp-sundays-action-in-pictures-8.html",
-   "title": "Abu Dhabi GP: Sunday's action in pictures",
-   "link": "https://f1i.com/news/579816-abu-dhabi-gp-sundays-action-in-pictures-8.html",
-   "summary": "What a way to bring the curtain down on 2026! Abu Dhabi delivered a fittingly spectacular finale, with...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460116_1200px.jpg",
-   "date": "2026-12-06T16:30:16.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
