@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T08:17:40.285Z",
+ "updated": "2026-12-13T08:47:41.611Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094176/ferrari-luce-mistake-colour-benedetto-vigna-boss-blue/",
+   "title": "Ferrari admit embarrassing strategy blunder after fan fury",
+   "link": "https://www.gpfans.com/en/f1-news/1094176/ferrari-luce-mistake-colour-benedetto-vigna-boss-blue/",
+   "summary": "Ferrari boss Benedetto Vigna has admitted that the famous Italian manufacturer released a new flagship car in the wrong colour.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c00b307a8549bf25f486742642c5c6e59764b408.jpg",
+   "date": "2026-12-13T08:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
+   "title": "Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls",
+   "link": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
+   "summary": "Did any driver stand out as being better than the others during Formula 1's first season with its new power unit regulations? Vote for your Driver of the Year.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
+   "date": "2026-12-13T08:15:49.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
    "title": "Max Verstappen beaten by non-F1 star in greatest driver debate",
@@ -5500,28 +5522,6 @@
    "date": "2026-12-06T16:30:16.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
-   "title": "Max Verstappen “wanted to retire car” in Abu Dhabi but “GP kept me going”",
-   "link": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
-   "summary": "Max Verstappen heaps praise on outgoing F1 race engineer Gianpiero Lambiase.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/si202612060193.jpg?width=1200",
-   "date": "2026-12-06T16:15:01.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles",
-   "title": "“This is not good” - Charles Leclerc slams Ferrari F1 struggles",
-   "link": "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles",
-   "summary": "Charles Leclerc has hit out at Ferrari’s poor form in recent races",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459159_hires.jpg?width=1200",
-   "date": "2026-12-06T16:10:58.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
