@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T15:47:43.166Z",
+ "updated": "2026-12-13T16:17:41.010Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "The story behind F1's world championship trophy",
+   "link": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
+   "date": "2026-12-13T16:00:03.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The story behind F1's world championship trophy",
+   "link": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
+   "date": "2026-12-13T16:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
    "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’",
@@ -5495,28 +5517,6 @@
    "date": "2026-12-07T10:45:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579952-piastri-wrestling-with-conflicted-emotions-after-yas-marina-near-win.html",
-   "title": "Piastri wrestling with conflicted emotions after Yas Marina near-win",
-   "link": "https://f1i.com/news/579952-piastri-wrestling-with-conflicted-emotions-after-yas-marina-near-win.html",
-   "summary": "A trophy sat in Oscar Piastri’s hands under the Yas Marina floodlights on Sunday evening, yet the overriding...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308535055-1200x778-d51f94e-2.jpg",
-   "date": "2026-12-07T10:10:03.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
-   "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
-   "summary": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3768/live/18fa39f0-f255-11f1-ab47-41c52e61b6df.jpg",
-   "date": "2026-12-07T10:00:24.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
