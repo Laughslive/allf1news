@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-13T13:17:50.451Z",
+ "updated": "2026-12-13T13:47:41.000Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/527751-michael-schumachers-surprise-liger-test.html",
+   "title": "Michael Schumacher in a Ligier? It happened...",
+   "link": "https://f1i.com/images/527751-michael-schumachers-surprise-liger-test.html",
+   "summary": "In December 1994, Michael Schumacher, fresh off securing his first F1 World Championship, took part in a post-season...",
+   "image": "https://f1i.com/wp-content/uploads/2024/12/potd-ligier-schumacher.jpg",
+   "date": "2026-12-13T13:30:30.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
    "title": "Lance Stroll grilled on potential Esteban Ocon role at Aston Martin",
@@ -5507,17 +5518,6 @@
    "date": "2026-12-07T08:56:04.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579947-leclerc-relieved-with-drama-free-f1-finale-it-would-have-been-a-pain.html",
-   "title": "Leclerc relieved with drama-free F1 finale: ‘It would have been a pain’",
-   "link": "https://f1i.com/news/579947-leclerc-relieved-with-drama-free-f1-finale-it-would-have-been-a-pain.html",
-   "summary": "As the chequered flag fell over Yas Marina on Sunday evening, Charles Leclerc welcomed the end of a...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460309_1200px-1.jpg",
-   "date": "2026-12-07T08:47:39.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
