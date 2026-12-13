@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-13T09:47:44.090Z",
+ "updated": "2026-12-13T10:17:44.453Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094128/martin-brundle-f1-grid-walks-florence-pugh-kim-kardashian/",
+   "title": "Martin Brundle lifts lid on Florence Pugh, Kim Kardashian and 'car crash TV' F1 grid walks",
+   "link": "https://www.gpfans.com/en/f1-news/1094128/martin-brundle-f1-grid-walks-florence-pugh-kim-kardashian/",
+   "summary": "Martin Brundle is a national treasure and his F1 grid walks are popcorn-worthy essential viewing - but even the great man himself admits they are \"car crash TV\".",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/79f36b3332e4a8c04dd8b2a023581555db63de56.jpg",
+   "date": "2026-12-13T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/martin-brundle-fernando-alonso-aston-martin-honda-better",
    "title": "Martin Brundle makes Fernando Alonso F1 2027 wish with ‘tear in my eye’",
@@ -5511,17 +5522,6 @@
    "date": "2026-12-06T17:30:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/579916-hadjar-embarrassed-as-undriveable-red-bull-derails-abu-dhabi-gp.html",
-   "title": "Hadjar ‘embarrassed’ as undriveable Red Bull derails Abu Dhabi GP",
-   "link": "https://f1i.com/news/579916-hadjar-embarrassed-as-undriveable-red-bull-derails-abu-dhabi-gp.html",
-   "summary": "What was supposed to be a potential milestone night under the Yas Marina floodlights turned into a bitter...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460489_1200px.jpg",
-   "date": "2026-12-06T17:28:06.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
