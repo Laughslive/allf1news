@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-13T17:17:40.711Z",
+ "updated": "2026-12-13T17:47:47.467Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/",
+   "title": "Kimi Antonelli faces fan backlash as Meloni video sparks political storm",
+   "link": "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/",
+   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0648de7366a8830d068dc60ed15d016f982ae271.jpg",
+   "date": "2026-12-13T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
+   "title": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
+   "link": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
+   "summary": "Oscar Piastri has proved he's one of the Formula 1 grid's top talents, but is his future away from McLaren?",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1-300x169.webp",
+   "date": "2026-12-13T17:32:06.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/charles-leclerc-f1-calendar-burnout",
+   "title": "Charles Leclerc warns of F1 burnout with schedule ‘on the absolute limit’",
+   "link": "https://www.planetf1.com/news/charles-leclerc-f1-calendar-burnout",
+   "summary": "Is 24 races too much already?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13171247/IMAGE-WITH-COLOUR-NEON-56-120x120.jpg",
+   "date": "2026-12-13T17:19:11.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/watch?v=-IQaTiYfF54",
    "title": "F1 2026 Season Montage",
@@ -5483,41 +5517,6 @@
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/",
-   "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team | Brief",
-   "link": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/",
-   "summary": "Krack leaves Aston Martin after five years for \"new challenges\"",
-   "image": "",
-   "date": "2026-12-07T11:49:50.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season",
-   "title": "Aston Martin chief leaves F1 team after disastrous 2026 season",
-   "link": "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season",
-   "summary": "Mike Krack steps down from his role at Aston Martin.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
-   "date": "2026-12-07T11:44:35.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/",
-   "title": "Who’s driving what in F1’s post-season test at Yas Marina | Formula 1",
-   "link": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/",
-   "summary": "Max Verstappen and Fernando Alonso are among the race drivers who will skip the final test of the Formula 1 season.",
-   "image": "",
-   "date": "2026-12-07T11:37:00.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
