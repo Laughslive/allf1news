@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T15:17:41.607Z",
+ "updated": "2026-12-13T15:47:43.166Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
+   "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’",
+   "link": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
+   "summary": "Adrian Newey is known as the man who can 'see air', but Fernando Alonso marked him out for more than that.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09133704/adrian-newey-mexico-paddock-aston-martin-planetf1-120x120.jpg",
+   "date": "2026-12-13T15:40:34.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
+   "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
+   "summary": "Christian Horner has come under heavy fire from Italian media for those Ferrari comments he made earlier this year.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ea0c325113a079fd1865921e9027652f0f0846f9.jpg",
+   "date": "2026-12-13T15:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
    "title": "‘Frustration, pain, tears’: Hadjar unfiltered look back at his rise",
@@ -14,6 +36,17 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=vEg5tEG0kSw",
+   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
+   "link": "https://www.youtube.com/watch?v=vEg5tEG0kSw",
+   "summary": "Settle in for a three hour marathon of ALL the F1 race highlights from a historic 2026 season! 00:00 - Australia 08:03 - China 16:07 - Japan 24:06 - Miami 32:22 - Canada 40:25 - Monaco 48:37 - Barcelona-Catalunya 56:35…",
+   "image": "https://i3.ytimg.com/vi/vEg5tEG0kSw/hqdefault.jpg",
+   "date": "2026-12-13T15:00:34.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
   },
   {
    "id": "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/",
@@ -409,17 +442,6 @@
    "date": "2026-12-13T07:08:31.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
-   "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
-   "summary": "Christian Horner has come under heavy fire from Italian media for those Ferrari comments he made earlier this year.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ea0c325113a079fd1865921e9027652f0f0846f9.jpg",
-   "date": "2026-12-13T06:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5495,28 +5517,6 @@
    "date": "2026-12-07T10:00:24.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112234/1/red-bull-break-silence-championship-deciding-lando-norris-penalty",
-   "title": "Red Bull break silence on championship-deciding Lando Norris penalty",
-   "link": "https://www.crash.net/f1/news/1112234/1/red-bull-break-silence-championship-deciding-lando-norris-penalty",
-   "summary": "Laurent Mekies has revealed Red Bull's reaction to the FIA stewards' decision that saw them snatch third place in the F1 constructors' championship from McLaren",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1456209_hires.jpg?width=1200",
-   "date": "2026-12-07T10:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1",
-   "title": "McLaren lose $9m after Norris' five-second penalty drops team to P4",
-   "link": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1",
-   "summary": "A postrace time penalty for Lando Norris at the season-ending Abu Dhabi Grand Prix has demoted McLaren to fourth place in the constructors' championship and promoted Red Bull to third.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756345_1296x729_16%2D9.jpg",
-   "date": "2026-12-07T09:58:06.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
