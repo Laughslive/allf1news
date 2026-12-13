@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-13T17:47:47.467Z",
+ "updated": "2026-12-13T18:17:44.900Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fia-lewis-hamilton-jenson-button",
+   "title": "Major FIA change confirmed as Jenson Button makes Lewis Hamilton claim – round-up",
+   "link": "https://www.planetf1.com/news/fia-lewis-hamilton-jenson-button",
+   "summary": "Your Sunday news round-up is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13155143/IMAGE-WITH-COLOUR-NEON-54-120x120.jpg",
+   "date": "2026-12-13T18:05:07.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/",
+   "title": "Did you ever hear the tragedy of George Russell in F1 2026?",
+   "link": "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/",
+   "summary": "For Star Wars fans, a few of you will have read that headline in Emperor Palpatine’s voice; in which case, bravo, you got the reference- and will likely enjoy reading this feature. The post Did you ever hear the tragedy…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/George-Russell-F1-Qatar-GP-2-300x169.webp",
+   "date": "2026-12-13T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/",
    "title": "Kimi Antonelli faces fan backlash as Meloni video sparks political storm",
@@ -5494,28 +5515,6 @@
    "date": "2026-12-07T12:35:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
-   "title": "Ex-team principal Krack to leave Aston Martin",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Aston Martin's chief trackside officer Mike Krack is leaving the team after nearly five years in leadership positions.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e681/live/145462f0-f231-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-07T11:54:05.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112241/1/mclaren-stand-oscar-piastri-strategy-after-agonising-abu-dhabi-gp-defeat",
-   "title": "McLaren stand by Oscar Piastri strategy after agonising Abu Dhabi GP defeat",
-   "link": "https://www.crash.net/f1/news/1112241/1/mclaren-stand-oscar-piastri-strategy-after-agonising-abu-dhabi-gp-defeat",
-   "summary": "Andrea Stella has insisted McLaren has no regrets over the timing of Oscar Piastri's pit stop after he lost the lead to Max Verstappen on the penultimate lap in Abu Dhabi",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460795_hires.jpg?width=1200",
-   "date": "2026-12-07T11:50:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
