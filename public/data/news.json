@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-13T14:17:52.465Z",
+ "updated": "2026-12-13T14:47:47.838Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094185/f1-testing-2027-bahrain-schedule-dates-session-times/",
+   "title": "F1 testing 2027: Schedule, dates and session times for Bahrain",
+   "link": "https://www.gpfans.com/en/f1-news/1094185/f1-testing-2027-bahrain-schedule-dates-session-times/",
+   "summary": "All F1 roads now lead to the 2027 season, and the countdown will really begin with four days of absolutely crucial testing in Bahrain.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/54eaabf2987bc90c5381480f4556747c1b2f0514.jpg",
+   "date": "2026-12-13T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
    "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
@@ -36,6 +47,17 @@
    "date": "2026-12-13T13:15:15.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
+   "title": "Phenom? Generational talent? Where does Antonelli stand?",
+   "link": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
+   "summary": "He's already established himself as a top talent in Formula 1, but with one title already in the books, how far can Kimi Antonelli go?",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blteb13e37230858f23/6b1ea0c4047e2eb48137e460/GettyImages-2308839420.jpg?environment=live",
+   "date": "2026-12-13T13:15:00.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5497,28 +5519,6 @@
    "date": "2026-12-07T09:49:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112233/1/long-time-f1-presenter-exits-channel-4-coverage-set-major-change",
-   "title": "Long-time F1 presenter exits Channel 4 as coverage set for major change",
-   "link": "https://www.crash.net/f1/news/1112233/1/long-time-f1-presenter-exits-channel-4-coverage-set-major-change",
-   "summary": "Major changes are coming to Channel 4's F1 coverage.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1337374_hires.jpg?width=1200",
-   "date": "2026-12-07T09:46:59.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
-   "link": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLD372/s6/gianpiero-lambiase-head-of-rac-4.jpg",
-   "date": "2026-12-07T09:26:12.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
