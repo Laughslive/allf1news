@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T20:17:41.872Z",
+ "updated": "2026-12-13T21:17:40.521Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+   "title": "Aston Martin terminates controversial sponsorship deal with Israel-linked defence firm",
+   "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+   "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
+   "date": "2026-12-13T20:59:13.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094191/f1-duo-fia-awards-winners-yuki-tsunoda-mohammed-ben-sulayem/",
+   "title": "Unexpected F1 duo receive awards at glitzy FIA ceremony",
+   "link": "https://www.gpfans.com/en/f1-news/1094191/f1-duo-fia-awards-winners-yuki-tsunoda-mohammed-ben-sulayem/",
+   "summary": "Some of the trophy recipients at Saturday's FIA Prize Giving ceremony in Shanghai were known well in advance. Kimi Antonelli, for example, has had the F1 drivers' championship wrapped up since November 1.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4815c0b48f381257645ed8d17bb2c4784512aa79.jpg",
+   "date": "2026-12-13T20:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094188/f1-aston-martin-staff-quit-israeli-drone-manufacturer-concerns/",
    "title": "Aston Martin F1 team acts after 'staff quit over deal with Israeli military drone maker'",
@@ -5493,29 +5515,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112248/1/elon-musk-doubles-down-lewis-hamilton-criticism-nonsense-claim",
-   "title": "Elon Musk doubles down on Lewis Hamilton criticism with ‘nonsense’ claim",
-   "link": "https://www.crash.net/f1/news/1112248/1/elon-musk-doubles-down-lewis-hamilton-criticism-nonsense-claim",
-   "summary": "Elon Musk has renewed his criticism of Lewis Hamilton, questioning the seven-time F1 world champion's use of his personal wealth following his recent humanitarian plea",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458676_hires.jpg?width=1200",
-   "date": "2026-12-07T14:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/07/stop-telling-me-useless-s-and-put-me-in-front-piastri-urged-mclaren-to-swap-places/",
-   "title": "“Stop telling me useless s*** and put me in front”: Piastri urged McLaren to swap places | Formula 1",
-   "link": "https://www.racefans.net/2026/12/07/stop-telling-me-useless-s-and-put-me-in-front-piastri-urged-mclaren-to-swap-places/",
-   "summary": "Oscar Piastri grew frustrated as he waited for McLaren to tell Lando Norris to let him past after the pair swapped places in the pits.",
-   "image": "",
-   "date": "2026-12-07T14:23:00.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
