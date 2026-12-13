@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-13T11:17:39.329Z",
+ "updated": "2026-12-13T11:47:48.835Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
+   "link": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "McLaren's Lando Norris has swapped helmets with Mercedes' Kimi Antonelli, who succeeded him as Formula 1 world champion in 2026. Norris shared a video and seven photos of the exchange on Instagram on Saturday, under the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg",
+   "date": "2026-12-13T11:45:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/carlos-sainz-james-vowles-unfair",
+   "title": "Carlos Sainz defends James Vowles over disappointing Williams season",
+   "link": "https://www.planetf1.com/news/carlos-sainz-james-vowles-unfair",
+   "summary": "Carlos Sainz feels Williams staff \"should all be hurt\" by its disappointing 2026 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13113933/carlos-sainz-james-vowles-williams-f1-2026-las-vegas-grand-prix-120x120.jpg",
+   "date": "2026-12-13T11:43:07.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/kimi-antonelli-f1-awards/",
+   "title": "Kimi Antonelli officially crowned F1 World Champion in Shanghai ceremony",
+   "link": "https://www.motorsportweek.com/2026/12/13/kimi-antonelli-f1-awards/",
+   "summary": "Andrea Kimi Antonelli was officially crowned the Formula 1 World Champion at the FIA Awards in Shanghai on Saturday. The Italian’s scintillating second season in F1 saw him capture the greatest prize with a dominant…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-championship-300x169.webp",
+   "date": "2026-12-13T11:23:40.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
@@ -5486,41 +5520,6 @@
    "date": "2026-12-06T18:45:30.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/",
-   "title": "Social Media: Taponen’s fire causes red flag in Formula 2 finale | Brief",
-   "link": "https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/",
-   "summary": "Marshal gets a shock as F2 car goes up in flames during final race",
-   "image": "",
-   "date": "2026-12-06T18:38:07.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/",
-   "title": "Piastri suspects late pit stop cost him best chance to win | Formula 1",
-   "link": "https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/",
-   "summary": "Oscar Piastri says pitting a lap earlier than he did would have been \"quite helpful\" in his efforts to keep Max Verstappen behind.",
-   "image": "",
-   "date": "2026-12-06T18:32:49.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://f1i.com/news/579921-norris-penalized-mclaren-lose-p3-in-constructors-standings.html",
-   "title": "Norris penalized – McLaren lose P3 in Constructors’ standings!",
-   "link": "https://f1i.com/news/579921-norris-penalized-mclaren-lose-p3-in-constructors-standings.html",
-   "summary": "McLaren’s 2026 Formula 1 campaign ended in bitter disappointment on Sunday evening after a post-race five-second time penalty... The post Norris penalized – McLaren lose P3 in Constructors’ standings! appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308536849-1201x800-5b2df79.jpg",
-   "date": "2026-12-06T18:13:28.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
