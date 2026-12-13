@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-13T03:17:43.745Z",
+ "updated": "2026-12-13T06:17:45.945Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/f1-2026-predictions-revisited-hamilton-and-antonelli-spring-surprises",
+   "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises",
+   "link": "https://www.planetf1.com/features/f1-2026-predictions-revisited-hamilton-and-antonelli-spring-surprises",
+   "summary": "It's the most wonderful time of the year. No, not Christmas, but our PlanetF1.com F1 2026 predictions revisited.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12093814/lewis-hamilton-kimi-antonelli-embrace-mexico-city-planetf1-120x120.jpg",
+   "date": "2026-12-13T06:02:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094177/oscar-piastri-mclaren-f1-transfer-warning-guenther-steiner/",
    "title": "Oscar Piastri urged to quit McLaren in stunning F1 transfer warning",
@@ -5511,17 +5522,6 @@
    "date": "2026-12-06T15:06:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
-   "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship - subject to a post-race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
-   "date": "2026-12-06T14:46:02.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
