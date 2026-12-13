@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T19:17:40.697Z",
+ "updated": "2026-12-13T19:47:39.419Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+   "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
+   "date": "2026-12-13T19:33:21.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
+   "link": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
+   "date": "2026-12-13T19:28:59.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/jack-doohan-haas-toyota-f1-2027-super-formula-test",
    "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 driver decision",
@@ -5493,28 +5515,6 @@
    "date": "2026-12-07T13:51:20.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/07/red-bull-car-max-verstappen-slams-formula-one-engine-formula-f1",
-   "title": "‘I won’t miss this car at all’: Max Verstappen slams Formula One’s engine formula",
-   "link": "https://www.theguardian.com/sport/2026/dec/07/red-bull-car-max-verstappen-slams-formula-one-engine-formula-f1",
-   "summary": "Red Bull driver glad to see back of 2026 season Dutchman won his fifth race of season on Sunday Max Verstappen has given a final, damning assessment of Formula One’s new regulations, stating emphatically that he is…",
-   "image": "https://i.guim.co.uk/img/media/445efbc43b783f4c9426d50d5a831676cbbace2b/265_0_3824_3060/master/3824.jpg?width=140&quality=85&auto=format&fit=max&s=4a316953749f9482088d9355b0298bdb",
-   "date": "2026-12-07T13:41:28.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
-   "title": "Verstappen vows not to touch Red Bull's 2026 car 'ever again'",
-   "link": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
-   "summary": "Despite finishing his season with a victory, Max Verstappen was delighted at the prospect of never having to drive this year's Red Bull again.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756772_1296x729_16%2D9.jpg",
-   "date": "2026-12-07T12:45:00.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
