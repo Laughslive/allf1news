@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-13T19:47:39.419Z",
+ "updated": "2026-12-13T20:17:41.872Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094188/f1-aston-martin-staff-quit-israeli-drone-manufacturer-concerns/",
+   "title": "Aston Martin F1 team acts after 'staff quit over deal with Israeli military drone maker'",
+   "link": "https://www.gpfans.com/en/f1-news/1094188/f1-aston-martin-staff-quit-israeli-drone-manufacturer-concerns/",
+   "summary": "The Aston Martin F1 team have ended their commercial partnership with Ondas, a Florida-based tech company which builds drones for the Israeli Ministry of Defence, after staff reportedly quit over the deal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3c3ade06f202fce10bf9bd7c35cc10a222fb515b.jpg",
+   "date": "2026-12-13T19:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
@@ -5505,17 +5516,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://f1i.com/images/496014-john-love-a-stalwart-of-southern-african-motorsport.html",
-   "title": "John Love: A stalwart of Southern African motorsport",
-   "link": "https://f1i.com/images/496014-john-love-a-stalwart-of-southern-african-motorsport.html",
-   "summary": "Born in Bulawayo, Rhodesia on this day in 1924, John Love’s passion for racing ignited in his youth...",
-   "image": "https://f1i.com/wp-content/uploads/2023/12/FjZs957XwAAJdWZ.jpeg",
-   "date": "2026-12-07T13:51:20.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
   }
  ]
 }
