@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T10:17:44.453Z",
+ "updated": "2026-12-13T10:47:41.453Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
+   "title": "The 5 teams who could win the 2027 F1 title",
+   "link": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
+   "summary": "We take a look at which teams are most likely to be celebrating winning the team title in 2027.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil/2304186169.webp",
+   "date": "2026-12-13T10:47:41.438Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fia-f1-stewarding-change-age-limit-elected-positions",
+   "title": "FIA abolishes age limit for elected officials and confirms other key changes",
+   "link": "https://www.planetf1.com/news/fia-f1-stewarding-change-age-limit-elected-positions",
+   "summary": "The FIA has confirmed several key changes at its General Assembly in Shanghai.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/03095120/fia-logo-smartphone-120x120.jpg",
+   "date": "2026-12-13T10:29:13.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094128/martin-brundle-f1-grid-walks-florence-pugh-kim-kardashian/",
    "title": "Martin Brundle lifts lid on Florence Pugh, Kim Kardashian and 'car crash TV' F1 grid walks",
@@ -5500,28 +5522,6 @@
    "date": "2026-12-06T17:51:59.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
-   "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
-   "link": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
-   "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025",
-   "date": "2026-12-06T17:50:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
-   "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
-   "link": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
-   "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7426397.jpg?20261206172220",
-   "date": "2026-12-06T17:30:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
