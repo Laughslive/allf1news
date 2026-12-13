@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-13T06:17:45.945Z",
+ "updated": "2026-12-13T06:47:40.052Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
+   "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
+   "summary": "Christian Horner has come under heavy fire from Italian media for those Ferrari comments he made earlier this year.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ea0c325113a079fd1865921e9027652f0f0846f9.jpg",
+   "date": "2026-12-13T06:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/f1-2026-predictions-revisited-hamilton-and-antonelli-spring-surprises",
    "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises",
@@ -5511,17 +5522,6 @@
    "date": "2026-12-06T15:07:39.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
-   "title": "Why Norris received penalty which cost McLaren third in constructors' standings",
-   "link": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
-   "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-skypad-f1_7426180.jpg?20261206151024",
-   "date": "2026-12-06T15:06:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
