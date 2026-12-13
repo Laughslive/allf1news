@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-13T10:47:41.453Z",
+ "updated": "2026-12-13T11:17:39.329Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
+   "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lewis Hamilton has explained why he feels “two and a half years younger” to guard against an increased risk of burnout as Formula 1 seasons become continuously more demanding. The championship is currently hosting its…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2026-12-13T11:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094181/f1-kimi-antonelli-2026-christmas-imola-homecoming-pope/",
+   "title": "Kimi Antonelli's chaotic end to 2026: Valentino Rossi, the Pope and a huge homecoming",
+   "link": "https://www.gpfans.com/en/f1-news/1094181/f1-kimi-antonelli-2026-christmas-imola-homecoming-pope/",
+   "summary": "Kimi Antonelli's 2026 season may be over on the track, but F1's newest world champion hasn't had a moment to rest as Christmas approaches.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/22f9c954276ab988a370e006b55982761c66a8a1.jpg",
+   "date": "2026-12-13T10:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
    "title": "The 5 teams who could win the 2027 F1 title",
@@ -13,6 +35,17 @@
    "date": "2026-12-13T10:47:41.438Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580239-audi-to-sacrifice-part-of-2027-for-all-new-engine-design.html",
+   "title": "Audi to ‘sacrifice part of 2027’ for all-new engine design",
+   "link": "https://f1i.com/news/580239-audi-to-sacrifice-part-of-2027-for-all-new-engine-design.html",
+   "summary": "Audi team boss Mattia Binotto has revealed that the German manufacturer is already overhauling its Formula 1 powertrain...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1457064_1200px.jpg",
+   "date": "2026-12-13T10:37:08.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5488,40 +5521,6 @@
    "date": "2026-12-06T18:13:28.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/",
-   "title": "Verstappen is “very happy that I never have to drive this car again” | Formula 1",
-   "link": "https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/",
-   "summary": "Max Verstappen says \"I'm not touching this car ever again\" and told Red Bull he won't take part in post-season testing.",
-   "image": "",
-   "date": "2026-12-06T18:05:26.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50673288/charles-leclerc-ferrari-abu-dhabi-grand-prix-formula-1",
-   "title": "Leclerc: Ferrari 'need to work double as hard' as rivals 'doing a better job'",
-   "link": "https://www.espn.com/f1/story/_/id/50673288/charles-leclerc-ferrari-abu-dhabi-grand-prix-formula-1",
-   "summary": "Charles Leclerc has called on Ferrari to work \"double as hard\" after describing his team's end to the season as \"not good\" following the final round in Abu Dhabi.",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756371_1296x729_16%2D9.jpg",
-   "date": "2026-12-06T18:04:12.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
-   "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-06T17:51:59.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
