@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-13T16:47:50.212Z",
+ "updated": "2026-12-13T17:17:40.711Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=-IQaTiYfF54",
+   "title": "F1 2026 Season Montage",
+   "link": "https://www.youtube.com/watch?v=-IQaTiYfF54",
+   "summary": "Take a look back on a season like no other, with a new set of regulations, incredible moments of racing, and an unforgettable champion crowned. For more F1® videos, visit: https://www.Formula1.com Visit our store…",
+   "image": "https://i2.ytimg.com/vi/-IQaTiYfF54/hqdefault.jpg",
+   "date": "2026-12-13T17:00:24.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/13/max-verstappen-beaten-in-greatest-driver-debate/",
+   "title": "Max Verstappen gets beaten in ‘greatest driver’ debate",
+   "link": "https://www.motorsportweek.com/2026/12/13/max-verstappen-beaten-in-greatest-driver-debate/",
+   "summary": "NASCAR legend Kyle Larson has beaten four-time F1 World Champion Max Verstappen in the greatest driver debate.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-F1-300x169.webp",
+   "date": "2026-12-13T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094190/kim-kardashian-lewis-hamilton-intimate-question-what-has-changed/",
    "title": "Kim Kardashian reveals Lewis Hamilton's intimate question: 'What has changed?'",
@@ -5497,28 +5518,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
-   "title": "McLaren weighing up possible penalty challenge",
-   "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
-   "summary": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to…",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458",
-   "date": "2026-12-07T11:37:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-   "link": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
-   "date": "2026-12-07T11:31:18.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
   }
  ]
 }
