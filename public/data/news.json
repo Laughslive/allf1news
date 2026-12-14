@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-14T13:47:41.896Z",
+ "updated": "2026-12-14T14:07:28.895Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=8O9FVa-OE-s",
+   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
+   "link": "https://www.youtube.com/watch?v=8O9FVa-OE-s",
+   "summary": "Ugo Ugochukwu's season was one of close battles and fightbacks. A record-breaking win in the Silverstone Sprint and a tremendous recovery drive in the Monza Feature Race typified his tenacity shown from Round 1 in…",
+   "image": "https://i1.ytimg.com/vi/8O9FVa-OE-s/hqdefault.jpg",
+   "date": "2026-12-14T14:00:24.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
@@ -5498,17 +5509,6 @@
    "date": "2026-12-08T16:54:32.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/08/formula-one-f1-2026-season-review-2027-predictions",
-   "title": "F1 season review and 2027 predictions: big beasts knuckle down for new regulations",
-   "link": "https://www.theguardian.com/sport/2026/dec/08/formula-one-f1-2026-season-review-2027-predictions",
-   "summary": "After an unusually early tweak to the sport’s engine rules, how quickly the leading teams respond could set the tone for next season With the Formula One season complete, a spot of rest and recreation will be in order…",
-   "image": "https://i.guim.co.uk/img/media/c6fafa875794beb7f4d71470b20cf58cf3670efa/22_0_4897_3918/master/4897.jpg?width=140&quality=85&auto=format&fit=max&s=ad2891c4537cb75036e6f5b9e2a58606",
-   "date": "2026-12-08T16:50:44.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
