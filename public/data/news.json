@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-14T05:47:47.442Z",
+ "updated": "2026-12-14T06:47:45.461Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/adrian-newey-aston-martin-secret",
+   "title": "Adrian Newey confirms worst-kept secret after Jonathan Wheatley announcement",
+   "link": "https://www.planetf1.com/news/adrian-newey-aston-martin-secret",
+   "summary": "Jonathan Wheatley will take over from Adrian Newey as Aston Martin team principal.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13073014/adrian-newey-jonathan-wheatley-aston-martin-f1-2026-united-states-grand-prix-120x120.jpg",
+   "date": "2026-12-14T06:38:47.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
+   "title": "Antonelli video sparks fan backlash as Aston Martin staff in quit shock - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
+   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1672c75429ea95cc5d60560161695da714ea8359.jpg",
+   "date": "2026-12-14T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
    "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared",
@@ -5494,28 +5515,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://racer.com/2026/12/07/bittersweet-end-to-piastri-s-season-after-p2-in-abu-dhabi",
-   "title": "Bittersweet end to Piastri's season after P2 in Abu Dhabi",
-   "link": "https://racer.com/2026/12/07/bittersweet-end-to-piastri-s-season-after-p2-in-abu-dhabi",
-   "summary": "Oscar Piastri ended the Formula 1 season with three consecutive podium finishes, but a win was achingly close in Abu Dhabi.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt94d96e6e31dcd06b/6b16dba3b614319c84759467/GettyImages-2308546500.jpg?environment=live",
-   "date": "2026-12-07T16:09:30.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/07/krack-to-leave-aston-martin-ahead-of-expected-wheatley-arrival",
-   "title": "Krack to leave Aston Martin ahead of expected Wheatley arrival",
-   "link": "https://racer.com/2026/12/07/krack-to-leave-aston-martin-ahead-of-expected-wheatley-arrival",
-   "summary": "Mike Krack is leaving Aston Martin following the conclusion of the 2026 Formula 1 season, with former Audi team principal Jonathan Wheatley set to join in some capacity next year.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt75445551d979f3fd/6b16d55d907b6a215a13817d/GettyImages-2307159748.jpg?environment=live",
-   "date": "2026-12-07T15:46:17.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
   }
  ]
 }
