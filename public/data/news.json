@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-14T13:17:49.092Z",
+ "updated": "2026-12-14T13:47:41.896Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
+   "link": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari has begun its search for a new Formula 1 team principal following Fred Vasseur’s resignation from the role with immediate effect. As per the statement announcing Vasseur’s departure, Ferrari CEO Benedetto Vigna…",
+   "image": "https://cdn-1.motorsport.com/images/amp/254qaPD0/s6/christian-horner-team-principa.jpg",
+   "date": "2026-12-14T13:44:47.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/who-is-benedetto-vigna-ferrari-ceo",
+   "title": "Who is Benedetto Vigna? Ferrari’s new interim team boss as Vasseur resigns",
+   "link": "https://www.planetf1.com/news/who-is-benedetto-vigna-ferrari-ceo",
+   "summary": "Fred Vasseur has resigned as Ferrari team principal, with Benedetto Vigna taking over on an interim basis.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14132823/benedetto-vigna-ferrari-ceo-grid-sepang-planetf1-120x120.jpg",
+   "date": "2026-12-14T13:40:44.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
    "title": "The statistics from Vasseur’s four-season reign at Ferrari",
@@ -5489,29 +5510,6 @@
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
-   "link": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime. The latest episode in their ongoing feud, repeatedly played out through the media, came last weekend following Isack Hadjar's pole…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
-   "date": "2026-12-08T16:45:57.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/",
-   "title": "Pictures: Hadjar leads final test of 2026 at Yas Marina | Formula 1",
-   "link": "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/",
-   "summary": "Red Bull ended the 2026 Formula 1 season on top again as Isack Hadjar led the final day of testing.",
-   "image": "",
-   "date": "2026-12-08T16:42:41.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
