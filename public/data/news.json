@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-14T21:17:51.972Z",
+ "updated": "2026-12-14T21:47:41.328Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
+   "title": "F1 star Liam Lawson makes stunning claim on Red Bull contract saga: 'Waiting for me to fail'",
+   "link": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
+   "summary": "Racing Bulls star Liam Lawson has claimed that his Red Bull contract saga left him feeling like they were waiting for him to fail so that they could replace him.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b03e858829f88fccf66c81cbc6802f470d09359c.jpg",
+   "date": "2026-12-14T21:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094253/f1-kim-kardashian-monaco-martin-brundle-gridwalk-controversy/",
    "title": "Kim Kardashian hits back over Martin Brundle controversy: 'Not in a million years'",
@@ -5495,17 +5506,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112293/1/popular-f1-presenter-announces-shock-exit-after-abu-dhabi-gp",
-   "title": "Popular F1 presenter announces shock exit after Abu Dhabi GP",
-   "link": "https://www.crash.net/f1/news/1112293/1/popular-f1-presenter-announces-shock-exit-after-abu-dhabi-gp",
-   "summary": "A popular F1 presenter and broadcaster is \"off to pastures new\" in 2027.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460344_hires.jpg?width=1200",
-   "date": "2026-12-09T10:17:32.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
   }
  ]
 }
