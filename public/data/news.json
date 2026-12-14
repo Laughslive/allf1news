@@ -1,9 +1,76 @@
 {
- "updated": "2026-12-14T12:47:41.610Z",
+ "updated": "2026-12-14T13:17:49.092Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
+   "title": "The statistics from Vasseur’s four-season reign at Ferrari",
+   "link": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
+   "summary": "F1.com takes a look at the key numbers and statistics from Fred Vasseur's time at Ferrari following news of the Frenchman's resignation.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Barcelona_Catalunya/2281560346.webp",
+   "date": "2026-12-14T13:17:48.612Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+   "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+   "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+   "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal after a season marred by clashes between his two drivers . In…",
+   "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
+   "date": "2026-12-14T13:05:23.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
+   "title": "Controversial F1 sponsor issues statement after Aston Martin axe",
+   "link": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
+   "summary": "Ondas has issued an official statement after its controversial sponsorship of Aston Martin's F1 outfit was brought to an immediate halt on Sunday.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4acd87e21c776c36133af4f1a292432ef4bb984f.jpg",
+   "date": "2026-12-14T13:04:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
+   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T13:03:08.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
+   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T13:03:08.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-john-elkann-response-fred-vasseur-resignation",
+   "title": "Ferrari chairman responds after Fred Vasseur resignation",
+   "link": "https://www.planetf1.com/news/ferrari-john-elkann-response-fred-vasseur-resignation",
+   "summary": "Ferrari chairman John Elkann has responded after Fred Vasseur tendered his resignation with the Scuderia.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14123422/john-elkann-ferrari-fred-vasseur-monza-planetf1-120x120.jpg",
+   "date": "2026-12-14T12:47:55.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580283-sizing-up-the-potential-candidates-to-lead-ferrari-in-2027.html",
    "title": "Sizing up the potential candidates to lead Ferrari in 2027",
@@ -343,17 +410,6 @@
    "date": "2026-12-14T09:31:11.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
-   "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal after a season marred by clashes between his two drivers . In…",
-   "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
-   "date": "2026-12-14T09:30:59.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   },
   {
@@ -4086,6 +4142,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
+   "title": "Verstappen vows not to touch Red Bull's 2026 car 'ever again'",
+   "link": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1",
+   "summary": "Despite finishing his season with a victory, Max Verstappen was delighted at the prospect of never having to drive this year's Red Bull again.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756772_1296x729_16%2D9.jpg",
+   "date": "2026-12-10T09:48:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
    "id": "https://www.crash.net/f1/news/1112306/1/helmut-marko-fires-back-lewis-hamilton-over-brutal-old-guy-jibe",
    "title": "Helmut Marko fires back at Lewis Hamilton over brutal ‘old guy’ jibe",
    "link": "https://www.crash.net/f1/news/1112306/1/helmut-marko-fires-back-lewis-hamilton-over-brutal-old-guy-jibe",
@@ -5445,72 +5512,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112278/1/f1-announces-return-live-season-launch-event-2027",
-   "title": "F1 announces return of live season launch event in 2027",
-   "link": "https://www.crash.net/f1/news/1112278/1/f1-announces-return-live-season-launch-event-2027",
-   "summary": "Formula 1 will bring together all 22 drivers and 11 teams in Milan as part of a three-day 2027 season launch event",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1326694_hires.jpg?width=1200",
-   "date": "2026-12-08T16:40:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/08/hadjar-tops-abu-dhabi-postseason-f1-test-as-ferrari-hits-trouble",
-   "title": "Hadjar tops Abu Dhabi postseason F1 test as Ferrari hits trouble",
-   "link": "https://racer.com/2026/12/08/hadjar-tops-abu-dhabi-postseason-f1-test-as-ferrari-hits-trouble",
-   "summary": "Isack Hadjar set the fastest time of Formula 1’s postseason test in Abu Dhabi as Ferrari suffered stoppages with both race drivers at the Yas Marina Circuit.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt7ea4426c3bcf9aa3/6b182d8b3580ef60ac38e843/GettyImages-2308842038.jpg?environment=live",
-   "date": "2026-12-08T16:14:06.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Max Verstappen and Gianpiero Lambiase spent 11 seasons becoming Formula 1’s most recognisable pitwall partnership, and on Monday the four-time world champion delivered a simple, heartfelt farewell online. In a joint…",
-   "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg",
-   "date": "2026-12-08T15:53:12.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112274/1/fia-stewards-criticised-over-lengthy-wait-lando-norris-penalty-verdict",
-   "title": "FIA stewards criticised over lengthy wait for Lando Norris penalty verdict",
-   "link": "https://www.crash.net/f1/news/1112274/1/fia-stewards-criticised-over-lengthy-wait-lando-norris-penalty-verdict",
-   "summary": "The FIA stewards have come under criticism for taking more than three hours to reach a verdict on Lando Norris' Abu Dhabi Grand Prix penalty",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460637_hires.jpg?width=1200",
-   "date": "2026-12-08T15:45:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580035-abu-dhabi-post-season-test-the-days-action-in-pictures-2.html",
-   "title": "Abu Dhabi post-season test: The day's action in pictures",
-   "link": "https://f1i.com/news/580035-abu-dhabi-post-season-test-the-days-action-in-pictures-2.html",
-   "summary": "Formula 1 closed out 2026 under the Yas Marina sun as established stars and rising rookies shareed the...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460847_1200px.jpg",
-   "date": "2026-12-08T15:39:41.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/08/miami-gp-offers-new-fan-experience-options-for-2027",
-   "title": "Miami GP offers new fan experience options for 2027",
-   "link": "https://racer.com/2026/12/08/miami-gp-offers-new-fan-experience-options-for-2027",
-   "summary": "Hard Rock, new title sponsorship of the Formula 1 Miami Grand Prix, has offered a first look at expanded fan experience options for the event at its Hard Rock Beach Club when F1 returns to Miami on April 30–May 2, 2027.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt374fc03e4b03dd6e/6b182742700c13ddb4a659d4/Hard_Rock_Beach_Club_Aerial_View_1.png?environment=live",
-   "date": "2026-12-08T15:36:20.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
   }
  ]
 }
