@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-14T17:17:41.799Z",
+ "updated": "2026-12-14T17:47:45.546Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
+   "title": "6 Winners and 5 Losers from the 2026 season",
+   "link": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
+   "summary": "As the dust settles on a memorable 2026 season, which featured a range of emotions for drivers and teams up and down the grid, we pick our winners and losers…",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307403062.webp",
+   "date": "2026-12-14T17:47:45.483Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+   "title": "Why Vasseur has walked away from Ferrari on his own terms",
+   "link": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+   "summary": "Following the news that Fred Vasseur has resigned from his role as Ferrari Team Principal, Lawrence Barretto examines what led up to his departure, as well as what steps the team might take next.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Ferrari/VASSEUR%20ANALYSIS%20HEADER%20IMAGE%20V1%20-%20DISPLAY.webp",
+   "date": "2026-12-14T17:47:45.483Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094255/f1-lewis-hamilton-charles-leclerc-ferrari-maranello-fred-vasseur-statement-staff/",
+   "title": "Lewis Hamilton and Charles Leclerc summoned to Maranello after Fred Vasseur Ferrari's exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094255/f1-lewis-hamilton-charles-leclerc-ferrari-maranello-fred-vasseur-statement-staff/",
+   "summary": "Lewis Hamilton and Charles Leclerc made an appearance to address Ferrari employees just hours after Fred Vasseur departed as F1 team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/df80ffcbc7d721240729453b486d2569ff0232a2.jpg",
+   "date": "2026-12-14T17:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-quotes",
+   "title": "Fred Vasseur quotes resurface amid Ferrari exit",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-quotes",
+   "summary": "Vasseur's best soundbites.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14111536/IMAGE-WITH-COLOUR-NAVY-120x120.jpg",
+   "date": "2026-12-14T17:21:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/14/featured-comment-if-ferrari-hire-horner-would-hamilton-be-happy/",
    "title": "Featured Comment: If Ferrari hire Horner, would Hamilton be happy? | Brief",
@@ -5462,50 +5506,6 @@
    "date": "2026-12-09T06:44:54.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-crying-abu-dhabi",
-   "title": "Max Verstappen opens up on ’emotional’ Abu Dhabi victory as key relationship ends",
-   "link": "https://www.planetf1.com/news/max-verstappen-crying-abu-dhabi",
-   "summary": "A rare display from Verstappen.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/07100331/IMAGE-WITH-COLOUR-NEON-29-120x120.jpg",
-   "date": "2026-12-09T06:05:16.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
-   "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
-   "link": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
-   "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances...",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-formula-one-hamilton_7427861.jpg?20261208130414",
-   "date": "2026-12-09T06:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/elon-musk-takes-another-swipe-at-lewis-hamilton-over-hunger-comments",
-   "title": "Elon Musk takes another swipe at Lewis Hamilton over hunger comments",
-   "link": "https://www.planetf1.com/news/elon-musk-takes-another-swipe-at-lewis-hamilton-over-hunger-comments",
-   "summary": "\"And also, you have several hundred million dollars. Why don’t you help them out?\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05105759/lewis-hamilton-ferrari-elon-musk-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-09T04:32:42.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza",
-   "title": "Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks",
-   "link": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza",
-   "summary": "Musk branded driver ‘hypocrite’ after Gaza comments Ferrari driver says he welcomes scrutiny of his wealth Hamilton urges people to keep focus on Gaza children Lewis Hamilton said he welcomed being held to account after…",
-   "image": "https://i.guim.co.uk/img/media/ae320e2240ecbb6d03cf8a03dcb9fab4662a868e/419_0_3120_2496/master/3120.jpg?width=140&quality=85&auto=format&fit=max&s=a89eb5df4db9f7d70a6e290790a4e6bf",
-   "date": "2026-12-09T02:54:07.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
