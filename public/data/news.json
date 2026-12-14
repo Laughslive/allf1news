@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-14T18:17:54.350Z",
+ "updated": "2026-12-14T18:47:43.019Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094245/adrian-newey-aston-martin-f1-secret-team-principal-temporary/",
+   "title": "Adrian Newey reveals Aston Martin F1 secret he was forced to keep for over a year",
+   "link": "https://www.gpfans.com/en/f1-news/1094245/adrian-newey-aston-martin-f1-secret-team-principal-temporary/",
+   "summary": "Adrian Newey has revealed he knew he was never going to be team principal at Aston Martin on a permanent basis, but admits he 'couldn't say' anything about it for over a year.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bdaa5e4de43f8e5a9f20d8f247c196b19e53dfdc.jpg",
+   "date": "2026-12-14T18:42:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=7WNQ7gfnv6E",
+   "title": "The Best of Fred Vasseur and Ferrari",
+   "link": "https://www.youtube.com/watch?v=7WNQ7gfnv6E",
+   "summary": "Fred Vasseur's four-year tenure as Ferrari boss produced eight Grand Prix wins, plus a ninth in a Sprint. We're looking back at the best bits, following news of his departure. For more F1® videos, visit…",
+   "image": "https://i4.ytimg.com/vi/7WNQ7gfnv6E/hqdefault.jpg",
+   "date": "2026-12-14T18:03:44.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
@@ -5482,28 +5503,6 @@
    "summary": "Lewis Hamilton has a message for his critics after 'hypocrite' accusations...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04141605/Lewis-Hamilton-F1-Abu-Dhabi-GP-2-120x120.jpg",
    "date": "2026-12-09T09:03:12.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580027-fias-ben-sulayem-confirms-talks-with-gm-over-cadillac-stake-sale.html",
-   "title": "FIA's Ben Sulayem confirms talks with GM over Cadillac stake sale",
-   "link": "https://f1i.com/news/580027-fias-ben-sulayem-confirms-talks-with-gm-over-cadillac-stake-sale.html",
-   "summary": "The FIA has stepped directly into the brewing storm over Cadillac’s ownership, with president Mohammed Ben Sulayem confirming... The post FIA's Ben Sulayem confirms talks with GM over Cadillac stake sale appeared first…",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1457433_1200px-1.jpg",
-   "date": "2026-12-09T08:23:49.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-presenter-abu-dhabi-grand-prix-2026-exit",
-   "title": "Popular F1 presenter confirms surprise exit after Abu Dhabi Grand Prix",
-   "link": "https://www.planetf1.com/news/f1-presenter-abu-dhabi-grand-prix-2026-exit",
-   "summary": "\"I'm off to pastures new next year. I want to go and do something else.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08125938/f1-abu-dhabi-grand-prix-2026-start-120x120.jpg",
-   "date": "2026-12-09T07:30:24.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
