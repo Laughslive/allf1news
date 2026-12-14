@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-14T11:17:41.405Z",
+ "updated": "2026-12-14T11:47:41.065Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
+   "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
+   "link": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
+   "summary": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Italy/2293766165.webp",
+   "date": "2026-12-14T11:47:41.028Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/496438-the-brickyard-an-enduring-symbol-of-speed-and-glory.html",
+   "title": "The Indianapolis Motor Speedway: Born on this day in 1909",
+   "link": "https://f1i.com/images/496438-the-brickyard-an-enduring-symbol-of-speed-and-glory.html",
+   "summary": "On this day in 1909, the Indianapolis Motor Speedway in Indiana was finally completed. The iconic oval, conceived...",
+   "image": "https://f1i.com/wp-content/uploads/2023/12/lb-speedway.jpg",
+   "date": "2026-12-14T11:45:24.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
+   "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
+   "link": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
+   "summary": "Ryanair has landed a jab at Ferrari following Fred Vasseur's exit.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1445319_hires.jpg?width=1200",
+   "date": "2026-12-14T11:37:33.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
+   "title": "Antonelli video sparks fan backlash as Aston Martin staff in quit shock - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
+   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1672c75429ea95cc5d60560161695da714ea8359.jpg",
+   "date": "2026-12-14T11:36:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-replacement-five-ferrari-team-principal-candidates",
+   "title": "Ferrari’s next boss? Five intriguing names who could replace Fred Vasseur",
+   "link": "https://www.planetf1.com/news/fred-vasseur-replacement-five-ferrari-team-principal-candidates",
+   "summary": "Ferrari has five potential names to consider as it searches for a successor to Fred Vasseur.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/06/17161849/fred-vasseur-ferrari-f1-2025-logo-cracked-120x120.png",
+   "date": "2026-12-14T11:18:43.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/best-ferrari-team-bosses-fred-vasseur-rank",
    "title": "Best Ferrari team bosses: Where does Fred Vasseur rank?",
@@ -11,6 +66,17 @@
    "summary": "Where does Fred Vasseur rank about Ferrari's greatest team bosses?",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14103405/fred-vasseur-ferrari-team-principal-120x120.jpg",
    "date": "2026-12-14T11:09:23.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
+   "title": "F1 team principals: How long has each team boss been in charge?",
+   "link": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
+   "summary": "Only one team principal in F1 has been in post since before 2022...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/01/14111546/toto-wolff-british-gp-paddock-mercedes-planetf1-120x120.jpg",
+   "date": "2026-12-14T11:08:13.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
@@ -90,6 +156,17 @@
    "date": "2026-12-14T10:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580279-brown-convinced-mclaren-will-retain-mercedes-engines-in-2030.html",
+   "title": "Brown convinced McLaren will retain Mercedes engines in 2030",
+   "link": "https://f1i.com/news/580279-brown-convinced-mclaren-will-retain-mercedes-engines-in-2030.html",
+   "summary": "McLaren CEO Zak Brown has expressed his total conviction that his team will emerge as Mercedes’ sole remaining...",
+   "image": "https://f1i.com/wp-content/uploads/2026/10/XPB_1448576_1200px.jpg",
+   "date": "2026-12-14T10:27:52.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -398,17 +475,6 @@
    "date": "2026-12-14T06:38:47.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
-   "title": "Antonelli video sparks fan backlash as Aston Martin staff in quit shock - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
-   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1672c75429ea95cc5d60560161695da714ea8359.jpg",
-   "date": "2026-12-14T06:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -2741,17 +2807,6 @@
    "date": "2026-12-11T11:17:44.673Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
-   "title": "F1 team principals: How long has each team boss been in charge?",
-   "link": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
-   "summary": "Only one team principal in F1 has been in post since before 2022...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/01/14111546/toto-wolff-british-gp-paddock-mercedes-planetf1-120x120.jpg",
-   "date": "2026-12-11T11:15:13.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -5455,61 +5510,6 @@
    "date": "2026-12-08T13:42:18.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/287736-when-reutemann-rolled-back-the-years-in-fiorano.html",
-   "title": "When Reutemann rolled back the years in Fiorano",
-   "link": "https://f1i.com/images/287736-when-reutemann-rolled-back-the-years-in-fiorano.html",
-   "summary": "The late great Carlos Reutemann raced for Ferrari in 1977 and 1978, clinching five wins during his time...",
-   "image": "https://f1i.com/wp-content/uploads/2017/12/CR-2004.jpg",
-   "date": "2026-12-08T13:22:01.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112271/1/more-channel-4-f1-hosts-share-emotional-farewell-coverage-shake-confirmed",
-   "title": "More Channel 4 F1 hosts share emotional farewell with coverage shake-up confirmed",
-   "link": "https://www.crash.net/f1/news/1112271/1/more-channel-4-f1-hosts-share-emotional-farewell-coverage-shake-confirmed",
-   "summary": "Mark Webber and Billy Monger have paid tribute to their Channel 4 colleagues following the end of an era for the broadcaster's Formula 1 coverage",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1132553_hires.jpg?width=1200",
-   "date": "2026-12-08T13:15:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 75 to be replicated with Milan season launch event for 2027",
-   "link": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
-   "date": "2026-12-08T13:05:22.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/07/take-a-rare-look-inside-gm-s-motorsports-technical-center",
-   "title": "Take a rare look inside GM’s Charlotte Technical Center",
-   "link": "https://racer.com/2026/12/07/take-a-rare-look-inside-gm-s-motorsports-technical-center",
-   "summary": "No outsiders get to enter GM’s state-of-the-art Motorsports Technical Center in Charlotte – except us.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt17f16374c1bbdc3f/6b16bf92c5d779240bae4806/CharlotteTechCenter01.jpg?environment=live",
-   "date": "2026-12-08T13:00:00.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-   "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
-   "link": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-   "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7427136.jpg?20261207144512",
-   "date": "2026-12-08T13:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
