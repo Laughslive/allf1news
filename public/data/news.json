@@ -1,16 +1,47 @@
 {
- "updated": "2026-12-14T07:47:49.745Z",
+ "updated": "2026-12-14T08:17:41.548Z",
  "failed": [
-  "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Antonelli’s record-breaking F1 campaign in numbers",
+   "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+   "date": "2026-12-14T08:11:25.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
+   "link": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+   "date": "2026-12-14T08:11:16.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094198/f1-lewis-hamilton-ferrari-plan-ruined-charles-leclerc/",
+   "title": "How Lewis Hamilton wrecked Ferrari's Leclerc plan: Villeneuve's brutal assessment",
+   "link": "https://www.gpfans.com/en/f1-news/1094198/f1-lewis-hamilton-ferrari-plan-ruined-charles-leclerc/",
+   "summary": "Former F1 champion Jacques Villeneuve has claimed that Charles Leclerc left himself vulnerable to being surpassed in Ferrari's pecking order by Lewis Hamilton.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ec7a293db6bf5e8b46a269795d60684b7c00bf17.jpg",
+   "date": "2026-12-14T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
    "title": "Claire Williams sends message after major F1 2027 TV change confirmed",
    "link": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
-   "summary": "Former Williams F1 boss Claire Williams has described her stint as a Channel 4 F1 pundit as \"one of my favourite pieces of work.\" It comes after it emerged that the broadcaster will stop producing...",
+   "summary": "Former Williams F1 boss Claire Williams has described her stint as \"one of my favourite pieces of work.\"",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/18102302/claire-williams-f1-2026-italian-grand-prix-2019-monza-120x120.jpg",
    "date": "2026-12-14T07:43:25.000Z",
    "source": "PlanetF1",
@@ -142,7 +173,7 @@
    "id": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
    "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with…",
+   "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the…",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
    "date": "2026-12-13T19:33:21.000Z",
    "source": "Autosport",
@@ -153,7 +184,7 @@
    "id": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
    "link": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with…",
+   "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the…",
    "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
    "date": "2026-12-13T19:28:59.000Z",
    "source": "Motorsport.com",
@@ -703,6 +734,17 @@
    "id": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
    "title": "Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls",
    "link": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
+   "summary": "Did any driver stand out as being better than the others during Formula 1's first season with its new power unit regulations? Vote for your Driver of the Year.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
+   "date": "2026-12-13T08:15:49.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/",
+   "title": "Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | Debates and Polls",
+   "link": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/",
    "summary": "Did any driver stand out as being better than the others during Formula 1's first season with its new power unit regulations? Vote for your Driver of the Year.",
    "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
    "date": "2026-12-13T08:15:49.000Z",
@@ -5469,50 +5511,6 @@
    "summary": "Ferrari's Charles Leclerc revealed that he plans to temporarily move his family to Maranello during the winter break to prepare for the 2027 Formula 1 season. The 29-year-old finished sixth in the drivers' championship…",
    "image": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg",
    "date": "2026-12-07T17:12:17.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Who is driving in F1's post-season Abu Dhabi test?",
-   "link": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Formula 1 may have finished its racing for the 2026 campaign but teams and drivers remain in Abu Dhabi for the traditional post-season test. It will take place at the Yas Marina Circuit on Tuesday 8 December and is…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg",
-   "date": "2026-12-07T17:00:19.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/07/the-perfect-end-to-f1-2026",
-   "title": "The perfect end to F1 2026",
-   "link": "https://racer.com/2026/12/07/the-perfect-end-to-f1-2026",
-   "summary": "From a final win for one of the sport's greatest partnerships to a tense battle with lots on the line, the Formula 1 season finale in Abu Dhabi had it all.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt463d34f21a8d49a8/6b16ebb8b87a0c75f79627df/GettyImages-2308546667.jpg?environment=live",
-   "date": "2026-12-07T16:52:44.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580003-brown-strongly-disagrees-with-norris-post-race-penalty-in-abu-dhabi.html",
-   "title": "Brown ‘strongly disagrees’ with Norris post-race penalty in Abu Dhabi",
-   "link": "https://f1i.com/news/580003-brown-strongly-disagrees-with-norris-post-race-penalty-in-abu-dhabi.html",
-   "summary": "McLaren Racing CEO Zak Brown took to social media to voice sharp frustration after a post-race stewards’ ruling...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308536850-3001x2000-111bcae.jpg",
-   "date": "2026-12-07T16:46:45.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
-   "link": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Formula 1’s 2026 technical overhaul did not merely shuffle the constructors’ pecking order - it reshaped which elite drivers thrive. On the Sky Sports F1 Show, Nico Rosberg identified the clear winners and losers of the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
-   "date": "2026-12-07T16:25:54.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
