@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-14T16:17:41.957Z",
+ "updated": "2026-12-14T16:47:43.552Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
+   "title": "Is Massimo Rivola really the right person to replace Fred Vasseur at Ferrari?",
+   "link": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
+   "summary": "The race is on to find Fred Vasseur’s Ferrari replacement, with numerous candidates being evaluated. One name that has cropped up is Massimo Rivola. The Aprilia CEO came from Ferrari when he joined MotoGP, so he has…",
+   "image": "https://www.crash.net/sites/default/files/2026-10/gng_1327285_hires_1600x900.jpg?width=1200",
+   "date": "2026-12-14T16:37:21.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/",
+   "title": "Spotlight: Brown addresses McLaren’s fans in annual end-of-season open letter | Brief",
+   "link": "https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/",
+   "summary": "Brown's latest open letter to McLaren fans",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-09-12-17-04-36-1-2294884329.jpg",
+   "date": "2026-12-14T16:32:02.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094249/f1-ferrari-mercedes-fred-vasseur-statement-exit/",
+   "title": "Mercedes F1 issue statement after Ferrari boss exits team",
+   "link": "https://www.gpfans.com/en/f1-news/1094249/f1-ferrari-mercedes-fred-vasseur-statement-exit/",
+   "summary": "Mercedes have paid tribute to Fred Vasseur following his resignation as Ferrari team principal on Monday.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bee74b17c095e4db427ca1808f9aa8947f9eb4d2.png",
+   "date": "2026-12-14T16:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "The repeated clashes between seven-time Formula 1 champion Lewis Hamilton and his team-mate Charles Leclerc played a part in Fred Vasseur's decision to quit as Ferrari team principal, according to Sky Sports' Craig…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgP87yY/s6/charles-leclerc-ferrari-lewis-a10882808-b704-2.jpg",
+   "date": "2026-12-14T16:22:29.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/14/benedetto-vigna-f1-ferrari/",
    "title": "Who is Benedetto Vigna, interim Ferrari F1 Team Principal?",
@@ -13,6 +57,17 @@
    "date": "2026-12-14T16:03:17.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+   "title": "Who could replace Vasseur at Ferrari?",
+   "link": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+   "summary": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ferrari-christian-horner_7433088.jpg?20261214150635",
+   "date": "2026-12-14T15:53:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -217,7 +272,7 @@
    "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
    "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
    "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal for personal reasons after a season marred by public clashes…",
+   "summary": "General manager cites ‘personal reasons’ for exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal for personal reasons after a season marred by public clashes and…",
    "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
    "date": "2026-12-14T13:05:23.000Z",
    "source": "The Guardian",
@@ -5451,63 +5506,6 @@
    "date": "2026-12-08T23:31:09.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50725388/mclaren-lando-norris-f1-abu-dhabi-grand-prix",
-   "title": "McLaren seeking to overturn Norris' pivotal five-second penalty in Abu Dhabi",
-   "link": "https://www.espn.com/f1/story/_/id/50725388/mclaren-lando-norris-f1-abu-dhabi-grand-prix",
-   "summary": "McLaren is attempting to overturn the stewards' decision that cost the team third place in the constructors' championship at last weekend's season-ending Abu Dhabi Grand Prix",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756283_1296x729_16%2D9.jpg",
-   "date": "2026-12-08T22:25:32.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/",
-   "title": "Spotlight: Penske adds fourth car to run Herta in 2027 Indianapolis 500 | Brief",
-   "link": "https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/",
-   "summary": "Colton Herta to return to Indianapolis 500 with Penske in 2027",
-   "image": "",
-   "date": "2026-12-08T21:35:11.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-   "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-   "summary": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
-   "date": "2026-12-08T20:53:55.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
-   "title": "McLaren requests review of Norris’s penalty which cost team third in championship | Formula 1",
-   "link": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
-   "summary": "McLaren has confirmed it has request the Abu Dhabi Grand Prix stewards review the decision to penalise Lando Norris.",
-   "image": "",
-   "date": "2026-12-08T20:27:23.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://racer.com/2026/12/08/mclaren-submits-petition-to-review-norris-penalty-in-abu-dhabi",
-   "title": "McLaren submits petition to review Norris penalty in Abu Dhabi",
-   "link": "https://racer.com/2026/12/08/mclaren-submits-petition-to-review-norris-penalty-in-abu-dhabi",
-   "summary": "McLaren confirmed it has submitted a petition for a right to review the penalty handed out to Lando Norris after the Abu Dhabi Grand Prix that cost it third place in the constructors’ championship.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt7c7ef2f0b6f98e90/6b18678f6c73827a8b7c9a39/GettyImages-2308534879.jpg?environment=live",
-   "date": "2026-12-08T20:20:35.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
