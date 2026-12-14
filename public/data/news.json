@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-14T11:47:41.065Z",
+ "updated": "2026-12-14T12:17:45.984Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
+   "title": "VOTE: Choose your favourite race of the 2026 Formula 1 season",
+   "link": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
+   "summary": "A new generation of cars, a new World Champion and plenty of memorable moments – the 2026 Formula 1 season has given us plenty to look back on. But which race was your favourite? Watch the highlights and cast your vote…",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Singapore/GettyImages-2299659080.webp",
+   "date": "2026-12-14T12:17:45.652Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/lance-stroll-confirms-stance-on-esteban-ocon-potentially-joining-aston-martin/",
+   "title": "Lance Stroll confirms stance on Esteban Ocon potentially joining Aston Martin",
+   "link": "https://www.motorsportweek.com/2026/12/14/lance-stroll-confirms-stance-on-esteban-ocon-potentially-joining-aston-martin/",
+   "summary": "Lance Stroll has confirmed his stance on Esteban Ocon potentially joining Aston Martin in the future, as the Frenchman seeks to reignite his Formula 1 career. Ocon will spend 2027 on the sidelines, having lost his seat…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/11/Lance-Stroll-F1-Qatar-GP-300x169.webp",
+   "date": "2026-12-14T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/",
+   "title": "F1 TV shock as major broadcasters walk away from the sport",
+   "link": "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/",
+   "summary": "F1 fans in Germany will have to reach for a different button on their remote control to watch the sport from the 2028 season onward.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e48f269597e22191e2811145d694775a0f37e34d.jpg",
+   "date": "2026-12-14T11:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
+   "title": "Data: How often does Ferrari change team principals compared to its rivals? | Formula 1",
+   "link": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
+   "summary": "Toto Wolff's stable reign at Mercedes contrasts with Ferrari, which has gone through four different team principals over the same period.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/team-principals.jpg",
+   "date": "2026-12-14T11:50:46.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
    "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
@@ -5466,50 +5510,6 @@
    "date": "2026-12-08T14:36:48.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
-   "link": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZxl0/s6/isack-hadjar-red-bull-racing.jpg",
-   "date": "2026-12-08T14:31:00.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
-   "link": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
-   "date": "2026-12-08T14:15:28.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results",
-   "title": "2026 F1 Abu Dhabi post-season test - Full timings and results",
-   "link": "https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results",
-   "summary": "End-of-day results from F1 2026 post-season testing at the Yas Marina circuit.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460903_hires.jpg?width=1200",
-   "date": "2026-12-08T14:10:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
-   "link": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Red Bull boss Laurent Mekies reckons it was a “straightforward” decision to give Lando Norris a contentious five-second penalty at the Formula 1 Abu Dhabi Grand Prix. The McLaren driver cut the Turn 6-7 chicane at Yas…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
-   "date": "2026-12-08T13:42:18.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
