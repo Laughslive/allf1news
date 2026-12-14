@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-14T10:17:47.308Z",
+ "updated": "2026-12-14T10:47:41.200Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy",
+   "link": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Reality television star and SKIMS co-founder Kim Kardashian has addressed the two talking points of her first Formula 1 weekend: her awkward first encounter with former F1 driver and Sky Sports pundit Martin Brundle and…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10882718-b708-2.jpg",
+   "date": "2026-12-14T10:38:24.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/ranked-greatest-f1-team-principals-all-time",
+   "title": "Ranked: The greatest F1 team principals of all time revealed",
+   "link": "https://www.planetf1.com/features/ranked-greatest-f1-team-principals-all-time",
+   "summary": "With drivers taking all the credit, who'd be a team principal?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2024/08/14101138/jean-todt-christian-horner-grid-planetf1-120x120.jpg",
+   "date": "2026-12-14T10:32:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
+   "title": "Fernando Alonso reveals Adrian Newey car performance sixth sense",
+   "link": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
+   "summary": "Fernando Alonso has revealed the unique sixth sense Aston Martin Formula 1 Team Principal Adrian Newey possesses over car performance. Newey is a legend in F1, having designed some of the sport’s most iconic and…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Adrian-Newey-F1-Mexico-City-GP-300x169.webp",
+   "date": "2026-12-14T10:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
+   "title": "FIA president makes major F1 announcement as Chinese team talks emerge",
+   "link": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
+   "summary": "Mohammed Ben Sulayem has claimed that F1 'needs' a Chinese team, possibly as a 12th team on the grid.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2076ee4af2f7fd9c8d085acca3c114ba68ad6236.jpg",
+   "date": "2026-12-14T10:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
    "title": "Vasseur resigns as Ferrari team boss after difficult season",
@@ -13,6 +57,17 @@
    "date": "2026-12-14T10:08:56.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons",
+   "title": "Vasseur resigns as Ferrari team principal with immediate effect 'for personal reasons'",
+   "link": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons",
+   "summary": "The Frenchman suddenly called an end to his four-year stint with the Scuderia on Monday, attributing his departure to \"personal reasons.\"",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltdb456fd12a9a4d83/6b1fbcdcdbadc99c0a818644/GettyImages-2163590990.jpg?environment=live",
+   "date": "2026-12-14T09:50:24.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -72,9 +127,9 @@
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "title": "Ferrari team principal Fred Vasseur resigns after four years in role",
+   "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
    "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "summary": "General manager cites ‘personal reasons’ in exit Elkann: ‘I ‌would like ‌to thank ‌Fred for his dedication’ Fred Vasseur has resigned from his position as the team principal and general manager of Ferrari. The…",
+   "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal after a season marred by clashes between his two drivers . In…",
    "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
    "date": "2026-12-14T09:30:59.000Z",
    "source": "The Guardian",
@@ -5456,62 +5511,6 @@
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580020-lambiase-reflects-on-emotional-final-race-with-verstappen.html",
-   "title": "Lambiase reflects on emotional final race with Verstappen",
-   "link": "https://f1i.com/news/580020-lambiase-reflects-on-emotional-final-race-with-verstappen.html",
-   "summary": "For eleven years, one voice anchored Max Verstappen through the chaos, glory, and sharp edges of Formula 1....",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612060397-scaled.jpg",
-   "date": "2026-12-08T12:06:31.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112266/1/f1-champion-mika-hakkinens-daughter-race-mclaren",
-   "title": "F1 champion Mika Häkkinen’s daughter to race with McLaren",
-   "link": "https://www.crash.net/f1/news/1112266/1/f1-champion-mika-hakkinens-daughter-race-mclaren",
-   "summary": "Ella Häkkinen will follow in her father's footsteps by representing McLaren in the 2027 F1 Academy season",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1389922_hires.jpg?width=1200",
-   "date": "2026-12-08T11:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
-   "link": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
-   "date": "2026-12-08T11:26:51.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren overhauls F1 junior programme for 2027, pivots away from F2",
-   "link": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Lde5kP0/s6/dries-van-langendonck-rodin-mo.jpg",
-   "date": "2026-12-08T11:21:08.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/",
-   "title": "“How am I so unlucky?” Why Hamilton was so frustrated by his final race of 2026 | Formula 1",
-   "link": "https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/",
-   "summary": "Lewis Hamilton suspected his strategy cost him during Sunday’s Abu Dhabi Grand Prix, but he also lost time swapping places with his team mate.",
-   "image": "",
-   "date": "2026-12-08T11:07:27.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
