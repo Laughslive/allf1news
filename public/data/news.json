@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-14T14:47:53.354Z",
+ "updated": "2026-12-14T15:17:41.677Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
+   "title": "The key moments of Vasseur’s stint as Ferrari team boss",
+   "link": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
+   "summary": "On Monday morning, Ferrari made the shock announcement that they had accepted Fred Vasseur’s resignation as Team Principal – ending a four-year stint full of highs, lows and everything in between. With the dust settling…",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Great_Britain/2284768021.webp",
+   "date": "2026-12-14T15:17:41.646Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/ShuCiaT6I7w",
+   "title": "Fred Vasseur's Best Bits As Ferrari Team Principal ❤️",
+   "link": "https://www.youtube.com/shorts/ShuCiaT6I7w",
+   "summary": "Fred Vasseur enjoyed eight Grand Prix wins and countless laughs off the track in his four years as Ferrari boss. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow…",
+   "image": "https://i4.ytimg.com/vi/ShuCiaT6I7w/hqdefault.jpg",
+   "date": "2026-12-14T15:14:27.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094239/f1-audi-nico-hulkenberg-mattia-binotto-2028-decision-hint/",
+   "title": "Audi hint they have already made an F1 driver decision for 2028",
+   "link": "https://www.gpfans.com/en/f1-news/1094239/f1-audi-nico-hulkenberg-mattia-binotto-2028-decision-hint/",
+   "summary": "Audi chief Mattia Binotto has claimed a decision may have already been made on the future of Nico Hulkenberg.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ac213e7537c6d55b219dd79fe0cc8820d0bb61e0.jpg",
+   "date": "2026-12-14T14:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112385/1/lewis-hamilton-and-charles-leclerc-got-rid-fred-vasseur-bernie-ecclestone-claims",
    "title": "Lewis Hamilton and Charles Leclerc “got rid of” Fred Vasseur, Bernie Ecclestone claims",
@@ -108,7 +140,7 @@
    "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
    "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
    "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal after a season marred by clashes between his two drivers . In…",
+   "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal for personal reasons after a season marred by public clashes…",
    "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
    "date": "2026-12-14T13:05:23.000Z",
    "source": "The Guardian",
@@ -5478,39 +5510,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=h_ftejhIp1M",
-   "title": "Behind Max Verstappen's Overtaking MASTERCLASS In Abu Dhabi | F1 TV's Palmer's Analysis",
-   "link": "https://www.youtube.com/watch?v=h_ftejhIp1M",
-   "summary": "F1 TV's Jolyon Palmer breaks down the incredible drive from Max Verstappen, as he fought his way to victory in the final Grand Prix of the 2026 season, along with full analysis on Lando Norris' 10-second penalty. For…",
-   "image": "https://i1.ytimg.com/vi/h_ftejhIp1M/hqdefault.jpg",
-   "date": "2026-12-08T18:30:32.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
-   "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
-   "link": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
-   "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7428120.jpg?20261208175048",
-   "date": "2026-12-08T18:10:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Liam Lawson to drive in 2027 Race of Champions",
-   "link": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in January. The Kiwi will join fellow current Formula 1 driver…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
-   "date": "2026-12-08T18:06:16.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
   }
  ]
 }
