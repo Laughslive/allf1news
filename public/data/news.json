@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-14T17:47:45.546Z",
+ "updated": "2026-12-14T18:17:54.350Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
+   "link": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "After a punishing first year under Formula 1’s 2026 regulations, Oscar Piastri gave McLaren a timely reminder of his ceiling when it mattered most. Speaking to Sky Sports F1 following the Abu Dhabi Grand Prix, team…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7b3OR0/s6/oscar-piastri-mclaren-a10882802-b706-2.jpg",
+   "date": "2026-12-14T18:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/best-sounding-f1-cars-in-recent-history/",
+   "title": "The best-sounding cars of F1’s recent history",
+   "link": "https://www.motorsportweek.com/2026/12/14/best-sounding-f1-cars-in-recent-history/",
+   "summary": "Motorsport Week Deputy Editor James Phillips gives his own take on the most ‘eargasmic’ Formula 1 cars of recent times. We’ve covered a lot in our classic F1 segment this year, from our favourite cars to stories of…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-2004-300x169.webp",
+   "date": "2026-12-14T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
    "title": "6 Winners and 5 Losers from the 2026 season",
@@ -35,6 +58,39 @@
    "date": "2026-12-14T17:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
+   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T17:28:42.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
+   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T17:28:42.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
+   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0530%2Fr1500349_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T17:28:42.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -310,28 +366,6 @@
    "date": "2026-12-14T13:40:44.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
-   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
-   "date": "2026-12-14T13:28:00.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
-   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
-   "date": "2026-12-14T13:28:00.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5470,40 +5504,6 @@
    "summary": "\"I'm off to pastures new next year. I want to go and do something else.\"",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08125938/f1-abu-dhabi-grand-prix-2026-start-120x120.jpg",
    "date": "2026-12-09T07:30:24.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
-   "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
-   "summary": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
-   "date": "2026-12-09T07:27:48.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/09/spotlight-ben-sulayem-lobbied-f1-drivers-directly-over-middle-east-races/",
-   "title": "Spotlight: Ben Sulayem lobbied F1 drivers directly over Middle East races | Brief",
-   "link": "https://www.racefans.net/2026/12/09/spotlight-ben-sulayem-lobbied-f1-drivers-directly-over-middle-east-races/",
-   "summary": "Ben Sulayem wrote to every driver over Middle East F1 races",
-   "image": "",
-   "date": "2026-12-09T07:15:45.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-message-f1-2026-finale",
-   "title": "Kimi Antonelli sends Toto Wolff message as F1 2026 season concludes",
-   "link": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-message-f1-2026-finale",
-   "summary": "Kimi Antonelli has shared public thoughts on Toto Wolff, after his first title-winning season in Formula 1.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/07124210/toto-wolff-kimi-antonelli-conversation-mercedes-planetf1-120x120.jpg",
-   "date": "2026-12-09T06:44:54.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
