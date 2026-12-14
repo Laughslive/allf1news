@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-14T06:47:45.461Z",
+ "updated": "2026-12-14T07:17:41.997Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094196/f1-liam-lawson-lewis-hamilton-music-team-up-stress/",
+   "title": "Liam Lawson reveals Lewis Hamilton talks over unlikely partnership",
+   "link": "https://www.gpfans.com/en/f1-news/1094196/f1-liam-lawson-lewis-hamilton-music-team-up-stress/",
+   "summary": "Liam Lawson probably isn't going to be rocking up at Maranello in Rosso Scuderia to partner Lewis Hamilton at Ferrari any time soon, but the Kiwi has revealed that he's spoken to the seven-time F1 champion about a…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2cf7c9cabcf4bf9663ad23ddb06e469585ea85d0.jpg",
+   "date": "2026-12-14T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/adrian-newey-aston-martin-secret",
    "title": "Adrian Newey confirms worst-kept secret after Jonathan Wheatley announcement",
@@ -5503,18 +5515,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/",
-   "title": "“Stay ahead”: McLaren’s instruction to Norris which led to costly post-race penalty | Formula 1",
-   "link": "https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/",
-   "summary": "McLaren had little time to decide whether to tell Lando Norris to let George Russell pass him. The wrong call meant they lost third place in the championship.",
-   "image": "",
-   "date": "2026-12-07T16:19:02.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
