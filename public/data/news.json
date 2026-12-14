@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-14T19:17:42.483Z",
+ "updated": "2026-12-14T20:17:41.062Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-lewis-hamilton-verdict",
+   "title": "Fred Vasseur makes shock Ferrari exit as Hamilton casts 2026 verdict – round-up",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-lewis-hamilton-verdict",
+   "summary": "All the news of the day from Monday!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14170341/IMAGE-WITH-COLOUR-NEON-58-120x120.jpg",
+   "date": "2026-12-14T20:08:08.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/",
+   "title": "So…let's talk about Christian Horner and Ferrari",
+   "link": "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/",
+   "summary": "It's fair to say that we didn't see this one coming.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0dbdadc7674ca0d306099f58696c7bed95d8173e.png",
+   "date": "2026-12-14T19:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
@@ -5483,28 +5505,6 @@
    "date": "2026-12-09T10:06:58.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/08/the-racer-mailbag-december-9",
-   "title": "The RACER Mailbag, December 9",
-   "link": "https://racer.com/2026/12/08/the-racer-mailbag-december-9",
-   "summary": "Colton Herta, Colton Herta, track records, Max Verstappen and more in the RACER Mailbag this week. And Colton Herta.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1cf241b64c513907/68115b6fc39b0fe676cbf81b/mailbag.jpg?environment=live",
-   "date": "2026-12-09T10:00:00.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly",
-   "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
-   "date": "2026-12-09T09:55:07.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
