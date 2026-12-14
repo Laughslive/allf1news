@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-14T18:47:43.019Z",
+ "updated": "2026-12-14T19:17:42.483Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
+   "link": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Red Bull closed its first season as a Formula 1 engine maker with a win in Abu Dhabi, yet its biggest Milton Keynes factory upgrade remains months away. Speaking to the media after the season finale at Yas Marina, team…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10882788-b707-2.jpg",
+   "date": "2026-12-14T19:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/jonathan-wheatley-aston-martin-f1-team-principal/",
+   "title": "Aston Martin has a gem in its new F1 Team Principal",
+   "link": "https://www.motorsportweek.com/2026/12/14/jonathan-wheatley-aston-martin-f1-team-principal/",
+   "summary": "Can Jonathan Wheatley take Aston Martin back towards the right end of the Formula 1 field? Motorsport Week's Editor Jack Oliver Smith thinks so. The post Aston Martin has a gem in its new F1 Team Principal appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jonathan-Wheatley-Aston-Martin-1-300x169.webp",
+   "date": "2026-12-14T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
+   "title": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict",
+   "link": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
+   "summary": "\"That's what he has to do.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/06172016/oscar-piastri-mclaren-2026-abu-dhabi-gp-120x120.jpg",
+   "date": "2026-12-14T18:55:59.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094245/adrian-newey-aston-martin-f1-secret-team-principal-temporary/",
    "title": "Adrian Newey reveals Aston Martin F1 secret he was forced to keep for over a year",
@@ -17,7 +50,7 @@
   },
   {
    "id": "https://www.youtube.com/watch?v=7WNQ7gfnv6E",
-   "title": "The Best of Fred Vasseur and Ferrari",
+   "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
    "link": "https://www.youtube.com/watch?v=7WNQ7gfnv6E",
    "summary": "Fred Vasseur's four-year tenure as Ferrari boss produced eight Grand Prix wins, plus a ninth in a Sprint. We're looking back at the best bits, following news of his departure. For more F1® videos, visit…",
    "image": "https://i4.ytimg.com/vi/7WNQ7gfnv6E/hqdefault.jpg",
@@ -5472,39 +5505,6 @@
    "date": "2026-12-09T09:55:07.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580110-mclaren-lodges-right-of-review-over-norriss-abu-dhabi-penalty.html",
-   "title": "McLaren lodges right of review over Norris’ Abu Dhabi penalty",
-   "link": "https://f1i.com/news/580110-mclaren-lodges-right-of-review-over-norriss-abu-dhabi-penalty.html",
-   "summary": "McLaren has formally initiated a right of review process in a bid to overturn the five-second time penalty...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308510016-2001x1334-158867e.jpg",
-   "date": "2026-12-09T09:37:27.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
-   "title": "Damon Hill changes stance on Max Verstappen in Abu Dhabi win verdict",
-   "link": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
-   "summary": "Damon Hill delivers his verdict on Max Verstappen's Abu Dhabi Grand Prix victory.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1422102_hires.jpg?width=1200",
-   "date": "2026-12-09T09:07:32.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-responds-hypocrisy-claims-elon-musk-criticism",
-   "title": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-responds-hypocrisy-claims-elon-musk-criticism",
-   "summary": "Lewis Hamilton has a message for his critics after 'hypocrite' accusations...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04141605/Lewis-Hamilton-F1-Abu-Dhabi-GP-2-120x120.jpg",
-   "date": "2026-12-09T09:03:12.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
