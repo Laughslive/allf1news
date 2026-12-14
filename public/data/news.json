@@ -1,9 +1,164 @@
 {
- "updated": "2026-12-14T09:17:40.946Z",
+ "updated": "2026-12-14T09:47:48.581Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+   "title": "Ferrari announce shock resignation of Vasseur as team boss",
+   "link": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+   "summary": "Ferrari have announced that they have accepted the resignation of Fred Vasseur from his role as Team Principal and General Manager of Scuderia Ferrari with immediate effect.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil/2304145947.webp",
+   "date": "2026-12-14T09:47:47.679Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+   "title": "Vasseur resigns as Ferrari team boss",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+   "date": "2026-12-14T09:40:34.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
+   "title": "Fred Vasseur resigns as Ferrari F1 team principal over \"personal reasons\"",
+   "link": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
+   "summary": "Fred Vasseur has resigned as Ferrari F1 team principal.",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1418893_hires.jpg?width=1200",
+   "date": "2026-12-14T09:34:32.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
+   "link": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0419%2Fr1480888_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T09:31:33.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down",
+   "link": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari has accepted Fred Vasseur's resignation as team principal and general manager of Scuderia Ferrari HP, with immediate effect. The announcement came on Monday, a week after the season finale in Abu Dhabi, and…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10882697-b704-2.jpg",
+   "date": "2026-12-14T09:31:11.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+   "title": "Ferrari team principal Fred Vasseur resigns after four years in role",
+   "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+   "summary": "General manager cites ‘personal reasons’ in exit Elkann: ‘I ‌would like ‌to thank ‌Fred for his dedication’ Fred Vasseur has resigned from his position as the team principal and general manager of Ferrari. The…",
+   "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
+   "date": "2026-12-14T09:30:59.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/",
+   "title": "Ferrari team principal Fred Vasseur resigns with immediate effect",
+   "link": "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/",
+   "summary": "Ferrari have announced that Fred Vasseur has resigned from his role as team principal, effective immediately.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/53f01ebc2c80d346029d0fc6f342b04e8c670ac3.jpg",
+   "date": "2026-12-14T09:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari",
+   "title": "Fred Vasseur quits Ferrari as interim replacement announced",
+   "link": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari",
+   "summary": "Vasseur is gone.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14092024/fred-vasseur-resignation-ferrari-120x120.jpg",
+   "date": "2026-12-14T09:27:53.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Vasseur resigns as Ferrari F1 team principal",
+   "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
+   "date": "2026-12-14T09:26:22.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
+   "link": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. The Scuderia announced that it had accepted Vasseur's resignation on Monday morning, and will…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YXypjp76/s6/frederic-vasseur-ferrari.jpg",
+   "date": "2026-12-14T09:25:07.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
+   "title": "Vasseur resigns as Ferrari team principal",
+   "link": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
+   "summary": "Fred Vasseur has resigned from his role as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
+   "image": "https://e0.365dm.com/26/09/1920x1080/skysports-ferrari-frederic-vasseur_7363897.jpg?20260929110534",
+   "date": "2026-12-14T09:21:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
+   "title": "BREAKING: Fred Vasseur quits as Ferrari Team Principal",
+   "link": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
+   "summary": "Ferrari has announced that its Formula 1 Team Principal Fred Vasseur has resigned from his post, effective immediately. More to follow… The post BREAKING: Fred Vasseur quits as Ferrari Team Principal appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-1-300x169.webp",
+   "date": "2026-12-14T09:19:13.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
+   "title": "Staff revolt prompts Aston Martin to terminate Ondas partnership",
+   "link": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
+   "summary": "Less than a month after unveiling a high-profile commercial alliance, the Aston Martin Aramco F1 team has abruptly...",
+   "image": "https://f1i.com/wp-content/uploads/2026/10/aston-martin-alonso-scaled.jpg",
+   "date": "2026-12-14T09:12:57.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/",
+   "title": "Charles Leclerc raises concerns over expanding F1 calendar",
+   "link": "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/",
+   "summary": "Charles Leclerc has raised concerns over the expanding F1 calendar, as more countries attempt to cash in on the sport's increasing popularity. The post Charles Leclerc raises concerns over expanding F1 calendar appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Charles-Leclerc-F1-Abu-Dhabi-testing-300x169.webp",
+   "date": "2026-12-14T09:08:35.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/best-grand-prix-f1-2026-championship",
    "title": "Best Grand Prix of the F1 2026 championship",
@@ -13,6 +168,17 @@
    "date": "2026-12-14T09:01:06.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/14/aston-martin-ends-sponsorship-deal-with-israeli-drone-supplier-following-staff-walkout",
+   "title": "Aston Martin ends sponsorship deal with Israeli drone supplier following staff walkout",
+   "link": "https://racer.com/2026/12/14/aston-martin-ends-sponsorship-deal-with-israeli-drone-supplier-following-staff-walkout",
+   "summary": "Aston Martin announced the termination of a sponsorship deal with Ondas, a defense company contracted to build drones for the Israeli military, following online backlash and reported staff walkouts.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt6677d20b2ffc5748/6b1fb1d024b18e22965c59a3/GettyImages-2308379358.jpg?environment=live",
+   "date": "2026-12-14T08:54:58.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5347,173 +5513,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/",
-   "title": "Social Media: Mika Hakkinen’s daughter Ella to race for McLaren in F1 Academy | Brief",
-   "link": "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/",
-   "summary": "Ella Hakkinen to race for McLaren in F1 Academy",
-   "image": "",
-   "date": "2026-12-08T10:36:47.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Gianpiero Lambiase apologised to Max Verstappen before last F1 race together",
-   "link": "https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Immediately after the Abu Dhabi Grand Prix, the final Formula 1 race for one of the most successful driver-race engineer partnerships of recent decades, Max Verstappen smiled: \"I won the first race with him and the last…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-08T10:31:17.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
-   "title": "Hakkinen to make F1 Academy debut in 2027",
-   "link": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ella-hakkinen_7427689.jpg?20261208102552",
-   "date": "2026-12-08T10:30:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112260/1/lewis-hamilton-and-charles-leclerc-praised-playing-nice-after-recent-ferrari",
-   "title": "Lewis Hamilton and Charles Leclerc praised for ‘playing nice’ after recent Ferrari clashes",
-   "link": "https://www.crash.net/f1/news/1112260/1/lewis-hamilton-and-charles-leclerc-praised-playing-nice-after-recent-ferrari",
-   "summary": "Lewis Hamilton and Charles Leclerc's willingness to work together at the Abu Dhabi Grand Prix provided an encouraging end to a turbulent 2026 F1 season for Ferrari",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460256_hires.jpg?width=1200",
-   "date": "2026-12-08T10:10:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/",
-   "title": "Formula 2’s newest driver is older than most Formula 1 racers | Formula 1",
-   "link": "https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/",
-   "summary": "New Formula 2 driver Sho Tsuboi is older than 16 of the 22 Formula 1 drivers who will contest the 2027 season.",
-   "image": "",
-   "date": "2026-12-08T09:49:32.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Ferrari focused on its chassis too much in F1 2026, Fred Vasseur admits",
-   "link": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The end of the Formula 1 season is the time to take stock. Ferrari team principal Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXJlV6/s6/lewis-hamilton-ferrari-2.jpg",
-   "date": "2026-12-08T09:42:35.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580012-alonso-calls-aston-martin-car-borderline-unsafe-in-2026.html",
-   "title": "Alonso calls Aston Martin car ‘borderline unsafe’ in 2026",
-   "link": "https://f1i.com/news/580012-alonso-calls-aston-martin-car-borderline-unsafe-in-2026.html",
-   "summary": "Fernando Alonso closed the curtain on a grueling 2026 Formula 1 campaign with a blunt assessment of Aston...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308254631.jpg",
-   "date": "2026-12-08T09:37:50.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt",
-   "title": "Who is driving in F1's post-season Abu Dhabi test - and why Max Verstappen isn’t",
-   "link": "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt",
-   "summary": "Formula 1's teams will return to the Yas Marina Circuit for the final day of on-track action in 2026, but Max Verstappen has turned down the opportunity to participate",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460794_hires.jpg?width=1200",
-   "date": "2026-12-08T09:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580008-the-f1-teams-line-ups-for-tuesdays-post-season-test.html",
-   "title": "The F1 teams' line-ups for Tuesday’s post-season test",
-   "link": "https://f1i.com/news/580008-the-f1-teams-line-ups-for-tuesdays-post-season-test.html",
-   "summary": "Formula 1’s eleven teams will fire up their engines one last time at Yas Marina on Tuesday, staging...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1459946_HiRes-scaled.jpg",
-   "date": "2026-12-08T08:11:43.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
-   "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg",
-   "date": "2026-12-08T07:37:54.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
-   "title": "Brown: Cadillac owners should put some money back into F1 if they sell",
-   "link": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
-   "summary": "McLaren chief Zak Brown says the majority shareholders of rival Formula 1 team Cadillac should return some money to the sport in the event they sell their stake for a sizeable profit.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-zak-brown-mclaren_7427118.jpg?20261207141307",
-   "date": "2026-12-08T06:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621257/london-marathon-f1s-11-teams-joining-forces-to-all-enter-runners-in-2027-race-in-charity-fundraising-initiative",
-   "title": "All 11 F1 teams join forces for major London Marathon entry",
-   "link": "https://www.skysports.com/f1/news/12433/13621257/london-marathon-f1s-11-teams-joining-forces-to-all-enter-runners-in-2027-race-in-charity-fundraising-initiative",
-   "summary": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine…",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-2026-london-marathon_7427229.jpg?20261207163044",
-   "date": "2026-12-08T06:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
-   "title": "Sky Sports F1's funniest moments of 2026!",
-   "link": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
-   "summary": "Watch Sky Sports F1's funniest moments of 2026!",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426364.jpg?20261206170148",
-   "date": "2026-12-08T06:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/07/f1-2026-awards-kimi-antonelli-was-assured-aggressive-and-a-revelation-in-mercedes-double",
-   "title": "F1 2026 awards: Kimi Antonelli was assured, aggressive and a revelation in Mercedes double",
-   "link": "https://www.theguardian.com/sport/2026/dec/07/f1-2026-awards-kimi-antonelli-was-assured-aggressive-and-a-revelation-in-mercedes-double",
-   "summary": "The young Italian was a sensation for Mercedes but was not the only story in a stellar and at times controversial 2026 F1 season World champion in only his second F1 season aged 20, Kimi Antonelli has been a revelation…",
-   "image": "https://i.guim.co.uk/img/media/0aa9d4544234c6264e75630708d5815841d84c02/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97abf83cbbf92667c6627114653dd40c",
-   "date": "2026-12-07T20:00:39.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=_95aLN4dezE",
-   "title": "GP On 'Relentless' Verstappen | Abu Dhabi GP Review | F1 Nation Podcast",
-   "link": "https://www.youtube.com/watch?v=_95aLN4dezE",
-   "summary": "AWS - Global AI Partner of F1 - sponsors this episode of F1 Nation Gianpiero Lambiase tells Tom Clarkson, Jolyon Palmer and James Hinchcliffe the inside story of Max Verstappen's fightback victory in the final race of…",
-   "image": "https://i4.ytimg.com/vi/_95aLN4dezE/hqdefault.jpg",
-   "date": "2026-12-07T18:00:16.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
