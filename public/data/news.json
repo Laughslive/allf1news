@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-14T09:47:48.581Z",
+ "updated": "2026-12-14T10:17:47.308Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+   "title": "Vasseur resigns as Ferrari team boss after difficult season",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+   "date": "2026-12-14T10:08:56.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
    "title": "Ferrari announce shock resignation of Vasseur as team boss",
@@ -17,19 +27,19 @@
    "type": "news"
   },
   {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-   "title": "Vasseur resigns as Ferrari team boss",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
-   "date": "2026-12-14T09:40:34.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "id": "https://f1i.com/news/580268-breaking-vasseur-resigns-as-ferrari-team-principal-with-immediate-effect.html",
+   "title": "BREAKING: Fred Vasseur resigns as Ferrari team principal!",
+   "link": "https://f1i.com/news/580268-breaking-vasseur-resigns-as-ferrari-team-principal-with-immediate-effect.html",
+   "summary": "In a seismic off-season development, Ferrari has announced that Team Principal and General Manager Fred Vasseur has resigned... The post BREAKING: Fred Vasseur resigns as Ferrari team principal! appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1328307_1200px.jpg",
+   "date": "2026-12-14T09:39:46.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
    "id": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
-   "title": "Fred Vasseur resigns as Ferrari F1 team principal over \"personal reasons\"",
+   "title": "Fred Vasseur resigns as Ferrari F1 team principal",
    "link": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
    "summary": "Fred Vasseur has resigned as Ferrari F1 team principal.",
    "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1418893_hires.jpg?width=1200",
@@ -116,10 +126,21 @@
    "type": "news"
   },
   {
+   "id": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
+   "title": "Vasseur resigns as Ferrari team principal | Formula 1",
+   "link": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
+   "summary": "Ferrari team principal Frederic Vasseur has resigned his position with immediate effect, citing \"personal reasons\".",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-28-13-14-01-3-15-japan-gp-2026-saturday_fc656068-2f6e-488d-9bdb-98d3ab59490a.jpg",
+   "date": "2026-12-14T09:21:09.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
    "id": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
    "title": "Vasseur resigns as Ferrari team principal",
    "link": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
-   "summary": "Fred Vasseur has resigned from his role as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
+   "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
    "image": "https://e0.365dm.com/26/09/1920x1080/skysports-ferrari-frederic-vasseur_7363897.jpg?20260929110534",
    "date": "2026-12-14T09:21:00.000Z",
    "source": "Sky Sports",
@@ -130,22 +151,11 @@
    "id": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
    "title": "BREAKING: Fred Vasseur quits as Ferrari Team Principal",
    "link": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
-   "summary": "Ferrari has announced that its Formula 1 Team Principal Fred Vasseur has resigned from his post, effective immediately. More to follow… The post BREAKING: Fred Vasseur quits as Ferrari Team Principal appeared first on…",
+   "summary": "Ferrari has announced that its Formula 1 Team Principal Fred Vasseur has resigned from his post, effective immediately. The Frenchman joined the Scuderia in 2023, and in that time, oversaw two second-place finishes in…",
    "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-1-300x169.webp",
    "date": "2026-12-14T09:19:13.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
-   "title": "Staff revolt prompts Aston Martin to terminate Ondas partnership",
-   "link": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
-   "summary": "Less than a month after unveiling a high-profile commercial alliance, the Aston Martin Aramco F1 team has abruptly...",
-   "image": "https://f1i.com/wp-content/uploads/2026/10/aston-martin-alonso-scaled.jpg",
-   "date": "2026-12-14T09:12:57.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -179,6 +189,17 @@
    "date": "2026-12-14T08:54:58.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
+   "title": "Staff revolt prompts Aston Martin to terminate Ondas partnership",
+   "link": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
+   "summary": "Less than a month after unveiling a high-profile commercial alliance, the Aston Martin Aramco F1 team has abruptly...",
+   "image": "https://f1i.com/wp-content/uploads/2026/10/aston-martin-alonso-scaled.jpg",
+   "date": "2026-12-14T08:51:57.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5491,28 +5512,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112263/1/martin-brundle-weighs-lando-norris-penalty-cost-mclaren-p3",
-   "title": "Martin Brundle weighs in on Lando Norris penalty that cost McLaren P3",
-   "link": "https://www.crash.net/f1/news/1112263/1/martin-brundle-weighs-lando-norris-penalty-cost-mclaren-p3",
-   "summary": "Martin Brundle believes a 'credible argument' could be made for either outcome of the FIA stewards' investigation into Lando Norris at the Abu Dhabi Grand Prix",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459567_hires.jpg?width=1200",
-   "date": "2026-12-08T11:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580017-vasseur-ferrari-paid-the-price-for-putting-chassis-over-engine-in-2026.html",
-   "title": "Vasseur: Ferrari ‘paid the price’ for putting chassis over engine in 2026",
-   "link": "https://f1i.com/news/580017-vasseur-ferrari-paid-the-price-for-putting-chassis-over-engine-in-2026.html",
-   "summary": "With the dust settling on the 2026 Formula 1 finale in Abu Dhabi, Ferrari team principal Fred Vasseur...",
-   "image": "https://f1i.com/wp-content/uploads/2026/10/XPB_1443446_1200px.jpg",
-   "date": "2026-12-08T10:53:45.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
   }
  ]
 }
