@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-14T15:47:41.094Z",
+ "updated": "2026-12-14T16:17:41.957Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/14/benedetto-vigna-f1-ferrari/",
+   "title": "Who is Benedetto Vigna, interim Ferrari F1 Team Principal?",
+   "link": "https://www.motorsportweek.com/2026/12/14/benedetto-vigna-f1-ferrari/",
+   "summary": "Motorsport Week takes a look at the man who is set to become Ferrari's interim boss after Fred Vasseur resigned from his F1 Team Principal role. The post Who is Benedetto Vigna, interim Ferrari F1 Team Principal?…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Vigna-F1-Ferrari-300x169.webp",
+   "date": "2026-12-14T16:03:17.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
+   "title": "Antonelli video sparks fan backlash as Aston Martin staff in quit shock - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
+   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1672c75429ea95cc5d60560161695da714ea8359.jpg",
+   "date": "2026-12-14T15:51:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/isack-hadjar-admits-hes-more-addicted-to-competition-than-driving-an-f1-car-inspired-by-rafael-nadal/10882102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How Rafael Nadal helped Isack Hadjar understand his competitive F1 mindset",
+   "link": "https://www.motorsport.com/f1/news/isack-hadjar-admits-hes-more-addicted-to-competition-than-driving-an-f1-car-inspired-by-rafael-nadal/10882102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ask most Formula 1 drivers what keeps them coming back to the grid, and the answer usually centres on raw speed or silverware. For Red Bull Racing’s Isack Hadjar, the pull runs deeper - and he credits a 22-time tennis…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Ba6/s6/isack-hadjar-red-bull-racing-a10882102-b707-2.jpg",
+   "date": "2026-12-14T15:48:24.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/14/f1-broadcasting-giant-pulls-out/",
    "title": "Broadcasting powerhouse set to pull out of F1 rights battle – reports",
@@ -321,17 +354,6 @@
    "date": "2026-12-14T11:37:33.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
-   "title": "Antonelli video sparks fan backlash as Aston Martin staff in quit shock - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/",
-   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1672c75429ea95cc5d60560161695da714ea8359.jpg",
-   "date": "2026-12-14T11:36:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5486,28 +5508,6 @@
    "date": "2026-12-08T20:20:35.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
-   "link": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors'…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-08T20:18:25.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
-   "link": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors'…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-08T20:15:35.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
