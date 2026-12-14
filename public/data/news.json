@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-14T07:17:41.997Z",
+ "updated": "2026-12-14T07:47:49.745Z",
  "failed": [
   "The Race",
+  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
+   "title": "Claire Williams sends message after major F1 2027 TV change confirmed",
+   "link": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
+   "summary": "Former Williams F1 boss Claire Williams has described her stint as a Channel 4 F1 pundit as \"one of my favourite pieces of work.\" It comes after it emerged that the broadcaster will stop producing...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/18102302/claire-williams-f1-2026-italian-grand-prix-2019-monza-120x120.jpg",
+   "date": "2026-12-14T07:43:25.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094196/f1-liam-lawson-lewis-hamilton-music-team-up-stress/",
    "title": "Liam Lawson reveals Lewis Hamilton talks over unlikely partnership",
@@ -5504,17 +5516,6 @@
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/oZuhCQAJiVQ",
-   "title": "A Sub-Two-Second Pit Stop At The Season Finale?! 🤯",
-   "link": "https://www.youtube.com/shorts/oZuhCQAJiVQ",
-   "summary": "Williams became just the second team to score a DHL Fastest Pit Stop under the two-second mark in 2026! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
-   "image": "https://i4.ytimg.com/vi/oZuhCQAJiVQ/hqdefault.jpg",
-   "date": "2026-12-07T16:22:56.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
