@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-13T23:47:48.019Z",
+ "updated": "2026-12-14T05:47:47.442Z",
  "failed": [
   "The Race",
-  "RaceFans"
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
+   "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
+   "summary": "Lewis Hamilton had his say after Ferrari boss Fred Vasseur declared a breakthrough in performance and collaboration.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12124416/lewis-hamilton-ferrari-abu-dhabi-gp-2026-planetf1-120x120.jpg",
+   "date": "2026-12-14T05:40:07.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/aston-martin-sponsor-ondas-backlash",
    "title": "Aston Martin takes immediate action after sponsor backlash",
@@ -5504,17 +5515,6 @@
    "date": "2026-12-07T15:46:17.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
-   "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
-   "link": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
-   "summary": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole…",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-red-bull-mclaren_7427166.jpg?20261207150507",
-   "date": "2026-12-07T15:40:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
