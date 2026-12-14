@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-14T08:47:45.316Z",
+ "updated": "2026-12-14T09:17:40.946Z",
  "failed": [
   "The Race"
  ],
  "items": [
   {
+   "id": "https://www.planetf1.com/features/best-grand-prix-f1-2026-championship",
+   "title": "Best Grand Prix of the F1 2026 championship",
+   "link": "https://www.planetf1.com/features/best-grand-prix-f1-2026-championship",
+   "summary": "Why F1's \"unmitigated disaster\" was the best Grand Prix of the season, or should Las Vegas take the honours?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/21174907/f1-spanish-gp-madrid-start-planetf1-120x120.jpg",
+   "date": "2026-12-14T09:01:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/",
    "title": "Aston Martin cancels deal with “global partner” Ondas after less than a month | Formula 1",
    "link": "https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/",
-   "summary": "Aston Martin has cancelled its sponsorship deal with Israeli arms manufacturer Ondas following public criticism.",
+   "summary": "Aston Martin has cancelled its sponsorship deal with arms manufacturer Ondas following public criticism and reports some staff had quit.",
    "image": "https://www.racefans.net/wp-content/uploads/2026/12/aston-martin-odas.jpg",
    "date": "2026-12-14T08:46:16.000Z",
    "source": "RaceFans",
@@ -151,6 +162,17 @@
    "id": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
    "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
    "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+   "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
+   "date": "2026-12-13T20:59:13.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
+   "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
+   "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
    "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
    "date": "2026-12-13T20:59:13.000Z",
@@ -402,7 +424,7 @@
   },
   {
    "id": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
-   "title": "‘Frustration, pain, tears’: Hadjar unfiltered look back at his rise",
+   "title": "‘Frustration, pain, tears’: Hadjar's unfiltered look back at his rise",
    "link": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
    "summary": "Sitting in the pressurized hot seat alongside Max Verstappen at Red Bull Racing has broken many young drivers,...",
    "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1166532_1200px.jpg",
@@ -5492,28 +5514,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
-   "link": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "With three consecutive podium finishes, Oscar Piastri ended the 2026 Formula 1 season on a strong note. The closing stages of the season offer hope, although the question remains as to how much better things could have…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg",
-   "date": "2026-12-07T17:49:53.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-   "title": "Final F1 2026 team-mate head-to-heads scores",
-   "link": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-   "summary": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams.",
-   "image": "https://e2.365dm.com/26/03/1920x1080/skysports-f1-f1-2026-f1-field_7186813.jpg?20260309102551",
-   "date": "2026-12-07T17:47:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
   }
  ]
 }
