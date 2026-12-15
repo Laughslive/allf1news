@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-15T20:17:41.425Z",
+ "updated": "2026-12-15T20:47:44.531Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
+   "title": "Fred Vasseur Ferrari exit details emerge as F1 insider says Maranello left stunned",
+   "link": "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
+   "summary": "Fred Vasseur is out as team principal at Ferrari, and his shock exit left Maranello stunned, according to F1 insider Lawrence Barretto.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/53f01ebc2c80d346029d0fc6f342b04e8c670ac3.jpg",
+   "date": "2026-12-15T20:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
    "title": "Ferrari team principal favourite emerges as Hamilton reacts to Vasseur exit – round-up",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-10T11:51:12.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/",
-   "title": "FIA confirms new power units for 2030 will feature 100kW Overtake Mode | Formula 1",
-   "link": "https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/",
-   "summary": "The FIA World Motor Sport Council has approved F1's new engine formula for 2030 including a 100kW Overtake Mode and 35kg weight reduction.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-22-09-04-27-2-SI202611220087.jpg",
-   "date": "2026-12-10T11:39:20.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
