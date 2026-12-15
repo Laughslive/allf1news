@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-15T09:17:42.753Z",
+ "updated": "2026-12-15T09:47:40.509Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/david-coulthard-hamilton-leclerc-ferrari-warning",
+   "title": "David Coulthard issues Ferrari warning after ‘horrible’ situation",
+   "link": "https://www.planetf1.com/news/david-coulthard-hamilton-leclerc-ferrari-warning",
+   "summary": "Ferrari's driver management was questionable at times in 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14161831/IMAGE-WITH-COLOUR-NEON-57-120x120.jpg",
+   "date": "2026-12-15T09:31:34.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
+   "title": "Martin Brundle delivers verdict on Fred Vasseur’s shock Ferrari exit",
+   "link": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
+   "summary": "Martin Brundle reacts to the news of Fred Vasseur's Ferrari resignation.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447828_hires.jpg?width=1200",
+   "date": "2026-12-15T09:18:01.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/worst-grand-prix-f1-2026-championship",
    "title": "Worst race of 2026: False Vegas hope, Spa sacrilege, double Madrid vote",
@@ -24,6 +46,17 @@
    "date": "2026-12-15T09:00:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580300-browns-reflects-on-mclarens-rollercoaster-2026-campaign.html",
+   "title": "Browns reflects on McLaren’s rollercoaster 2026 campaign",
+   "link": "https://f1i.com/news/580300-browns-reflects-on-mclarens-rollercoaster-2026-campaign.html",
+   "summary": "Defending a championship double in 2026 was never going to be a straightforward affair for McLaren, especially when...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1452542_1200px.jpg",
+   "date": "2026-12-15T08:53:09.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5470,39 +5503,6 @@
    "date": "2026-12-09T13:11:24.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094023/f1-2027-grand-prix-race-times-revealed-night-race-returns/",
-   "title": "F1 2027 grand prix race times revealed as night race returns",
-   "link": "https://www.gpfans.com/en/f1-news/1094023/f1-2027-grand-prix-race-times-revealed-night-race-returns/",
-   "summary": "With the 2026 F1 season wrapped up, all of the focus is on 2027, with the FIA having now confirmed the start times for all grands prix next season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3c897453ba9f9fef5730015a691157b46a795807.jpg",
-   "date": "2026-12-09T12:59:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/580125-one-size-does-not-fit-all-at-mercedes.html",
-   "title": "One size does not fit all at Mercedes",
-   "link": "https://f1i.com/images/580125-one-size-does-not-fit-all-at-mercedes.html",
-   "summary": "George Russell and Kimi Antonelli wrapped up their 2026 campaign under the Yas Marina floodlights with an end-of-season...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta.to_954555199_18666242569051576_9069547257883743543_n.jpg.webp",
-   "date": "2026-12-09T12:30:40.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112297/1/2027-f1-race-start-times-revealed",
-   "title": "2027 F1 race start times revealed",
-   "link": "https://www.crash.net/f1/news/1112297/1/2027-f1-race-start-times-revealed",
-   "summary": "The FIA has revealed the start times for every race in 2027",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458164_hires.jpg?width=1200",
-   "date": "2026-12-09T12:24:23.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
