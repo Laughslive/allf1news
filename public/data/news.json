@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-15T07:17:40.451Z",
+ "updated": "2026-12-15T08:17:40.593Z",
  "failed": [
   "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094252/christian-horner-backed-ferrari-lewis-hamilton-new-boss/",
+   "title": "Christian Horner backed to take over as Lewis Hamilton's new Ferrari boss",
+   "link": "https://www.gpfans.com/en/f1-news/1094252/christian-horner-backed-ferrari-lewis-hamilton-new-boss/",
+   "summary": "Bernie Ecclestone has backed former Red Bull chief Christian Horner to replace Fred Vasseur at Ferrari and become Lewis Hamilton's new boss.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d63b9404c66255aca635eece98d2cd28e3a45c6.jpg",
+   "date": "2026-12-15T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
    "title": "Ferrari name Fred Vasseur replacement after shock resignation",
@@ -5495,18 +5505,6 @@
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
-   "title": "Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar | Brief",
-   "link": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
-   "summary": "Add the 2027 F1 session start times to your calendar",
-   "image": "",
-   "date": "2026-12-09T11:46:46.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news",
-   "noImage": true
   }
  ]
 }
