@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-15T10:17:46.182Z",
+ "updated": "2026-12-15T10:47:48.296Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580304-chandhok-ferrari-must-consult-hamilton-on-vasseurs-successor.html",
+   "title": "Chandhok: Ferrari must consult Hamilton on Vasseur’s successor",
+   "link": "https://f1i.com/news/580304-chandhok-ferrari-must-consult-hamilton-on-vasseurs-successor.html",
+   "summary": "Maranello is once again staring into a leadership void, and Sky Sports F1 analyst Karun Chandhok has a...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1415404_1200px.jpg",
+   "date": "2026-12-15T10:06:48.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
    "title": "Martin Brundle ignored by Christian Horner after text suggesting Ferrari move",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-09T14:02:59.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/williams-f1-team-announce-new-academy-driver-for-british-f4/",
-   "title": "Williams F1 Team announce new academy driver for British F4",
-   "link": "https://www.motorsportweek.com/2026/12/09/williams-f1-team-announce-new-academy-driver-for-british-f4/",
-   "summary": "Williams Formula 1 team has announced Klara Kowalczyk as the newest member of its driver academy, with the team supporting her entry into British F4. The post Williams F1 Team announce new academy driver for British F4…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Klara-Wiliams-Academy-300x169.webp",
-   "date": "2026-12-09T14:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
