@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-15T19:17:41.721Z",
+ "updated": "2026-12-15T19:47:45.662Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/jack-doohan-haas-f1-2027-reserve-driver",
+   "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test",
+   "link": "https://www.planetf1.com/news/jack-doohan-haas-f1-2027-reserve-driver",
+   "summary": "Jack Doohan spent the 2026 season as Haas's reserve driver.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15102803/jack-doohan-haas-f1-2026-brazilian-grand-prix-120x120.jpg",
+   "date": "2026-12-15T19:19:55.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/15/lewis-hamilton-charles-leclerc-vasseur-ferrari-f1-exit/",
    "title": "Bernie Ecclestone makes bold Ferrari F1 claim amid Fred Vasseur departure",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-10T11:27:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
-   "link": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Red Bull and McLaren may be locked in an off-track dispute over third place in the 2026 constructors’ championship, but team principal Laurent Mekies had nothing but respect for how Woking played its hand at Yas Marina…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL5g90/s6/oscar-piastri-mclaren-max-vers-a10881909-b707-2.jpg",
-   "date": "2026-12-10T10:51:40.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
