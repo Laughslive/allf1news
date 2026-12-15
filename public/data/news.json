@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-15T06:17:54.353Z",
+ "updated": "2026-12-15T06:47:42.131Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fia-steward-jobs",
+   "title": "Wanted: Permanent FIA steward as job advert emerges ahead of key F1 2027 change",
+   "link": "https://www.planetf1.com/news/fia-steward-jobs",
+   "summary": "Formula 1 will begin a phased introduction of permanent stewards in 2027.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/02082612/fia-logo-bahrain-gp-penalty-120x120.jpg",
+   "date": "2026-12-15T06:47:03.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094256/f1-news-today-lewis-hamilton-ferrari-mercedes-fred-vasseur-exit-maranello/",
+   "title": "Lewis Hamilton summoned to Ferrari as Mercedes release statement - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094256/f1-news-today-lewis-hamilton-ferrari-mercedes-fred-vasseur-exit-maranello/",
+   "summary": "Lewis Hamilton and Charles Leclerc made an appearance to address Ferrari employees just hours after Fred Vasseur departed as F1 team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61eb9e6da80ba0041d189e119736e9f44958f787.jpg",
+   "date": "2026-12-15T06:29:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
    "title": "Lewis Hamilton’s blunt Christian Horner admission resurfaces amid Ferrari rumours",
@@ -5482,28 +5504,6 @@
    "date": "2026-12-09T11:27:20.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lando-norris-explains-mclaren-strategy",
-   "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty",
-   "link": "https://www.planetf1.com/news/lando-norris-explains-mclaren-strategy",
-   "summary": "Did McLaren mess up?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/07134802/IMAGE-WITH-COLOUR-NEON-32-120x120.jpg",
-   "date": "2026-12-09T11:01:13.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/mclaren-decision-abu-dhabi-penalty/",
-   "title": "McLaren makes decision after costly Lando Norris Abu Dhabi F1 penalty",
-   "link": "https://www.motorsportweek.com/2026/12/09/mclaren-decision-abu-dhabi-penalty/",
-   "summary": "McLaren were deliberating whether it would take action after it lost third place in the Constructors' title.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-Abu-Dhabi-F1-300x169.webp",
-   "date": "2026-12-09T10:57:57.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
