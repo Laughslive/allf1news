@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-15T21:17:49.250Z",
+ "updated": "2026-12-15T21:47:40.775Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094295/f1-star-sergio-perez-max-verstappen-red-bull-title-favourites-2027/",
+   "title": "F1 star insists Max Verstappen and Red Bull will be the team to beat in 2027",
+   "link": "https://www.gpfans.com/en/f1-news/1094295/f1-star-sergio-perez-max-verstappen-red-bull-title-favourites-2027/",
+   "summary": "Sergio Perez has backed his old team and team-mate to return to the pinnacle of F1 next season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5245387a1a077a1f4aac57d94425b253de8a9ec6.jpg",
+   "date": "2026-12-15T21:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
    "title": "Fred Vasseur Ferrari exit details emerge as F1 insider says Maranello left stunned",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-10T12:07:43.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580152-fia-sets-friday-hearing-for-mclarens-10m-right-of-review-gamble.html",
-   "title": "FIA sets Friday hearing for McLaren’s $10M right of review gamble",
-   "link": "https://f1i.com/news/580152-fia-sets-friday-hearing-for-mclarens-10m-right-of-review-gamble.html",
-   "summary": "The FIA has confirmed that it will convene a virtual hearing on Friday, December 11, at 11:00 CET...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308536850-scaled.jpg",
-   "date": "2026-12-10T11:51:12.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
