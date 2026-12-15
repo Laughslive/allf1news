@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-15T06:47:42.131Z",
+ "updated": "2026-12-15T07:17:40.451Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
+   "title": "Ferrari name Fred Vasseur replacement after shock resignation",
+   "link": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
+   "summary": "Ferrari have revealed who will lead their F1 team through the offseason, after the stunning resignation of Fred Vasseur on Monday morning.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/574e524f03dbb7688c94d2cc6dcdde30fc99ec5a.jpg",
+   "date": "2026-12-15T07:15:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/aston-martin-ondas-statement",
+   "title": "Controversial Aston Martin partner issues statement after sudden split",
+   "link": "https://www.planetf1.com/news/aston-martin-ondas-statement",
+   "summary": "Ondas speaks out.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14130103/IMAGE-WITH-COLOUR-NEON-55-120x120.jpg",
+   "date": "2026-12-15T07:05:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fia-steward-jobs",
    "title": "Wanted: Permanent FIA steward as job advert emerges ahead of key F1 2027 change",
@@ -5483,28 +5507,6 @@
    "sourceUrl": "https://www.racefans.net",
    "type": "news",
    "noImage": true
-  },
-  {
-   "id": "https://www.planetf1.com/news/colton-herta-indianapolis-500-team-penske",
-   "title": "Colton Herta reveals next step after losing out on Cadillac F1 seat",
-   "link": "https://www.planetf1.com/news/colton-herta-indianapolis-500-team-penske",
-   "summary": "Colton Herta has had his next step revealed, after missing out on a Cadillac seat for 2027.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/03/23134323/colton-herta-hitech-melbourne-2026-planetf1-120x120.jpg",
-   "date": "2026-12-09T11:45:17.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role",
-   "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
-   "link": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role",
-   "summary": "Alex Dunne's Formula 2 championship has given Alpine fresh reason to reconsider his future, but does the Irishman have other ambitions...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09111011/rodin-alex-dunne-alpine-2026-abu-dhabi-grand-prix-120x120.jpg",
-   "date": "2026-12-09T11:27:20.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
   }
  ]
 }
