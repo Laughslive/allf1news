@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-15T19:47:45.662Z",
+ "updated": "2026-12-15T20:17:41.425Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
+   "title": "Ferrari team principal favourite emerges as Hamilton reacts to Vasseur exit – round-up",
+   "link": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
+   "summary": "Off-season? What off-season? Your latest dose of F1 news is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/01092429/f1-ferrari-logo-2026-planetf1-120x120.jpg",
+   "date": "2026-12-15T20:02:02.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094287/f1-ferrari-fred-vasseur-replacements-christian-horner-andrea-stella-lewis-hamilton/",
+   "title": "7 potential replacements for Fred Vasseur as Ferrari's team principal",
+   "link": "https://www.gpfans.com/en/f1-news/1094287/f1-ferrari-fred-vasseur-replacements-christian-horner-andrea-stella-lewis-hamilton/",
+   "summary": "Who said the F1 off-season was quiet? The first weekend after the racing action wrapped up we had twin mini-scandals (Aston Martin’s Israeli military drone sponsor and Kimi Antonelli’s video message), before Monday…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c921df1ca932124a4ea5eafc7262161c8173b18d.jpg",
+   "date": "2026-12-15T19:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
+   "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Cadillac F1 executives Marc Hynes and Pat Symonds have both left the US outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+   "date": "2026-12-15T19:46:11.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/jack-doohan-haas-f1-2027-reserve-driver",
    "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-10T11:39:20.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/fia-f1-v8-meeting/",
-   "title": "FIA makes major decision on mooted V8 return to F1 after crucial meeting",
-   "link": "https://www.motorsportweek.com/2026/12/10/fia-f1-v8-meeting/",
-   "summary": "The FIA World Motor Sport Council has met to formally decide the fate of its president's vision to bring V8s back to Formula 1. The post FIA makes major decision on mooted V8 return to F1 after crucial meeting appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2025/04/XPB_1265839_HiRes-2-300x169.webp",
-   "date": "2026-12-10T11:30:50.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge",
-   "title": "F1's V8 return for 2030 confirmed as key framework details emerge",
-   "link": "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge",
-   "summary": "F1 will return to V8 engines in 2030 after the power unit framework was rubber-stamped.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459730_hires.jpg?width=1200",
-   "date": "2026-12-10T11:27:18.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094038/f1-christian-horner-return-ferrari-cadillac-red-bull-every-team/",
-   "title": "Christian Horner wants an F1 return, here's his chance at everyteam",
-   "link": "https://www.gpfans.com/en/f1-news/1094038/f1-christian-horner-return-ferrari-cadillac-red-bull-every-team/",
-   "summary": "The 2026 season was the first full F1 campaign without Christian Horner since Michael Schumacher won his final world championship.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
-   "date": "2026-12-10T11:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
