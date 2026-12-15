@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-15T11:28:14.373Z",
+ "updated": "2026-12-15T11:47:44.903Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/15/martin-brundle-christian-horner-ferrari/",
+   "title": "Martin Brundle urges Christian Horner action on Ferrari vacancy with text message revelation",
+   "link": "https://www.motorsportweek.com/2026/12/15/martin-brundle-christian-horner-ferrari/",
+   "summary": "Christian Horner has been linked with the Ferrari job for years, and he's been urged to \"go for it\" now its available. The post Martin Brundle urges Christian Horner action on Ferrari vacancy with text message…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Brundle-Horner-F1-300x169.webp",
+   "date": "2026-12-15T11:29:10.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094250/f1-supremo-bernie-ecclestone-warns-lewis-hamilton-ferrari-fred-vasseur-exit/",
    "title": "F1 supremo warns Lewis Hamilton after Fred Vasseur's Ferrari exit: 'Nobody has ever done that'",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-09T14:59:29.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094018/f1-academy-champion-daughter-ella-hakkinen-mclaren-driver/",
-   "title": "F1 champion's daughter confirmed for McLaren F1 Academy seat",
-   "link": "https://www.gpfans.com/en/f1-news/1094018/f1-academy-champion-daughter-ella-hakkinen-mclaren-driver/",
-   "summary": "McLaren have announced that one of their most exciting young drivers will head to race in F1 Academy in 2027.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b582fd1cb7d9780b6a0a218b028abb4f02ba7b80.jpg",
-   "date": "2026-12-09T14:56:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
