@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-15T16:47:49.707Z",
+ "updated": "2026-12-15T17:17:49.828Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
+   "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
+   "link": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
+   "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Historic/GettyImages-2231351521.webp",
+   "date": "2026-12-15T17:17:49.048Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/15/ferrari-f1-team-principal-contender/",
+   "title": "Surprise contender emerges as favourite for Ferrari F1 hot seat",
+   "link": "https://www.motorsportweek.com/2026/12/15/ferrari-f1-team-principal-contender/",
+   "summary": "Several names have already been touted to replace Fred Vasseur at Ferrari, and now one appears to be the clear favourite. The post Surprise contender emerges as favourite for Ferrari F1 hot seat appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-F1--300x169.webp",
+   "date": "2026-12-15T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Ferrari drivers react to Vasseur's exit",
+   "link": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg",
+   "date": "2026-12-15T16:59:28.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
+   "title": "Charles Leclerc releases statement after Fred Vasseur leaves Ferrari",
+   "link": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
+   "summary": "Charles Leclerc issues statement in the wake of Fred Vasseur's Ferrari exit.",
+   "image": "https://www.crash.net/sites/default/files/2026-09/xpb_1428728_hires.jpg?width=1200",
+   "date": "2026-12-15T16:57:18.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
+   "date": "2026-12-15T16:57:11.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
@@ -14,6 +69,17 @@
    "date": "2026-12-15T16:42:19.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
+   "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
+   "link": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
+   "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7433911.jpg?20261215164806",
+   "date": "2026-12-15T16:40:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -267,17 +333,6 @@
    "date": "2026-12-15T14:41:36.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton reacts to Fred Vasseur’s Ferrari F1 exit",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
-   "date": "2026-12-15T14:38:23.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   },
   {
@@ -5448,61 +5503,6 @@
    "date": "2026-12-10T09:13:34.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
-   "link": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026. This year F1 introduced its latest regulation…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74krG2/s6/lewis-hamilton-ferrari.jpg",
-   "date": "2026-12-10T09:05:23.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112304/1/f1s-highest-paid-drivers-2026-revealed-where-max-verstappen-lewis-hamilton-and",
-   "title": "F1’s highest-paid drivers in 2026 revealed: Where Max Verstappen, Lewis Hamilton and Kimi Antonelli rank?",
-   "link": "https://www.crash.net/f1/news/1112304/1/f1s-highest-paid-drivers-2026-revealed-where-max-verstappen-lewis-hamilton-and",
-   "summary": "Forbes has revealed the highest-paid F1 drivers in 2026, including new world champion Kimi Antonelli.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1450533_hires.jpg?width=1200",
-   "date": "2026-12-10T09:01:55.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/f1-2026-driver-ratings-averages-midfield",
-   "title": "F1 2026 season driver ratings part 1 – Isack Hadjar falls outside top 10",
-   "link": "https://www.planetf1.com/features/f1-2026-driver-ratings-averages-midfield",
-   "summary": "We have calculated our full F1 2026 season driver ratings, so here is where the bottom half of our average scorers ranked.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09173315/isack-hadjar-earphones-cooling-vest-planetf1-120x120.jpg",
-   "date": "2026-12-10T09:01:49.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094032/f1-champion-damon-hill-defends-lewis-hamilton-elon-musk-argument/",
-   "title": "F1 champion offers passionate defence of Lewis Hamilton after Elon Musk fallout",
-   "link": "https://www.gpfans.com/en/f1-news/1094032/f1-champion-damon-hill-defends-lewis-hamilton-elon-musk-argument/",
-   "summary": "Former Williams star and F1 champion Damon Hill has defended Lewis Hamilton after criticism from Twitter owner Elon Musk.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3fc588522ea207fd04604519dfc5f324a9ab5e4c.jpg",
-   "date": "2026-12-10T08:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/helmut-marko-hits-back-lewis-hamilton-red-bull-dig-ferrari",
-   "title": "Helmut Marko hits back at Lewis Hamilton after ‘rid of the old guy’ jab",
-   "link": "https://www.planetf1.com/news/helmut-marko-hits-back-lewis-hamilton-red-bull-dig-ferrari",
-   "summary": "Helmut Marko has fired back at Lewis Hamilton with a pointed Ferrari dig...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05172227/lewis-hamilton-ferrari-helmut-marko-red-bull-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
-   "date": "2026-12-10T07:57:54.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
