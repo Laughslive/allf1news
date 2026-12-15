@@ -1,12 +1,56 @@
 {
- "updated": "2026-12-15T14:47:41.151Z",
+ "updated": "2026-12-15T15:17:41.366Z",
  "failed": [
   "The Race"
  ],
  "items": [
   {
+   "id": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
+   "link": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lando Norris has revealed he no longer experiences the same levels of self-doubt following his 2025 Formula 1 world title: \"My lows are not as low.\" Norris won last year's world championship at the final round in Abu…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mxV6/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-15T15:03:33.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=R4rFolPz_sc",
+   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+   "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
+   "summary": "Alex Dunne proved that nothing is impossible on his way to the 2026 FIA Formula 2 Championship. It's all here, from daring overtakes to closely fought battles, the Alpine Academy Driver gave us plenty of fantastic…",
+   "image": "https://i3.ytimg.com/vi/R4rFolPz_sc/hqdefault.jpg",
+   "date": "2026-12-15T15:00:18.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-team-principal-massimo-rivola-charles-leclerc-quotes",
+   "title": "Ferrari team boss favourite told Charles Leclerc what he was missing in resurfaced quotes",
+   "link": "https://www.planetf1.com/news/ferrari-team-principal-massimo-rivola-charles-leclerc-quotes",
+   "summary": "Charles Leclerc knows one of the new Ferrari team principal candidates well.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15134249/charles-leclerc-massimo-rivola-120x120.jpg",
+   "date": "2026-12-15T14:59:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094275/f1-mclaren-boss-zak-brown-open-letter-papaya-family/",
+   "title": "McLaren boss pens emotive open letter to 'Papaya Family'",
+   "link": "https://www.gpfans.com/en/f1-news/1094275/f1-mclaren-boss-zak-brown-open-letter-papaya-family/",
+   "summary": "McLaren CEO Zak Brown has written an open letter to the team's fans at the end of a long 2026 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/526d9af674fd78b585e54a6baefdc32d1c553903.jpg",
+   "date": "2026-12-15T14:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
    "id": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
-   "title": "Toto Wolff gifts surprise trophy to FIA president at awards gala",
+   "title": "Toto Wolff gifts surprise trophy to FIA president Mohammed Ben Sulayem at awards gala",
    "link": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
    "summary": "FIA president Mohammed Ben Sulayem received his own trophy from Mercedes boss Toto Wolff.",
    "image": "https://www.crash.net/sites/default/files/2026-12/4c007e84-60ce-0e8a-e8be-c7f49bf25b48.jpg?width=1200",
@@ -123,6 +167,17 @@
    "date": "2026-12-15T13:55:13.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/15/hynes-and-symonds-depart-cadillac",
+   "title": "Hynes and Symonds depart Cadillac",
+   "link": "https://racer.com/2026/12/15/hynes-and-symonds-depart-cadillac",
+   "summary": "After team principal Graeme Lowdon left in the summer, Cadillac has had two more high profile exits with the departures of Marc Hynes and Pat Symonds.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt6aa251143c087da0/6b2148f6fd6e8e10cc294f32/GettyImages-2261401758.jpg?environment=live",
+   "date": "2026-12-15T13:53:10.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5447,61 +5502,6 @@
    "date": "2026-12-10T02:31:55.928Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-   "title": "Win 'encapsulated everything we've been through' – Lambiase",
-   "link": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-   "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years…",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308521591.webp",
-   "date": "2026-12-10T02:31:55.928Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
-   "link": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Oscar Piastri kept his composure in front of the post-race microphones at Yas Marina, but untelevised team radio from Sunday’s Abu Dhabi Grand Prix paints a far tenser picture inside the cockpit. Running an ambitious…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881792-b706-2.jpg",
-   "date": "2026-12-10T00:36:29.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
-   "link": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The Häkkinen surname is heading back to grand prix weekends in McLaren colours. On Tuesday, 8 December, McLaren Racing announced that Ella Häkkinen will contest the 2027 F1 Academy season in a Rodin Motorsport-run entry…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VWPy82/s6/mika-hakkinen-a10881794-b708-2.jpg",
-   "date": "2026-12-10T00:31:08.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton kept his post-race media tone measured at Yas Marina, but untelevised team radio from Sunday’s 2026 Abu Dhabi Grand Prix reveals just how sharply Ferrari’s strategy timing stung inside the cockpit…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZX7Y/s6/lewis-hamilton-ferrari-a10881796-b704-2.jpg",
-   "date": "2026-12-10T00:26:42.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Elon Musk doubles down on Lewis Hamilton row: “Where are they starving, bro?”",
-   "link": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Formula 1’s off-season had barely begun before Lewis Hamilton found himself locked in an escalating war of words with the world’s richest man. Fresh off labelling the seven-time world champion \"Hamilton, the hypocrite\"…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari-a10881805-b704-2.jpg",
-   "date": "2026-12-09T23:20:56.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
