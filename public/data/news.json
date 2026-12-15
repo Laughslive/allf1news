@@ -1,10 +1,97 @@
 {
- "updated": "2026-12-15T13:47:53.104Z",
+ "updated": "2026-12-15T14:17:42.920Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
+   "title": "How Antonelli’s season compares to other young champions'",
+   "link": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
+   "summary": "F1.com crunches the numbers to see how Kimi Antonelli's 2026 season – one in which he became the sport's youngest-ever World Champion – matches up to those who came before him.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Monaco___Qualifying/2280187692.webp",
+   "date": "2026-12-15T14:17:42.525Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
+   "link": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg",
+   "date": "2026-12-15T14:13:12.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580313-stroll-addresses-ocons-rumored-aston-martin-move.html",
+   "title": "Stroll addresses Ocon’s rumored Aston Martin move",
+   "link": "https://f1i.com/news/580313-stroll-addresses-ocons-rumored-aston-martin-move.html",
+   "summary": "Lance Stroll isn’t ruling out a potential reunion with his longtime friend Esteban Ocon at Aston Martin, though...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1404347_1200px.jpg",
+   "date": "2026-12-15T14:11:10.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/",
+   "title": "Social media: Hamilton pays tribute to Vasseur after his Ferrari exit | Brief",
+   "link": "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/",
+   "summary": "'My story wouldn't look the same without him': Hamilton on Vasseur",
+   "image": "https://www.racefans.net/wp-content/uploads/2025/03/racefansdotnet-24-03-22-04-07-00-3-250322_R02_CHINA_DP_EA019729_2326045b-c22d-4e75-9e19-d1713d584c32.jpg",
+   "date": "2026-12-15T14:09:48.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
+   "link": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
+   "date": "2026-12-15T14:00:10.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
+   "title": "Hamilton releases statement after Vasseur exit at Ferrari",
+   "link": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
+   "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ferrari-lewis-hamilton_7433769.jpg?20261215140751",
+   "date": "2026-12-15T13:57:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
+   "title": "Lewis Hamilton breaks silence on Fred Vasseur’s Ferrari resignation",
+   "link": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
+   "summary": "Lewis Hamilton responds in the wake of Fred Vasseur's shock exit from Ferrari.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460255_hires.jpg?width=1200",
+   "date": "2026-12-15T13:55:13.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/15/vasseur-is-out-at-ferrari-who-is-in-the-frame-to-replace-him-",
+   "title": "Vasseur is out at Ferrari. Who is in the frame to replace him?",
+   "link": "https://racer.com/2026/12/15/vasseur-is-out-at-ferrari-who-is-in-the-frame-to-replace-him-",
+   "summary": "Ferrari is on the hunt for a new team principal following Fred Vasseur's surprise resignation. Who are the likely contenders to take the reins of the Prancing Horse for 2027? RACER's Chris Medland breaks it down.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltec09fc04079ed11c/6b21456405d1bb9560f3775e/Screenshot_2026-12-15_at_8.47.24_AM.jpg?environment=live",
+   "date": "2026-12-15T13:48:36.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
    "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
@@ -5415,94 +5502,6 @@
    "date": "2026-12-09T20:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094021/f1-lewis-hamilton-elon-musk-criticism-instagram-response/",
-   "title": "Lewis Hamilton responds to Elon Musk criticism - 'I'm going to keep speaking up'",
-   "link": "https://www.gpfans.com/en/f1-news/1094021/f1-lewis-hamilton-elon-musk-criticism-instagram-response/",
-   "summary": "Lewis Hamilton has responded to criticism amplified by Twitter owner Elon Musk over his recent comments about the ongoing humanitarian crisis in Gaza and starving children worldwide.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0c55ce579034c1d1905fdc97b8ae1815037b2b5a.jpg",
-   "date": "2026-12-09T19:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/liam-lawson-qualifying-struggles-racing-bulls-warning",
-   "title": "Liam Lawson told to sharpen one key weakness after Arvid Lindblad challenge",
-   "link": "https://www.planetf1.com/news/liam-lawson-qualifying-struggles-racing-bulls-warning",
-   "summary": "\"We talk about being willing to learn, [and] Liam acknowledges that and wants to work on that.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/19033236/liam-lawson-press-conference-holding-mic-1-120x120.jpg",
-   "date": "2026-12-09T19:11:44.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=eDNx6UaAM0Q",
-   "title": "Chasing The Dream | 2026 Abu Dhabi Grand Prix | F2 Behind The Scenes",
-   "link": "https://www.youtube.com/watch?v=eDNx6UaAM0Q",
-   "summary": "The 2026 season comes to a close under the Yas Marina lights as Alex Dunne edges out Nikola Tsolov to secure the Formula 2 title. Watch the finale play out — complete with one last standout drive from Dino Beganovic and…",
-   "image": "https://i2.ytimg.com/vi/eDNx6UaAM0Q/hqdefault.jpg",
-   "date": "2026-12-09T19:00:22.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/f1-2026-season-review/",
-   "title": "F1 2026: The most unforgettable season to forget",
-   "link": "https://www.motorsportweek.com/2026/12/09/f1-2026-season-review/",
-   "summary": "Motorsport Week's Editor and Deputy Editor provide their own unique look at one of the most polarising but memorable Formula 1 seasons of all-time. The post F1 2026: The most unforgettable season to forget appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-2026-1-300x169.webp",
-   "date": "2026-12-09T19:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094030/f1-lance-stroll-aston-martin-desire-ralf-schumacher/",
-   "title": "Lance Stroll 'has no desire to be at Aston Martin' claims F1 insider",
-   "link": "https://www.gpfans.com/en/f1-news/1094030/f1-lance-stroll-aston-martin-desire-ralf-schumacher/",
-   "summary": "Lance Stroll has been a full-time F1 driver for ten years. Ralf Schumacher thinks that's probably enough.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d5b67e9db661709918819e6723ce8005f0c8fa7.jpg",
-   "date": "2026-12-09T18:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season",
-   "title": "'A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc",
-   "link": "https://www.skysports.com/f1/news/12433/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season",
-   "summary": "Jacques Villeneuve believes Charles Leclerc has been outmanoeuvred by a resurgent Lewis Hamilton at Ferrari, as the 1997 world champion reflected on the Scuderia's season and their prospects of a stronger 2027.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7428957.jpg?20261209163025",
-   "date": "2026-12-09T18:21:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-daytona-livery",
-   "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover",
-   "link": "https://www.planetf1.com/news/max-verstappen-daytona-livery",
-   "summary": "Remember that Red Bull can F1 livery from back in the day...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09175543/max-verstappen-red-bull-abu-dhabi-2026-planetf1-2-120x120.jpg",
-   "date": "2026-12-09T17:56:50.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fia-mclaren-hearing-date-95-million-lando-norris-penalty",
-   "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty",
-   "link": "https://www.planetf1.com/news/fia-mclaren-hearing-date-95-million-lando-norris-penalty",
-   "summary": "Lando Norris received a five-second penalty in Abu Dhabi.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/06184232/lando-norris-mclaren-fia-qatar-2026-planetf1-120x120.jpg",
-   "date": "2026-12-09T17:45:15.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
