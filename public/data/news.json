@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-15T12:17:44.780Z",
+ "updated": "2026-12-15T12:47:39.860Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/288489-rega-larger-than-life-and-a-real-darling-of-the-fans.html",
+   "title": "Regazzoni: Larger than life and a darling of the fans",
+   "link": "https://f1i.com/images/288489-rega-larger-than-life-and-a-real-darling-of-the-fans.html",
+   "summary": "On this day in 2006, Formula 1 mourned the loss of Clay Regazzoni, one of the sport's larger-than-life...",
+   "image": "https://f1i.com/wp-content/uploads/2019/12/Regazzoni_1974_Monaco_04_PHC.v1.jpg",
+   "date": "2026-12-15T12:45:31.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement",
    "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-09T16:44:09.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
-   "title": "Max Verstappen reveals ‘perfect send-off’ after emotional F1 Abu Dhabi GP win",
-   "link": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
-   "summary": "Max Verstappen mounted a sensational bid to win the F1 Abu Dhabi GP and was left visibly emotional by the outcome. The post Max Verstappen reveals ‘perfect send-off’ after emotional F1 Abu Dhabi GP win appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-F1-Abu-Dhabi-GP-3-300x169.webp",
-   "date": "2026-12-09T16:33:15.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
