@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-15T08:17:40.593Z",
+ "updated": "2026-12-15T08:47:41.482Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094243/fred-vasseur-timeline-ferrari-rise-fall-team-principal-resignation/",
+   "title": "The Fred Vasseur project: The rise and fall of Ferrari's latest team principal failure",
+   "link": "https://www.gpfans.com/en/f1-news/1094243/fred-vasseur-timeline-ferrari-rise-fall-team-principal-resignation/",
+   "summary": "When Fred Vasseur arrived ahead of the 2023 campaign, he became the fourth Ferrari team principal tasked with bringing the Scuderia back to championship-winning ways.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/449e787f34f5d044f7c3fa83de403c22ec7b7e65.jpg",
+   "date": "2026-12-15T08:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/bernie-ecclestone-lewis-hamilton-charles-leclerc-fred-vasseur-resigns",
+   "title": "Bernie Ecclestone points finger at Hamilton, Leclerc after Fred Vasseur resignation",
+   "link": "https://www.planetf1.com/news/bernie-ecclestone-lewis-hamilton-charles-leclerc-fred-vasseur-resigns",
+   "summary": "\"The one from Monaco was there for so many years and thought he could walk on water and finished up drowning.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15080130/fred-vasseur-lewis-hamilton-ferrari-f1-2026-resigns-120x120.jpg",
+   "date": "2026-12-15T08:41:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094252/christian-horner-backed-ferrari-lewis-hamilton-new-boss/",
    "title": "Christian Horner backed to take over as Lewis Hamilton's new Ferrari boss",
@@ -14,6 +35,17 @@
    "date": "2026-12-15T07:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/",
+   "title": "Ferrari comes up short as Hamilton’s better second season leads to clashes with Leclerc | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/",
+   "summary": "Lewis Hamilton's second season at Ferrari was much more successful but it brought him into conflict with Charles Leclerc and created headaches at Ferrari.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-24-07-05-16-10-48-6-260705_R09_GRANBRETAGNA_DP_FGO09157.jpg",
+   "date": "2026-12-15T07:15:06.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   },
   {
@@ -282,7 +314,7 @@
   },
   {
    "id": "https://www.racefans.net/2026/12/14/featured-comment-if-ferrari-hire-horner-would-hamilton-be-happy/",
-   "title": "Featured Comment: If Ferrari hire Horner, would Hamilton be happy? | Brief",
+   "title": "Featured Comment: If Ferrari hires Horner, would Hamilton be happy? | Brief",
    "link": "https://www.racefans.net/2026/12/14/featured-comment-if-ferrari-hire-horner-would-hamilton-be-happy/",
    "summary": "Would Hamilton want Horner in charge at Ferrari?",
    "image": "https://www.racefans.net/wp-content/uploads/2022/03/racefansdotnet-21-12-12-14-55-40-4.jpg",
@@ -5471,39 +5503,6 @@
    "date": "2026-12-09T11:59:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/fia-reveals-crucial-details-of-f1-2027-races/",
-   "title": "FIA reveals crucial details of F1 2027 races",
-   "link": "https://www.motorsportweek.com/2026/12/09/fia-reveals-crucial-details-of-f1-2027-races/",
-   "summary": "The FIA has confirmed the start times for all 24 Grands Prix for the 2027 Formula 1 season.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-2027-300x169.webp",
-   "date": "2026-12-09T11:49:58.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580119-bortoleto-insists-too-many-issues-at-the-end-cost-audi-p7.html",
-   "title": "Bortoleto insists ‘too many issues at the end’ cost Audi P7",
-   "link": "https://f1i.com/news/580119-bortoleto-insists-too-many-issues-at-the-end-cost-audi-p7.html",
-   "summary": "Gabriel Bortoleto lamented that \"too many issues at the end\" derailed Audi’s maiden Formula 1 campaign, capped by...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/gabroel-bortoleo.jpg",
-   "date": "2026-12-09T11:49:54.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP",
-   "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Max Verstappen and Gianpiero Lambiase closed out 11 seasons together with a storybook victory at the 2026 Abu Dhabi Grand Prix, yet minutes before lights out at Yas Marina, Red Bull’s pitwall mastermind feared they had…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6D1P9QG0/s6/max-verstappen-red-bull-racing-a10881487-b707-2.jpg",
-   "date": "2026-12-09T11:49:42.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
