@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-15T15:47:42.799Z",
+ "updated": "2026-12-15T16:17:41.979Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+   "title": "Red Bull confirm departure of Lambiase as new structure announced",
+   "link": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+   "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Practice/2298164615.webp",
+   "date": "2026-12-15T16:17:41.949Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/15/williams-50th-f1-anniversary-details/",
+   "title": "Williams reveals key detail in plans for 50th F1 anniversary celebrations",
+   "link": "https://www.motorsportweek.com/2026/12/15/williams-50th-f1-anniversary-details/",
+   "summary": "Williams will mark half-a-century in Formula 1 with a series of special events, starting in February.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Williams-celebration-300x169.webp",
+   "date": "2026-12-15T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
    "title": "Williams announce 2027 season launch and livery reveal date",
@@ -41,7 +63,7 @@
    "id": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
    "title": "Social Media: Williams to hold “season launch” before F1’s official event | Brief",
    "link": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
-   "summary": "Williams to hold its 2027 launch 10 days before F1's official event.",
+   "summary": "Williams to hold its 2027 launch before F1's official event",
    "image": "https://www.racefans.net/wp-content/uploads/2026/12/williams-launch.jpg",
    "date": "2026-12-15T15:41:54.000Z",
    "source": "RaceFans",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-10T05:54:13.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
-   "title": "The 5 drivers who could win the 2027 F1 title",
-   "link": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
-   "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
-   "date": "2026-12-10T02:31:55.928Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
-   "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
-   "link": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
-   "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509389.webp",
-   "date": "2026-12-10T02:31:55.928Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
