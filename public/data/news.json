@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-15T08:47:41.482Z",
+ "updated": "2026-12-15T09:17:42.753Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/worst-grand-prix-f1-2026-championship",
+   "title": "Worst race of 2026: False Vegas hope, Spa sacrilege, double Madrid vote",
+   "link": "https://www.planetf1.com/features/worst-grand-prix-f1-2026-championship",
+   "summary": "You've read about our top picks; now here are the races that failed to impress.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/05222130/f1-1-billion-libert-media-120x120.jpg",
+   "date": "2026-12-15T09:01:05.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
+   "title": "Chandhok: Ferrari must involve Hamilton in decision over Vasseur replacement",
+   "link": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
+   "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154",
+   "date": "2026-12-15T09:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094243/fred-vasseur-timeline-ferrari-rise-fall-team-principal-resignation/",
    "title": "The Fred Vasseur project: The rise and fall of Ferrari's latest team principal failure",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-09T12:24:23.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "All F1 2027 race start times in full",
-   "link": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The 2027 Formula 1 season start times have been unveiled as the series gears up for its first-ever season with 10 sprint races. Having already revealed its 2027 calendar, which features a return of Portugal and Turkey…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/pitlane-atmosphere-2.jpg",
-   "date": "2026-12-09T12:22:49.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1093901/f1-lewis-hamilton-ferrari-abu-dhabi-grand-prix-big-deficit/",
-   "title": "Lewis Hamilton fires Ferrari 'big deficit' warning after F1 title battle collapse",
-   "link": "https://www.gpfans.com/en/f1-news/1093901/f1-lewis-hamilton-ferrari-abu-dhabi-grand-prix-big-deficit/",
-   "summary": "Lewis Hamilton has insisted that Ferrari have lots of work to do if they are to fight for the world championship in 2027.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61eb9e6da80ba0041d189e119736e9f44958f787.jpg",
-   "date": "2026-12-09T11:59:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
