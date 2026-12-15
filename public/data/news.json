@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-15T11:17:41.853Z",
+ "updated": "2026-12-15T11:28:14.373Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094250/f1-supremo-bernie-ecclestone-warns-lewis-hamilton-ferrari-fred-vasseur-exit/",
+   "title": "F1 supremo warns Lewis Hamilton after Fred Vasseur's Ferrari exit: 'Nobody has ever done that'",
+   "link": "https://www.gpfans.com/en/f1-news/1094250/f1-supremo-bernie-ecclestone-warns-lewis-hamilton-ferrari-fred-vasseur-exit/",
+   "summary": "Former F1 chief Bernie Ecclestone has warned Lewis Hamilton that he faces an uphill task in changing how things work at Ferrari.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0c55ce579034c1d1905fdc97b8ae1815037b2b5a.jpg",
+   "date": "2026-12-15T11:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580308-brundle-reveals-horners-reaction-to-ferrari-text-message.html",
+   "title": "Brundle reveals Horner’s reaction to Ferrari text message",
+   "link": "https://f1i.com/news/580308-brundle-reveals-horners-reaction-to-ferrari-text-message.html",
+   "summary": "Martin Brundle knows firsthand how fast Formula 1’s rumor mill can hit a brick wall, having been left...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1329024_1200px.jpg",
+   "date": "2026-12-15T11:24:27.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
    "title": "Revealed: The factors behind Fred Vasseur’s decision to quit Ferrari",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-09T14:56:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/isack-hadjar-very-embarrassing-comment-red-bull-response",
-   "title": "Red Bull responds after ‘very embarrassing’ Isack Hadjar Abu Dhabi GP comment",
-   "link": "https://www.planetf1.com/news/isack-hadjar-very-embarrassing-comment-red-bull-response",
-   "summary": "Isack Hadjar slipped from a maiden pole position, calling his late-race pace 'very embarrassing' in Abu Dhabi.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08104721/isack-hadjar-red-bull-garage-abu-dhabi-planetf1-120x120.jpg",
-   "date": "2026-12-09T14:38:31.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/f1-presenter-steps-down/",
-   "title": "F1 bids farewell to popular presenter after surprise exit confirmation",
-   "link": "https://www.motorsportweek.com/2026/12/09/f1-presenter-steps-down/",
-   "summary": "Formula 1 has said goodbye to one of its most integral race weekend presenters, after his decision to step down from the role. The post F1 bids farewell to popular presenter after surprise exit confirmation appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-2-300x169.webp",
-   "date": "2026-12-09T14:28:17.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
