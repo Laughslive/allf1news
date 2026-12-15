@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-15T18:17:53.575Z",
+ "updated": "2026-12-15T18:47:41.757Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094284/f1-martin-brundle-christian-horner-ferrari-team-principal-whatsapp/",
+   "title": "Martin Brundle reveals message with Christian Horner over taking Ferrari F1 job",
+   "link": "https://www.gpfans.com/en/f1-news/1094284/f1-martin-brundle-christian-horner-ferrari-team-principal-whatsapp/",
+   "summary": "Sky Sports F1 legend Martin Brundle has revealed that he got in touch with Christian Horner shortly after hearing about Fred Vasseur's resignation as Ferrari team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2efd2dee2c0170150a16f3c255c31debeb8c7d3c.jpg",
+   "date": "2026-12-15T18:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/OM3Wa3fgQ0Q",
+   "title": "Every Winning Anthem Of The 2026 F1 Season! 🏆",
+   "link": "https://www.youtube.com/shorts/OM3Wa3fgQ0Q",
+   "summary": "Every race winner and their national anthem during the 2026 F1 season! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
+   "image": "https://i4.ytimg.com/vi/OM3Wa3fgQ0Q/hqdefault.jpg",
+   "date": "2026-12-15T18:30:37.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-resignation-martin-brundle",
    "title": "Brundle reacts to Fred Vasseur Ferrari exit as Hamilton-Leclerc dynamic addressed",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-10T10:33:58.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-daytona-lewis-hamilton-formula-1",
-   "title": "Max Verstappen to Daytona triggers Lewis Hamilton F1 title admission",
-   "link": "https://www.planetf1.com/news/max-verstappen-daytona-lewis-hamilton-formula-1",
-   "summary": "As Max Verstappen gears up for Daytona, Lewis Hamilton was quizzed on whether he has racing plans outside of Formula 1.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09155425/max-verstappen-red-bull-lewis-hamilton-ferrari-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-10T10:30:48.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-hamilton-verstappen-2021",
-   "title": "Lando Norris penalty incident a Hamilton-Verstappen 2021 controversy ‘replay’",
-   "link": "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-hamilton-verstappen-2021",
-   "summary": "A mirror image?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10095805/IMAGE-WITH-COLOUR-NEON-40-120x120.jpg",
-   "date": "2026-12-10T10:09:28.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
