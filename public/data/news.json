@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-15T10:47:48.296Z",
+ "updated": "2026-12-15T11:17:41.853Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
+   "title": "Revealed: The factors behind Fred Vasseur’s decision to quit Ferrari",
+   "link": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
+   "summary": "The reported factors behind Fred Vasseur's Ferrari resignation have been shared.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1447286_hires.jpg?width=1200",
+   "date": "2026-12-15T11:15:58.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Which top team lost the most laps to reliability in 2026?",
+   "link": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "On raw mileage alone, Red Bull looks like the most fragile frontrunner of Formula 1’s 2026 regulation reset. According to STATS F1, Milton Keynes logged 2,502 of a possible 2,772 grand prix laps across the 23-round…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjX97Y/s6/lando-norris-mclaren-oscar-pia-a10882872-b706-2.jpg",
+   "date": "2026-12-15T10:50:52.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580304-chandhok-ferrari-must-consult-hamilton-on-vasseurs-successor.html",
    "title": "Chandhok: Ferrari must consult Hamilton on Vasseur’s successor",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-09T14:28:17.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580128-herta-signs-with-team-penske-for-2027-indy-500-return.html",
-   "title": "Herta signs with Team Penske for 2027 Indy 500 return",
-   "link": "https://f1i.com/news/580128-herta-signs-with-team-penske-for-2027-indy-500-return.html",
-   "summary": "With his Formula 1 ambitions at Cadillac shrouded in doubt, Colton Herta is heading back to familiar territory...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta.to_952328184_18654792463013087_4463336525121556018_n.jpg",
-   "date": "2026-12-09T14:06:31.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/aston-martin-lance-stroll-abu-dhabi-test-inclusion",
-   "title": "Aston Martin explains unexpected Lance Stroll test inclusion",
-   "link": "https://www.planetf1.com/news/aston-martin-lance-stroll-abu-dhabi-test-inclusion",
-   "summary": "Lance Stroll was back behind the wheel for Aston Martin in Abu Dhabi, having not been announced for testing.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09105109/lance-stroll-aston-martin-abu-dhabi-test-dusk-planetf1-120x120.jpg",
-   "date": "2026-12-09T14:02:59.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
