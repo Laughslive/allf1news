@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-15T04:17:47.923Z",
+ "updated": "2026-12-15T06:17:54.353Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
+   "title": "Lewis Hamilton’s blunt Christian Horner admission resurfaces amid Ferrari rumours",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
+   "summary": "Lewis Hamilton and Christian Horner spent many a year as rivals, but Ferrari now has a team principal vacancy.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14173547/christian-horner-lewis-hamilton-inset-planetf1-120x120.jpg",
+   "date": "2026-12-15T06:04:30.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
    "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
@@ -5494,17 +5504,6 @@
    "date": "2026-12-09T10:57:57.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580115-one-point-huge-reward-bearman-beams-after-sealing-p7-for-haas.html",
-   "title": "One point, huge reward: Bearman beams after sealing P7 for Haas",
-   "link": "https://f1i.com/news/580115-one-point-huge-reward-bearman-beams-after-sealing-p7-for-haas.html",
-   "summary": "Oliver Bearman capped off his 2026 Formula 1 campaign on a high note and a sense of pride...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460371_1200px.jpg",
-   "date": "2026-12-09T10:51:46.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
