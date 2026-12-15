@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-15T13:17:41.845Z",
+ "updated": "2026-12-15T13:47:53.104Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
+   "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+   "link": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
+   "summary": "Christian Horner is a likely target for the team principal post, but whoever lands the role has a fearsome task Had the 2026 Formula One season not already been testing enough for Ferrari, the Scuderia proved once more…",
+   "image": "https://i.guim.co.uk/img/media/88bd5409bafc19899bfef2064f258508ee2b8e2a/263_0_2119_1695/master/2119.jpg?width=140&quality=85&auto=format&fit=max&s=fe207f5c27c643bf200ed3fab304f1bd",
+   "date": "2026-12-15T13:20:51.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-senior-staff-changes-2027-haas-alpine",
+   "title": "F1 teams make senior staff changes as 2027 reshuffle gathers pace",
+   "link": "https://www.planetf1.com/news/f1-senior-staff-changes-2027-haas-alpine",
+   "summary": "Several F1 teams are making senior staff changes ahead of the 2027 season, with Haas and Alpine among those bidding farewell to familiar faces...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14134715/alpine-sam-mallinson-haas-stuart-morrison-2026-120x120.jpg",
+   "date": "2026-12-15T13:18:00.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU",
    "title": "2026 has been ‘toughest’ season as Williams boss – Vowles",
@@ -35,6 +58,17 @@
    "date": "2026-12-15T12:59:28.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/15/mclaren-optimistic-for-2027-after-late-season-momentum",
+   "title": "McLaren optimistic for 2027 after late season momentum",
+   "link": "https://racer.com/2026/12/15/mclaren-optimistic-for-2027-after-late-season-momentum",
+   "summary": "McLaren scored more points than any other team in the final four races of the season, giving cause for optimism going into 2027.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1976a16da3e315c5/6b213c710b476cca53529884/GettyImages-2308840066.jpg?environment=live",
+   "date": "2026-12-15T12:55:35.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -145,6 +179,17 @@
    "date": "2026-12-15T11:50:38.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+   "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
+   "link": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+   "summary": "Ferrari driver's Lewis Hamilton and Charles Leclerc will be \"pretty shocked\" by team principal, Fred Vasseur's, sudden departure from the team just one week after the season finale in Abu Dhabi.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
+   "date": "2026-12-15T11:32:10.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5458,50 +5503,6 @@
    "date": "2026-12-09T17:45:15.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094006/f1-ferrari-fred-vasseur-mistake-lewis-hamilton-title-challenge/",
-   "title": "Ferrari boss admits crucial mistake that ruined Lewis Hamilton title bid",
-   "link": "https://www.gpfans.com/en/f1-news/1094006/f1-ferrari-fred-vasseur-mistake-lewis-hamilton-title-challenge/",
-   "summary": "Ferrari team principal Fred Vasseur has admitted that some conceptual decisions made by the team may have stopped them from challenging for the F1 title this season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d0ac30a410aaa16f52e23ea62e4a76f8f059925b.jpg",
-   "date": "2026-12-09T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-   "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-09T17:25:41.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "FIA sets date for McLaren's right of review on Lando Norris F1 Abu Dhabi GP penalty",
-   "link": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8oLY/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-09T17:24:05.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580137-verstappen-unveils-red-bull-livery-for-2027-rolex-24-at-daytona.html",
-   "title": "Verstappen unveils Red Bull livery for 2027 Rolex 24 at Daytona",
-   "link": "https://f1i.com/news/580137-verstappen-unveils-red-bull-livery-for-2027-rolex-24-at-daytona.html",
-   "summary": "Max Verstappen’s endurance racing ambitions just got a fresh coat of paint, courtesy of Red Bull of course....",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/verstappen-daytona-3.jpg",
-   "date": "2026-12-09T17:18:24.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
