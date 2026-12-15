@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-15T14:17:42.920Z",
+ "updated": "2026-12-15T14:47:41.151Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
+   "title": "Toto Wolff gifts surprise trophy to FIA president at awards gala",
+   "link": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
+   "summary": "FIA president Mohammed Ben Sulayem received his own trophy from Mercedes boss Toto Wolff.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/4c007e84-60ce-0e8a-e8be-c7f49bf25b48.jpg?width=1200",
+   "date": "2026-12-15T14:45:20.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
+   "title": "First Lewis Hamilton reaction after Fred Vasseur Ferrari exit",
+   "link": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
+   "summary": "With Ferrari now on the lookout for a new Team Principal, Lewis Hamilton has spoken out with his former boss gone.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Fred-Vasseur-1-300x169.webp",
+   "date": "2026-12-15T14:41:36.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton reacts to Fred Vasseur’s Ferrari F1 exit",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
+   "date": "2026-12-15T14:38:23.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-fred-vasseur-ferrari-tribute",
+   "title": "First Lewis Hamilton reaction amid Fred Vasseur Ferrari departure",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-fred-vasseur-ferrari-tribute",
+   "summary": "Lewis Hamilton has responded to Fred Vasseur's resignation.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15142251/fred-vasseur-lewis-hamilton-embrace-barcelona-planetf1-120x120.jpg",
+   "date": "2026-12-15T14:24:56.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
    "title": "How Antonelli’s season compares to other young champions'",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-09T23:20:56.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"Stop telling me useless shit\": Oscar Piastri's Abu Dhabi radio exchanges revealed",
-   "link": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "With his second place in last weekend's Abu Dhabi Grand Prix, Oscar Piastri equalled his best result of the 2026 Formula 1 season, having also finished second in Japan. However, nerves were fraying at times on his way…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
-   "date": "2026-12-09T23:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094037/f1-mclaren-zak-brown-lando-norris-oscar-piastri-lies-team-radio/",
-   "title": "McLaren F1 boss reveals genius way Norris and Piastri lie to the team",
-   "link": "https://www.gpfans.com/en/f1-news/1094037/f1-mclaren-zak-brown-lando-norris-oscar-piastri-lies-team-radio/",
-   "summary": "McLaren CEO Zak Brown has opened up on how the team encourages its driver to lie on team radio to gain a competitive advantage.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c264f033eaec4afb5bcc6f28e92fd92c719a98b2.jpg",
-   "date": "2026-12-09T21:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/09/lewis-hamilton-and-elon-musk-trade-blows-amid-ongoing-hyopcrisy-dispute/",
-   "title": "Lewis Hamilton and Elon Musk trade blows amid ongoing ‘hyopcrisy’ dispute",
-   "link": "https://www.motorsportweek.com/2026/12/09/lewis-hamilton-and-elon-musk-trade-blows-amid-ongoing-hyopcrisy-dispute/",
-   "summary": "Lewis Hamilton has delivered a categorical stance after Elon Musk called the seven-time F1 World Champion out for being a \"hypocrite\". The post Lewis Hamilton and Elon Musk trade blows amid ongoing ‘hyopcrisy’ dispute…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-F1-300x169.webp",
-   "date": "2026-12-09T21:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094028/ferrari-f1-legend-jean-alesi-fans-crisis-demands-answers/",
-   "title": "Ferrari F1 legend claims fans are 'in crisis' and demands answers from team's chiefs",
-   "link": "https://www.gpfans.com/en/f1-news/1094028/ferrari-f1-legend-jean-alesi-fans-crisis-demands-answers/",
-   "summary": "Ferrari F1 legend Jean Alesi has claimed that fans of the Scuderia are divided as the team concludes the 2026 campaign.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
-   "date": "2026-12-09T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
