@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-15T17:47:46.736Z",
+ "updated": "2026-12-15T18:17:53.575Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-resignation-martin-brundle",
+   "title": "Brundle reacts to Fred Vasseur Ferrari exit as Hamilton-Leclerc dynamic addressed",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-resignation-martin-brundle",
+   "summary": "Martin Brundle has had his say as Fred Vasseur exits as Ferrari team principal.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100605/fred-vasseur-ferrari-drink-logo-planetf1-120x120.jpg",
+   "date": "2026-12-15T17:50:24.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580326-williams-announces-2027-livery-launch-date-for-fw50.html",
+   "title": "Williams announces 2027 livery launch date for FW50",
+   "link": "https://f1i.com/news/580326-williams-announces-2027-livery-launch-date-for-fw50.html",
+   "summary": "Williams may have spent the 2026 Formula 1 season lingering near the back of the grid – scraping...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1458995_1200px.jpg",
+   "date": "2026-12-15T17:49:58.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
    "title": "Which drivers made the overall 2026 Power Rankings list?",
@@ -24,6 +47,17 @@
    "date": "2026-12-15T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
+   "title": "Verstappen's long-time engineer to start as McLaren chief on July 1, 2027",
+   "link": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
+   "summary": "McLaren has confirmed Gianpiero Lambiase, Max Verstappen's long-time race engineer, will start work as their chief racing officer on July 1 next year.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760365_1296x729_16%2D9.jpg",
+   "date": "2026-12-15T17:35:11.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -57,6 +91,17 @@
    "date": "2026-12-15T17:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+   "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
+   "link": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
+   "summary": "Ferrari driver's Lewis Hamilton and Charles Leclerc will be \"pretty shocked\" by team principal, Fred Vasseur's, sudden departure from the team just one week after the season finale in Abu Dhabi.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
+   "date": "2026-12-15T17:23:53.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -706,17 +751,6 @@
    "date": "2026-12-15T11:50:38.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
-   "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
-   "link": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
-   "summary": "Ferrari driver's Lewis Hamilton and Charles Leclerc will be \"pretty shocked\" by team principal, Fred Vasseur's, sudden departure from the team just one week after the season finale in Abu Dhabi.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
-   "date": "2026-12-15T11:32:10.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5469,39 +5503,6 @@
    "date": "2026-12-10T10:09:28.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094040/f1-broadcaster-tom-clarkson-podcast-presenter-announces-departure/",
-   "title": "British F1 broadcaster confirms shock exit: 'Off to pastures new'",
-   "link": "https://www.gpfans.com/en/f1-news/1094040/f1-broadcaster-tom-clarkson-podcast-presenter-announces-departure/",
-   "summary": "Long-time F1 broadcaster Tom Clarkson has announced that he will move on from his current role on the F1 Nation podcast this winter.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8edb53b6b481d8d6115c85453c0e22ed473dbdb8.jpg",
-   "date": "2026-12-10T09:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112307/1/max-verstappen-apology-abu-dhabi-gp-revealed-gianpiero-lambiase",
-   "title": "Max Verstappen apology before Abu Dhabi GP revealed by outgoing F1 race engineer Gianpiero Lambiase",
-   "link": "https://www.crash.net/f1/news/1112307/1/max-verstappen-apology-abu-dhabi-gp-revealed-gianpiero-lambiase",
-   "summary": "Gianpiero Lambiase reveals why he apologised to Max Verstappen before the Abu Dhabi Grand Prix.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/si202512070136.jpg?width=1200",
-   "date": "2026-12-10T09:54:32.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
-   "title": "Max Verstappen's Abu Dhabi win makes it clear: He's the man to beat in F1 in 2027",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
-   "summary": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756395_1296x729_16%2D9.jpg",
-   "date": "2026-12-10T09:48:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
