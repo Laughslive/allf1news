@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-15T09:47:40.509Z",
+ "updated": "2026-12-15T10:17:46.182Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
+   "title": "Martin Brundle ignored by Christian Horner after text suggesting Ferrari move",
+   "link": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
+   "summary": "Martin Brundle reveals he was left on read by Christian Horner over a text about Ferrari.",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1339163_hires.jpg?width=1200",
+   "date": "2026-12-15T10:05:29.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094251/f1-aston-martin-clash-honda-issues-adrian-newey-team-principal-change/",
+   "title": "Aston Martin 'clash' over Honda engine prompted Adrian Newey team principal change",
+   "link": "https://www.gpfans.com/en/f1-news/1094251/f1-aston-martin-clash-honda-issues-adrian-newey-team-principal-change/",
+   "summary": "Aston Martin's 2026 season has been so disastrous that it's difficult to pin the issues on just a single individual, but a new report has suggested that one man in particular may carry as least his share of blame.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bdaa5e4de43f8e5a9f20d8f247c196b19e53dfdc.jpg",
+   "date": "2026-12-15T09:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-press-conference-last",
+   "title": "Revealed: Fred Vasseur’s last press conference as Ferrari team principal",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-press-conference-last",
+   "summary": "Fred Vasseur resigned from his role on Monday.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15091400/fred-vasseur-ferrari-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
+   "date": "2026-12-15T09:50:12.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/david-coulthard-hamilton-leclerc-ferrari-warning",
    "title": "David Coulthard issues Ferrari warning after ‘horrible’ situation",
@@ -39,7 +72,7 @@
   },
   {
    "id": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
-   "title": "Chandhok: Ferrari must involve Hamilton in decision over Vasseur replacement",
+   "title": "Ferrari must involve Hamilton in decision over Vasseur replacement",
    "link": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
    "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154",
@@ -5470,39 +5503,6 @@
    "date": "2026-12-09T14:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
-   "link": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "George Russell reckons his progress in the final five races of a very poor 2026 Formula 1 season has been masked by the pecking order ‘closing up’. The Mercedes driver finished third in the 2026 standings and a damning…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
-   "date": "2026-12-09T13:36:52.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=gpgHGEl2lOA",
-   "title": "Liam Lawson: Thriving Under Pressure | F1 Beyond The Grid Podcast",
-   "link": "https://www.youtube.com/watch?v=gpgHGEl2lOA",
-   "summary": "Liam Lawson’s Formula 1 career has been far from straightforward. More than three years since his F1 debut, he’s still yet to complete a full season with the same team. But at the end of 2026, Liam’s stock is higher…",
-   "image": "https://i4.ytimg.com/vi/gpgHGEl2lOA/hqdefault.jpg",
-   "date": "2026-12-09T13:30:29.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-mercedes-red-bull-engine-title-claim",
-   "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-mercedes-red-bull-engine-title-claim",
-   "summary": "The dream of an eighth world title remains alive...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/07085114/lewis-hamilton-interview-hand-to-face-1-120x120.jpg",
-   "date": "2026-12-09T13:11:24.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
