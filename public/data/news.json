@@ -1,9 +1,87 @@
 {
- "updated": "2026-12-15T16:17:41.979Z",
+ "updated": "2026-12-15T16:47:49.707Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
+   "link": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+   "date": "2026-12-15T16:42:19.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren reveals Gianpiero Lambiase’s start date",
+   "link": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg",
+   "date": "2026-12-15T16:38:48.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580329-red-bull-confirms-new-trackside-structure-for-2027-as-gp-departs.html",
+   "title": "Red Bull confirms new trackside structure for 2027 as ‘GP’ departs",
+   "link": "https://f1i.com/news/580329-red-bull-confirms-new-trackside-structure-for-2027-as-gp-departs.html",
+   "summary": "Red Bull Racing has confirmed trackside leadership for the 2027 F1 campaign, dividing Gianpiero Lambiase’s former responsibilities between... The post Red Bull confirms new trackside structure for 2027 as ‘GP’ departs…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612150611-scaled.jpg",
+   "date": "2026-12-15T16:37:51.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/15/mclaren-gianpier-lambiase-start-date/",
+   "title": "McLaren reveals Gianpiero Lambiase’s official start date in new F1 role",
+   "link": "https://www.motorsportweek.com/2026/12/15/mclaren-gianpier-lambiase-start-date/",
+   "summary": "McLaren has poached Max Verstappen's friend and race engineer and have now told us when he will officially be seen in papaya for the first time. The post McLaren reveals Gianpiero Lambiase’s official start date in new…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Gianpiero-Lambiase-McLaren-F1-300x169.webp",
+   "date": "2026-12-15T16:29:32.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/red-bull-gianpiero-lambiase-replacement-start-dates",
+   "title": "GianPiero Lambiase McLaren start date revealed after Red Bull announcement",
+   "link": "https://www.planetf1.com/news/red-bull-gianpiero-lambiase-replacement-start-dates",
+   "summary": "GianPiero Lambiase has officially left Red Bull, with two replacements for his combined role.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/08/11152117/gianpiero-lambiase-red-bull-f1-2026-miami-grand-prix-120x120.jpg",
+   "date": "2026-12-15T16:28:58.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
+   "title": "McLaren reveals start date for Gianpiero Lambiase as Red Bull reshapes racing structure",
+   "link": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
+   "summary": "McLaren has revealed when Gianpiero Lambiase will join the team, as Red Bull reshapes its racing structure.",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1431348_hires.jpg?width=1200",
+   "date": "2026-12-15T16:23:18.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094292/red-bull-announce-gianpiero-lambiase-exit-max-verstappen-new-race-engineer-confirmed/",
+   "title": "Red Bull announce Gianpiero Lambiase exit as Max Verstappen's new race engineer confirmed",
+   "link": "https://www.gpfans.com/en/f1-news/1094292/red-bull-announce-gianpiero-lambiase-exit-max-verstappen-new-race-engineer-confirmed/",
+   "summary": "Red Bull Racing have announced that Gianpiero Lambiase has now left the team, with Tom McCullough replacing him as Head of Racing, and Tom Hart confirmed as Max Verstappen's new race engineer.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/136d394a338b2df5b41483bbaeab0a265ea52a7b.jpg",
+   "date": "2026-12-15T16:18:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
    "title": "Red Bull confirm departure of Lambiase as new structure announced",
@@ -145,6 +223,17 @@
    "date": "2026-12-15T14:59:52.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
+   "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
+   "link": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
+   "summary": "Lewis Hamilton has paid an emotional tribute to outgoing Ferrari team principal Fred Vasseur, saying his career would not have been the same without him.",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0614%2Fr1673029_1296x729_16%2D9.jpg",
+   "date": "2026-12-15T14:59:24.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -299,6 +388,28 @@
    "date": "2026-12-15T13:48:36.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "title": "FIA awards 2026: How to watch, full schedule and who will be there",
+   "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "summary": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1101%2Fr1739806_1296x729_16%2D9.jpg",
+   "date": "2026-12-15T13:46:18.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+   "title": "Antonelli finally collects F1 title trophy as Verstappen misses FIA gala",
+   "link": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+   "summary": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758993_1296x729_16%2D9.jpg",
+   "date": "2026-12-15T13:46:18.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -2774,28 +2885,6 @@
    "date": "2026-12-12T15:36:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
-   "title": "FIA awards 2026: How to watch, full schedule and who will be there",
-   "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
-   "summary": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1101%2Fr1739806_1296x729_16%2D9.jpg",
-   "date": "2026-12-12T15:21:13.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
-   "title": "Antonelli finally collects F1 title trophy as Verstappen misses FIA gala",
-   "link": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
-   "summary": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758993_1296x729_16%2D9.jpg",
-   "date": "2026-12-12T15:21:13.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5412,94 +5501,6 @@
    "summary": "Helmut Marko has fired back at Lewis Hamilton with a pointed Ferrari dig...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05172227/lewis-hamilton-ferrari-helmut-marko-red-bull-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
    "date": "2026-12-10T07:57:54.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094041/fia-mclaren-f1-right-review-announcement-lando-norris-penalty-hearing-date/",
-   "title": "FIA announce McLaren review update following Lando Norris penalty at the Abu Dhabi Grand Prix",
-   "link": "https://www.gpfans.com/en/f1-news/1094041/fia-mclaren-f1-right-review-announcement-lando-norris-penalty-hearing-date/",
-   "summary": "The FIA have announced the hearing date for McLaren's right to review the Abu Dhabi Grand Prix result.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e6dd375de6b699aeadf9aed8b3c2646e8bcf5fad.jpg",
-   "date": "2026-12-10T07:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/",
-   "title": "Verstappen has now won as many grands prix as the first seven world champions combined | 2026 Abu Dhabi GP stats and facts",
-   "link": "https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/",
-   "summary": "Max Verstappen has won as many races as Formula 1's first seven world champions. Here's all the stats and facts from the Abu Dhabi Grand Prix.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-21-12-09-22-56-16-1.jpg",
-   "date": "2026-12-10T07:15:27.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094033/max-verstappen-team-mate-dani-juncadella-blasts-lewis-hamilton/",
-   "title": "Max Verstappen team-mate blasts Lewis Hamilton: 'Doesn't want to get his Dior bag dirty'",
-   "link": "https://www.gpfans.com/en/f1-news/1094033/max-verstappen-team-mate-dani-juncadella-blasts-lewis-hamilton/",
-   "summary": "One of Max Verstappen's endurance racing team-mates Dani Juncadella has taken a dig at seven-time world champion Lewis Hamilton on social media.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/63bdd3dedbfbfca008adee74a416346f9301cdd2.jpg",
-   "date": "2026-12-10T07:15:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/johan-kristofferson-goes-back-to-dakar-in-a-toyota-hilux-t1/",
-   "title": "Johan Kristofferson goes back to Dakar – in a Toyota Hilux T1+",
-   "link": "https://www.motorsportweek.com/2026/12/10/johan-kristofferson-goes-back-to-dakar-in-a-toyota-hilux-t1/",
-   "summary": "Shameer Variawa Racing (SVR) has announced that eight-time FIA WRX Champion Johan Kristoffersen will join the team for Dakar 2027, joining the South African Rally-Raid Champions Guy Botterill/Henry Kohne and Saood…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Dakar-2027-Hilux-Kristoffersson.jpg-300x200.webp",
-   "date": "2026-12-10T07:08:03.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/liam-lawson-waiting-for-me-to-fail-racing-bulls-contract",
-   "title": "Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga",
-   "link": "https://www.planetf1.com/news/liam-lawson-waiting-for-me-to-fail-racing-bulls-contract",
-   "summary": "\"At times, I almost feel like they were waiting for me to fail a little bit, almost.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/26111746/liam-lawson-hand-on-head-1-120x120.jpg",
-   "date": "2026-12-10T07:03:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season",
-   "title": "Alonso reveals who he ranks alongside himself as F1's top four drivers",
-   "link": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season",
-   "summary": "Fernando Alonso says he still considers himself to be among the top three drivers in Formula 1 and has revealed who he considers to be his strongest rivals on the current grid.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-fernando-alonso-aston-martin_7427215.jpg?20261207161242",
-   "date": "2026-12-10T07:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
-   "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
-   "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
-   "date": "2026-12-10T06:56:12.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/toto-wolff-f1-teammates-lewis-hamilton-charles-leclerc-rivalry",
-   "title": "Toto Wolff makes ‘traumatised kids’ claim as he declares ‘teammate is a bit misleading’",
-   "link": "https://www.planetf1.com/news/toto-wolff-f1-teammates-lewis-hamilton-charles-leclerc-rivalry",
-   "summary": "\"I think you need to acknowledge first that drivers, at the end of the day, they are little traumatised kids...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/07105803/Lewis-Hamilton-Charles-Leclerc-Ferrari-1-120x120.jpg",
-   "date": "2026-12-10T05:54:13.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
