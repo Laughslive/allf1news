@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-16T12:48:23.771Z",
+ "updated": "2026-12-16T13:19:18.007Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
+   "title": "QUIZ: 10 questions on Kimi Antonelli’s title-winning season",
+   "link": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
+   "summary": "Kimi Antonelli became the youngest World Champion in Formula 1 history in 2026, but how much can you recall about his title-winning year?",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mexico/GettyImages-2303040776.webp",
+   "date": "2026-12-16T13:19:17.964Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/",
+   "title": "Max Verstappen is already back testing at an F1 track",
+   "link": "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/",
+   "summary": "It may be the Formula 1 winter break, but we are seeing Max Verstappen get behind the wheel of a racing car again.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3f4c99c65a18c274cc8578af113fb599469879b9.jpg",
+   "date": "2026-12-16T12:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
+   "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
+   "link": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
+   "summary": "The first F1 2027 car launch date has been announced, so here is a look at when each team is currently due to unveil its new machine.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16105413/f1-car-silhouette-abu-dhabi-planetf1-120x120.jpg",
+   "date": "2026-12-16T12:56:51.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
+   "link": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "As Ferrari searches for a permanent successor to Fred Vasseur before the 2027 Formula 1 season, Sky Sports pundit Karun Chandhok sees a clear frontrunner working just across Italy in MotoGP. Speaking on Sky Sports' The…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGRDgY/s6/sebastian-vettel-red-bull-raci-a10882959-b704-2.jpg",
+   "date": "2026-12-16T12:53:37.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/288517-remembering-colin-chapman.html",
    "title": "Remembering Colin Chapman, F1's great innovator",
@@ -5459,50 +5502,6 @@
    "date": "2026-12-10T17:32:00.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mclaren-auction-2027",
-   "title": "McLaren sell 2027 F1 car for $9 million before it races",
-   "link": "https://www.planetf1.com/news/mclaren-auction-2027",
-   "summary": "Another win for RM Sotheby auction...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10113343/IMAGE-WITH-COLOUR-NEON-42-120x120.jpg",
-   "date": "2026-12-10T17:12:03.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
-   "title": "Aston Martin confirms appointment of Wheatley as team principal | Formula 1",
-   "link": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
-   "summary": "Jonathan Wheatley will take over as Aston Martin's team principal in the new year, the team has confirmed.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-07-13-38-00-1-2de0f9e2-92c3-38dc-1192-d1c0ab47b106.jpg",
-   "date": "2026-12-10T17:05:30.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/10/is-wheatley-the-missing-piece-aston-martin-needs-",
-   "title": "Is Wheatley the missing piece Aston Martin needs?",
-   "link": "https://racer.com/2026/12/10/is-wheatley-the-missing-piece-aston-martin-needs-",
-   "summary": "Aston Martin executive chairman Lawrence Stroll says the team finally has the right leadership structure.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt852f67c3320042ad/6b1add35242847eea12c130b/GettyImages-2308372299.jpg?environment=live",
-   "date": "2026-12-10T17:05:27.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
-   "title": "Wheatley to become Aston Martin team principal",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
-   "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg",
-   "date": "2026-12-10T17:02:49.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
