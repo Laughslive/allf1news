@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-16T08:17:42.185Z",
+ "updated": "2026-12-16T08:47:40.769Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094271/lewis-hamilton-must-be-in-room-ferrari-new-boss-karun-chandhok-analysis/",
+   "title": "Lewis Hamilton 'must be in room' to decide new Ferrari boss, claims F1 insider",
+   "link": "https://www.gpfans.com/en/f1-news/1094271/lewis-hamilton-must-be-in-room-ferrari-new-boss-karun-chandhok-analysis/",
+   "summary": "Sky Sports pundit and former F1 driver Karun Chandhok has argued that Lewis Hamilton must be in the room when Ferrari decides on their new team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/eaa3b6ec72ef3cca3778e318a7f32c1321c621de.jpg",
+   "date": "2026-12-16T08:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Cadillac F1 overhaul continues as Hynes and Symonds leave",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-10T13:00:02.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
-   "link": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac driver Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg",
-   "date": "2026-12-10T13:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
