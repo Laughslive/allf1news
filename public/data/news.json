@@ -1,9 +1,75 @@
 {
- "updated": "2026-12-16T17:15:05.692Z",
+ "updated": "2026-12-16T17:47:41.866Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+   "title": "Ferrari reveal launch date and name of 2027 challenger",
+   "link": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+   "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308389848.webp",
+   "date": "2026-12-16T17:47:41.816Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
+   "title": "The ultimate F1 Christmas gift guide for 2026",
+   "link": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
+   "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/f1%20christmas%20gift%20guide.webp",
+   "date": "2026-12-16T17:47:41.816Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094338/f1-lewis-hamilton-charles-leclerc-unacceptable-ferrari-fred-vasseur/",
+   "title": "Hamilton and Leclerc slammed for 'unforgivable' actions in wake of Vasseur's shock Ferrari exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094338/f1-lewis-hamilton-charles-leclerc-unacceptable-ferrari-fred-vasseur/",
+   "summary": "A former Ferrari F1 star has spoken out against the behaviour of Lewis Hamilton and Charles Leclerc last season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/806f14b91c8df5f0bf731655841e343acdc8c36b.jpg",
+   "date": "2026-12-16T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "title": "Ferrari announce 2027 car launch date and name",
+   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7401655.jpg?20261108212932",
+   "date": "2026-12-16T17:41:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=qh_ThKx5EZE",
+   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
+   "link": "https://www.youtube.com/watch?v=qh_ThKx5EZE",
+   "summary": "Kimi Antonelli made history in 2026, becoming the youngest ever Formula 1 World Champion in just his second season on the grid. How did Kimi make such a big step from his rookie year? Why was his first Grand Prix win…",
+   "image": "https://i2.ytimg.com/vi/qh_ThKx5EZE/hqdefault.jpg",
+   "date": "2026-12-16T17:30:32.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+   "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday, however, followed by…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg",
+   "date": "2026-12-16T17:24:23.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
    "title": "Ferrari name key qualities required for new Team Principal",
@@ -31,7 +97,7 @@
    "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
    "link": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
    "date": "2026-12-16T17:03:19.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
@@ -5436,72 +5502,6 @@
    "date": "2026-12-11T09:48:02.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
-   "title": "V8 power unit framework approved by FIA for 2030",
-   "link": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
-   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2280340096.webp",
-   "date": "2026-12-11T09:47:41.493Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
-   "title": "McLaren to present new evidence in bid to overturn costly Lando Norris penalty",
-   "link": "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
-   "summary": "McLaren is set to present previously unseen onboard footage to the FIA stewards as they attempt to reclaim third place in the 2026 F1 constructors' championship",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460289_hires_0.jpg?width=1200",
-   "date": "2026-12-11T09:35:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-   "link": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "date": "2026-12-11T09:31:08.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren \"all in\" on Mercedes V8 engines for F1 2030",
-   "link": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQ1z30/s6/george-russell-mercedes-oscar-.jpg",
-   "date": "2026-12-11T09:26:18.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580176-brown-reveals-mclaren-first-team-to-hit-1-billion-in-revenue.html",
-   "title": "Brown reveals McLaren first team to hit $1 billion in revenue!",
-   "link": "https://f1i.com/news/580176-brown-reveals-mclaren-first-team-to-hit-1-billion-in-revenue.html",
-   "summary": "Zak Brown has revealed that McLaren Racing has officially shattered motorsport's ultimate financial barrier in 2026, becoming the... The post Brown reveals McLaren first team to hit $1 billion in revenue! appeared first…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/GP2313_135640SMG_6140-1200x800-5b2df79.jpg",
-   "date": "2026-12-11T09:09:45.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
-   "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
-   "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
-   "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
-   "image": "https://www.crash.net/sites/default/files/2026-12/2308535614.jpg?width=1200",
-   "date": "2026-12-11T09:02:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
