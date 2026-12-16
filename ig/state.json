@@ -1,5 +1,13 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/",
+  "https://www.motorsportweek.com/2026/12/15/red-bull-new-racing-structure/",
+  "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
+  "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsportweek.com/2026/12/15/mclaren-gianpier-lambiase-start-date/",
+  "https://www.planetf1.com/news/red-bull-gianpiero-lambiase-replacement-start-dates",
+  "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
+  "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
   "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
@@ -83,10 +91,20 @@
  "rotation": {
   "ferrari": 3,
   "mclaren": 2,
-  "generic": 1
+  "generic": 1,
+  "redbull": 1
  },
- "last_post": "20261215-1948",
+ "last_post": "20261216-0748",
  "posted_words": [
+  [
+   "announced",
+   "bull",
+   "confirm",
+   "departure",
+   "lambiase",
+   "red",
+   "structure"
+  ],
   [
    "announce",
    "boss",
@@ -108,5 +126,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-16T00:48:38+00:00"
+ "last_post_time": "2026-12-16T12:48:32+00:00"
 }
