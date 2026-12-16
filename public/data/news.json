@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-16T18:17:41.350Z",
+ "updated": "2026-12-16T18:47:48.601Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
+   "title": "F1 legend questions Fred Vasseur's Ferrari resignation: 'Did he jump or was he pushed?'",
+   "link": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
+   "summary": "Former F1 driver turned broadcaster Martin Brundle has issued his verdict on Fred Vasseur's Ferrari exit, questioning whether the Frenchman jumped or was pushed.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/82775938956e4c4b75ae2dcc800a1857b112a602.jpg",
+   "date": "2026-12-16T18:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
+   "title": "How Ferrari’s CEO aims to craft a winning culture in his F1 team’s post-Vasseur era",
+   "link": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
+   "summary": "What will it take to put championship trophies under Ferrari’s tree? Benedetto Vigna is confident he knows where to start",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt13fc766b615b746b/6b22d0847d5ac8220ca325f3/20261216_SF_MEDIA_LUNCH_PITSTOP_AEREA_JH_-07095.jpg?environment=live",
+   "date": "2026-12-16T18:06:23.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/christian-horner-ferrari-backing-f1-2027-launch",
    "title": "Horner receives Ecclestone Ferrari backing as first F1 2027 launch revealed – round-up",
@@ -25,6 +47,17 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
+  },
+  {
+   "id": "https://f1i.com/news/580367-vigna-breaks-silence-on-vasseurs-shock-ferrari-departure.html",
+   "title": "Vigna breaks silence on Vasseur’s shock Ferrari departure",
+   "link": "https://f1i.com/news/580367-vigna-breaks-silence-on-vasseurs-shock-ferrari-departure.html",
+   "summary": "Ferrari CEO Benedetto Vigna has offered his first detailed explanation of the circumstances surrounding Fred Vasseur’s abrupt departure... The post Vigna breaks silence on Vasseur’s shock Ferrari departure appeared…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1434084_1200px-1.jpg",
+   "date": "2026-12-16T17:52:04.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
   },
   {
    "id": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-11T10:26:20.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/11/social-media-f2-and-f3-replace-mecachrome-with-oreca-as-engine-supplier/",
-   "title": "Social Media: F2 and F3 replace Mecachrome with ORECA as engine supplier | Brief",
-   "link": "https://www.racefans.net/2026/12/11/social-media-f2-and-f3-replace-mecachrome-with-oreca-as-engine-supplier/",
-   "summary": "Formula 2 replaces Mecachrome as engine supplier from 2027",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-11-10-24-36-1-SI202609120691.jpg",
-   "date": "2026-12-11T10:25:20.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
-   "title": "F1 takeover by WWE owner reports shut down as ‘categorically false’",
-   "link": "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
-   "summary": "TKO Group Holdings has insisted that no discussions have taken place over a potential acquisition of Formula 1 from Liberty Media.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460344_hires.jpg?width=1200",
-   "date": "2026-12-11T10:25:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094076/kimi-antonelli-surprise-kardashians-appearance-how-lewis-hamilton-influenced-it-towelgate/",
-   "title": "Kimi Antonelli makes surprise Kardashians appearance and how Lewis Hamilton influenced it",
-   "link": "https://www.gpfans.com/en/f1-news/1094076/kimi-antonelli-surprise-kardashians-appearance-how-lewis-hamilton-influenced-it-towelgate/",
-   "summary": "Kimi Antonelli is finally set to collect his F1 world championship trophy at the FIA's prize-giving ceremony in Shanghai this weekend, but before he does, he's also made a surprise appearance elsewhere - an episode of…",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/df3b5b69895b2c11a8d6b46e0ef103cca9171c49.jpg",
-   "date": "2026-12-11T09:56:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
