@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-16T15:17:42.969Z",
+ "updated": "2026-12-16T15:47:42.183Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
+   "title": "Why Antonelli felt his first win unlocked a new level",
+   "link": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
+   "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_China/2266596317.webp",
+   "date": "2026-12-16T15:47:41.886Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
+   "title": "F1 fashion picks for the Christmas wardrobe wish list",
+   "link": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
+   "summary": "Fashion editors, celebrity stylists and content creators reveal their favourite F1 merchandise and share their tips on how to wear it.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/DISPLAY%20Christmas%20wardrobe.webp",
+   "date": "2026-12-16T15:47:41.886Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580356-secret-calls-schumacher-reveals-hamilton-top-pick-to-lead-ferrari.html",
+   "title": "Secret calls? Schumacher reveals Hamilton's top pick to lead Ferrari",
+   "link": "https://f1i.com/news/580356-secret-calls-schumacher-reveals-hamilton-top-pick-to-lead-ferrari.html",
+   "summary": "Ferrari is in the throes of a winter power vacuum, and according to former F1 driver Ralf Schumacher,...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1333674_1200px.jpg",
+   "date": "2026-12-16T15:34:03.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/16/spotlight-formula-2-champion-dunne-gets-full-time-indycar-drive-with-coyne/",
+   "title": "Spotlight: Formula 2 champion Dunne gets full-time IndyCar drive with Coyne | Brief",
+   "link": "https://www.racefans.net/2026/12/16/spotlight-formula-2-champion-dunne-gets-full-time-indycar-drive-with-coyne/",
+   "summary": "Formula 2 champion Dunne moves to IndyCar for 2027",
+   "image": "https://www.racefans.net/wp-content/uploads/2025/10/2025-09-04_111918.jpg",
+   "date": "2026-12-16T15:22:03.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
    "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
@@ -5456,50 +5500,6 @@
    "summary": "McLaren's F1 car for the 2027 F1 season has already been sold before it has even been revealed.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/3339f916a18c11c8cca1a4c79e207c1c6db9b16b.png",
    "date": "2026-12-10T20:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094088/f1-insider-ralf-schumacher-aston-martin-analysis-lawrence-stroll/",
-   "title": "F1 insider claims Aston Martin under Lawrence Stroll is a 'reign of fear'",
-   "link": "https://www.gpfans.com/en/f1-news/1094088/f1-insider-ralf-schumacher-aston-martin-analysis-lawrence-stroll/",
-   "summary": "Former F1 driver turned broadcaster Ralf Schumacher has claimed that Aston Martin will not be successful unless current owner Lawrence Stroll takes a more hands-off approach, claiming that there is a 'reign of fear' at…",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d3d2bb8f22ccc3c37bddaf43875f1dcba205490c.jpg",
-   "date": "2026-12-10T19:43:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/liam-lawson-daytona-24-hours-interest",
-   "title": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement",
-   "link": "https://www.planetf1.com/news/liam-lawson-daytona-24-hours-interest",
-   "summary": "Liam Lawson has his eyes set on future challenges outside Formula 1, following in Max Verstappen's footsteps.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08134843/liam-lawson-racing-bulls-abu-dhabi-planetf1-120x120.jpg",
-   "date": "2026-12-10T19:02:45.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
-   "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Eleven seasons, four consecutive drivers’ championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows exactly what will leave the biggest void when…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg",
-   "date": "2026-12-10T19:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094073/lewis-hamilton-kim-kardashian-ferrari-f1-relationship-start-family-approval/",
-   "title": "Kim Kardashian reveals key moment she wanted relationship with Lewis Hamilton",
-   "link": "https://www.gpfans.com/en/f1-news/1094073/lewis-hamilton-kim-kardashian-ferrari-f1-relationship-start-family-approval/",
-   "summary": "Kim Kardashian has revealed one of the major reasons she started a romantic relationship with Lewis Hamilton.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5e567ca9c63b13787b047b58244aa920a73488c1.png",
-   "date": "2026-12-10T18:33:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
