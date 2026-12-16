@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-16T20:17:41.548Z",
+ "updated": "2026-12-16T20:47:58.665Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
+   "title": "McLaren announce Gianpiero Lambiase F1 role as Andrea Stella relieved of interim duties",
+   "link": "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
+   "summary": "Gianpiero Lambiase's official role at McLaren has been confirmed by the team ahead of his arrival.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/81c198e1c11cd7f0639704f0c98312157ef02eb9.jpg",
+   "date": "2026-12-16T20:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
    "title": "Lewis Hamilton 'wants' Christian Horner at Ferrari according to F1 insider",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-11T11:13:11.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/f1-2026-season-driver-ratings-top-10-drivers",
-   "title": "F1 2026 season driver ratings top 10: Hamilton outclasses Leclerc, Antonelli beaten to top spot",
-   "link": "https://www.planetf1.com/features/f1-2026-season-driver-ratings-top-10-drivers",
-   "summary": "Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11105657/lewis-hamilton-charles-leclerc-ferrari-f1-2026-barcelona-grand-prix-press-conference-120x120.jpg",
-   "date": "2026-12-11T11:03:19.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
