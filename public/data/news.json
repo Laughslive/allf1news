@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-16T10:47:41.265Z",
+ "updated": "2026-12-16T11:17:53.080Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "F1i"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Toto Wolff doesn’t like team orders: “That shines a shadow onto a championship”",
+   "link": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "date": "2026-12-16T11:04:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+   "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+   "summary": "Seven-time F1 world champion Lewis Hamilton has issued a heartfelt statement on his former Ferrari boss Fred Vasseur following his surprise exit from the team this week.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bf3eb715a60786d463893d77ce963699f1772279.jpg",
+   "date": "2026-12-16T11:00:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/",
+   "title": "Charles Leclerc issues sentimental social media post after Fred Vasseur Ferrari exit",
+   "link": "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/",
+   "summary": "Charles Leclerc has taken to social media to share a message of gratitude following Fred Vasseur's resignation from the Ferrari F1 team. The post Charles Leclerc issues sentimental social media post after Fred Vasseur…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Charles-Leclerc-2024-Italian-Grand-Prix-300x169.webp",
+   "date": "2026-12-16T11:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
    "title": "Charles Leclerc breaks silence on Fred Vasseur’s Ferrari departure in emotional social media post",
@@ -255,17 +289,6 @@
    "date": "2026-12-16T07:07:59.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
-   "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
-   "summary": "Seven-time F1 world champion Lewis Hamilton has issued a heartfelt statement on his former Ferrari boss Fred Vasseur following his surprise exit from the team this week.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bf3eb715a60786d463893d77ce963699f1772279.jpg",
-   "date": "2026-12-16T06:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5480,28 +5503,6 @@
    "date": "2026-12-10T16:14:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/gianpiero-lambiase-max-verstappen-apology-f1/",
-   "title": "Why Gianpiero Lambiase apologised to Max Verstappen before last F1 race together",
-   "link": "https://www.motorsportweek.com/2026/12/10/gianpiero-lambiase-max-verstappen-apology-f1/",
-   "summary": "Gianpiero Lambiase revealed why he apologised to Max Verstappen before their final Formula 1 race as a partnership last weekend. Verstappen and Lambiase shared an incredible 11-year partnership together before it came…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Lambiase-300x169.webp",
-   "date": "2026-12-10T15:49:37.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
-   "title": "McLaren to use new footage in £7.7m appeal",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
-   "date": "2026-12-10T15:45:56.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
