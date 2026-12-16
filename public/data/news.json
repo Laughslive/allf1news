@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-16T15:47:42.183Z",
+ "updated": "2026-12-16T16:17:49.730Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+   "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+   "summary": "Seven-time F1 world champion Lewis Hamilton has issued a heartfelt statement on his former Ferrari boss Fred Vasseur following his surprise exit from the team this week.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bf3eb715a60786d463893d77ce963699f1772279.jpg",
+   "date": "2026-12-16T16:08:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
+   "title": "F2 champion confirms next career move with major signing",
+   "link": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
+   "summary": "Alex Dunne will make the switch to IndyCar in 2027 after securing the Formula 2 championship, joining Dale Coyne Racing",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460341_hires.jpg?width=1200",
+   "date": "2026-12-16T16:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/alex-dunne-f2-champion-indycar-move",
+   "title": "Alex Dunne confirms next career move away from F1 in historic announcement",
+   "link": "https://www.planetf1.com/news/alex-dunne-f2-champion-indycar-move",
+   "summary": "Alex Dunne is undertaking a first for a reigning Formula 2 champion.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16155409/alex-dunne-celebration-f2-title-planetf1-120x120.jpg",
+   "date": "2026-12-16T15:55:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
    "title": "Why Antonelli felt his first win unlocked a new level",
@@ -376,17 +409,6 @@
    "date": "2026-12-16T11:04:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
-   "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
-   "summary": "Seven-time F1 world champion Lewis Hamilton has issued a heartfelt statement on his former Ferrari boss Fred Vasseur following his surprise exit from the team this week.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bf3eb715a60786d463893d77ce963699f1772279.jpg",
-   "date": "2026-12-16T11:00:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-10T23:59:52.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/",
-   "title": "Kelly Piquet celebrates birthday with Max Verstappen as well as one surprise F1 star",
-   "link": "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/",
-   "summary": "Kelly Piquet celebrated her birthday in Monaco this week, and while four-time world champion Max Verstappen was there as expected and part of the celebrations, so was one of his fellow F1 stars.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/017ac3f71a12794ada147eb108b936f05bb6468f.jpg",
-   "date": "2026-12-10T21:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
-   "title": "McLaren have just sold their 2027 F1 car for $9m and it's not even been unveiled yet",
-   "link": "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
-   "summary": "McLaren's F1 car for the 2027 F1 season has already been sold before it has even been revealed.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3339f916a18c11c8cca1a4c79e207c1c6db9b16b.png",
-   "date": "2026-12-10T20:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
