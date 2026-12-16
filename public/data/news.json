@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-16T20:47:58.665Z",
+ "updated": "2026-12-16T21:47:41.166Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094328/f1-aston-martin-honda-president-keiichi-yasuda-comeback/",
+   "title": "New Honda president targets huge Aston Martin comeback: 'We are vigorously preparing'",
+   "link": "https://www.gpfans.com/en/f1-news/1094328/f1-aston-martin-honda-president-keiichi-yasuda-comeback/",
+   "summary": "Incoming Honda Racing Corporation (HRC) president Keiichi Yasuda has insisted that the company is ready to fight back after a rough 2026 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/677421ce03f104edd78a66c737e93b908ad66f19.jpg",
+   "date": "2026-12-16T21:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
    "title": "McLaren announce Gianpiero Lambiase F1 role as Andrea Stella relieved of interim duties",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-11T11:17:44.673Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/11/jonathan-wheatley-aston-martin-f1/",
-   "title": "Who is Jonathan Wheatley, Aston Martin’s new F1 Team Principal?",
-   "link": "https://www.motorsportweek.com/2026/12/11/jonathan-wheatley-aston-martin-f1/",
-   "summary": "Jonathan Wheatley is set to join Aston Martin for the 2027 F1 season after spending a year on the sidelines after his Audi stint. The post Who is Jonathan Wheatley, Aston Martin’s new F1 Team Principal? appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jonathan-Wheatley-F1-Aston--300x169.webp",
-   "date": "2026-12-11T11:13:11.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
