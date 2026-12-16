@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-16T05:17:52.501Z",
+ "updated": "2026-12-16T06:17:45.868Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-christian-horner-ferrari-resignation",
+   "title": "The slow and painful demise of Fred Vasseur at Ferrari",
+   "link": "https://www.planetf1.com/news/fred-vasseur-christian-horner-ferrari-resignation",
+   "summary": "How the story of Fred Vasseur's Ferrari exit developed.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15130925/fred-vasseur-ferrari-christian-horner-f1-2026-opinion-120x120.jpg",
+   "date": "2026-12-16T06:02:02.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
    "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-10T12:30:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-v8-2030-engine-details",
-   "title": "F1 V8 breakthrough as new 2030 engine details emerge",
-   "link": "https://www.planetf1.com/news/f1-v8-2030-engine-details",
-   "summary": "The framework for the new Formula 1 V8 engines, set to arrive in 2030, has been approved.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/08/17094905/australian-gp-start-2026-planetf1-120x120.jpg",
-   "date": "2026-12-10T12:13:32.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
