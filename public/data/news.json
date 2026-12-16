@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-16T19:47:43.236Z",
+ "updated": "2026-12-16T20:17:41.548Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
+   "title": "Lewis Hamilton 'wants' Christian Horner at Ferrari according to F1 insider",
+   "link": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
+   "summary": "Ralf Schumacher claims that Lewis Hamilton would not have an issue with Christian Horner joining him at Ferrari.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d63b9404c66255aca635eece98d2cd28e3a45c6.jpg",
+   "date": "2026-12-16T19:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/uvp0_ldquaQ",
    "title": "\"I've Framed It!\" 🖼️🤩",
@@ -35,6 +46,17 @@
    "date": "2026-12-16T18:43:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580372-vigna-lays-down-the-law-ferrari-needs-leadership-not-big-names.html",
+   "title": "Vigna lays down the law: 'Ferrari needs leadership, not big names'",
+   "link": "https://f1i.com/news/580372-vigna-lays-down-the-law-ferrari-needs-leadership-not-big-names.html",
+   "summary": "Ferrari is not looking for a celebrity appointment to fill the void left by Fred Vasseur. It wants...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/hamilton-leclerc.jpg",
+   "date": "2026-12-16T18:36:15.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -72,9 +94,9 @@
   },
   {
    "id": "https://f1i.com/news/580367-vigna-breaks-silence-on-vasseurs-shock-ferrari-departure.html",
-   "title": "Vigna breaks silence on Vasseur’s shock Ferrari departure",
+   "title": "Ferrari boss breaks silence on Vasseur’s shock departure",
    "link": "https://f1i.com/news/580367-vigna-breaks-silence-on-vasseurs-shock-ferrari-departure.html",
-   "summary": "Ferrari CEO Benedetto Vigna has offered his first detailed explanation of the circumstances surrounding Fred Vasseur’s abrupt departure... The post Vigna breaks silence on Vasseur’s shock Ferrari departure appeared…",
+   "summary": "Ferrari CEO Benedetto Vigna has offered his first detailed explanation of the circumstances surrounding Fred Vasseur’s abrupt departure... The post Ferrari boss breaks silence on Vasseur’s shock departure appeared first…",
    "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1434084_1200px-1.jpg",
    "date": "2026-12-16T17:52:04.000Z",
    "source": "F1i",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-11T11:03:19.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/top-10-most-expensive-f1-cars-auction",
-   "title": "Revealed: Top 10 most expensive F1 cars ever to be sold at auction",
-   "link": "https://www.planetf1.com/features/top-10-most-expensive-f1-cars-auction",
-   "summary": "What we wouldn't give to own one of these iconic F1 cars...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/05/26104819/most-expensive-f1-cars-auction-planetf1-120x120.jpg",
-   "date": "2026-12-11T11:00:52.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
-   "link": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstappen breaks down a grand prix. Speaking…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881513-b707-2.jpg",
-   "date": "2026-12-11T10:40:16.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
