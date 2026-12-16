@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-16T10:17:41.525Z",
+ "updated": "2026-12-16T10:47:41.265Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
+   "title": "Charles Leclerc breaks silence on Fred Vasseur’s Ferrari departure in emotional social media post",
+   "link": "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
+   "summary": "Charles Leclerc has responded to Fred Vasseur's Ferrari departure.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16095437/charles-leclerc-fred-vasseur-monza-planetf1-120x120.jpg",
+   "date": "2026-12-16T10:44:39.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret",
+   "title": "Max Verstappen’s outgoing race engineer reveals his biggest radio regret",
+   "link": "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret",
+   "summary": "Gianpiero Lambiase has admitted that some of his radio exchanges with Max Verstappen during the 2024 Hungarian Grand Prix crossed the boundary of professionalism",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1327643_hires.jpg?width=1200",
+   "date": "2026-12-16T10:30:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/bernie-ecclestone-christian-horner-ferrari",
+   "title": "Bernie Ecclestone backs Christian Horner to Ferrari as leading candidate emerges",
+   "link": "https://www.planetf1.com/news/bernie-ecclestone-christian-horner-ferrari",
+   "summary": "Ferrari has been told how it would get the best out of Christian Horner as team boss.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/07/05125138/christian-horner-2026-british-grand-prix-120x120.jpg",
+   "date": "2026-12-16T10:21:57.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
    "title": "Leclerc pays tribute to Vasseur following resignation",
@@ -13,6 +46,28 @@
    "date": "2026-12-16T10:17:41.497Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/",
+   "title": "Red Bull unveils new ‘racing structure’ after Gianpiero Lambiase exit",
+   "link": "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/",
+   "summary": "With Gianpiero Lambiase formally exiting Red Bull, it has a new line-up to herald a new era. Red Bull Racing has formally announced the departure of Max Verstappen’s race engineer Gianpiero Lambiase ahead of his move to…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Red-Bull-paddock-Bahrain-F1--300x169.webp",
+   "date": "2026-12-16T10:15:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
+   "title": "The RACER Mailbag, December 16",
+   "link": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
+   "summary": "Welcome to the RACER Mailbag. Questions for any of RACER’s writers can be sent to mailbag@racer.com. We love hearing your comments and opinions, but letters that include a question are more likely to be published…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt8cc46d79cf750ebb/67d4400c34c6be3ff1adb6ee/mailbag.jpg?environment=live",
+   "date": "2026-12-16T10:00:00.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5447,61 +5502,6 @@
    "date": "2026-12-10T15:45:56.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal",
-   "title": "Aston Martin appoints Wheatley as team principal",
-   "link": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal",
-   "summary": "The former Red Bull man joins after a stint as team principal of Audi's Formula 1 team.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltd759b02d3e20ebf2/6b1ad5198f499e7bd7f75ec9/1a139652-e186-100a-1c36-333fcd2f7e66.jpg?environment=live",
-   "date": "2026-12-10T15:30:46.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580166-alonso-still-ranks-himself-among-f1s-top-three-despite-age-and-misery.html",
-   "title": "Alonso still ranks himself among F1’s 'top-three' despite age and misery",
-   "link": "https://f1i.com/news/580166-alonso-still-ranks-himself-among-f1s-top-three-despite-age-and-misery.html",
-   "summary": "Forty-five years old, thirteen years removed from his last Grand Prix triumph, and fresh off a bruising campaign... The post Alonso still ranks himself among F1’s 'top-three' despite age and misery appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/10/XPB_1448562_1200px.jpg",
-   "date": "2026-12-10T15:06:58.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094091/f1-lego-launches-2027-collection-with-pre-orders-open-for-top-teams/",
-   "title": "Start Your Engines! The LEGO Formula 1 Sets Every Fan Will Love",
-   "link": "https://www.gpfans.com/en/f1-news/1094091/f1-lego-launches-2027-collection-with-pre-orders-open-for-top-teams/",
-   "summary": "Formula 1 isn't just about what happens on the track. For millions of fans, it's a passion that extends beyond race weekends, and LEGO has found a brilliant way to bring that excitement home.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3b24b1d4995907e27cf43053bb507c30d7ac5544.jpg",
-   "date": "2026-12-10T15:00:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112313/1/will-buxton-compares-lando-norris-penalty-incident-lewis-hamilton-max-verstappen",
-   "title": "Will Buxton compares Lando Norris penalty incident to Lewis Hamilton-Max Verstappen controversy",
-   "link": "https://www.crash.net/f1/news/1112313/1/will-buxton-compares-lando-norris-penalty-incident-lewis-hamilton-max-verstappen",
-   "summary": "Will Buxton makes Lewis Hamilton-Max Verstappen comparison as he gives take on Lando Norris penalty incident.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1126124_hires.jpg?width=1200",
-   "date": "2026-12-10T15:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
-   "link": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Max Verstappen’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with Gianpiero Lambiase came to ending in the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-a10881906-b707-2.jpg",
-   "date": "2026-12-10T14:30:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
