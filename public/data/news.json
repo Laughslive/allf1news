@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-16T09:47:41.428Z",
+ "updated": "2026-12-16T10:17:41.525Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
+   "title": "Leclerc pays tribute to Vasseur following resignation",
+   "link": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
+   "summary": "Responding to the news that Fred Vasseur has left his role as Team Principal of Ferrari, Charles Leclerc has thanked him for their personal and professional relationship.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Azerbaijan/GettyImages-2293764687.webp",
+   "date": "2026-12-16T10:17:41.497Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094276/ferrari-boss-john-elkann-demand-employees-message-fred-vasseur-shock-exit/",
+   "title": "Ferrari boss issues demand to employees after shock Fred Vasseur exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094276/ferrari-boss-john-elkann-demand-employees-message-fred-vasseur-shock-exit/",
+   "summary": "Ferrari chairman John Elkann has demanded that the team turn their passion into results following Fred Vasseur's shock exit this week.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/89d9d03791785ba58b0e85505d91bdc78953fb15.png",
+   "date": "2026-12-16T09:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-promise-stefano-domenicali-future",
+   "title": "F1 boss makes ‘personal promise’ after divisive 2026 rule changes",
+   "link": "https://www.planetf1.com/news/f1-promise-stefano-domenicali-future",
+   "summary": "F1 boss Stefano Domenicali has given fans his word after a divisive 2026 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16093256/stefano-domenicali-f1-ceo-grid-planetf1-120x120.jpg",
+   "date": "2026-12-16T09:52:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
+   "title": "Lewis Hamilton Ferrari contract control detail spilled by Martin Brundle",
+   "link": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
+   "summary": "A key detail about Lewis Hamilton's Ferrari contract has been revealed by Martin Brundle.",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1444166_hires.jpg?width=1200",
+   "date": "2026-12-16T09:49:46.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
    "title": "Cadillac loses two senior figures as major F1 restructure continues",
@@ -35,6 +79,17 @@
    "date": "2026-12-16T09:28:08.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580338-coulthard-picks-wildcard-candidiate-for-ferraris-vacant-seat.html",
+   "title": "Coulthard picks wildcard candidiate for Ferrari’s vacant seat",
+   "link": "https://f1i.com/news/580338-coulthard-picks-wildcard-candidiate-for-ferraris-vacant-seat.html",
+   "summary": "As pundits chime in on Ferrari’s drama, David Coulthard has added a surprising name to the list of...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1266790_1200px.jpg",
+   "date": "2026-12-16T09:21:45.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -344,6 +399,17 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/15/red-bull-new-racing-structure/",
+   "title": "Red Bull unveils new ‘racing structure’ after Gianpiero Lambiase exit",
+   "link": "https://www.motorsportweek.com/2026/12/15/red-bull-new-racing-structure/",
+   "summary": "With Gianpiero Lambiase formally exiting Red Bull, it has a new line-up to herald a new era. Red Bull Racing has formally announced the departure of Max Verstappen’s race engineer Gianpiero Lambiase ahead of his move to…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Red-Bull-paddock-Bahrain-F1--300x169.webp",
+   "date": "2026-12-15T18:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
   },
   {
    "id": "https://racer.com/2026/12/15/mclaren-sets-start-date-for-lambiase",
@@ -5436,72 +5502,6 @@
    "date": "2026-12-10T14:30:02.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/fred-vasseur-ferrari-f1-mistake/",
-   "title": "Fred Vasseur makes key Ferrari mistake admission with 2026 F1 car",
-   "link": "https://www.motorsportweek.com/2026/12/10/fred-vasseur-ferrari-f1-mistake/",
-   "summary": "Ferrari boss Fred Vasseur believes that the Scuderia made one key mistake with its SF-26 in this year’s Formula 1 season. The Maranello-based squad ended the season second in the Constructors’ Championship, a marked…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-300x169.webp",
-   "date": "2026-12-10T14:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract",
-   "title": "Sergio Perez confirms F1 retirement plan in Cadillac contract admission",
-   "link": "https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract",
-   "summary": "Cadillac F1 driver Sergio Perez, who recently signed a new long-term contract, has announced when he will retire.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10142535/sergio-perez-cadillac-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-10T14:26:53.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
-   "link": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Mercedes ended its title-winning 2026 Formula 1 season with a new home for its guests at the Yas Marina Circuit, after luxury furniture brand Restoration Hardware (RH) redesigned the team's Abu Dhabi Club. The space…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vObP6/s6/andrea-kimi-antonelli-mercedes-a10882018-b708-2.jpg",
-   "date": "2026-12-10T13:42:30.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract",
-   "title": "F1 veteran reveals when he will retire: “This is my last contract”",
-   "link": "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract",
-   "summary": "Sergio Perez has confirmed when he will retire from F1.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460555_hires.jpg?width=1200",
-   "date": "2026-12-10T13:35:43.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/liam-lawson-f1-critics-comments/",
-   "title": "Liam Lawson issues assessment of F1 critics: ‘They were waiting for me to fail’",
-   "link": "https://www.motorsportweek.com/2026/12/10/liam-lawson-f1-critics-comments/",
-   "summary": "Liam Lawson has reflected on his Formula 1 renaissance year, admitting that, at times, it felt like people were \"wanting me to fail\". The post Liam Lawson issues assessment of F1 critics: ‘They were waiting for me to…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Liam-Lawson-Racing-Bulls-2026-300x169.webp",
-   "date": "2026-12-10T13:29:30.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580161-the-fia-officially-greenlights-2030-return-to-v8-engines.html",
-   "title": "The FIA officially greenlights F1's 2030 return to V8 engines",
-   "link": "https://f1i.com/news/580161-the-fia-officially-greenlights-2030-return-to-v8-engines.html",
-   "summary": "Formula 1’s long-awaited return to V8 power is officially locked in. The FIA’s World Motor Sport Councli has...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_635470_HiRes-scaled.jpg",
-   "date": "2026-12-10T13:28:12.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
