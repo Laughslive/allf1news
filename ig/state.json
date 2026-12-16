@@ -1,5 +1,10 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/",
+  "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
+  "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/",
   "https://www.motorsportweek.com/2026/12/15/red-bull-new-racing-structure/",
   "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
@@ -92,10 +97,22 @@
   "ferrari": 3,
   "mclaren": 2,
   "generic": 1,
-  "redbull": 1
+  "redbull": 1,
+  "mercedes": 1
  },
- "last_post": "20261216-0748",
+ "last_post": "20261216-1148",
  "posted_words": [
+  [
+   "2018",
+   "antonelli",
+   "become",
+   "believed",
+   "champion",
+   "when",
+   "wolff",
+   "world",
+   "would"
+  ],
   [
    "announced",
    "bull",
@@ -126,5 +143,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-16T12:48:32+00:00"
+ "last_post_time": "2026-12-16T16:48:45+00:00"
 }

@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-16T16:17:49.730Z",
+ "updated": "2026-12-16T16:48:36.702Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
+   "title": "McLaren’s 2027 F1 car sells for millions before turning a wheel",
+   "link": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
+   "summary": "McLaren's 2027 F1 challenger has fetched millions at auction, but the successful bidder will have to wait until late 2029 to take delivery of the car",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457197_hires.jpg?width=1200",
+   "date": "2026-12-16T16:30:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094265/honda-f1-chief-reveals-fernando-alonso-thoughts-tough-first-aston-martin-season/",
+   "title": "Honda F1 chief reveals Fernando Alonso thoughts after tough first Aston Martin season",
+   "link": "https://www.gpfans.com/en/f1-news/1094265/honda-f1-chief-reveals-fernando-alonso-thoughts-tough-first-aston-martin-season/",
+   "summary": "Honda F1 chief Shintaro Orihara has issued his verdict on working with two-time world champion Fernando Alonso at Aston Martin.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/250495729180f24fc55cc6bad20b7881114e9edb.jpg",
+   "date": "2026-12-16T16:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
+   "title": "Ralf Schumacher makes wild claim about Lewis Hamilton’s preferred next Ferrari boss",
+   "link": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
+   "summary": "Ralf Schumacher makes a shock claim about who Lewis Hamilton apparently wants to become Ferrari's next team boss.",
+   "image": "https://www.crash.net/sites/default/files/2026-08/xpb_1431146_hires_0.jpg?width=1200",
+   "date": "2026-12-16T16:19:54.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
    "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
@@ -159,6 +193,39 @@
    "type": "news"
   },
   {
+   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
+   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
+   "date": "2026-12-16T14:08:22.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
+   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
+   "date": "2026-12-16T14:08:22.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
+   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0530%2Fr1500349_1296x729_16%2D9.jpg",
+   "date": "2026-12-16T14:08:22.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
    "id": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
    "title": "Villeneuve tears into Hamilton and Leclerc after Vasseur exit",
    "link": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
@@ -277,39 +344,6 @@
    "date": "2026-12-16T12:30:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
-   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T12:20:25.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
-   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T12:20:25.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
-   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0530%2Fr1500349_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T12:20:25.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5467,39 +5501,6 @@
    "summary": "Adrian Newey is to relinquish the role of team principal at Aston Martin.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11063904/adrian-newey-aston-martin-honda-f1-2026-hungarian-grand-prix-120x120.jpg",
    "date": "2026-12-11T06:51:38.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mclaren-right-of-review-slam-dunk-penalty-or-did-the-stewards-make-a-mistake",
-   "title": "McLaren Right of Review: Slam-dunk penalty or did the stewards make a mistake?",
-   "link": "https://www.planetf1.com/news/mclaren-right-of-review-slam-dunk-penalty-or-did-the-stewards-make-a-mistake",
-   "summary": "\"That's nonsense...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/04121314/lando-norris-mclaren-fia-logo-malaysia-2026-planetf1-120x120.jpg",
-   "date": "2026-12-11T06:01:02.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/rafael-camara-lewis-hamilton-qatar-grand-prix",
-   "title": "Rafael Camara reveals Lewis Hamilton assist after Qatar exhaustion",
-   "link": "https://www.planetf1.com/news/rafael-camara-lewis-hamilton-qatar-grand-prix",
-   "summary": "Rafael Camara explained his interaction with Lewis Hamilton following a gruelling Qatar Grand Prix.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/25113557/lewis-hamilton-ferrari-las-vegas-2026-planetf1-2-120x120.jpg",
-   "date": "2026-12-11T02:02:33.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
-   "title": "Rival F1 boss weighs in on Lando Norris penalty situation",
-   "link": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
-   "summary": "What do you do?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10155218/IMAGE-WITH-COLOUR-NEON-44-120x120.jpg",
-   "date": "2026-12-10T23:59:52.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
