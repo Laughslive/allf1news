@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-16T08:47:40.769Z",
+ "updated": "2026-12-16T09:17:42.298Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
+   "title": "A letter from Formula 1 President & CEO Stefano Domenicali",
+   "link": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
+   "summary": "Formula 1 President & CEO Stefano Domenicali has written a letter to all F1 fans, celebrating an extraordinary 2026 season and thanking them for the passion that makes the sport so special.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Stefano%20Domenicali,%20President%20&%20CEO%20of%20Formula%201.webp",
+   "date": "2026-12-16T09:17:41.603Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-former-ally-cadillac-f1-exits",
+   "title": "Lewis Hamilton former ally included in new Cadillac F1 departures – reports",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-former-ally-cadillac-f1-exits",
+   "summary": "Two key figures have left the Cadillac F1 team, including a former member of Lewis Hamilton's inner circle, it has been reported.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/01160035/sergio-perez-cadillac-qatar-2026-planetf1-120x120.jpg",
+   "date": "2026-12-16T09:07:56.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
+   "title": "Spotlight: FIA president Ben Sulayem wants F1’s 12 team to come from China | Brief",
+   "link": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
+   "summary": "F1 'needs a Chinese team' says FIA president Ben Sulayem",
+   "image": "https://www.racefans.net/wp-content/uploads/2024/04/racefansdotnet-7263419_HiRes.jpg",
+   "date": "2026-12-16T09:04:32.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094271/lewis-hamilton-must-be-in-room-ferrari-new-boss-karun-chandhok-analysis/",
    "title": "Lewis Hamilton 'must be in room' to decide new Ferrari boss, claims F1 insider",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-10T13:18:31.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
-   "link": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The Abu Dhabi Grand Prix broke its own attendance record for the second year last weekend, with organiser Ethara putting the crowd at the Yas Marina Circuit at 205,000 across four days. That beats the 203,000 who…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7zV1P6/s6/oscar-piastri-mclaren-a10882011-b708-2.jpg",
-   "date": "2026-12-10T13:12:29.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/zak-brown-cadillac-f1-twg-sale",
-   "title": "Zak Brown presents unique theory in fresh Cadillac F1 sale backlash",
-   "link": "https://www.planetf1.com/news/zak-brown-cadillac-f1-twg-sale",
-   "summary": "Zak Brown has an idea as rumours swirl over TWG Global's ownership stake in the Cadillac F1 team.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09133127/zak-brown-mclaren-las-vegas-2026-planetf1-120x120.jpg",
-   "date": "2026-12-10T13:09:54.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
-   "link": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
-   "date": "2026-12-10T13:00:02.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
