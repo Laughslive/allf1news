@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-16T17:47:41.866Z",
+ "updated": "2026-12-16T18:17:41.350Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/christian-horner-ferrari-backing-f1-2027-launch",
+   "title": "Horner receives Ecclestone Ferrari backing as first F1 2027 launch revealed – round-up",
+   "link": "https://www.planetf1.com/news/christian-horner-ferrari-backing-f1-2027-launch",
+   "summary": "Your Wednesday F1 news round-up is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/04/24153014/christian-horner-monaco-2025-planetf1-120x120.jpg",
+   "date": "2026-12-16T18:05:17.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/QVXcyJYvUUA",
+   "title": "Franco's Best Saves Of The Season! 🤯",
+   "link": "https://www.youtube.com/shorts/QVXcyJYvUUA",
+   "summary": "Take a look back at some of Franco Colapinto's best saves of the 2026 F1 season! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
+   "image": "https://i2.ytimg.com/vi/QVXcyJYvUUA/hqdefault.jpg",
+   "date": "2026-12-16T18:00:35.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
    "title": "Ferrari reveal launch date and name of 2027 challenger",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-11T09:56:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
-   "title": "Max Verstappen takes fresh shot at George Russell after Antonelli defeat",
-   "link": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
-   "summary": "Max Verstappen and George Russell do not see eye-to-eye.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10170630/max-verstappen-red-bull-george-russell-mercedes-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-11T09:55:44.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/11/kimi-antonelli-mercedes-f1-inner-circle/",
-   "title": "Kimi Antonelli strengthens Mercedes position with new inner circle addition",
-   "link": "https://www.motorsportweek.com/2026/12/11/kimi-antonelli-mercedes-f1-inner-circle/",
-   "summary": "Andrea Kimi Antonelli is set to add a new member to his inner circle at Mercedes in Formula 1.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-300x169.webp",
-   "date": "2026-12-11T09:48:02.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
