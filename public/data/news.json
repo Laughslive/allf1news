@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-16T09:17:42.298Z",
+ "updated": "2026-12-16T09:47:41.428Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
+   "title": "Cadillac loses two senior figures as major F1 restructure continues",
+   "link": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
+   "summary": "Two of Cadillac's key appointments ahead of their Formula 1 debut have departed the team as Marcin Budkowski continues to reshape the American outfit ahead of 2027",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459790_hires.jpg?width=1200",
+   "date": "2026-12-16T09:45:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Ferrari's deficit in F1 is not just about power",
+   "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
+   "date": "2026-12-16T09:37:13.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/",
+   "title": "Domenicali claims he is “protecting this sport” in letter to Formula 1 fans | Formula 1",
+   "link": "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/",
+   "summary": "At the end of a season in which drivers criticised the lack of authenticity in the racing, Stefano Domenicali claimed he is \"protecting this sport\".",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/01/racefansdotnet-24-01-20-09-42-26-14-Stefano-Domenicali-at-the-Tokyo-event.jpg",
+   "date": "2026-12-16T09:28:08.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
    "title": "A letter from Formula 1 President & CEO Stefano Domenicali",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-10T13:28:12.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Rival F1 teams to run the 2027 London Marathon for charity",
-   "link": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Formula 1's 11 teams will be racing against each other in the 2027 London Marathon on Saturday 24 April to raise money for charity. Under the banner Racing Rivals Running Together, people representing each team, the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKNlVY/s6/race-start-qatar-gp-a10882014-b708-2.jpg",
-   "date": "2026-12-10T13:27:41.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/10/featured-comment-hamilton-focused-attention-where-it-belongs-in-row-with-musk/",
-   "title": "Featured Comment: Hamilton focused attention where it belongs in row with Musk | Brief",
-   "link": "https://www.racefans.net/2026/12/10/featured-comment-hamilton-focused-attention-where-it-belongs-in-row-with-musk/",
-   "summary": "Hamilton was right not to \"take the bait\" in argument with Musk",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-44-32-1-23080359821.jpg",
-   "date": "2026-12-10T13:27:41.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/wrc-to-introduce-super-licence-for-rally1-drivers-in-2027/",
-   "title": "WRC to introduce Super Licence for Rally1 drivers in 2027",
-   "link": "https://www.motorsportweek.com/2026/12/10/wrc-to-introduce-super-licence-for-rally1-drivers-in-2027/",
-   "summary": "The FIA is raising the bar in the World Rally Championship, with Rally1 drivers set to receive their own Super Licence from 2027 Approved by the FIA World Motor Sport Council, the new licensing system will make the WRC…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/WRC-Super-Licence-300x169.jpg",
-   "date": "2026-12-10T13:18:31.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
