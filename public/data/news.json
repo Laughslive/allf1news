@@ -1,10 +1,75 @@
 {
- "updated": "2026-12-16T14:18:01.393Z",
+ "updated": "2026-12-16T15:17:42.969Z",
  "failed": [
-  "The Race",
-  "GPFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
+   "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
+   "link": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
+   "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/GettyImages-2291534823.webp",
+   "date": "2026-12-16T15:17:42.953Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
+   "title": "David Coulthard defends Fred Vasseur after ‘unfair’ Ferrari treatment",
+   "link": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
+   "summary": "David Coulthard believes Fred Vasseur should not be held responsible for Ferrari's prolonged F1 championship drought",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1442824_hires.jpg?width=1200",
+   "date": "2026-12-16T15:15:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher",
+   "title": "Lewis Hamilton ‘in contact’ with Christian Horner as Ferrari rumour mill in overdrive",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher",
+   "summary": "Lewis Hamilton and Christian Horner at Ferrari?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16150537/lewis-hamilton-ferrari-christian-horner-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-16T15:09:00.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
+   "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad going toe to toe with the works' team. Following a dominant…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
+   "date": "2026-12-16T15:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/",
+   "title": "Toto Wolff reveals when he knew Kimi Antonelli could be F1 World Champion",
+   "link": "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/",
+   "summary": "It was many years ago that Mercedes' Team Principal knew that Kimi Antonelli had the potential to get to the very top. The post Toto Wolff reveals when he knew Kimi Antonelli could be F1 World Champion appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-Wolff-300x169.webp",
+   "date": "2026-12-16T15:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094293/f1-first-2027-car-launch-announced-williams-london/",
+   "title": "First F1 team launch confirmed for 2027 as anniversary celebrations planned",
+   "link": "https://www.gpfans.com/en/f1-news/1094293/f1-first-2027-car-launch-announced-williams-london/",
+   "summary": "Williams have become the first F1 team to break cover and reveal the date for their 2027 season launch.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/052e8bdee173970ec9d27c1eafbcdbf55ba58390.jpg",
+   "date": "2026-12-16T14:54:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/gianpiero-lambiase-profile-red-bull-mclaren-verstappen",
    "title": "Who is GianPiero Lambiase? Max Verstappen’s longtime engineer set for major McLaren role",
@@ -5437,72 +5502,6 @@
    "date": "2026-12-10T18:33:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
-   "title": "Red Bull reveal striking Max Verstappen Daytona livery",
-   "link": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
-   "summary": "Max Verstappen will debut at the 24 Hours of Daytona in January with a bespoke Red Bull-themed livery for his Mercedes-AMG GT3. The post Red Bull reveal striking Max Verstappen Daytona livery appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Daytona-300x169.webp",
-   "date": "2026-12-10T18:02:24.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=wE0eOWTJi3E",
-   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
-   "link": "https://www.youtube.com/watch?v=wE0eOWTJi3E",
-   "summary": "At the start of 2026, we asked the grid to give us their predictions for the season ahead. Fast forward to the Abu Dhabi Grand Prix, the drivers look back at their bingo cards to see whether their predictions came true!…",
-   "image": "https://i4.ytimg.com/vi/wE0eOWTJi3E/hqdefault.jpg",
-   "date": "2026-12-10T18:00:39.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin-sergio-perez-retirement-plan",
-   "title": "Jonathan Wheatley joins Aston Martin; Perez retirement plan; Verstappen Daytona complication – roundup",
-   "link": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin-sergio-perez-retirement-plan",
-   "summary": "Your latest F1 news roundup is go, go, go!",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10175452/jonathan-wheatley-aston-martin-silverstone-2026-planetf1-120x120.jpg",
-   "date": "2026-12-10T17:59:29.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
-   "title": "Why Aston Martin turned to Wheatley",
-   "link": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
-   "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a…",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Emilia_Romagna___Previews/2215183416.webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
-   "title": "Aston Martin announce Wheatley as new Team Principal",
-   "link": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
-   "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Aston%20Martin/jonathan%20wheatley%20aston%20martin%20team%20principal.webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
-   "title": "F1 The Show Official Watch Party. Tickets Coming Soon",
-   "link": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
-   "summary": "F1 The Show Official Watch Party. Tickets Coming Soon",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/Unlocked2026/F1LM_WatchParty_1920x1080%20(1)%20(1).webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
