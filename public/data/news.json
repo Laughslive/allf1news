@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-16T19:17:47.073Z",
+ "updated": "2026-12-16T19:47:43.236Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/uvp0_ldquaQ",
+   "title": "\"I've Framed It!\" 🖼️🤩",
+   "link": "https://www.youtube.com/shorts/uvp0_ldquaQ",
+   "summary": "Kimi Antonelli looks back on his 2026 Drivers' Championship win, and the iconic moment on the podium with Max Verstappen and Lewis Hamilton. For more F1® videos, visit: https://www.Formula1.com Visit our store…",
+   "image": "https://i2.ytimg.com/vi/uvp0_ldquaQ/hqdefault.jpg",
+   "date": "2026-12-16T19:00:14.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/16/cadillac-overhaul-continues-with-two-further-exits-from-f1-team/",
    "title": "Cadillac overhaul continues with two further exits from F1 team",
@@ -5490,17 +5500,6 @@
    "summary": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstappen breaks down a grand prix. Speaking…",
    "image": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881513-b707-2.jpg",
    "date": "2026-12-11T10:40:16.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton has claimed that Ferrari would have become world champions in the 2026 Formula 1 season if it boasted a power unit like Mercedes. The Silver Arrows secured its ninth constructors’ title and finished 191…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zo432/s6/lewis-hamilton-ferrari.jpg",
-   "date": "2026-12-11T10:33:10.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
