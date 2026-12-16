@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-16T11:17:53.080Z",
+ "updated": "2026-12-16T11:47:39.687Z",
  "failed": [
-  "The Race",
-  "F1i"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
+   "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’",
+   "link": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
+   "summary": "It wasn't always smooth sailing between Max Verstappen and GP Lambiase,",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15165601/max-verstappen-gp-lambiase-japanese-gp-grid-planetf1-120x120.jpg",
+   "date": "2026-12-16T11:30:59.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
+   "title": "Lewis Hamilton and Charles Leclerc ‘chaos’ led to Fred Vasseur’s Ferrari exit, claims Jacques Villeneuve",
+   "link": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
+   "summary": "Jacques Villeneuve believes Fred Vasseur lacked the authority to manage the tensions between Lewis Hamilton and Charles Leclerc",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1326673_hires.jpg?width=1200",
+   "date": "2026-12-16T11:30:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094294/f1-ferrari-team-principal-fred-vasseur-30-years-lewis-hamilton-charles-leclerc-decision/",
+   "title": "Ferrari's new team boss will be their biggest decision in 30 years, there is nowhere left to hide",
+   "link": "https://www.gpfans.com/en/f1-news/1094294/f1-ferrari-team-principal-fred-vasseur-30-years-lewis-hamilton-charles-leclerc-decision/",
+   "summary": "This is it now for Ferrari, what we might call a sliding doors moment in the history of the team for years to come.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c00b307a8549bf25f486742642c5c6e59764b408.jpg",
+   "date": "2026-12-16T11:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
+   "link": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdwQvVY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-12-16T11:15:09.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Toto Wolff doesn’t like team orders: “That shines a shadow onto a championship”",
@@ -47,6 +90,17 @@
    "date": "2026-12-16T10:44:39.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580343-cadillac-f1-overhaul-continues-as-simonds-and-hynes-exit-team.html",
+   "title": "Cadillac F1 overhaul continues as Simonds and Hynes exit team",
+   "link": "https://f1i.com/news/580343-cadillac-f1-overhaul-continues-as-simonds-and-hynes-exit-team.html",
+   "summary": "Less than a year after rolling onto the Formula 1 grid, Cadillac’s original inner circle is rapidly dissolving....",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1430735_1200px-1.jpg",
+   "date": "2026-12-16T10:43:38.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -205,7 +259,7 @@
   },
   {
    "id": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
-   "title": "Spotlight: FIA president Ben Sulayem wants F1’s 12 team to come from China | Brief",
+   "title": "Spotlight: FIA president Ben Sulayem wants F1’s 12th team to come from China | Brief",
    "link": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
    "summary": "F1 'needs a Chinese team' says FIA president Ben Sulayem",
    "image": "https://www.racefans.net/wp-content/uploads/2024/04/racefansdotnet-7263419_HiRes.jpg",
@@ -5448,61 +5502,6 @@
    "date": "2026-12-10T16:31:49.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
-   "title": "Jonathan Wheatley joins Aston Martin as team principal for F1 2027",
-   "link": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
-   "summary": "Jonathan Wheatley will reunite with Adrian Newey at Aston Martin.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/1a139652-e186-100a-1c36-333fcd2f7e66.jpg?width=1200",
-   "date": "2026-12-10T16:31:25.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin",
-   "title": "Jonathan Wheatley confirmed at Aston Martin in Adrian Newey reunion",
-   "link": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin",
-   "summary": "Adrian Newey has found his successor at Aston Martin, with former Red Bull colleague Jonathan Wheatley confirmed as the team's new team principal...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10163312/aston-martin-jonathan-wheatley-2027-120x120.jpg",
-   "date": "2026-12-10T16:30:29.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
-   "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Motorsport.com revealed back in March that Adrian…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
-   "date": "2026-12-10T16:29:09.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094083/f1-fia-v8-engines-max-verstappen-red-bull-2030/",
-   "title": "Max Verstappen's big F1 wish comes closer as FIA removes major obstacle",
-   "link": "https://www.gpfans.com/en/f1-news/1094083/f1-fia-v8-engines-max-verstappen-red-bull-2030/",
-   "summary": "The FIA World Motor Sport Council (WMSC) has officially approved the framework for the 2030 power unit in Formula 1 during its meeting in Shanghai.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/800158b92064d0e7319f23c7a7f1e62e03a3c301.jpg",
-   "date": "2026-12-10T16:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094042/f1-news-today-fred-vasseur-ferrari-zak-brown-mclaren-lies-team/",
-   "title": "Ferrari boss admits crucial mistake as F1 team principal reveals drivers' lies to the team - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094042/f1-news-today-fred-vasseur-ferrari-zak-brown-mclaren-lies-team/",
-   "summary": "Ferrari team principal Fred Vasseur has admitted that some conceptual decisions made by the team may have stopped them from challenging for the F1 title this season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8393b44987ee6d600a71642a202e57dbc68e2cf2.jpg",
-   "date": "2026-12-10T16:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
