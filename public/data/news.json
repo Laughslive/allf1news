@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-16T11:47:39.687Z",
+ "updated": "2026-12-16T12:17:43.244Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0",
+   "title": "2026 F1 Allwyn Global Community Award Champion crowned",
+   "link": "https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0",
+   "summary": "Following a two-week global fan vote, Canada’s La Tablée des Chefs has been named the 2026 Global Champion.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-partner/allwyn/F1AGCA_Canada_winner_6_fullhd.webp",
+   "date": "2026-12-16T12:17:43.226Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/jack-doohan-f1-future/",
+   "title": "Jack Doohan delivers confident prediction over F1 future",
+   "link": "https://www.motorsportweek.com/2026/12/16/jack-doohan-f1-future/",
+   "summary": "Jack Doohan expects to continue his Formula 1 reserve driver role with Haas into 2027, despite current contract uncertainty.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jack-Doohan-F1-Haas-2026-Reserve-driver-300x169.webp",
+   "date": "2026-12-16T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580348-why-wolff-sees-much-easier-2027-campaign-for-russell.html",
+   "title": "Why Wolff sees ‘much easier’ 2027 campaign for Russell",
+   "link": "https://f1i.com/news/580348-why-wolff-sees-much-easier-2027-campaign-for-russell.html",
+   "summary": "Toto Wolff has thrown his full backing behind George Russell to rebound from a bruising 2026 Formula 1...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1400323_1200px.jpg",
+   "date": "2026-12-16T11:56:48.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
+   "title": "Williams breaks ranks from F1 2027 season launch in FW50 announcement",
+   "link": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
+   "summary": "Williams celebrates its 50th anniversary in 2027.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/11/19081544/williams-logo-f1-2025-120x120.png",
+   "date": "2026-12-16T11:52:40.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
    "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’",
@@ -50,7 +94,7 @@
   },
   {
    "id": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Toto Wolff doesn’t like team orders: “That shines a shadow onto a championship”",
+   "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
    "link": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row…",
    "image": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-10T16:43:15.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
-   "link": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Kimi Antonelli leaves 2026 with Formula 1’s drivers’ championship trophy and a 101-point winning margin, yet some are already looking at the runner-up as the man to beat next year. Speaking on Formula 1’s F1 Nation…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaRX82/s6/max-verstappen-red-bull-racing-a10881519-b707-2.jpg",
-   "date": "2026-12-10T16:35:50.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/10/aston-martin-f1-leadership-announcement/",
-   "title": "Aston Martin lands major F1 coup with new leadership addition",
-   "link": "https://www.motorsportweek.com/2026/12/10/aston-martin-f1-leadership-announcement/",
-   "summary": "Aston Martin has just been handed a gaping hole with the loss of Mike Krack. But it has managed to sign a big name for its pit wall. The post Aston Martin lands major F1 coup with new leadership addition appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Aston-Martin-F1-logo-2-300x169.webp",
-   "date": "2026-12-10T16:32:44.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey",
-   "title": "Aston Martin sign Wheatley as new team boss in Newey reunion",
-   "link": "https://www.skysports.com/f1/news/12433/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey",
-   "summary": "Aston Martin have signed Jonathan Wheatley as their new team principal from January.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jonathan-wheatley_7429859.jpg?20261210164751",
-   "date": "2026-12-10T16:32:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Aston Martin confirms Wheatley as new F1 team principal",
-   "link": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey was…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
-   "date": "2026-12-10T16:31:49.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
