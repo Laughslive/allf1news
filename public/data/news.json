@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-16T13:19:18.007Z",
+ "updated": "2026-12-16T13:47:41.993Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
+   "title": "Ferrari team principals history: From Jean Todt to Fred Vasseur and who could be next",
+   "link": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
+   "summary": "Scuderia Ferrari's modern leadership history spans from Jean Todt's dominant championship era (1993–2007) through a turbulent 19-year Drivers' title drought under Stefano Domenicali, Marco Mattiacci, Maurizio…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-300x169.webp",
+   "date": "2026-12-16T13:45:19.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/m-sport-banks-on-youth-and-experience-for-2027-wrc-campaign/",
+   "title": "M-Sport banks on youth and experience for 2027 WRC campaign",
+   "link": "https://www.motorsportweek.com/2026/12/16/m-sport-banks-on-youth-and-experience-for-2027-wrc-campaign/",
+   "summary": "M-Sport is mixing proven experience with fresh young talent as it prepares for a new-look 2027 FIA World Rally Championship, with one eye firmly on Ford’s full factory return in 2028. Josh McErlean and Eoin Treacy…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fiesta-300x184.jpg",
+   "date": "2026-12-16T13:33:35.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
+   "title": "Toto Wolff first believed Kimi Antonelli would be an F1 world champion in 2018",
+   "link": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
+   "summary": "Toto Wolff has revealed that he first saw F1 world championship potential in Kimi Antonelli during his karting days",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415173_hires.jpg?width=1200",
+   "date": "2026-12-16T13:30:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
    "title": "QUIZ: 10 questions on Kimi Antonelli’s title-winning season",
@@ -294,7 +327,7 @@
    "id": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
    "title": "The RACER Mailbag, December 16",
    "link": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
-   "summary": "Welcome to the RACER Mailbag. Questions for any of RACER’s writers can be sent to mailbag@racer.com. We love hearing your comments and opinions, but letters that include a question are more likely to be published…",
+   "summary": "Penske’s December surprise, an alternate oval racing formula and which drivers are data-phobic among topics in the RACER Mailbag this week.",
    "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt8cc46d79cf750ebb/67d4400c34c6be3ff1adb6ee/mailbag.jpg?environment=live",
    "date": "2026-12-16T10:00:00.000Z",
    "source": "RACER",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-10T17:55:26.813Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-   "title": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
-   "link": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-f1/F1%20The%20Show/F1%20Live%20Milan%20The%20Show%20KV%201%20(1).webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580171-aston-martin-recruits-jonathan-wheatley-as-team-principal-for-2027.html",
-   "title": "Aston Martin confirms Jonathan Wheatley as team principal from 2027",
-   "link": "https://f1i.com/news/580171-aston-martin-recruits-jonathan-wheatley-as-team-principal-for-2027.html",
-   "summary": "Aston Martin F1 is hitting the reset button in spectacular fashion, with the Silverstone-based outfit finally confirming that... The post Aston Martin confirms Jonathan Wheatley as team principal from 2027 appeared…",
-   "image": "https://f1i.com/wp-content/uploads/2026/03/jonathan-wheatley.jpg",
-   "date": "2026-12-10T17:34:08.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
-   "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified",
-   "link": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
-   "summary": "The FIA World Motor Sport Council has officially confirmed the return to V8 power units in Formula 1 in 2030, as well as approving global expansion for NASCAR and IndyCar.Following the announcement that an agreement had…",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltb09b4bfb19e6c807/6b1b44963cb596910b81430c/GettyImages-2308218151.jpg?environment=live",
-   "date": "2026-12-10T17:32:00.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
