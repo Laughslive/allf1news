@@ -1,16 +1,50 @@
 {
- "updated": "2026-12-16T13:47:41.993Z",
+ "updated": "2026-12-16T14:18:01.393Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "GPFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/gianpiero-lambiase-profile-red-bull-mclaren-verstappen",
+   "title": "Who is GianPiero Lambiase? Max Verstappen’s longtime engineer set for major McLaren role",
+   "link": "https://www.planetf1.com/news/gianpiero-lambiase-profile-red-bull-mclaren-verstappen",
+   "summary": "GianPiero Lambiase has officially departed Red Bull, as he prepares for a move to McLaren.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16134511/gianpiero-lambiase-red-bull-austin-paddock-planetf1-120x120.jpg",
+   "date": "2026-12-16T14:13:02.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
+   "title": "Villeneuve tears into Hamilton and Leclerc after Vasseur exit",
+   "link": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
+   "summary": "When Fred Vasseur abruptly walked away from the Ferrari pit wall citing \"personal reasons,\" Maranello’s familiar blame game... The post Villeneuve tears into Hamilton and Leclerc after Vasseur exit appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/Ferrari-Night-Race-Past-TAG-Heuer.png",
+   "date": "2026-12-16T14:07:55.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/",
+   "title": "Christian Horner receives Ferrari job backing by ex-F1 supremo",
+   "link": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/",
+   "summary": "Christian Horner has received another vote of confidence for taking the hot seat at Ferrari",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-300x169.webp",
+   "date": "2026-12-16T14:00:09.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
    "title": "Ferrari team principals history: From Jean Todt to Fred Vasseur and who could be next",
    "link": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
    "summary": "Scuderia Ferrari's modern leadership history spans from Jean Todt's dominant championship era (1993–2007) through a turbulent 19-year Drivers' title drought under Stefano Domenicali, Marco Mattiacci, Maurizio…",
    "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-300x169.webp",
-   "date": "2026-12-16T13:45:19.000Z",
+   "date": "2026-12-16T13:49:09.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
@@ -5466,39 +5500,6 @@
    "link": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
    "summary": "F1 The Show Official Watch Party. Tickets Coming Soon",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/Unlocked2026/F1LM_WatchParty_1920x1080%20(1)%20(1).webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
-   "title": "QUIZ: Can you identify the stars of the 2026 F1 season?",
-   "link": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
-   "summary": "",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308817413.webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
-   "title": "The highs and lows of Williams’ season",
-   "link": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
-   "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Italy___Qualifying/2293673310.webp",
-   "date": "2026-12-10T17:55:26.813Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
-   "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
-   "link": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
-   "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data…",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Technical/GettyImages-2308792578.webp",
    "date": "2026-12-10T17:55:26.813Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
