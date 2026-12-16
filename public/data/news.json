@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-16T06:17:45.868Z",
+ "updated": "2026-12-16T06:47:40.474Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+   "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+   "summary": "Seven-time F1 world champion Lewis Hamilton has issued a heartfelt statement on his former Ferrari boss Fred Vasseur following his surprise exit from the team this week.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bf3eb715a60786d463893d77ce963699f1772279.jpg",
+   "date": "2026-12-16T06:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-christian-horner-ferrari-resignation",
    "title": "The slow and painful demise of Fred Vasseur at Ferrari",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-10T12:35:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112310/1/oscar-piastri-demanded-mclaren-get-me-front-lando-norris-unheard-abu-dhabi-radio",
-   "title": "Oscar Piastri demanded McLaren “get me in front” of Lando Norris in unheard Abu Dhabi radio exchange",
-   "link": "https://www.crash.net/f1/news/1112310/1/oscar-piastri-demanded-mclaren-get-me-front-lando-norris-unheard-abu-dhabi-radio",
-   "summary": "Oscar Piastri made a demand to McLaren in an unheard team radio exchange in Abu Dhabi.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460927_hires.jpg?width=1200",
-   "date": "2026-12-10T12:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
