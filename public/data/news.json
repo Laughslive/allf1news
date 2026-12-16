@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-16T07:17:40.785Z",
+ "updated": "2026-12-16T07:47:40.760Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
+   "title": "Piastri takes a step backwards as Norris is McLaren’s only race-winner in 2026 | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
+   "summary": "Oscar Piastri pushed Lando Norris harder and harder over their first three seasons as team mates but his progress reversed as he struggled with McLaren's 2026 car.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
+   "date": "2026-12-16T07:15:43.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094285/charles-leclerc-breaks-silence-fred-vasseur-ferrari-f1-exit/",
    "title": "Charles Leclerc breaks silence on Fred Vasseur's Ferrari F1 exit",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-10T12:50:25.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/580156-friends-for-life-verstappens-touching-farewell-gift-to-gp.html",
-   "title": "‘Friends for life’: Verstappen’s touching farewell gift to ‘GP’",
-   "link": "https://f1i.com/images/580156-friends-for-life-verstappens-touching-farewell-gift-to-gp.html",
-   "summary": "Some partnerships in Formula 1 are defined by trophies and statistics, while others are forged in the heat...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta.to_944738190_18667178743000778_6153565984446181295_n-1-scaled.jpg",
-   "date": "2026-12-10T12:45:17.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
