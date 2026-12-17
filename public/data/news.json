@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-17T14:17:40.258Z",
+ "updated": "2026-12-17T14:47:41.161Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580393-vasseur-pens-heartfelt-message-to-tifosi-following-ferrari-exit.html",
+   "title": "Vasseur pens heartfelt message to Tifosi following Ferrari exit",
+   "link": "https://f1i.com/news/580393-vasseur-pens-heartfelt-message-to-tifosi-following-ferrari-exit.html",
+   "summary": "Fred Vasseur has broken his silence with a warm, dignified farewell to Maranello, marking his first public words...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/hamilton-vasseur-scaled.jpg",
+   "date": "2026-12-17T14:36:29.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
    "title": "What next for Christian Horner? Options for F1 return amid Ferrari vacancy",
@@ -17,7 +28,7 @@
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
-   "title": "Fred Vasseur breaks silence for first time after shocking Ferrari F1 exit",
+   "title": "Fred Vasseur breaks silence for first time since shocking Ferrari F1 exit",
    "link": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
    "summary": "Fred Vasseur has officially bid farewell to Scuderia Ferrari via a message on LinkedIn, speaking publicly for the first time since his shock exit as team principal on Monday.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T07:15:42.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
-   "title": "Lawrence Stroll casts Adrian Newey verdict after Jonathan Wheatley appointed team principal",
-   "link": "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
-   "summary": "Jonathan Wheatley is to succeed Adrian Newey as Aston Martin team principal.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11091634/lawrence-stroll-adrian-newey-aston-martin-f1-2026-singapore-grand-prix-120x120.jpg",
-   "date": "2026-12-12T07:03:42.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
