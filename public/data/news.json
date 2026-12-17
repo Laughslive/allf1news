@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-17T17:19:25.099Z",
+ "updated": "2026-12-17T17:47:41.225Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/",
+   "title": "Max Verstappen breaks down in tears during TV interview",
+   "link": "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/",
+   "summary": "Max Verstappen broke down in tears during an interview with Dutch broadcaster Viaplay on Thursday.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f3940d01cea966a2b475820d274ef28b27ab6276.jpg",
+   "date": "2026-12-17T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
+   "link": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "A FaceTime call between an Austin content creator and her grandfather became one of the warmest fan stories of Formula 1's 2026 United States Grand Prix weekend. Caroline Dobbs posted the clip five days before the race…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg",
+   "date": "2026-12-17T17:29:23.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
    "title": "Inside the Ferrari media summit days after Vasseur’s departure",
@@ -13,6 +35,17 @@
    "date": "2026-12-17T17:19:24.685Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580398-browning-retained-as-williams-reserve-joins-cadillac-for-rolex-24.html",
+   "title": "Browning retained as Williams reserve, joins Cadillac for Rolex 24",
+   "link": "https://f1i.com/news/580398-browning-retained-as-williams-reserve-joins-cadillac-for-rolex-24.html",
+   "summary": "Luke Browning’s calendar for 2027 is officially buzzing – and he isn't waiting until March to put his...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1440567_1200px.jpg",
+   "date": "2026-12-17T17:11:39.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -101,6 +134,17 @@
    "date": "2026-12-17T16:40:37.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/17/wolff-confident-russell-will-rebound-in-2027",
+   "title": "Wolff confident Russell will rebound in 2027",
+   "link": "https://racer.com/2026/12/17/wolff-confident-russell-will-rebound-in-2027",
+   "summary": "Mercedes team principal Toto Wolff is confident George Russell can respond from the shock of being comprehensively beaten by Formula 1 teammate Kimi Antonelli this year.Russell entered the 2026 season as the drivers’…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt3008c018b73d3d11/6b240f33d397c5154957189f/GettyImages-2308495418.jpg?environment=live",
+   "date": "2026-12-17T16:17:54.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5458,50 +5502,6 @@
    "date": "2026-12-12T10:43:36.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
-   "link": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "A look at Isack Hadjar’s results since Formula 1’s summer break shows two podium finishes and just one other top-five result. Those cold statistics, however, do not come close to reflecting how impressively fast the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Xn2/s6/isack-hadjar-red-bull-racing.jpg",
-   "date": "2026-12-12T10:39:55.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
-   "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
-   "link": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
-   "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2306858042.webp",
-   "date": "2026-12-12T10:17:40.321Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/lewis-hamilton-makes-bold-ferrari-f1-claim/",
-   "title": "‘We would have won the championship’: Lewis Hamilton makes bold Ferrari engine F1 claim",
-   "link": "https://www.motorsportweek.com/2026/12/12/lewis-hamilton-makes-bold-ferrari-f1-claim/",
-   "summary": "Lewis Hamilton believes Ferrari would have wrapped up the F1 title in 2026 if only it had gotten its power unit right. The post ‘We would have won the championship’: Lewis Hamilton makes bold Ferrari engine F1 claim…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-F1-1-300x169.webp",
-   "date": "2026-12-12T10:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/fia-reveals-95-million-mclaren-right-of-review-decision/",
-   "title": "FIA reveals $95 million McLaren Right of Review Decision",
-   "link": "https://www.motorsportweek.com/2026/12/12/fia-reveals-95-million-mclaren-right-of-review-decision/",
-   "summary": "The FIA has revealed the outcome of the Right of Review submitted by McLaren following Lando Norris' costly post-race penalty at the F1 Abu Dhabi GP. The post FIA reveals $95 million McLaren Right of Review Decision…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-Abu-Dhabi-F1-300x169.webp",
-   "date": "2026-12-12T09:48:23.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
