@@ -1,10 +1,54 @@
 {
- "updated": "2026-12-17T10:48:08.782Z",
+ "updated": "2026-12-17T11:17:47.480Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+   "link": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him over the team's achievements and failings in the 2026…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg",
+   "date": "2026-12-17T11:05:28.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
+   "link": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Fred Vasseur’s Ferrari exit did not unfold quietly over email. Hours before Maranello confirmed his immediate resignation on Monday, 14 December, the 58-year-old stood beside executive chairman John Elkann inside the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10883052-b704-2.jpg",
+   "date": "2026-12-17T11:02:26.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-quit-message",
+   "title": "First Fred Vasseur reaction after Ferrari exit announcement",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-quit-message",
+   "summary": "The former Ferrari boss has spoken.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17104357/IMAGE-WITH-COLOUR-NAVY-1-120x120.jpg",
+   "date": "2026-12-17T11:00:05.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
+   "title": "Cadillac F1 owners no longer targets of US criminal investigation",
+   "link": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
+   "summary": "Companies associated with Cadillac F1 shareholder Mark Walter are no longer the focus of a federal criminal fraud investigation",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1444982_hires.jpg?width=1200",
+   "date": "2026-12-17T11:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner",
@@ -5459,50 +5503,6 @@
    "date": "2026-12-11T16:46:57.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094152/sky-sports-f1-officially-gets-new-name-darts-coverage-takes-over/",
-   "title": "Sky Sports F1 officially gets new name as coverage of another sport takes over channel",
-   "link": "https://www.gpfans.com/en/f1-news/1094152/sky-sports-f1-officially-gets-new-name-darts-coverage-takes-over/",
-   "summary": "Sky Sports F1 officially has a new name, with F1's dedicated coverage having been replaced by darts.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/17e3dd3779961599f625bf74ba40620ad12356a6.jpg",
-   "date": "2026-12-11T16:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/11/ex-f1-star-ferrari-opinion/",
-   "title": "Ex-F1 star issues ‘firm hand’ warning to Ferrari over rules of engagement",
-   "link": "https://www.motorsportweek.com/2026/12/11/ex-f1-star-ferrari-opinion/",
-   "summary": "Could Ferrari have been tougher on Lewis Hamilton and Charles Leclerc? This ex-F1 star thinks so.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Charles-Leclerc--300x169.webp",
-   "date": "2026-12-11T16:44:04.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
-   "title": "Oscar Piastri urged to start exploring options away from McLaren",
-   "link": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
-   "summary": "Guenther Steiner believes Oscar Piastri should already be putting himself on the F1 driver market despite being contracted to McLaren",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459501_hires.jpg?width=1200",
-   "date": "2026-12-11T16:35:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/the-painful-lessons-for-russell-at-the-bottom-of-the-cycle/10882259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "The painful lessons for Russell at the \"bottom of the cycle\"",
-   "link": "https://www.autosport.com/f1/news/the-painful-lessons-for-russell-at-the-bottom-of-the-cycle/10882259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "If George Russell had been a gold miner in 19th century California, the past year would have seen him trudge through mountains of rock and dirt with little to show for it. Mercedes' superior W17 promised untold riches…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NV56/s6/george-russell-mercedes.jpg",
-   "date": "2026-12-11T16:30:03.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
