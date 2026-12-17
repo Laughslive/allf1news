@@ -1,9 +1,142 @@
 {
- "updated": "2026-12-17T08:17:40.620Z",
+ "updated": "2026-12-17T08:47:59.115Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/audi-reveals-double-f1-2027-target",
+   "title": "Audi reveals double F1 2027 target as championship roadmap takes shape",
+   "link": "https://www.planetf1.com/news/audi-reveals-double-f1-2027-target",
+   "summary": "Audi had its first season in Formula 1 in 2026, and has long said it wants to compete for titles by 2030.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15140704/audi-pit-stop-practice-hulkenberg-planetf1-120x120.jpg",
+   "date": "2026-12-17T08:44:15.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull/",
+   "title": "Gianpiero Lambiase reveals he didn't speak to Max Verstappen for days over radio squabble",
+   "link": "https://www.gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull/",
+   "summary": "Max Verstappen's departing race engineer Gianpiero Lambiase has opened up on one particularly fractious moment in the pair's relationship.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b55c05bd96455315141d950531653885c7371873.jpg",
+   "date": "2026-12-17T08:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
+   "date": "2026-12-17T08:30:27.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
+   "date": "2026-12-17T08:27:32.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg",
+   "date": "2026-12-17T08:23:16.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg",
+   "date": "2026-12-17T08:22:21.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
+   "date": "2026-12-17T08:20:12.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
+   "date": "2026-12-17T08:20:02.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
+   "date": "2026-12-17T08:19:11.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
+   "date": "2026-12-17T08:18:08.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #13 George Russell",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
+   "date": "2026-12-17T08:16:35.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
+   "date": "2026-12-17T08:15:52.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
@@ -5368,138 +5501,6 @@
    "summary": "It is the end of an era in Formula 2 and 3...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11133345/formula-2-race-start-qatar-2026-planetf1-120x120.jpg",
    "date": "2026-12-11T14:08:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
-   "link": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Haas Formula 1 team principal Guenther Steiner urged Oscar Piastri to put himself on the driver market, arguing that McLaren's strategy in Abu Dhabi cost him a first win of the season. Piastri finished second at…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg",
-   "date": "2026-12-11T14:07:33.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580192-newey-details-wheatleys-new-role-with-aston-martin.html",
-   "title": "Newey details Wheatley’s new role with Aston Martin",
-   "link": "https://f1i.com/news/580192-newey-details-wheatleys-new-role-with-aston-martin.html",
-   "summary": "Adrian Newey has mapped out the exact division of power inside Aston Martin’s revamped Formula 1 hierarchy following...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta.to_946640518_18651766369021046_4140140268044765776_n.jpg",
-   "date": "2026-12-11T14:07:24.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/",
-   "title": "Sergio Perez lays bare his F1 retirement plan with ‘last chapter’ pledge",
-   "link": "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/",
-   "summary": "Cadillac’s Sergio Perez has said that his contract with the American team will be his “last chapter” in Formula 1. Sergio Perez has outlined the details of what will be his “final chapter” in F1, signalling that his…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/10/Sergio-Perez-F1-Mexico-City-GP-300x169.webp",
-   "date": "2026-12-11T13:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
-   "title": "Bearman acknowledges ‘obvious’ shared goal ahead of Ferrari junior battle",
-   "link": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
-   "summary": "Ferrari will have two of its junior drivers alongside each other at Haas in F1 2027.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/08165607/oliver-bearman-rafael-camara-f1-2026-grid-photo-planetf1-120x120.jpg",
-   "date": "2026-12-11T13:28:51.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
-   "title": "Max Verstappen reignites George Russell feud with fresh dig",
-   "link": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
-   "summary": "Max Verstappen has questioned the level of competition George Russell provided for his Mercedes teammate during Kimi Antonelli's maiden F1 title-winning campaign",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458774_hires.jpg?width=1200",
-   "date": "2026-12-11T13:15:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
-   "title": "F1 2026 driver grades: Antonelli earns A+, but where does teammate Russell rank?",
-   "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades",
-   "summary": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757180_1296x729_16%2D9.jpg",
-   "date": "2026-12-11T12:59:27.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
-   "title": "Ferrari champions? Horner at Alpine? Revisiting our bold F1 predictions",
-   "link": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
-   "summary": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1128%2Fr1752369_1296x729_16%2D9.jpg",
-   "date": "2026-12-11T12:59:27.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-miss-gianpiero-lambiase-red-bull-departure",
-   "title": "What GP Lambiase will miss about ‘true athlete’ Max Verstappen",
-   "link": "https://www.planetf1.com/news/max-verstappen-miss-gianpiero-lambiase-red-bull-departure",
-   "summary": "Max Verstappen and GianPiero Lambiase are no longer the 'old married couple' of driver-engineer duos.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11115938/max-verstappen-gianpiero-lambiase-abu-dhabi-grid-120x120.jpg",
-   "date": "2026-12-11T12:49:43.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/",
-   "title": "Alpine in 'discussions' over last-minute change to F1 2027 driver lineup",
-   "link": "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/",
-   "summary": "Alpine are reportedly considering making changes to their F1 2027 driver lineup after an impressive ending to the season for Irishman Alex Dunne.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b131e03aa9b64cc599551f7b2258d3102594b72c.jpg",
-   "date": "2026-12-11T12:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fia-gala-zhou-guanyu-host",
-   "title": "FIA makes announcement as F1 reserve driver lands surprise presenting role",
-   "link": "https://www.planetf1.com/news/fia-gala-zhou-guanyu-host",
-   "summary": "\"I knew I had to be involved.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11122403/zhou-guanyu-cadillac-f1-2026-abu-dhabi-test-120x120.jpg",
-   "date": "2026-12-11T12:35:14.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/288094-was-michael-schumacher-faster-than-a-fighter-jet.html",
-   "title": "Was Michael Schumacher faster than a fighter jet?",
-   "link": "https://f1i.com/images/288094-was-michael-schumacher-faster-than-a-fighter-jet.html",
-   "summary": "On this day in 2003, to mark 100 years of manned flight and also the 50th anniversary of...",
-   "image": "https://f1i.com/wp-content/uploads/2017/12/f1-ferrari-f2003-ga-vs-eurofighter-typhoon-grosseto-italy-2003-michael-schumacher-with-h.jpg",
-   "date": "2026-12-11T12:30:55.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
-   "title": "Honda F1 chief addresses exit amid F1 2026 admission",
-   "link": "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
-   "summary": "\"It weighed heavily on my heart to step down at the moment when we haven't delivered the performance you all expect and deserve...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09144213/fernando-alonso-aston-martin-honda-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-11T12:07:09.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
