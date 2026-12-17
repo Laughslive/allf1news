@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-17T18:27:23.034Z",
+ "updated": "2026-12-17T18:47:40.235Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
+   "title": "F1 TV shock as three legends are axed in stunning move",
+   "link": "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
+   "summary": "F1 is going through an absolute whirlwind in Germany and it's sadly meant the end of some of the country's TV favourites in the sport.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e460cab8116fddf3c926bd2ebc095ff9e28fbc93.jpg",
+   "date": "2026-12-17T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
+   "title": "Ferrari braced for further key exit amid Fred Vasseur departure",
+   "link": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
+   "summary": "Is Ferrari set to lose another member of the higher-end staff in its Formula 1 team?",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vassuer-Ferrari-team-300x169.webp",
+   "date": "2026-12-17T18:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
+   "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
+   "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+   "date": "2026-12-17T18:14:55.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit",
@@ -5470,39 +5502,6 @@
    "date": "2026-12-12T11:18:42.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
-   "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat | Formula 1",
-   "link": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
-   "summary": "McLaren says the stewards' decision not to review the penalty issued to Lando Norris in the Abu Dhabi Grand Prix leaves two significant questions unanswered.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-16-04-59-1-SI202612060383.jpg",
-   "date": "2026-12-12T11:15:40.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/oliver-bearman-acknowledges-clear-goals-ahead-of-ferrari-junior-fight/",
-   "title": "Oliver Bearman acknowledges clear goals ahead of Ferrari junior fight",
-   "link": "https://www.motorsportweek.com/2026/12/12/oliver-bearman-acknowledges-clear-goals-ahead-of-ferrari-junior-fight/",
-   "summary": "With Oliver Bearman and Rafael Camara both being Ferrari juniors, they share one clear goal. Oliver Bearman has acknowledged that he and new Haas teammate Rafael Camara both have “the same target” when it comes to the…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oliver-Bearman-F1-Ferrari-300x169.webp",
-   "date": "2026-12-12T11:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/",
-   "title": "FIA's controversial rule change strengthens Ben Sulayem hold on presidency",
-   "link": "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/",
-   "summary": "The FIA made a decisive move on Saturday during its annual General Assembly in Shanghai by completely removing the age limit for individuals holding governance roles within the motorsport federation.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5339be7f0d6bccc827affc554084d9c28b263f4d.jpg",
-   "date": "2026-12-12T10:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
