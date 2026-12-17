@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-17T08:47:59.115Z",
+ "updated": "2026-12-17T09:17:43.294Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+   "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
+   "link": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+   "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/TGRHF1_iContact_Kokoro_Red_Background_Media_Site%20(1).webp",
+   "date": "2026-12-17T09:17:43.207Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
+   "title": "The biggest F1 betting upsets in 2026",
+   "link": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
+   "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Italy/2293831337.webp",
+   "date": "2026-12-17T09:17:43.207Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/james-vowles-hardest-year-f1-2026/",
+   "title": "James Vowles reflects on ‘the hardest year’ in F1 after difficult 2026 season",
+   "link": "https://www.motorsportweek.com/2026/12/17/james-vowles-hardest-year-f1-2026/",
+   "summary": "James Vowles revealed that the 2026 F1 season was 'the hardest year' the Williams Team Principal has had in the sport as he reflected on rebuilding the team. The post James Vowles reflects on ‘the hardest year’ in F1…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/j-300x166.webp",
+   "date": "2026-12-17T09:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+   "title": "F1 2026: The season review podcast",
+   "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438",
+   "date": "2026-12-17T08:45:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/audi-reveals-double-f1-2027-target",
    "title": "Audi reveals double F1 2027 target as championship roadmap takes shape",
@@ -25,6 +68,17 @@
    "date": "2026-12-17T08:43:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580376-ferrari-reveals-launch-date-and-name-of-2027-contender.html",
+   "title": "Ferrari reveals launch date and name of 2027 contender",
+   "link": "https://f1i.com/news/580376-ferrari-reveals-launch-date-and-name-of-2027-contender.html",
+   "summary": "Ferrari has officially put a date in the diary for the next chapter of its Formula 1 ambitions,...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/benedetto-vigna-ferrari-ceo.webp",
+   "date": "2026-12-17T08:39:00.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -150,7 +204,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
-   "title": "Ferrari CEO breaks silence as new team principal criteria revealed",
+   "title": "Ferrari CEO breaks silence as Fred Vasseur replacement criteria revealed",
    "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
    "summary": "Ferrari does not need \"big names\" in charge as team principal...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17075915/benedetto-vigna-ferrari-monza-2026-planetf1-120x120.jpg",
@@ -5448,61 +5502,6 @@
    "date": "2026-12-11T15:17:41.937Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
-   "link": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "When Max Verstappen said his Red Bull Formula 1 car felt like it was \"made of paper\" after qualifying for September's Italian Grand Prix, he was trying to articulate a technical issue which had been vexing him and the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-11T15:09:19.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
-   "link": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Isack Hadjar has never been shy about wearing his heart on his sleeve inside a Formula 1 cockpit, but closing out his first season at Red Bull has given the 22-year-old time to reflect on the moments his temper crossed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg",
-   "date": "2026-12-11T15:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
-   "title": "Kim Kardashian addresses controversial Martin Brundle snub at Monaco Grand Prix",
-   "link": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
-   "summary": "Kim Kardashian has explained why she avoided an interview with Martin Brundle during her first F1 appearance, insisting she did not want to take the spotlight away from Lewis Hamilton",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
-   "date": "2026-12-11T15:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/",
-   "title": "How to watch the 2026 FIA Prize Giving Gala live: Kimi Antonelli set for F1 trophy at last",
-   "link": "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/",
-   "summary": "Kimi Antonelli will finally get his hands on the Formula 1 World Championship trophy on Saturday night, as the 2026 FIA Prize Giving Gala celebrates the biggest names in motorsport.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f2be83ed02a157f526d958e4047eac59360e0bfb.jpg",
-   "date": "2026-12-11T14:50:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
-   "title": "Formula 2 makes new engine announcement after Abu Dhabi GP",
-   "link": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
-   "summary": "It is the end of an era in Formula 2 and 3...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11133345/formula-2-race-start-qatar-2026-planetf1-120x120.jpg",
-   "date": "2026-12-11T14:08:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
