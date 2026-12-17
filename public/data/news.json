@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-17T09:47:40.836Z",
+ "updated": "2026-12-17T10:17:52.500Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
+   "title": "Ferrari makes first F1 2027 announcement after Fred Vasseur resignation",
+   "link": "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
+   "summary": "Ferrari has told fans to save the date, as it looks ahead to the new season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17093003/ferrari-2026-lewis-hamilton-deconstructed-planetf1-120x120.jpg",
+   "date": "2026-12-17T09:58:11.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094337/red-bull-f1-gianpiero-lambiase-replacement-tom-mccullogh-head-of-racing/",
+   "title": "Red Bull hail hail major signing after swoop for Lambiase replacement",
+   "link": "https://www.gpfans.com/en/f1-news/1094337/red-bull-f1-gianpiero-lambiase-replacement-tom-mccullogh-head-of-racing/",
+   "summary": "Red Bull have unveiled the future of their F1 operation after the departure of Gianpiero Lambiase - and it's fair to say they are very excited.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7b357a4dd422988050ded142fa40e7a59e3f8fa9.jpg",
+   "date": "2026-12-17T09:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
    "title": "Ferrari outline requirements for next F1 team principal after Fred Vasseur’s exit",
@@ -5480,28 +5503,6 @@
    "date": "2026-12-11T15:31:48.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
-   "title": "Mexico incident adds an edge to the latest on-track battle",
-   "link": "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
-   "summary": "Ollie Bearman has explained why he refused to give Nico Hulkenberg a millimetre of space more than the rules demand in a tense Abu Dhabi battle.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/10133211/IMAGE-WITH-COLOUR-NEON-43-120x120.jpg",
-   "date": "2026-12-11T15:27:15.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions",
-   "title": "Way-too-early predictions for F1 2027: Ferrari will go winless, Russell revival",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions",
-   "summary": "The 2026 F1 season just ended five days ago, but we're already beginning looking to 2027 by making our way-too-early predictions for next year.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758219_2_1296x729_16%2D9.jpg",
-   "date": "2026-12-11T15:24:32.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
