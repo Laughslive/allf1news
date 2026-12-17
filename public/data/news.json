@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-17T13:47:45.335Z",
+ "updated": "2026-12-17T14:17:40.258Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
+   "title": "What next for Christian Horner? Options for F1 return amid Ferrari vacancy",
+   "link": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
+   "summary": "Christian Horner has indicated he would want a return to Formula 1, but with conditions attached.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16160737/christian-horner-f1-paddock-plain-clothes-planetf1-120x120.jpg",
+   "date": "2026-12-17T14:16:41.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
+   "title": "Fred Vasseur breaks silence for first time after shocking Ferrari F1 exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
+   "summary": "Fred Vasseur has officially bid farewell to Scuderia Ferrari via a message on LinkedIn, speaking publicly for the first time since his shock exit as team principal on Monday.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
+   "date": "2026-12-17T14:12:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112428/1/ferrari-ceo-opens-circumstances-surrounding-fred-vasseurs-departure",
+   "title": "Ferrari CEO opens up on circumstances surrounding Fred Vasseur’s departure",
+   "link": "https://www.crash.net/f1/news/1112428/1/ferrari-ceo-opens-circumstances-surrounding-fred-vasseurs-departure",
+   "summary": "Ferrari CEO Benedetto Vigna has explained why he did not question Fred Vasseur's decision to step down as the Italian team's F1 team principal",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1341411_hires.jpg?width=1200",
+   "date": "2026-12-17T14:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580391-cadillac-f1-owners-firms-cleared-of-criminal-fraud-probe.html",
    "title": "Cadillac F1 owner’s firms cleared of criminal fraud probe",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-12T07:03:42.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/",
-   "title": "Christian Horner's 'remarkable F1 turn' as Adrian Newey issues statement - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/",
-   "summary": "Adrian Newey has issued a statement on why it was right for Aston Martin to replace him as team principal heading into 2027.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a62aaff5a4e3a998d6f6e3b6683a7c92587014f5.jpg",
-   "date": "2026-12-12T06:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi",
-   "title": "Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season",
-   "link": "https://www.planetf1.com/news/sky-f1-kimi-antonelli-matteo-bobbi",
-   "summary": "A role with Mercedes awaits too.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11131746/kimi-antonelli-mercedes-sky-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
-   "date": "2026-12-12T06:01:19.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
-   "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
-   "link": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
-   "summary": "The FIA has unveiled a new affordable racing kart in a bid to more than halve the cost of purchasing a ready-to-race kart, with F1 world champion Kimi Antonelli appointed as an ambassador for the project",
-   "image": "https://www.crash.net/sites/default/files/2026-12/261211_fia_aga_2026_jd31426.jpg?width=1200",
-   "date": "2026-12-12T04:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
