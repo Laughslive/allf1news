@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-17T07:17:41.922Z",
+ "updated": "2026-12-17T08:17:40.620Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
+   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlK48WY/s6/top-50-2026-dotcom10.jpg",
+   "date": "2026-12-17T08:15:33.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
+   "title": "Ferrari CEO breaks silence as new team principal criteria revealed",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
+   "summary": "Ferrari does not need \"big names\" in charge as team principal...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17075915/benedetto-vigna-ferrari-monza-2026-planetf1-120x120.jpg",
+   "date": "2026-12-17T08:00:40.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094343/f1-christian-horner-ferrari-issues-max-verstappen-signing/",
+   "title": "Christian Horner to Ferrari: Seven huge issues with dream move and one is Max Verstappen",
+   "link": "https://www.gpfans.com/en/f1-news/1094343/f1-christian-horner-ferrari-issues-max-verstappen-signing/",
+   "summary": "Fred Vasseur's resignation from Ferrari has had tongues wagging across F1, with the identity of his as-yet unknown replacement a hot topic.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cd3046fdc90875d1c69d736e671c4d6a00bf61fd.jpg",
+   "date": "2026-12-17T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/17/how-impressive-was-hadjars-first-season-alongside-verstappen/",
    "title": "How impressive was Hadjar’s first season alongside Verstappen? | 2026 F1 team mates head-to-head",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-11T12:07:09.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112340/1/how-jonathan-wheatley-will-fit-alongside-adrian-newey-aston-martins-new",
-   "title": "How Jonathan Wheatley will fit in alongside Adrian Newey in Aston Martin’s new leadership structure",
-   "link": "https://www.crash.net/f1/news/1112340/1/how-jonathan-wheatley-will-fit-alongside-adrian-newey-aston-martins-new",
-   "summary": "Adrian Newey has explained Aston Martin's senior management restructure as he prepares to return to his original role as managing technical partner",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1450031_hires.jpg?width=1200",
-   "date": "2026-12-11T12:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari/",
-   "title": "F1 World Champion gives blunt verdict on Lewis Hamilton’s Ferrari power play",
-   "link": "https://www.motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari/",
-   "summary": "F1 champion Jacques Villeneuve believes Charles Leclerc left the door open for Lewis Hamilton to take control of the internal hierarchy at Ferrari during a tense 2026 campaign. The post F1 World Champion gives blunt…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/XPB_1375622_HiRes-300x169.jpg",
-   "date": "2026-12-11T12:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP",
-   "link": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Could Kimi Antonelli have taken an 11th grand prix victory in his championship-winning 2026 Formula 1 campaign at the Abu Dhabi finale last weekend? The Mercedes driver really would have had his chance if the two…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QEMy6/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-11T11:50:59.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
