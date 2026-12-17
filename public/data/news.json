@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-17T15:47:47.182Z",
+ "updated": "2026-12-17T16:17:48.913Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
+   "link": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Jeremy Clarkson has become the latest celebrity to take aim at Lewis Hamilton over the comments the seven-time Formula 1 world champion made about wealth during the Abu Dhabi Grand Prix weekend. Writing in The Sunday…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10883520-b708-2.jpg",
+   "date": "2026-12-17T15:49:11.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580395-mclaren-bags-9m-in-abu-dhabi-auction-for-invisible-2027-car.html",
    "title": "McLaren bags $9M in Abu Dhabi auction for invisible 2027 car",
@@ -83,7 +94,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
-   "title": "What next for Christian Horner? Options for F1 return amid Ferrari vacancy",
+   "title": "Where Christian Horner could return to F1 and why it’s not so straightforward",
    "link": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
    "summary": "Christian Horner has indicated he would want a return to Formula 1, but with conditions attached.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16160737/christian-horner-f1-paddock-plain-clothes-planetf1-120x120.jpg",
@@ -794,6 +805,17 @@
    "date": "2026-12-16T18:36:15.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13624554/ferrari-receiving-lots-of-offers-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
+   "title": "Ferrari receive 'lots of offers' to replace Vasseur",
+   "link": "https://www.skysports.com/f1/news/12433/13624554/ferrari-receiving-lots-of-offers-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
+   "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking…",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7425003.jpg?20261216223531",
+   "date": "2026-12-16T18:15:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-12T08:53:42.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
-   "title": "F1 2027 regulation changes: Race distance, engine tweaks and more",
-   "link": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
-   "summary": "The F1 2027 regulations have been agreed, with changes on the sporting and technical side.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11150511/3G9P3Y9-1-120x120.jpg",
-   "date": "2026-12-12T08:52:59.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580206-herta-officially-abandons-f1-dream-that-door-is-closed.html",
-   "title": "Herta officially abandons F1 dream: ‘That door is closed’",
-   "link": "https://f1i.com/news/580206-herta-officially-abandons-f1-dream-that-door-is-closed.html",
-   "summary": "For years, Colton Herta’s career carried the weight of an unfinished European experiment – a persistent pursuit of...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1416821_1200px.jpg",
-   "date": "2026-12-12T08:37:21.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
