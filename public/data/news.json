@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-17T00:17:44.556Z",
+ "updated": "2026-12-17T06:17:41.639Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle",
+   "title": "Lewis Hamilton’s Ferrari future under spotlight as Martin Brundle makes contract clause claim",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle",
+   "summary": "Lewis Hamilton races on for Ferrari into F1 2027, but Martin Brundle 'understands' there's an important contract clause.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16131140/lewis-hamilton-ferrari-abu-dhabi-2026-planetf1-5-120x120.jpg",
+   "date": "2026-12-17T06:00:31.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/17/on-this-day-0/",
    "title": "On This Day: Ben Sulayem wins FIA president election | Brief",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-11T11:27:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
-   "link": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver and F1 pundit Jolyon Palmer has admitted he was not sure Lewis Hamilton would win another grand prix, after the Briton's difficult first season with Ferrari. Asked for his highlight of the 2026…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXw1WOY/s6/lewis-hamilton-ferrari-a10882192-b704-2.jpg",
-   "date": "2026-12-11T11:19:08.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
