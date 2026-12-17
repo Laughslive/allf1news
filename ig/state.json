@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.racefans.net/2026/12/17/on-this-day-0/",
+  "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
+  "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
   "https://www.motorsportweek.com/2026/12/16/cadillac-overhaul-continues-with-two-further-exits-from-f1-team/",
   "https://f1i.com/news/580343-cadillac-f1-overhaul-continues-as-simonds-and-hynes-exit-team.html",
   "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -101,13 +104,24 @@
  "rotation": {
   "ferrari": 3,
   "mclaren": 2,
-  "generic": 1,
+  "generic": 2,
   "redbull": 1,
   "mercedes": 1,
   "cadillac": 1
  },
- "last_post": "20261216-1547",
+ "last_post": "20261216-1948",
  "posted_words": [
+  [
+   "ben",
+   "brief",
+   "day",
+   "election",
+   "fia",
+   "president",
+   "sulayem",
+   "this",
+   "wins"
+  ],
   [
    "cadillac",
    "continues",
@@ -157,5 +171,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-16T20:48:10+00:00"
+ "last_post_time": "2026-12-17T00:48:15+00:00"
 }
