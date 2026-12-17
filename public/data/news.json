@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-17T14:47:41.161Z",
+ "updated": "2026-12-17T15:17:41.982Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/rob-smedley-ferrari-fred-vasseur-exit",
+   "title": "Ferrari insider reveals biggest stumbling block for Fred Vasseur successor",
+   "link": "https://www.planetf1.com/news/rob-smedley-ferrari-fred-vasseur-exit",
+   "summary": "Ferrari is on the lookout for a new team principal.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17144504/fred-vasseur-ferrari-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-17T15:00:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+   "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+   "summary": "Christian Horner's hopes of owning part of an F1 team have taken a major twist as the former Red Bull team principal continues to be linked with a return to the paddock.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
+   "date": "2026-12-17T14:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580393-vasseur-pens-heartfelt-message-to-tifosi-following-ferrari-exit.html",
    "title": "Vasseur pens heartfelt message to Tifosi following Ferrari exit",
@@ -321,17 +343,6 @@
    "date": "2026-12-17T10:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
-   "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
-   "summary": "Christian Horner's hopes of owning part of an F1 team have taken a major twist as the former Red Bull team principal continues to be linked with a return to the paddock.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
-   "date": "2026-12-17T10:24:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T07:28:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/",
-   "title": "“Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed | Reviews",
-   "link": "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/",
-   "summary": "Ferrari fans will not want to miss this lavish new production on the man who founded Formula 1's most historic team.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/enzo-ferrari-photographic-biography.jpg",
-   "date": "2026-12-12T07:15:42.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
