@@ -1,14 +1,69 @@
 {
- "updated": "2026-12-17T12:17:45.139Z",
+ "updated": "2026-12-17T12:47:57.277Z",
  "failed": [
   "The Race"
  ],
  "items": [
   {
+   "id": "https://www.planetf1.com/news/lance-stroll-honda-power-aston-martin-write-offs",
+   "title": "Lance Stroll reveals why he knew certain F1 weekends would be a ‘write-off’",
+   "link": "https://www.planetf1.com/news/lance-stroll-honda-power-aston-martin-write-offs",
+   "summary": "Lance Stroll has reiterated his request to Honda for its F1 2027 engine.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/12082417/lance-stroll-aston-martin-brazil-2026-planetf1-120x120.jpg",
+   "date": "2026-12-17T12:39:36.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
+   "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider. Verstappen's title rival Lewis Hamilton controlled the race…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883470-b707-2.jpg",
+   "date": "2026-12-17T12:33:22.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
+   "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
+   "link": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
+   "summary": "Fred Vasseur has issued a farewell message to Ferrari's staff, fans and partners following the end of his four-year spell as the team's F1 team principal",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459787_hires.jpg?width=1200",
+   "date": "2026-12-17T12:30:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/288580-birthday-boy-paul-tracy.html",
+   "title": "Paul Tracy's brief history in Formula 1",
+   "link": "https://f1i.com/images/288580-birthday-boy-paul-tracy.html",
+   "summary": "Paul Tracy - born on this day 58 years ago - enjoyed a successful career in CART and...",
+   "image": "https://f1i.com/wp-content/uploads/2017/12/PT.jpg",
+   "date": "2026-12-17T12:21:58.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
    "title": "FIA president greenlights future 12th Formula 1 team with Chinese backing",
    "link": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
    "summary": "Formula 1 opened its doors to an eleventh team in 2026, but FIA president Mohammed Ben Sulayem remains open to a 12th team in the future. The post FIA president greenlights future 12th Formula 1 team with Chinese…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/FIA-President-Mohammed-Ben-Sulayem-2026-Abu-Dhabi-Grand-Prix-300x169.webp",
+   "date": "2026-12-17T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/fia-president-f1-china/",
+   "title": "FIA president greenlights future 12th F1 team with wish for Chinese presence",
+   "link": "https://www.motorsportweek.com/2026/12/17/fia-president-f1-china/",
+   "summary": "Formula 1 opened its doors to an eleventh team in 2026, but FIA president Mohammed Ben Sulayem remains open to a 12th team in the future. The post FIA president greenlights future 12th F1 team with wish for Chinese…",
    "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/FIA-President-Mohammed-Ben-Sulayem-2026-Abu-Dhabi-Grand-Prix-300x169.webp",
    "date": "2026-12-17T12:00:00.000Z",
    "source": "Motorsport Week",
@@ -435,7 +490,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
-   "title": "Ferrari CEO breaks silence as Fred Vasseur replacement criteria revealed",
+   "title": "Ferrari CEO drops ‘big names’ clue as Christian Horner rumours swirl",
    "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
    "summary": "Ferrari does not need \"big names\" in charge as team principal...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17075915/benedetto-vigna-ferrari-monza-2026-planetf1-120x120.jpg",
@@ -5447,61 +5502,6 @@
    "date": "2026-12-11T19:36:56.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/pvYpJd-H7So",
-   "title": "Rafael Camara Wins Overtake Of The Month! 🤩",
-   "link": "https://www.youtube.com/shorts/pvYpJd-H7So",
-   "summary": "In only his fourth Grand Prix, Rafael Camara secures the Crypto.com Overtake of the Month victory for November & December after this stunning double-overtake in Abu Dhabi! 😮‍💨💨 For more F1® videos, visit…",
-   "image": "https://i1.ytimg.com/vi/pvYpJd-H7So/hqdefault.jpg",
-   "date": "2026-12-11T19:00:05.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094125/f1-legend-adrian-newey-statement-replaced-aston-martin-team-principal/",
-   "title": "F1 legend Adrian Newey issues statement on being replaced as Aston Martin team principal",
-   "link": "https://www.gpfans.com/en/f1-news/1094125/f1-legend-adrian-newey-statement-replaced-aston-martin-team-principal/",
-   "summary": "Adrian Newey has issued a statement on why it was right for Aston Martin to replace him as team principal heading into 2027.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bdaa5e4de43f8e5a9f20d8f247c196b19e53dfdc.jpg",
-   "date": "2026-12-11T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=r8I-z77bQzA",
-   "title": "The Story of the 2026 F1 Season",
-   "link": "https://www.youtube.com/watch?v=r8I-z77bQzA",
-   "summary": "The 2026 Formula 1 season had it all; a new era of regulations, dramatic battles, unexpected twists, and the meteoric rise of a young driver etching his name in history. Take a look back at the unforgettable moments in…",
-   "image": "https://i3.ytimg.com/vi/r8I-z77bQzA/hqdefault.jpg",
-   "date": "2026-12-11T18:30:28.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/60u78SUSP1s",
-   "title": "Kimi's Predictions Were Spot On! 👏",
-   "link": "https://www.youtube.com/shorts/60u78SUSP1s",
-   "summary": "What did Kimi Antonelli predict would happen during the 2026 F1 season? Watch the full edit on YouTube now. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
-   "image": "https://i3.ytimg.com/vi/60u78SUSP1s/hqdefault.jpg",
-   "date": "2026-12-11T18:12:39.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-breakthrough-f1-2026-driver-ratings",
-   "title": "Lewis Hamilton breakthrough as driver season ratings revealed – round-up",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-breakthrough-f1-2026-driver-ratings",
-   "summary": "Lewis Hamilton was handed a boost by Fred Vasseur, and our F1 2026 season scores are in.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11163346/3G9GBAA-1-120x120.jpg",
-   "date": "2026-12-11T17:55:27.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
