@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-17T19:47:43.048Z",
+ "updated": "2026-12-17T20:47:54.885Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
+   "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
+   "link": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
+   "summary": "Ferrari have revealed the deadline for when they will announce the replacement for departed team principal Fred Vasseur.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
+   "date": "2026-12-17T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
    "title": "Former F1 star faces six-year jail threat in €48m luxury car scandal",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T11:45:45.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "McLaren questions consistency in response to rejected right of review",
-   "link": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-12T11:40:02.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]

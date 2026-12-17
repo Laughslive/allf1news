@@ -1,5 +1,15 @@
 {
  "posted": [
+  "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
+  "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
+  "https://www.planetf1.com/home-page/ferrari-chief-reportedly-leave-fred-vasseur",
+  "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
+  "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.planetf1.com/news/fred-vasseur-ferrari-quit-message",
+  "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
+  "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
+  "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
   "https://www.crash.net/f1/news/1112430/1/george-russell-tipped-much-easier-2027-f1-season-after-kimi-antonellis-title",
   "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
   "https://f1i.com/news/580348-why-wolff-sees-much-easier-2027-campaign-for-russell.html",
@@ -110,15 +120,27 @@
   "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
  ],
  "rotation": {
-  "ferrari": 4,
+  "ferrari": 5,
   "mclaren": 2,
   "generic": 2,
   "redbull": 1,
   "mercedes": 2,
   "cadillac": 1
  },
- "last_post": "20261217-1148",
+ "last_post": "20261217-1547",
  "posted_words": [
+  [
+   "2027",
+   "car",
+   "exit",
+   "ferrari",
+   "fred",
+   "fresh",
+   "questions",
+   "shock",
+   "sparks",
+   "vasseur"
+  ],
   [
    "antonelli",
    "kimi",
@@ -197,5 +219,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-17T16:48:09+00:00"
+ "last_post_time": "2026-12-17T20:48:02+00:00"
 }
