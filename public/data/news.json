@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-17T06:17:41.639Z",
+ "updated": "2026-12-17T06:47:45.690Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+   "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+   "summary": "Christian Horner's hopes of owning part of an F1 team have taken a major twist as the former Red Bull team principal continues to be linked with a return to the paddock.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
+   "date": "2026-12-17T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle",
    "title": "Lewis Hamilton’s Ferrari future under spotlight as Martin Brundle makes contract clause claim",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-11T11:31:14.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094098/aston-martin-urged-split-honda-adrian-newey-project-backed-ralf-schumacher/",
-   "title": "Aston Martin urged to split with Honda as Adrian Newey project backed",
-   "link": "https://www.gpfans.com/en/f1-news/1094098/aston-martin-urged-split-honda-adrian-newey-project-backed-ralf-schumacher/",
-   "summary": "Ralf Schumacher has backed Adrian Newey to deliver at Aston Martin, but the former F1 star has urged the team to split with Honda after a tremendously difficult campaign.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/83fb2e479c97a1022c08725e5de19f042efd4b3b.png",
-   "date": "2026-12-11T11:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
