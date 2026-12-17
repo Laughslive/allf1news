@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-17T18:47:40.235Z",
+ "updated": "2026-12-17T19:17:40.931Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
+   "title": "Fred Vasseur speaks out as Ferrari CEO addresses replacement reports – round-up",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
+   "summary": "Fred Vasseur has spoken after his Ferrari departure, as has the Scuderia's CEO.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/06/20121620/fred-vasseur-ferrari-f1-2026-miami-grand-prix-120x120.jpg",
+   "date": "2026-12-17T19:11:17.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
+   "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Fred Vasseur’s abrupt 14 December resignation did not just leave Ferrari scrambling for leadership - it raised an uncomfortable question about what sits on Maranello’s drawing boards for 2027. With no permanent…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883056-b704-2.jpg",
+   "date": "2026-12-17T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/george-russell-backed-for-f1-bounce-back/",
+   "title": "George Russell given major backing to bounce back from F1 2026 woes",
+   "link": "https://www.motorsportweek.com/2026/12/17/george-russell-backed-for-f1-bounce-back/",
+   "summary": "George Russell could not live up to the moniker of title favourite in 2026, but is predicted to bounce back in 2027. The post George Russell given major backing to bounce back from F1 2026 woes appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/images-11-300x168.jpeg",
+   "date": "2026-12-17T18:59:20.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
    "title": "F1 TV shock as three legends are axed in stunning move",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-12T11:28:11.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-   "title": "FIA rejects McLaren bid to overturn Norris penalty",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-   "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
-   "date": "2026-12-12T11:27:56.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
-   "title": "McLaren responds to FIA rejection of F1 Right to Review",
-   "link": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
-   "summary": "McLaren has responded to the FIA’s decision to deny its right to review Lando Norris’ penalty at the Formula 1 Abu Dhabi Grand Prix. Norris’ post-race penalty cost McLaren $95 million in the Constructors’ Championship…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/McLaren-300x169.webp",
-   "date": "2026-12-12T11:25:54.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied",
-   "title": "McLaren wants “two fundamental questions” answered after penalty review denied",
-   "link": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied",
-   "summary": "McLaren has issued a response to the FIA rejecting its penalty review",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459735_hires.jpg?width=1200",
-   "date": "2026-12-12T11:18:42.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
