@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.crash.net/f1/news/1112430/1/george-russell-tipped-much-easier-2027-f1-season-after-kimi-antonellis-title",
+  "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
+  "https://f1i.com/news/580348-why-wolff-sees-much-easier-2027-campaign-for-russell.html",
   "https://f1i.com/news/580376-ferrari-reveals-launch-date-and-name-of-2027-contender.html",
   "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
   "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
@@ -111,11 +114,20 @@
   "mclaren": 2,
   "generic": 2,
   "redbull": 1,
-  "mercedes": 1,
+  "mercedes": 2,
   "cadillac": 1
  },
- "last_post": "20261217-0747",
+ "last_post": "20261217-1148",
  "posted_words": [
+  [
+   "antonelli",
+   "kimi",
+   "questions",
+   "quiz",
+   "season",
+   "title",
+   "winning"
+  ],
   [
    "2027",
    "challenger",
@@ -185,5 +197,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-17T12:48:05+00:00"
+ "last_post_time": "2026-12-17T16:48:09+00:00"
 }

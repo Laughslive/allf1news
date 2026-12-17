@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-17T16:17:48.913Z",
+ "updated": "2026-12-17T16:48:00.027Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094340/f1-lewis-hamilton-ally-cadillac-departures-marc-hynes-pat-symonds/",
+   "title": "Former Lewis Hamilton ally departs from F1 team in huge overhaul",
+   "link": "https://www.gpfans.com/en/f1-news/1094340/f1-lewis-hamilton-ally-cadillac-departures-marc-hynes-pat-symonds/",
+   "summary": "It's not been the most stable start to life in F1 for Cadillac.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ba6090fbe0bcda1f995f429ce5100e4cc108edbb.jpg",
+   "date": "2026-12-17T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/red-bull-post-f1-2027-plan-hint",
+   "title": "Cryptic Red Bull post hints at early F1 2027 plans",
+   "link": "https://www.planetf1.com/news/red-bull-post-f1-2027-plan-hint",
+   "summary": "Red Bull has told fans to 'stay tuned' over an event in Milan in February.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/24140037/IMAGE-WITH-COLOUR-NEON-3-120x120.jpg",
+   "date": "2026-12-17T16:40:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
+   "link": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025. Prosecutors have charged him with aggravated fraud and embezzlement, both…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s6/adrian-sutil-force-india-f1-vj-a10883524-b708-2.jpg",
+   "date": "2026-12-17T16:17:38.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-12T09:00:31.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
-   "title": "F1 Abu Dhabi 2021: What happened in controversy involving Lewis Hamilton, Max Verstappen and Michael Masi?",
-   "link": "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
-   "summary": "Five years ago, the 2021 F1 season ended in controversial circumstances as Max Verstappen clinched his maiden drivers' title. This is what happened in Abu Dhabi...",
-   "image": "https://www.crash.net/sites/default/files/pa/3011576.0064.jpg?width=1200",
-   "date": "2026-12-12T09:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/",
-   "title": "MotoGP race times changed to avoid clashing with F1 in 2027",
-   "link": "https://www.gpfans.com/en/f1-news/1094151/f1-motogp-2027-season-clashes-calendar-changes-liberty-media/",
-   "summary": "Liberty Media have reportedly restructured the MotoGP championship to avoid clashes with F1 in the 2027 season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/fff051eeccba17e27de7f14e869980543706f328.jpg",
-   "date": "2026-12-12T08:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/12/mclaren-fails-in-bid-to-overturn-norriss-abu-dhabi-grand-prix-penalty/",
-   "title": "McLaren fails in bid to overturn Norris’s Abu Dhabi Grand Prix penalty | Formula 1",
-   "link": "https://www.racefans.net/2026/12/12/mclaren-fails-in-bid-to-overturn-norriss-abu-dhabi-grand-prix-penalty/",
-   "summary": "The Abu Dhabi Grand Prix stewards turned down McLaren's request to review the penalty they issued Lando Norris on two counts.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-18-04-15-1-2308388776.jpg",
-   "date": "2026-12-12T08:53:42.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
