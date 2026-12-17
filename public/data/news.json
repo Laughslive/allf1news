@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-17T18:17:40.539Z",
+ "updated": "2026-12-17T18:27:23.034Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
   {
@@ -13,6 +14,28 @@
    "date": "2026-12-17T18:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
+   "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
+   "link": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
+   "summary": "Ferrari does not need a \"big name\" signing to replace Fred Vasseur as team principal, the company's CEO Benedetto Vigna has said.",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760767_1296x729_16%2D9.jpg",
+   "date": "2026-12-17T17:52:50.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+   "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+   "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+   "summary": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761201_1296x729_16%2D9.jpg",
+   "date": "2026-12-17T17:52:50.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -35,6 +58,17 @@
    "date": "2026-12-17T17:29:23.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
+   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0530%2Fr1500349_1296x729_16%2D9.jpg",
+   "date": "2026-12-17T17:23:28.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -1116,17 +1150,6 @@
    "type": "news"
   },
   {
-   "id": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
-   "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
-   "link": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
-   "summary": "Ferrari does not need a \"big name\" signing to replace Fred Vasseur as team principal, the company's CEO Benedetto Vigna has said.",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760767_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T17:08:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
    "id": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
    "link": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1399,39 +1422,6 @@
    "date": "2026-12-16T14:13:02.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
-   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T14:08:22.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
-   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T14:08:22.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
-   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0530%2Fr1500349_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T14:08:22.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -3492,6 +3482,17 @@
    "type": "video"
   },
   {
+   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
+   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T13:45:23.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
    "id": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
    "link": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -3544,6 +3545,17 @@
    "date": "2026-12-14T13:04:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
+   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
+   "date": "2026-12-14T12:57:08.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5491,17 +5503,6 @@
    "date": "2026-12-12T10:57:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580216-verstappen-praises-antonelli-title-run-torches-russell-again.html",
-   "title": "Verstappen praises Antonelli title run, torches Russell… again",
-   "link": "https://f1i.com/news/580216-verstappen-praises-antonelli-title-run-torches-russell-again.html",
-   "summary": "Even in the off-season, Max Verstappen rarely misses a chance to turn up the heat on an old...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1442243_1200px.jpg",
-   "date": "2026-12-12T10:51:31.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
