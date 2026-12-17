@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-17T09:17:43.294Z",
+ "updated": "2026-12-17T09:47:40.836Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
+   "title": "Ferrari outline requirements for next F1 team principal after Fred Vasseur’s exit",
+   "link": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
+   "summary": "Ferrari CEO Benedetto Vigna has outlined the leadership qualities he is looking for in Fred Vasseur's successor and revealed that discussions have already taken place with key figures within the team",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457683_hires.jpg?width=1200",
+   "date": "2026-12-17T09:45:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-lewis-hamilton-fred-vasseur-replacement-verdict",
+   "title": "Ferrari told Lewis Hamilton ‘has got to be in the room’ for next team boss talks",
+   "link": "https://www.planetf1.com/news/ferrari-lewis-hamilton-fred-vasseur-replacement-verdict",
+   "summary": "\"If you've gone through a lot of effort to hire Lewis Hamilton, you should be listening to him.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16142653/lewis-hamilton-sunglasses-abu-dhabi-grid-planetf1-120x120.jpg",
+   "date": "2026-12-17T09:25:03.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
    "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
@@ -35,6 +57,17 @@
    "date": "2026-12-17T09:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
+   "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
+   "link": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
+   "summary": "The first F1 2027 car launch date has been announced, so here is a look at when each team is currently due to unveil its new machine.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16105413/f1-car-silhouette-abu-dhabi-planetf1-120x120.jpg",
+   "date": "2026-12-17T08:56:51.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -871,17 +904,6 @@
    "date": "2026-12-16T12:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
-   "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
-   "link": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
-   "summary": "The first F1 2027 car launch date has been announced, so here is a look at when each team is currently due to unveil its new machine.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16105413/f1-car-silhouette-abu-dhabi-planetf1-120x120.jpg",
-   "date": "2026-12-16T12:56:51.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-11T15:24:32.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580195-hamilton-maps-out-his-winter-blueprint-for-2027-ferrari-title-charge.html",
-   "title": "Hamilton maps out his winter blueprint for 2027 Ferrari title charge",
-   "link": "https://f1i.com/news/580195-hamilton-maps-out-his-winter-blueprint-for-2027-ferrari-title-charge.html",
-   "summary": "Twelve months ago, Lewis Hamilton walked out of his maiden campaign in Ferrari red looking bruised and battered...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/hamilton-5.jpg",
-   "date": "2026-12-11T15:24:28.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
-   "title": "Inside the operation to photograph an F1 season finale",
-   "link": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
-   "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/GettyImages-2250534290.webp",
-   "date": "2026-12-11T15:17:41.937Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
