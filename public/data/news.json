@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-17T19:17:40.931Z",
+ "updated": "2026-12-17T19:47:43.048Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
+   "title": "Former F1 star faces six-year jail threat in €48m luxury car scandal",
+   "link": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
+   "summary": "Former F1 driver Adrian Sutil is on trial facing accusations in relation to dealings with luxury cars with damages reported of around €48m (£37.8m)",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a5be9c8200f98340872ac19337b7c7d76c9b2697.jpg",
+   "date": "2026-12-17T19:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/17/lawson-joins-race-of-champions-line-up",
+   "title": "Lawson joins Race of Champions line-up",
+   "link": "https://racer.com/2026/12/17/lawson-joins-race-of-champions-line-up",
+   "summary": "Liam Lawson will race on home soil for the first time in nearly a decade when he suits up for Team New Zealand at the Race of Champions in Wellington in January.“I couldn't be more excited to be racing at the Race of…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt6dca4b23b3775ee6/6b2436e1d4265f75e5559c01/GettyImages-2308072686.jpg?environment=live",
+   "date": "2026-12-17T19:15:23.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
    "title": "Fred Vasseur speaks out as Ferrari CEO addresses replacement reports – round-up",
@@ -1087,7 +1109,7 @@
    "title": "Ferrari receive 'lots of approaches' to replace Vasseur",
    "link": "https://www.skysports.com/f1/news/12433/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
    "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking…",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7425003.jpg?20261216223531",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-benedetto-vigna-lewis-hamilton_7435957.jpg?20261217191307",
    "date": "2026-12-16T18:15:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-12T11:40:02.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren raises two questions in response to right of review rejection",
-   "link": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1LX2/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-12T11:37:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mclaren-fia-penalty-verdict",
-   "title": "Final FIA decision under major McLaren scrutiny after $95m penalty",
-   "link": "https://www.planetf1.com/news/mclaren-fia-penalty-verdict",
-   "summary": "McLaren wants answers...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12114522/lando-norris-mclaren-abu-dhabi-2026-planetf1-3-120x120.jpg",
-   "date": "2026-12-12T11:28:11.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
