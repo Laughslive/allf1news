@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-17T10:17:52.500Z",
+ "updated": "2026-12-17T10:48:08.782Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner",
+   "link": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari has not dialled Christian Horner’s number yet - but Maranello is not shutting the door either. Speaking on Sky Sports F1’s The F1 Show bonus episode after Fred Vasseur’s sudden 14 December resignation, reporter…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari-a10882972-b704-2.jpg",
+   "date": "2026-12-17T10:35:19.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/2027-mclaren-formula-1-challenger-sells-for-monumental-sum/",
+   "title": "2027 McLaren Formula 1 challenger sells for monumental sum",
+   "link": "https://www.motorsportweek.com/2026/12/17/2027-mclaren-formula-1-challenger-sells-for-monumental-sum/",
+   "summary": "Before the next season has even begun, Formula 1 team McLaren has already secured a multi million dollar payout for its 2027 challenger. The post 2027 McLaren Formula 1 challenger sells for monumental sum appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/McLaren-2027-Challenger-sells-for-insane-sum-300x169.webp",
+   "date": "2026-12-17T10:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+   "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+   "summary": "Christian Horner's hopes of owning part of an F1 team have taken a major twist as the former Red Bull team principal continues to be linked with a return to the paddock.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
+   "date": "2026-12-17T10:24:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
    "title": "Ferrari makes first F1 2027 announcement after Fred Vasseur resignation",
@@ -25,6 +58,17 @@
    "date": "2026-12-17T09:56:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580380-norris-backs-mercedes-to-stay-ahead-but-fires-mclaren-warning.html",
+   "title": "Norris backs Mercedes to stay ahead but fires McLaren warning",
+   "link": "https://f1i.com/news/580380-norris-backs-mercedes-to-stay-ahead-but-fires-mclaren-warning.html",
+   "summary": "Lando Norris believes Mercedes will remain the benchmark in 2027, yet the McLaren driver is confident his team...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1456842_1200px-1.jpg",
+   "date": "2026-12-17T09:53:07.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -298,17 +342,6 @@
    "summary": "Former Formula 1 driver David Coulthard has named Guenther Steiner as the ideal successor to Fred Vasseur at Ferrari.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/675d1b38887d1bf8c5efac6c54b0700ed65f23eb.jpg",
    "date": "2026-12-17T07:15:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
-   "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
-   "summary": "Christian Horner's hopes of owning part of an F1 team have taken a major twist as the former Red Bull team principal continues to be linked with a return to the paddock.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
-   "date": "2026-12-17T06:30:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
@@ -5470,39 +5503,6 @@
    "date": "2026-12-11T16:30:03.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton has explained that his eye-catching entrance at the Italian Grand Prix, behind the wheel of his Ferrari F40, involved only a very short drive. Hamilton arrived for Thursday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg",
-   "date": "2026-12-11T16:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
-   "title": "Newey replacement confirmed as Verstappen team-mate slams Hamilton - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/",
-   "summary": "Aston Martin have confirmed that Adrian Newey has been replaced as team principal, with former Red Bull sporting director and Audi boss Jonathan Wheatley joining the team to take over the role.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b74696435c8c5441e0850e199ade31c6c7cd0e0a.jpg",
-   "date": "2026-12-11T15:32:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
-   "title": "FIA orders Russia to close offices in occupied Ukraine",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-11T15:31:48.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
