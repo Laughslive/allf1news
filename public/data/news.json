@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-17T11:47:44.008Z",
+ "updated": "2026-12-17T12:17:45.139Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
+   "title": "FIA president greenlights future 12th Formula 1 team with Chinese backing",
+   "link": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
+   "summary": "Formula 1 opened its doors to an eleventh team in 2026, but FIA president Mohammed Ben Sulayem remains open to a 12th team in the future. The post FIA president greenlights future 12th Formula 1 team with Chinese…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/FIA-President-Mohammed-Ben-Sulayem-2026-Abu-Dhabi-Grand-Prix-300x169.webp",
+   "date": "2026-12-17T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
+   "title": "Colapinto makes amends for point-less 2025 with strong first full season for Alpine | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
+   "summary": "Franco Colapinto finally got his first full season in a Formula 1 car this year and delivered on the opportunity, making a useful contribution to Alpine's points tally.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-03-13-27-50-7-11-sunday-miami-2026.jpg",
+   "date": "2026-12-17T11:58:47.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+   "title": "Ferrari want 'confident humility' from new team boss",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
+   "date": "2026-12-17T11:55:07.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/george-russell-whoop-heart-rate-max-verstappen",
+   "title": "George Russell spots problem as Max Verstappen breaks rank over F1 2027 change",
+   "link": "https://www.planetf1.com/news/george-russell-whoop-heart-rate-max-verstappen",
+   "summary": "George Russell has claimed a potential pitfall to the F1 2027 change, one rejected by Max Verstappen.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17104710/george-russell-mercedes-max-verstappen-red-bull-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-17T11:51:38.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Will Audi’s 2027 F1 season actually be a write-off?",
+   "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford and Audi. It hasn’t been easy for the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
+   "date": "2026-12-17T11:47:44.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
    "title": "Vigna outlines Ferrari’s plan for greater harmony",
@@ -127,7 +182,7 @@
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094337/red-bull-f1-gianpiero-lambiase-replacement-tom-mccullogh-head-of-racing/",
-   "title": "Red Bull hail hail major signing after swoop for Lambiase replacement",
+   "title": "Red Bull hail major signing after swoop for Lambiase replacement",
    "link": "https://www.gpfans.com/en/f1-news/1094337/red-bull-f1-gianpiero-lambiase-replacement-tom-mccullogh-head-of-racing/",
    "summary": "Red Bull have unveiled the future of their F1 operation after the departure of Gianpiero Lambiase - and it's fair to say they are very excited.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/7b357a4dd422988050ded142fa40e7a59e3f8fa9.jpg",
@@ -5447,61 +5502,6 @@
    "date": "2026-12-11T17:55:27.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094131/cadillac-star-sergio-perez-announces-f1-retirement-date/",
-   "title": "Cadillac star Sergio Perez announces F1 retirement date",
-   "link": "https://www.gpfans.com/en/f1-news/1094131/cadillac-star-sergio-perez-announces-f1-retirement-date/",
-   "summary": "Cadillac star Sergio Perez has revealed that he plans to retire from F1 at the end of the 2029 season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7199463730a9095f7b035a10dfd264fc1fedfe80.jpg",
-   "date": "2026-12-11T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/",
-   "title": "Cadillac F1 reserve role “wasn’t super-appetising” to Herta | Formula 1",
-   "link": "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/",
-   "summary": "Former Cadillac test driver Colton Herta has explained why he turned down an offer to become the team's official Formula 1 reserve driver.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-20-10-14-01-1-CadillacF1Team_18717_HiRes.jpg",
-   "date": "2026-12-11T17:41:02.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
-   "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
-   "link": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
-   "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/McLaren%20MCL41.webp",
-   "date": "2026-12-11T17:17:43.383Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
-   "link": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time world champion. Lambiase and Verstappen…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
-   "date": "2026-12-11T17:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/11/damon-hill-max-verstappen-f1-abu-dhabi/",
-   "title": "Damon Hill offers new perspective on Max Verstappen after F1 Abu Dhabi vic tory",
-   "link": "https://www.motorsportweek.com/2026/12/11/damon-hill-max-verstappen-f1-abu-dhabi/",
-   "summary": "Max Verstappen delivered an impressive performance at the final F1 race of the season in Abu Dhabi. His performance even led Damon Hill to admit that Verstappen \"won me over\". The post Damon Hill offers new perspective…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Damon-Hill-300x169.webp",
-   "date": "2026-12-11T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
