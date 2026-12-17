@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-17T20:47:54.885Z",
+ "updated": "2026-12-17T21:47:41.853Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+   "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+   "summary": "McLaren CEO Zak Brown has reacted to the surprise departure of Fred Vasseur from Ferrari, putting out a respectful tribute to his former rival on social media.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3e29feb36213ea1ce25bb151f8eadb50c033862c.png",
+   "date": "2026-12-17T21:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
    "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T12:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/496340-stewart-wins-on-f1-debut-with-lotus.html",
-   "title": "Stewart wins on F1 debut with… Lotus!",
-   "link": "https://f1i.com/images/496340-stewart-wins-on-f1-debut-with-lotus.html",
-   "summary": "The 1964 Rand Grand Prix, a non-championship F1 race held at Kyalami on this day 61 years ago,...",
-   "image": "https://f1i.com/wp-content/uploads/2023/12/IMG_5757.jpg",
-   "date": "2026-12-12T11:45:45.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
