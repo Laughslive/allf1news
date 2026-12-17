@@ -1,9 +1,54 @@
 {
- "updated": "2026-12-17T12:47:57.277Z",
+ "updated": "2026-12-17T13:07:19.602Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-bickering-fred-vasseur-exit-theory",
+   "title": "The Lewis Hamilton and Charles Leclerc Ferrari act that was ‘very damaging’ for Fred Vasseur",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-bickering-fred-vasseur-exit-theory",
+   "summary": "Fred Vasseur resigned as Ferrari team boss.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16135549/lewis-hamilton-charles-leclerc-ferrari-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-17T13:00:31.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
+   "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "On paper, Christian Horner looks like the obvious answer to Ferrari’s sudden leadership crisis. Out of Formula 1 since Red Bull dismissed him in July 2025, the 53-year-old brings 20 years of pitwall command, six…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg",
+   "date": "2026-12-17T13:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+   "link": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer. The Italian publication has suggested an official announcement could wait until a new…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s6/charles-leclerc-ferrari-lewis-a10883475-b704-2.jpg",
+   "date": "2026-12-17T12:58:12.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094333/gianpiero-lambiase-red-bull-f1-exit-max-verstappen-admission/",
+   "title": "Lambiase makes emotional Verstappen admission after Red Bull exit: ‘It drained us both’",
+   "link": "https://www.gpfans.com/en/f1-news/1094333/gianpiero-lambiase-red-bull-f1-exit-max-verstappen-admission/",
+   "summary": "Gianpiero Lambiase has opened up about his departure from Red Bull and his upcoming move to McLaren.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/92f88f870802659974593886bf19e9c7175750ad.jpg",
+   "date": "2026-12-17T12:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lance-stroll-honda-power-aston-martin-write-offs",
    "title": "Lance Stroll reveals why he knew certain F1 weekends would be a ‘write-off’",
@@ -5458,50 +5503,6 @@
    "date": "2026-12-11T21:29:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/",
-   "title": "Mercedes set to sign Sky F1 pundit to join Kimi Antonelli's inner circle",
-   "link": "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/",
-   "summary": "Sky Sports F1 pundit Matteo Bobbi is reportedly set to join Kimi Antonelli's inner circle next season, with Mercedes also snapping up the Italian racer.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/17e3dd3779961599f625bf74ba40620ad12356a6.jpg",
-   "date": "2026-12-11T20:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/oscar-piastri-f1-2026-jacques-villeneuve",
-   "title": "Oscar Piastri receives ‘too little, too late’ verdict on F1 2026 resurgence",
-   "link": "https://www.planetf1.com/news/oscar-piastri-f1-2026-jacques-villeneuve",
-   "summary": "Oscar Piastri stumbled out of the blocks, but ended 2026 strong.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/19082321/oscar-piastri-mclaren-brazil-2026-planetf1-1-120x120.jpg",
-   "date": "2026-12-11T20:31:05.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/",
-   "title": "Christian Horner's F1 exile takes 'remarkable' turn",
-   "link": "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/",
-   "summary": "It seems incredible, but a second season without Christian Horner in F1 appears now to be a very real possibility.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/25a2d5b9ac5d55a3015b039cc8c13543ff876a4f.jpg",
-   "date": "2026-12-11T19:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
-   "link": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
-   "date": "2026-12-11T19:36:56.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
