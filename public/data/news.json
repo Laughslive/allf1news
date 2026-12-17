@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-17T13:07:19.602Z",
+ "updated": "2026-12-17T13:47:45.335Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580391-cadillac-f1-owners-firms-cleared-of-criminal-fraud-probe.html",
+   "title": "Cadillac F1 owner’s firms cleared of criminal fraud probe",
+   "link": "https://f1i.com/news/580391-cadillac-f1-owners-firms-cleared-of-criminal-fraud-probe.html",
+   "summary": "A major legal cloud hanging over the owner Cadillac’s Formula 1 operation has partially cleared after federal authorities...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1459312_1200px.jpg",
+   "date": "2026-12-17T13:44:19.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/17/how-christian-horner-could-be-the-saviour-for-ferrari/",
+   "title": "How Christian Horner could be the longtime saviour for Ferrari – and why Ferrari will ignore him",
+   "link": "https://www.motorsportweek.com/2026/12/17/how-christian-horner-could-be-the-saviour-for-ferrari/",
+   "summary": "Christian Horner could be the long-overdue saviour for the Ferrari Formula 1 Team, but Ferrari will likely fail to understand this. Let me explain why. The post How Christian Horner could be the longtime saviour for…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-300x169.webp",
+   "date": "2026-12-17T13:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-bickering-fred-vasseur-exit-theory",
    "title": "The Lewis Hamilton and Charles Leclerc Ferrari act that was ‘very damaging’ for Fred Vasseur",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-12T04:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/12/on-this-day-2021-abu-dhabi-grand-prix/",
-   "title": "On This Day: Race director’s error swings outcome of 2021 F1 championship fight | Brief",
-   "link": "https://www.racefans.net/2026/12/12/on-this-day-2021-abu-dhabi-grand-prix/",
-   "summary": "Verstappen denies Hamilton an eighth title in controversial finale",
-   "image": "https://www.racefans.net/wp-content/uploads/2021/12/racefansdotnet-21-12-12-14-41-55-3.jpg",
-   "date": "2026-12-12T00:01:00.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094137/f1-liam-lawson-racing-bulls-lewis-hamilton-advice-straight-braking-father/",
-   "title": "Liam Lawson admits taking Lewis Hamilton advice: 'Fly off at the end of the straight'",
-   "link": "https://www.gpfans.com/en/f1-news/1094137/f1-liam-lawson-racing-bulls-lewis-hamilton-advice-straight-braking-father/",
-   "summary": "Liam Lawson has opened up on how unconventional Lewis Hamilton advice helped him become an F1 driver.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/03079c4092eb5b9081d115860e819d191ee7fab7.jpg",
-   "date": "2026-12-11T21:29:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
