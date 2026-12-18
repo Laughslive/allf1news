@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-18T14:47:48.945Z",
+ "updated": "2026-12-18T15:17:44.621Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
+   "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
+   "link": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
+   "summary": "Your favourite race from the 2026 F1 season has been revealed.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2306297430%20(1).webp",
+   "date": "2026-12-18T15:17:44.599Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/charles-leclerc-whoop-gadget-fia",
+   "title": "Charles Leclerc’s personal gadget hidden in Ferrari revealed after F1 announcement",
+   "link": "https://www.planetf1.com/news/charles-leclerc-whoop-gadget-fia",
+   "summary": "Charles Leclerc: \"Now there's an actual device also that is certified by the FIA...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05175508/Charles-Leclerc-F1-Abu-Dhabi-GP-1-120x120.jpg",
+   "date": "2026-12-18T15:03:49.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
+   "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself. Asked by Jake Humphrey on an emergency episode of High Performance…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgbp7Y/s6/charles-leclerc-ferrari-lewis-a10883104-b704-2.jpg",
+   "date": "2026-12-18T15:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
+   "link": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team principal Fred Vasseur. There were four updates on the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2026-12-18T14:54:34.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094383/luke-browning-williams-f1-2027-role-daytona-24-hours/",
    "title": "British F1 hope lands dream debut at iconic Daytona 24 Hours race",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-13T08:15:49.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
-   "title": "Max Verstappen beaten by non-F1 star in greatest driver debate",
-   "link": "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
-   "summary": "Who is the greatest driver in the world?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/16145351/max-verstappen-red-bull-f1-2026-singapore-grand-prix-press-conference-120x120.jpg",
-   "date": "2026-12-13T08:12:27.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
-   "title": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
-   "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
-   "summary": "Staff asked to promote weapon’s manfacturer used by IDF Ondas’s logo seen on Alonso and Stroll’s cars in final races A number of staff have left Formula One’s Aston Martin after being asked to promote their new…",
-   "image": "https://i.guim.co.uk/img/media/7271cd882d890d75776f44717331e293f0fc67c1/0_0_1594_1275/master/1594.jpg?width=140&quality=85&auto=format&fit=max&s=fafd4c0ddb9255ef9915935ae5fbde43",
-   "date": "2026-12-13T08:00:03.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/",
-   "title": "George Russell facing Mercedes exit as F1 insider claims no way back",
-   "link": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/",
-   "summary": "Former Haas F1 team principal Guenther Steiner has warned that George Russell may be replaced by Mercedes boss Toto Wolff.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6bf8ef35a3ab09343adb89a939fa5c46fb20dc5e.jpg",
-   "date": "2026-12-13T07:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094164/racing-bulls-f1-liam-lawson-qualifying-pace-2026/",
-   "title": "Racing Bulls address Liam Lawson problem: 'He acknowledges it'",
-   "link": "https://www.gpfans.com/en/f1-news/1094164/racing-bulls-f1-liam-lawson-qualifying-pace-2026/",
-   "summary": "Liam Lawson will be focusing on improving his qualifying performance during the F1 winter break.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/827b57cb9762f17f1b5155af7f80c7475978ea38.jpg",
-   "date": "2026-12-13T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
