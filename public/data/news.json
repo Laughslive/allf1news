@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-18T08:17:47.131Z",
+ "updated": "2026-12-18T08:47:41.627Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094335/f1-ferrari-rene-arnoux-fred-vasseur-replacement-christian-horner/",
+   "title": "Ferrari F1 star backs Christian Horner for team principal, but only on one condition",
+   "link": "https://www.gpfans.com/en/f1-news/1094335/f1-ferrari-rene-arnoux-fred-vasseur-replacement-christian-horner/",
+   "summary": "Former Ferrari F1 star Rene Arnoux has weighed in on the team's search for a new team principal, after Fred Vasseur's surprise resignation on Monday.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/23fa9dfc46d29de03e5aac1115d2878083edf626.jpg",
+   "date": "2026-12-18T08:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/gianpiero-lambiase-max-verstappen-red-bull-exit-needed",
+   "title": "GianPiero Lambiase explains his ‘break away or Max Verstappen leaves’ Red Bull feeling",
+   "link": "https://www.planetf1.com/news/gianpiero-lambiase-max-verstappen-red-bull-exit-needed",
+   "summary": "GianPiero Lambiase will join new team McLaren in the summer.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18082715/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-18T08:29:55.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094371/f1-ferrari-lewis-hamilton-ferrari-matteo-togninalli-disagreements-fred-vasseur-exit/",
    "title": "Another key Ferrari figure set to exit Maranello after many Lewis Hamilton 'disagreements'",
@@ -283,7 +305,7 @@
    "id": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
    "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships | Formula 1",
    "link": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-   "summary": "Smedley's karting league FAT expands into single-seaters with own team",
+   "summary": "Smedley's karting league FAT expands into single-seaters",
    "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-17-17-00-49-1.jpg",
    "date": "2026-12-17T17:11:14.000Z",
    "source": "RaceFans",
@@ -402,7 +424,7 @@
   },
   {
    "id": "https://f1i.com/news/580395-mclaren-bags-9m-in-abu-dhabi-auction-for-invisible-2027-car.html",
-   "title": "McLaren bags $9M in Abu Dhabi auction for invisible 2027 car",
+   "title": "McLaren bags $9M in Abu Dhabi auction for 'invisible' 2027 car",
    "link": "https://f1i.com/news/580395-mclaren-bags-9m-in-abu-dhabi-auction-for-invisible-2027-car.html",
    "summary": "Most people get nervous ordering a pair of sneakers online without seeing them in person first – yet...",
    "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460905_1200px.jpg",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-12T13:35:02.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
-   "title": "Max Verstappen absent from FIA gala for personal reasons",
-   "link": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
-   "summary": "Max Verstappen was absent from the FIA Prize Giving Gala in Shanghai for the second year running on Saturday.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/51d1ecbbb6407e44e725bfb61acaf417f6cbead8.jpg",
-   "date": "2026-12-12T13:15:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
-   "title": "McLaren accepts FIA dismissal, but wants two questions answered",
-   "link": "https://f1i.com/news/580224-mclaren-accepts-fia-dismissal-but-wants-two-questions-answered.html",
-   "summary": "McLaren has formally accepted the FIA’s dismissal of its Right of Review petition over Lando Norris’ five-second Abu...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2308399467-1201x800-5b2df79-1.jpg",
-   "date": "2026-12-12T13:08:22.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
