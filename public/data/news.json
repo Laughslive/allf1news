@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T08:47:41.627Z",
+ "updated": "2026-12-18T09:17:40.234Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580406-renault-moves-to-buy-back-otro-stake-in-alpine.html",
+   "title": "Renault moves to buy back Otro stake in Alpine",
+   "link": "https://f1i.com/news/580406-renault-moves-to-buy-back-otro-stake-in-alpine.html",
+   "summary": "Renault appears ready to hit the reset button on the ownership structure of its Alpine Formula 1 outfit....",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1447274_1200px.jpg",
+   "date": "2026-12-18T09:08:41.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094335/f1-ferrari-rene-arnoux-fred-vasseur-replacement-christian-horner/",
    "title": "Ferrari F1 star backs Christian Horner for team principal, but only on one condition",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T13:57:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Isack Hadjar reflects on the “shame” of his 2025 F1 debut crash: “My world collapsed”",
-   "link": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Before Isack Hadjar became a Red Bull Racing polesitter, his Formula 1 career began with one of the cruellest starts in modern grand prix history. Speaking on Anas Bukhash’s #ABtalks podcast, the 22-year-old revisited…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyZr0/s6/isack-hadjar-red-bull-racing-a10882098-b707-2.jpg",
-   "date": "2026-12-12T13:35:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
