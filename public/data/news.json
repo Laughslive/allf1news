@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-18T16:48:03.370Z",
+ "updated": "2026-12-18T17:19:08.782Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull adds another Dutch talent to its F1 junior programme",
+   "link": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1. Schormans is the second Dutch member of the Red…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg",
+   "date": "2026-12-18T17:07:59.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=1_QDZU_scos",
+   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
+   "link": "https://www.youtube.com/watch?v=1_QDZU_scos",
+   "summary": "With new regulations and inter-team battles, the 2026 F1 season was bound to be dramatic from the very beginning. We're looking back on 28 of the wildest moments! For more F1® videos, visit: https://www.Formula1.com…",
+   "image": "https://i2.ytimg.com/vi/1_QDZU_scos/hqdefault.jpg",
+   "date": "2026-12-18T17:00:43.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
+   "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
+   "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
+   "summary": "Ferrari is reportedly open to evaluating Christian Horner as a potential replacement for Fred Vasseur, but his relationship with Lewis Hamilton could prove problematic",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1228162_hires.jpg?width=1200",
+   "date": "2026-12-18T16:50:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
    "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-13T09:57:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/martin-brundle-fernando-alonso-aston-martin-honda-better",
-   "title": "Martin Brundle makes Fernando Alonso F1 2027 wish with ‘tear in my eye’",
-   "link": "https://www.planetf1.com/news/martin-brundle-fernando-alonso-aston-martin-honda-better",
-   "summary": "Martin Brundle set out his Fernando Alonso wish for F1 2027 with a \"tear in my eye.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12134317/fernando-alonso-aston-martin-martin-brundle-qatar-2026-planetf1-120x120.jpg",
-   "date": "2026-12-13T09:25:38.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-   "link": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
-   "date": "2026-12-13T09:15:24.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580234-still-sinking-in-antonelli-officially-collects-2026-f1-trophy.html",
-   "title": "Still sinking in: Antonelli officially collects 2026 F1 trophy",
-   "link": "https://f1i.com/news/580234-still-sinking-in-antonelli-officially-collects-2026-f1-trophy.html",
-   "summary": "When the silver-and-gold hardware of Formula 1 finally rested in Andrea Kimi Antonelli’s hands on Saturday night in...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1450421_1200px.jpg",
-   "date": "2026-12-13T09:12:04.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
