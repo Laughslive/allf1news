@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-18T10:17:49.251Z",
+ "updated": "2026-12-18T10:47:46.207Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/18/ferrari-exodus-continues-with-new-key-role-exit-confirmed/",
+   "title": "Ferrari exodus continues with new key role exit confirmed",
+   "link": "https://www.motorsportweek.com/2026/12/18/ferrari-exodus-continues-with-new-key-role-exit-confirmed/",
+   "summary": "Just days after Team Principal Fred Vasseur resigned, the Ferrari F1 Team has confirmed the departure of Head of Track Engineering Matteo Togninalli. The post Ferrari exodus continues with new key role exit confirmed…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-300x169.webp",
+   "date": "2026-12-18T10:28:11.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+   "title": "Ferrari fire head of track engineering Togninalli",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
+   "date": "2026-12-18T10:23:24.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lego-f1-race-calendar-prices-pre-orders-launch-date-confirmed-2027-sets",
+   "title": "Lego F1 race calendar: Prices, pre orders and launch date confirmed for 2027 sets",
+   "link": "https://www.planetf1.com/news/lego-f1-race-calendar-prices-pre-orders-launch-date-confirmed-2027-sets",
+   "summary": "Advent calendars are on the go for Christmas, but how about something completely unique to look ahead to from Lego?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17121504/Legocalendar-120x120.jpg",
+   "date": "2026-12-18T10:20:08.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
    "title": "Ferrari announce another senior departure after Vasseur exit",
@@ -35,6 +68,17 @@
    "date": "2026-12-18T10:05:17.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "title": "Ferrari announce exit of second senior figure",
+   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7425003.jpg?20261216223531",
+   "date": "2026-12-18T10:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -1421,17 +1465,6 @@
    "date": "2026-12-16T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "title": "Ferrari announce 2027 car launch date and name",
-   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7401655.jpg?20261108212932",
-   "date": "2026-12-16T17:41:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -5470,39 +5503,6 @@
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
-   "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
-   "link": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
-   "summary": "Champions, at last.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12162628/WhatsApp-Image-2026-12-12-at-16.21.36-120x120.jpeg",
-   "date": "2026-12-12T14:30:34.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
-   "title": "Leclerc laughs off one of Formula 1’s oldest myths",
-   "link": "https://f1i.com/news/580221-leclerc-laughs-off-one-of-formula-1s-oldest-myths.html",
-   "summary": "For decades, one of Formula 1’s favorite armchair theories held that the moment a driver welcomes a baby...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/SnapInsta.to_770884216_18619325851062318_1245833231174637284_n-scaled.jpg",
-   "date": "2026-12-12T14:24:41.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "link": "https://www.youtube.com/watch?v=8nMB5cFFooU",
-   "summary": "Join us from Shanghai, China for the 2026 FIA Awards! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
-   "image": "https://i1.ytimg.com/vi/8nMB5cFFooU/hqdefault.jpg",
-   "date": "2026-12-12T14:15:04.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
