@@ -1,5 +1,12 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
+  "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
+  "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-bickering-fred-vasseur-exit-theory",
+  "https://www.planetf1.com/news/ferrari-lewis-hamilton-fred-vasseur-replacement-verdict",
+  "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
   "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
   "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
@@ -120,15 +127,28 @@
   "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
  ],
  "rotation": {
-  "ferrari": 5,
+  "ferrari": 6,
   "mclaren": 2,
   "generic": 2,
   "redbull": 1,
   "mercedes": 2,
   "cadillac": 1
  },
- "last_post": "20261217-1547",
+ "last_post": "20261217-1948",
  "posted_words": [
+  [
+   "ferrari",
+   "fred",
+   "hamilton",
+   "lewis",
+   "pick",
+   "pundit",
+   "put",
+   "replacement",
+   "room",
+   "urged",
+   "vasseur"
+  ],
   [
    "2027",
    "car",
@@ -219,5 +239,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-17T20:48:02+00:00"
+ "last_post_time": "2026-12-18T00:48:25+00:00"
 }
