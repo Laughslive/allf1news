@@ -1,9 +1,54 @@
 {
- "updated": "2026-12-18T12:18:02.244Z",
+ "updated": "2026-12-18T12:48:42.623Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
+   "title": "Guenther Steiner responds to David Coulthard after surprise Ferrari nomination",
+   "link": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
+   "summary": "Guenther Steiner has made his feelings clear...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18115043/guenther-steiner-ferrari-badge-austin-2026-planetf1-120x120.jpg",
+   "date": "2026-12-18T12:45:27.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/",
+   "title": "Racing driver guilty of sexual assault on Michael Schumacher's nurse",
+   "link": "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/",
+   "summary": "An Australian racing driver has been sentenced to three-and-a-half years in prison after being convicted of a sexual offence involving a nurse who cared for Michael Schumacher.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c3d62b49fe6245333f45f7262308b07536688d39.jpg",
+   "date": "2026-12-18T12:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive",
+   "link": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Racing Bulls Formula 1 driver Liam Lawson picked a 1960s classic as his dream car when a young fan quizzed him at this year's Goodwood Festival of Speed. The clip, posted on Instagram by Two Fast Bros, shows the New…",
+   "image": "https://cdn-1.motorsport.com/images/amp/25d3gGD0/s6/liam-lawson-racing-bulls-a10883705-b708-2.jpg",
+   "date": "2026-12-18T12:30:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
+   "title": "Ferrari urged to listen to Lewis Hamilton when choosing Fred Vasseur’s successor",
+   "link": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
+   "summary": "Ferrari has been urged to utilise Lewis Hamilton's championship-winning experience when deciding who should succeed Fred Vasseur as team principal",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457879_hires_0.jpg?width=1200",
+   "date": "2026-12-18T12:25:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
    "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
@@ -178,6 +223,17 @@
    "date": "2026-12-18T10:46:56.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+   "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+   "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+   "summary": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761511_2_1296x729_16%2D9.jpg",
+   "date": "2026-12-18T10:45:51.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5448,61 +5504,6 @@
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094154/f1-max-verstappen-red-bull-title-2027-kimi-anotnelli-mercedes-ferrari-mclaren/",
-   "title": "Max Verstappen gives verdict on his biggest F1 title threat in 2027",
-   "link": "https://www.gpfans.com/en/f1-news/1094154/f1-max-verstappen-red-bull-title-2027-kimi-anotnelli-mercedes-ferrari-mclaren/",
-   "summary": "Max Verstappen has opened up on who he thinks will be his biggest rivals for the 2027 F1 drivers' championship.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/10facae1d25c56eef01e6bcea5c7f7f7879634da.jpg",
-   "date": "2026-12-12T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/liam-lawson-racing-bulls-contract-pressure-f1/",
-   "title": "Liam Lawson opens up about Racing Bulls contract renewal pressure in F1",
-   "link": "https://www.motorsportweek.com/2026/12/12/liam-lawson-racing-bulls-contract-pressure-f1/",
-   "summary": "Despite rumours that Liam Lawson would leave F1 after 2026, the New Zealander secured his Racing Bulls seat for 2027 and opened up about how he kept cool and who helped him renew the deal The post Liam Lawson opens up…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/l-300x169.webp",
-   "date": "2026-12-12T17:05:38.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-   "link": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-   "date": "2026-12-12T17:04:09.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
-   "link": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-   "date": "2026-12-12T17:01:31.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
-   "link": "https://www.youtube.com/watch?v=jVLBTdbMxzs",
-   "summary": "From bambino… to world-beater. Kimi Antonelli broke records in the 2026 F1 season, becoming the youngest World Champion in F1 history and the first Italian Champion in 73 years. From his early days making waves in the…",
-   "image": "https://i3.ytimg.com/vi/jVLBTdbMxzs/hqdefault.jpg",
-   "date": "2026-12-12T17:00:08.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }

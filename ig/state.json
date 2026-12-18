@@ -1,5 +1,13 @@
 {
  "posted": [
+  "https://www.crash.net/f1/news/1112434/1/max-verstappen-fights-back-tears-gianpiero-lambiase-partnership-comes-end",
+  "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-says-max-verstappen-perfectionist-element-will-be-missed/",
+  "https://www.planetf1.com/news/gianpiero-lambiase-max-verstappen-red-bull-exit-needed",
+  "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull/",
+  "https://www.planetf1.com/news/gianpiero-lambiase-profile-red-bull-mclaren-verstappen",
   "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
   "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
   "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -130,12 +138,22 @@
   "ferrari": 6,
   "mclaren": 2,
   "generic": 2,
-  "redbull": 1,
+  "redbull": 2,
   "mercedes": 2,
   "cadillac": 1
  },
- "last_post": "20261217-1948",
+ "last_post": "20261218-0748",
  "posted_words": [
+  [
+   "call",
+   "gianpiero",
+   "lambiase",
+   "max",
+   "names",
+   "radio",
+   "regrets",
+   "verstappen"
+  ],
   [
    "ferrari",
    "fred",
@@ -239,5 +257,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-18T00:48:25+00:00"
+ "last_post_time": "2026-12-18T12:48:53+00:00"
 }
