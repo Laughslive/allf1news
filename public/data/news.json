@@ -1,13 +1,45 @@
 {
- "updated": "2026-12-18T12:48:42.623Z",
+ "updated": "2026-12-18T13:18:45.063Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
   {
+   "id": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
+   "link": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta, Dakar Rally driver Mattias Ekström and Formula E driver…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqX1DY/s6/6-isack-hadjar-red-bull-a10883715-b708-2.jpg",
+   "date": "2026-12-18T13:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
+   "title": "Toto Wolff delivers verdict on Fred Vasseur Ferrari exit",
+   "link": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
+   "summary": "Toto Wolff has delivered his verdict on the sudden departure of Fred Vasseur from the Ferrari Formula 1 team.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Toto-Wolff-Fred-Vasseur-1-300x169.webp",
+   "date": "2026-12-18T13:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/528010-when-third-gen-andretti-revved-up-for-f1-but-indy-came-first.html",
+   "title": "When third-gen Andretti revved up for F1 – but Indy came first",
+   "link": "https://f1i.com/images/528010-when-third-gen-andretti-revved-up-for-f1-but-indy-came-first.html",
+   "summary": "In December 2006, Marco Andretti made Formula 1 history as the sport's first-ever third-generation driver to get behind... The post When third-gen Andretti revved up for F1 – but Indy came first appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2024/12/potd-marco-andretti.v1.jpg",
+   "date": "2026-12-18T12:54:37.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
-   "title": "Guenther Steiner responds to David Coulthard after surprise Ferrari nomination",
+   "title": "Guenther Steiner responds to David Coulthard after surprise Ferrari statement",
    "link": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
    "summary": "Guenther Steiner has made his feelings clear...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18115043/guenther-steiner-ferrari-badge-austin-2026-planetf1-120x120.jpg",
@@ -73,7 +105,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/mclaren-mercedes-engine-plan-f1-v8",
-   "title": "McLaren explains no Mercedes ‘Plan B’ as major F1 V8 rule change mooted",
+   "title": "McLaren explains Mercedes stance as major F1 V8 rule change mooted",
    "link": "https://www.planetf1.com/news/mclaren-mercedes-engine-plan-f1-v8",
    "summary": "McLaren has made its stance on Mercedes power clear, ahead of a potential major rule change under the F1 V8 era.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18095831/lando-norris-mclaren-las-vegas-2026-planetf1-120x120.jpg",
@@ -5470,39 +5502,6 @@
    "date": "2026-12-12T19:02:48.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
-   "link": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them. On Anas Bukhash’s #ABtalks podcast, the 22-year-old Red Bull Racing driver offered a strikingly…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg",
-   "date": "2026-12-12T19:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/",
-   "title": "Cadillac chief issues statement after F1 driver exit",
-   "link": "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/",
-   "summary": "TWG Motorsports COO Jill Gregory has opened up on Colton Herta's departure from the organisation.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1b548ae689e459efc5fe7af99f09b4224fccb43f.jpg",
-   "date": "2026-12-12T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
-   "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc. The seven-time champion finished ahead of Leclerc in the drivers'…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
-   "date": "2026-12-12T18:00:05.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
