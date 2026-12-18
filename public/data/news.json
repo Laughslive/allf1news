@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T06:17:44.650Z",
+ "updated": "2026-12-18T06:47:44.282Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
+   "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
+   "summary": "Max Verstappen broke down in tears during an interview with Dutch broadcaster Viaplay.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/128e0bc6511d4f80650d780f02f81a3ce9823de6.jpg",
+   "date": "2026-12-18T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/christian-horner-ferrari-otmar-szafnauer",
    "title": "Major Christian Horner to Ferrari barriers named in Vasseur replacement search",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T12:30:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/honda-f1-2027-software-update-abu-dhabi",
-   "title": "Honda clarifies F1 2027 update fast-tracked to Abu Dhabi",
-   "link": "https://www.planetf1.com/news/honda-f1-2027-software-update-abu-dhabi",
-   "summary": "Honda cautioned a theory regarding its F1 2027 update fast-tracked for Abu Dhabi.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/01112805/fernando-alonso-aston-martin-honda-qatar-2026-planetf1-120x120.jpg",
-   "date": "2026-12-12T12:22:42.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
