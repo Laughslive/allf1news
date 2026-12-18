@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-18T06:47:44.282Z",
+ "updated": "2026-12-18T07:17:47.148Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/top-three-drivers-f1-2026-championship",
+   "title": "Verstappen, Antonelli, Hamilton and more named among best of the F1 2026 season",
+   "link": "https://www.planetf1.com/features/top-three-drivers-f1-2026-championship",
+   "summary": "Kimi Antonelli won the world title, but was the Mercedes driver the best of the best?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15045652/max-verstappen-and-lewis-hamilton-lift-kimi-antonelli-1-120x120.jpg",
+   "date": "2026-12-18T07:14:01.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094380/fia-penalty-points-adjusted-abu-dhabi-grand-prix-2026/",
+   "title": "FIA adjusts F1 penalty points for drivers after Abu Dhabi Grand Prix",
+   "link": "https://www.gpfans.com/en/f1-news/1094380/fia-penalty-points-adjusted-abu-dhabi-grand-prix-2026/",
+   "summary": "The penalty points for every F1 driver have been updated by the FIA and we have the very latest as we begin the countdown to the 2027 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e35bdec2573a01e9eb0049ab0fcb6ad70fd1b148.jpg",
+   "date": "2026-12-18T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
    "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-12T12:57:19.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
-   "title": "Norris Abu Dhabi penalty stands as McLaren petition dismissed",
-   "link": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
-   "summary": "McLaren’s new evidence against Lando Norris’ penalty at the Abu Dhabi Grand Prix has been dismissed for lack of significance.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt14a28d747f992631/6b1d46f07e35bb3cfd834bb9/GettyImages-2308534761.jpg?environment=live",
-   "date": "2026-12-12T12:56:57.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
-   "title": "McLaren question FIA in statement after controversial Lando Norris penalty verdict",
-   "link": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
-   "summary": "McLaren have released a statement after their right of review application against Lando Norris' Abu Dhabi Grand Prix penalty was denied.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4103fd2762c4e6e0ff48b3232617e1ff3732d355.png",
-   "date": "2026-12-12T12:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
