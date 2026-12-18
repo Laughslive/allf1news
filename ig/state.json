@@ -1,5 +1,9 @@
 {
  "posted": [
+  "https://www.crash.net/f1/news/1112439/1/toto-wolff-explains-why-mercedes-earmarked-2026-our-year-f1",
+  "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-toto-wolff-verdict",
+  "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.crash.net/f1/news/1112434/1/max-verstappen-fights-back-tears-gianpiero-lambiase-partnership-comes-end",
   "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-says-max-verstappen-perfectionist-element-will-be-missed/",
@@ -139,11 +143,22 @@
   "mclaren": 2,
   "generic": 2,
   "redbull": 2,
-  "mercedes": 2,
+  "mercedes": 3,
   "cadillac": 1
  },
- "last_post": "20261218-0748",
+ "last_post": "20261218-1148",
  "posted_words": [
+  [
+   "2026",
+   "during",
+   "effect",
+   "ground",
+   "highlighted",
+   "mercedes",
+   "our",
+   "struggles",
+   "year"
+  ],
   [
    "call",
    "gianpiero",
@@ -257,5 +272,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-18T12:48:53+00:00"
+ "last_post_time": "2026-12-18T16:48:15+00:00"
 }
