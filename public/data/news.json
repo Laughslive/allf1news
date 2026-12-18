@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-18T09:17:40.234Z",
+ "updated": "2026-12-18T09:38:02.648Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
+   "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
+   "link": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
+   "summary": "Ferrari has confirmed the departure of head of track engineering Matteo Togninalli, bringing an end to his association with the Italian F1 team spanning more than two decades",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1396265_hires.jpg?width=1200",
+   "date": "2026-12-18T09:25:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli",
+   "title": "Ferrari announces second high-profile departure in new statement",
+   "link": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli",
+   "summary": "Ferrari has made a new announcement.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18091656/matteo-togninalli-ferrari-planetf1-120x120.jpg",
+   "date": "2026-12-18T09:22:57.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+   "link": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
+   "date": "2026-12-18T09:20:57.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+   "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
+   "date": "2026-12-18T09:16:42.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580406-renault-moves-to-buy-back-otro-stake-in-alpine.html",
    "title": "Renault moves to buy back Otro stake in Alpine",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-12T14:00:02.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/",
-   "title": "McLaren will use Mercedes V8 engines for F1 2030 season, says CEO Zak Brown",
-   "link": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/",
-   "summary": "McLaren Formula 1 CEO Zak Brown is confident his team will retain its Mercedes engine deal for the 2030 season, when the sport will return to V8s. Although the German manufacturer will drop at least one customer team…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Zak-Brown-F1-300x169.webp",
-   "date": "2026-12-12T14:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-   "title": "Kimi Antonelli finally lifts F1 world championship trophy as Max Verstappen misses FIA gala in Shanghai",
-   "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-   "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/8db2548d-3b36-7bfd-f16f-86470abe1a46.jpg?width=1200",
-   "date": "2026-12-12T14:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
-   "title": "McLaren lose $9m as bid to overturn Norris penalty fails, Red Bull remain 3rd",
-   "link": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
-   "summary": "McLaren have been in unsuccessful in their appeal against Lando Norris' five-second penalty in the Abu Dhabi Grand Prix, meaning Red Bull retain third place in the 2026 Constructors' Championship.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756345_1296x729_16%2D9.jpg",
-   "date": "2026-12-12T13:57:11.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
-   "title": "Lewis Hamilton demands investigation in untelevised Ferrari team radio",
-   "link": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
-   "summary": "Lewis Hamilton expressed his frustration over Ferrari strategy once more during the F1 season-ending Abu Dhabi Grand Prix as untelevised team radio began to surface after the race.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/806f14b91c8df5f0bf731655841e343acdc8c36b.jpg",
-   "date": "2026-12-12T13:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
