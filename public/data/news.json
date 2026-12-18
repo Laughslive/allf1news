@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-18T14:17:58.228Z",
+ "updated": "2026-12-18T14:47:48.945Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094383/luke-browning-williams-f1-2027-role-daytona-24-hours/",
+   "title": "British F1 hope lands dream debut at iconic Daytona 24 Hours race",
+   "link": "https://www.gpfans.com/en/f1-news/1094383/luke-browning-williams-f1-2027-role-daytona-24-hours/",
+   "summary": "Williams prodigy Luke Browning has received a massive double boost ahead of the 2027 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/36a112f4b64ecb722e33ba0010afea78f0e326c2.jpg",
+   "date": "2026-12-18T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580419-verstappen-moved-to-tears-watching-tribute-to-decade-with-gp.html",
    "title": "Verstappen moved to tears watching tribute to decade with GP",
@@ -47,6 +57,17 @@
    "date": "2026-12-18T13:55:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/18/more-changes-ahead-for-ferrari-as-track-engineering-chief-exits",
+   "title": "More changes ahead for Ferrari as track engineering chief exits",
+   "link": "https://racer.com/2026/12/18/more-changes-ahead-for-ferrari-as-track-engineering-chief-exits",
+   "summary": "Ferrari has announced the second senior departure of the week from its Formula 1 program, with long-time head of track engineering Matteo Togninalli leaving the team.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt043516e5bbf3bea8/6b2537d4a32f822043bd2939/GettyImages-2308791079.jpg?environment=live",
+   "date": "2026-12-18T13:26:22.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5481,28 +5502,6 @@
    "date": "2026-12-13T07:14:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
-   "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
-   "summary": "Lewis Hamilton and Jenson Button were McLaren teammates.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04141605/Lewis-Hamilton-F1-Abu-Dhabi-GP-2-120x120.jpg",
-   "date": "2026-12-13T07:08:31.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/f1-2026-predictions-revisited-hamilton-and-antonelli-spring-surprises",
-   "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises",
-   "link": "https://www.planetf1.com/features/f1-2026-predictions-revisited-hamilton-and-antonelli-spring-surprises",
-   "summary": "It's the most wonderful time of the year. No, not Christmas, but our PlanetF1.com F1 2026 predictions revisited.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12093814/lewis-hamilton-kimi-antonelli-embrace-mexico-city-planetf1-120x120.jpg",
-   "date": "2026-12-13T06:02:48.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
