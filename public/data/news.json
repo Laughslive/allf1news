@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T20:17:45.584Z",
+ "updated": "2026-12-18T20:47:56.771Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/",
+   "title": "FIA verdict revealed on new Ferrari F1 car crash inspection",
+   "link": "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/",
+   "summary": "Ferrari are well ahead in their preparations for the 2027 season after their new chassis has already had clearance from the FIA.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ac64bfe7408dcb1717bfc66b3340324ad40fcd8d.jpg",
+   "date": "2026-12-18T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
@@ -46,6 +57,17 @@
    "date": "2026-12-18T19:51:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
+   "title": "GM opens ‘Defender’ F1 power unit facility",
+   "link": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
+   "summary": "GM will develop a V8 turbo power unit for the new F1 regulations in just over three years’ time, and as part of the team’s ambitions, a new facility at Defender Way has now opened, with the 238,000 square feet providing…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt86c6312bc348956e/6b258df73a001a543a256e05/GgGHyVXQ.jpeg?environment=live",
+   "date": "2026-12-18T19:36:47.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-13T14:27:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
-   "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
-   "link": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
-   "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/FIA_Awards_2026/2309504004.webp",
-   "date": "2026-12-13T14:17:51.508Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/527751-michael-schumachers-surprise-liger-test.html",
-   "title": "Michael Schumacher in a Ligier? It happened...",
-   "link": "https://f1i.com/images/527751-michael-schumachers-surprise-liger-test.html",
-   "summary": "In December 1994, Michael Schumacher, fresh off securing his first F1 World Championship, took part in a post-season...",
-   "image": "https://f1i.com/wp-content/uploads/2024/12/potd-ligier-schumacher.jpg",
-   "date": "2026-12-13T13:30:30.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
