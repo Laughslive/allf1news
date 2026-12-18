@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T13:18:45.063Z",
+ "updated": "2026-12-18T13:47:48.080Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/former-ferrari-f1-engineer-rob-smedley-racing-takeover-porsche",
+   "title": "Former Ferrari F1 engineer Rob Smedley joins Porsche heir in major racing takeover",
+   "link": "https://www.planetf1.com/news/former-ferrari-f1-engineer-rob-smedley-racing-takeover-porsche",
+   "summary": "Rob Smedley and Ferdi Porsche have taken a major step towards transforming motorsport's traditional driver development pathway...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18113312/FAT-Rob-Smedley-2026-120x120.jpg",
+   "date": "2026-12-18T13:22:51.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T19:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
-   "title": "Lando Norris penalty verdict revealed as McLaren issues statement – round-up",
-   "link": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
-   "summary": "Your Saturday news round-up is go, go, go!",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12121254/lando-norris-abu-dhabi-pit-lane-planetf1-120x120.jpg",
-   "date": "2026-12-12T19:02:48.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
