@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-18T10:47:46.207Z",
+ "updated": "2026-12-18T11:17:44.004Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+   "title": "Vasseur issues first reaction after Ferrari resignation",
+   "link": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+   "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar___Previews/2306970227.webp",
+   "date": "2026-12-18T11:17:43.966Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
+   "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
+   "summary": "Max Verstappen broke down in tears during an interview with Dutch broadcaster Viaplay.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/128e0bc6511d4f80650d780f02f81a3ce9823de6.jpg",
+   "date": "2026-12-18T11:04:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/18/kokoro-sato-to-represent-tgr-haas-f1-team-in-f1-academy-2027/",
+   "title": "Kokoro Sato to represent TGR Haas F1 team in F1 Academy 2027",
+   "link": "https://www.motorsportweek.com/2026/12/18/kokoro-sato-to-represent-tgr-haas-f1-team-in-f1-academy-2027/",
+   "summary": "TGR Haas F1 Team announces that Kokoro Sato will represent them in F1 Academy in 2027. The Japanese driver will be competing with ART Grand Prix. The post Kokoro Sato to represent TGR Haas F1 team in F1 Academy 2027…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/TGRHF1_iContact_Kokoro_Red_Background_Media_Site-161-1-300x169.webp",
+   "date": "2026-12-18T11:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112434/1/max-verstappen-fights-back-tears-gianpiero-lambiase-partnership-comes-end",
+   "title": "Max Verstappen fights back tears as Gianpiero Lambiase partnership comes to an end",
+   "link": "https://www.crash.net/f1/news/1112434/1/max-verstappen-fights-back-tears-gianpiero-lambiase-partnership-comes-end",
+   "summary": "Max Verstappen showed a rare display of emotion after being presented with a video celebrating his decade-long partnership with Gianpiero Lambiase at Red Bull",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1387320_hires.jpg?width=1200",
+   "date": "2026-12-18T10:55:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-toto-wolff-verdict",
+   "title": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-toto-wolff-verdict",
+   "summary": "Toto Wolff has spoken after Fred Vasseur resigned from his position at Ferrari.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18103335/toto-wolff-fred-vasseur-abu-dhabi-grid-planetf1-120x120.jpg",
+   "date": "2026-12-18T10:48:09.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/18/ferrari-exodus-continues-with-new-key-role-exit-confirmed/",
    "title": "Ferrari exodus continues with new key role exit confirmed",
@@ -24,6 +79,17 @@
    "date": "2026-12-18T10:23:24.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580412-ferrari-confirms-exit-of-head-of-track-engineering-matteo-togninalli.html",
+   "title": "Ferrari confirms exit of head of track engineering Matteo Togninalli",
+   "link": "https://f1i.com/news/580412-ferrari-confirms-exit-of-head-of-track-engineering-matteo-togninalli.html",
+   "summary": "Just days after the shock resignation of team principal Fred Vasseur, Ferrari has confirmed that it has parted...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1268802_1200px.jpg",
+   "date": "2026-12-18T10:21:17.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -60,22 +126,11 @@
    "type": "news"
   },
   {
-   "id": "https://f1i.com/news/580412-ferrari-confirms-exit-of-head-of-track-engineering-matteo-togninalli.html",
-   "title": "Ferrari confirms exit of head of track engineering Matteo Togninalli",
-   "link": "https://f1i.com/news/580412-ferrari-confirms-exit-of-head-of-track-engineering-matteo-togninalli.html",
-   "summary": "Just days after the shock resignation of team principal Fred Vasseur, Ferrari has confirmed that it has parted...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1268802_1200px.jpg",
-   "date": "2026-12-18T10:05:17.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
    "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "title": "Ferrari announce exit of second senior figure",
+   "title": "Ferrari announce exit of second senior figure after Vasseur",
    "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
    "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7425003.jpg?20261216223531",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matteo-togninalli_7436429.jpg?20261218110241",
    "date": "2026-12-18T10:00:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
@@ -220,17 +275,6 @@
    "summary": "The penalty points for every F1 driver have been updated by the FIA and we have the very latest as we begin the countdown to the 2027 season.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/e35bdec2573a01e9eb0049ab0fcb6ad70fd1b148.jpg",
    "date": "2026-12-18T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
-   "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
-   "summary": "Max Verstappen broke down in tears during an interview with Dutch broadcaster Viaplay.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/128e0bc6511d4f80650d780f02f81a3ce9823de6.jpg",
-   "date": "2026-12-18T06:30:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
@@ -5458,50 +5502,6 @@
    "date": "2026-12-12T15:05:01.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/12/rafael-camara-reveals-lewis-hamilton-help-after-qatar-exhaustion/",
-   "title": "Rafael Camara reveals Lewis Hamilton help after Qatar exhaustion",
-   "link": "https://www.motorsportweek.com/2026/12/12/rafael-camara-reveals-lewis-hamilton-help-after-qatar-exhaustion/",
-   "summary": "Haas rookie and Ferrari junior driver Rafael Camara told how Lewis Hamilton came to check on him after intense Qatar Grand Prix. The post Rafael Camara reveals Lewis Hamilton help after Qatar exhaustion appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Untitled-design-1-1-300x169.webp",
-   "date": "2026-12-12T15:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-   "title": "Antonelli collects F1 championship trophy",
-   "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-   "summary": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358",
-   "date": "2026-12-12T15:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
-   "title": "FIA President handed surprise award by Toto Wolff with special message",
-   "link": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
-   "summary": "The FIA President was handing many awards out in Shanghai, but received one of his own.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12144012/mohammed-ben-sulayem-fia-mercedes-garage-planetf1-120x120.jpg",
-   "date": "2026-12-12T14:54:12.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094180/kimi-antonelli-crowned-f1-world-champion-trophy-2026-shanghai-fia/",
-   "title": "Kimi Antonelli officially crowned as F1's youngest ever world champion",
-   "link": "https://www.gpfans.com/en/f1-news/1094180/kimi-antonelli-crowned-f1-world-champion-trophy-2026-shanghai-fia/",
-   "summary": "Kimi Antonelli has officially been crowned as the youngest ever world champion in F1 history.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/32e93bc12e1a44f201282ee92ed7674e03c11f6d.jpg",
-   "date": "2026-12-12T14:50:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
