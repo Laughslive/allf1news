@@ -1,9 +1,65 @@
 {
- "updated": "2026-12-18T18:47:47.282Z",
+ "updated": "2026-12-18T19:17:44.464Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/ferrari-senior-exit-toto-wolff-fred-vasseur-verdict",
+   "title": "Ferrari announces second senior exit as Wolff claims Vasseur made ‘right choice’ – round-up",
+   "link": "https://www.planetf1.com/news/ferrari-senior-exit-toto-wolff-fred-vasseur-verdict",
+   "summary": "The change at Ferrari kept on coming on Friday, while Toto Wolff gave his verdict on Fred Vasseur's departure.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18170103/ferrari-charles-leclerc-pit-stop-practice-planetf1-120x120.jpg",
+   "date": "2026-12-18T19:08:47.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/BsLbTRojpmo",
+   "title": "F1 Animated 2026 - Part One 🤩",
+   "link": "https://www.youtube.com/shorts/BsLbTRojpmo",
+   "summary": "F1 Animated is back for another year of hilariously reimagined team radio moments. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
+   "image": "https://i3.ytimg.com/vi/BsLbTRojpmo/hqdefault.jpg",
+   "date": "2026-12-18T19:00:39.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
+   "link": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1. On Saturday 12 December, the four-time Formula 1 world champion missed the 2026 FIA Awards in Shanghai…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEolPnY/s6/max-verstappen-red-bull-racing-a10882783-b707-2.jpg",
+   "date": "2026-12-18T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/18/ferrari-christian-horner-obstacle/",
+   "title": "Ferrari handed F1 boss recommendation as crucial Christian Horner obstacle identified",
+   "link": "https://www.motorsportweek.com/2026/12/18/ferrari-christian-horner-obstacle/",
+   "summary": "Christian Horner is a favourite amongst many in Formula 1 for the Ferrari job, but some big stumbling blocks may occur. The post Ferrari handed F1 boss recommendation as crucial Christian Horner obstacle identified…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Horner-Red-Bull-F1-1-300x169.webp",
+   "date": "2026-12-18T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/18/ex-f1-star-facing-prison-sentence-in-seismic-fraud-case/",
+   "title": "Ex-F1 star facing prison sentence in seismic fraud case",
+   "link": "https://www.motorsportweek.com/2026/12/18/ex-f1-star-facing-prison-sentence-in-seismic-fraud-case/",
+   "summary": "Former Formula 1 star Adrian Sutil is facing a prison sentence in what is a dramatic court case surrounding a fraud scheme.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Adrian-Sutil-300x169.webp",
+   "date": "2026-12-18T18:49:17.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094423/fernando-alonso-aston-martin-f1-honda-nightmare-2027/",
    "title": "Fernando Alonso faces another Honda nightmare as former chief fears F1 exit",
@@ -124,6 +180,17 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
+  },
+  {
+   "id": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS&at_campaign=rss",
+   "title": "The Chequered Flag Podcast",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS&at_campaign=rss",
+   "summary": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv01zn.png",
+   "date": "2026-12-18T17:00:00.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
   },
   {
    "id": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
@@ -5434,72 +5501,6 @@
    "summary": "Before collecting Mercedes’ gleaming Constructors’ Championship trophy at Saturday’s FIA prize-giving gala in Shanghai, team principal Toto Wolff... The post Cheeky banter: Wolff teases FIA president with oily V6 piston…",
    "image": "https://f1i.com/wp-content/uploads/2026/12/potd-wolff-fia.jpg",
    "date": "2026-12-13T12:45:08.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/13/ricardo-rosset-a-bad-pay-driver-its-a-short-debate/",
-   "title": "Ricardo Rosset: A bad pay driver? ‘It’s a short debate’",
-   "link": "https://www.motorsportweek.com/2026/12/13/ricardo-rosset-a-bad-pay-driver-its-a-short-debate/",
-   "summary": "Ricardo Rosset - the epitome of a bad F1 driver, or a victim of unfortunate events? It's a short debate.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ricardo-Rosset-300x172.webp",
-   "date": "2026-12-13T12:09:16.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/george-russell-niki-lauda-inspiration",
-   "title": "George Russell reveals Niki Lauda inspiration for F1 2027 fightback",
-   "link": "https://www.planetf1.com/news/george-russell-niki-lauda-inspiration",
-   "summary": "Strong motivation for Russell.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13112032/IMAGE-WITH-COLOUR-NEON-51-120x120.jpg",
-   "date": "2026-12-13T12:07:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
-   "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Ferrari Formula 1 driver Charles Leclerc has been spotted driving his personalised Ferrari 812 Competizione Aperta around Monte Carlo's Casino Square after the season-ending Abu Dhabi Grand Prix last weekend. Footage of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg",
-   "date": "2026-12-13T12:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
-   "title": "Liam Lawson questioned whether “they were waiting for me to fail” amid F1 contract delay",
-   "link": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
-   "summary": "Liam Lawson has opened up about the delay behind his new F1 contract.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460272_hires.jpg?width=1200",
-   "date": "2026-12-13T12:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094184/max-verstappen-kelly-piquet-birthday-party-special-f1-guest-fernando-alonso/",
-   "title": "Max Verstappen and Kelly Piquet celebrate birthday with a very special F1 guest",
-   "link": "https://www.gpfans.com/en/f1-news/1094184/max-verstappen-kelly-piquet-birthday-party-special-f1-guest-fernando-alonso/",
-   "summary": "Max Verstappen's partner Kelly Piquet had a very special F1 guest when she celebrated her 38th birthday with a party in Monaco.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4e607cc6f45419e2f5fd9632609853a46ade0cf3.jpg",
-   "date": "2026-12-13T11:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580243-coulthard-blasts-f1s-stubbornness-and-two-tier-grid.html",
-   "title": "Coulthard blasts F1’s ‘stubbornness’ and ‘two-tier’ grid",
-   "link": "https://f1i.com/news/580243-coulthard-blasts-f1s-stubbornness-and-two-tier-grid.html",
-   "summary": "David Coulthard believes Formula 1 created an unnecessarily divided championship with its 2026 technical regulations, but the former... The post Coulthard blasts F1’s ‘stubbornness’ and ‘two-tier’ grid appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1399898_1200px.jpg",
-   "date": "2026-12-13T11:51:48.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
