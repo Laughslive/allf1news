@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-18T07:17:47.148Z",
+ "updated": "2026-12-18T07:47:45.687Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
   {
+   "id": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
+   "title": "Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
+   "summary": "Andrea Kimi Antonelli lagged far behind George Russell in his debut season but produced a much better campaign in 2026 to win the title with ease.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-09-08-54-15-4-M651499_F1_Grand_Prix_of_Brazil.jpg",
+   "date": "2026-12-18T07:15:37.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
    "id": "https://www.planetf1.com/features/top-three-drivers-f1-2026-championship",
-   "title": "Verstappen, Antonelli, Hamilton and more named among best of the F1 2026 season",
+   "title": "Kimi Antonelli won the title – but was he really the best F1 driver of 2026?",
    "link": "https://www.planetf1.com/features/top-three-drivers-f1-2026-championship",
    "summary": "Kimi Antonelli won the world title, but was the Mercedes driver the best of the best?",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15045652/max-verstappen-and-lewis-hamilton-lift-kimi-antonelli-1-120x120.jpg",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-12T13:04:29.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
-   "link": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Life as the 2026 Formula 1 world champion has kept Kimi Antonelli busy since the season came to an end, but this hasn't stopped him from squeeaing in some screen time on the biggest game of the year. A picture has gone…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJor2/s6/andrea-kimi-antonelli-mercedes-a10882438-b708-2.jpg",
-   "date": "2026-12-12T12:57:19.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
