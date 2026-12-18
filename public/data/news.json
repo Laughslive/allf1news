@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-18T17:19:08.782Z",
+ "updated": "2026-12-18T17:47:46.658Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/",
+   "title": "Ferrari 'make F1 team principal offer' to leading candidate",
+   "link": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/",
+   "summary": "Ferrari have reportedly already identified their successor to Fred Vasseur as team principal by making a formal offer.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
+   "date": "2026-12-18T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/18/featured-comment-domenicalis-vision-for-f1-is-causing-fans-to-switch-off/",
+   "title": "Featured Comment: Domenicali’s vision for F1 is causing fans to switch off | Brief",
+   "link": "https://www.racefans.net/2026/12/18/featured-comment-domenicalis-vision-for-f1-is-causing-fans-to-switch-off/",
+   "summary": "Domenicali isn't \"protecting\" F1, he's driving fans away",
+   "image": "https://www.racefans.net/wp-content/uploads/2024/11/racefansdotnet-7660586_HiRes.jpg",
+   "date": "2026-12-18T17:19:22.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
+   "title": "Lewis Hamilton F1 future predicted after Fred Vasseur Ferrari departure",
+   "link": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
+   "summary": "Martin Brundle believes Lewis Hamilton will not call it quits on his F1 career despite Fred Vasseur's shock decision to step down from from Ferrari. The post Lewis Hamilton F1 future predicted after Fred Vasseur Ferrari…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/09/Lewis-Hamilton-Vasseur-F1-Ferrari-300x169.webp",
+   "date": "2026-12-18T17:19:07.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Red Bull adds another Dutch talent to its F1 junior programme",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-13T10:47:41.438Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580239-audi-to-sacrifice-part-of-2027-for-all-new-engine-design.html",
-   "title": "Audi to ‘sacrifice part of 2027’ for all-new engine design",
-   "link": "https://f1i.com/news/580239-audi-to-sacrifice-part-of-2027-for-all-new-engine-design.html",
-   "summary": "Audi team boss Mattia Binotto has revealed that the German manufacturer is already overhauling its Formula 1 powertrain...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1457064_1200px.jpg",
-   "date": "2026-12-13T10:37:08.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fia-f1-stewarding-change-age-limit-elected-positions",
-   "title": "FIA abolishes age limit for elected officials and confirms other key changes",
-   "link": "https://www.planetf1.com/news/fia-f1-stewarding-change-age-limit-elected-positions",
-   "summary": "The FIA has confirmed several key changes at its General Assembly in Shanghai.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/03095120/fia-logo-smartphone-120x120.jpg",
-   "date": "2026-12-13T10:29:13.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094128/martin-brundle-f1-grid-walks-florence-pugh-kim-kardashian/",
-   "title": "Martin Brundle lifts lid on Florence Pugh, Kim Kardashian and 'car crash TV' F1 grid walks",
-   "link": "https://www.gpfans.com/en/f1-news/1094128/martin-brundle-f1-grid-walks-florence-pugh-kim-kardashian/",
-   "summary": "Martin Brundle is a national treasure and his F1 grid walks are popcorn-worthy essential viewing - but even the great man himself admits they are \"car crash TV\".",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/79f36b3332e4a8c04dd8b2a023581555db63de56.jpg",
-   "date": "2026-12-13T09:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
