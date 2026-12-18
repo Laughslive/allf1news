@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T04:47:40.690Z",
+ "updated": "2026-12-18T06:17:44.650Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/christian-horner-ferrari-otmar-szafnauer",
+   "title": "Major Christian Horner to Ferrari barriers named in Vasseur replacement search",
+   "link": "https://www.planetf1.com/news/christian-horner-ferrari-otmar-szafnauer",
+   "summary": "What are the barriers to Christian Horner joining Ferrari?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17173106/IMAGE-WITH-COLOUR-NAVY-5-120x120.jpg",
+   "date": "2026-12-18T06:04:13.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-12T12:22:42.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
-   "title": "What struck me most about Antonelli just hours after his title win",
-   "link": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
-   "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mexico/GettyImages-2303048687.webp",
-   "date": "2026-12-12T12:17:40.153Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
