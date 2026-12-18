@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T20:47:56.771Z",
+ "updated": "2026-12-18T21:47:44.202Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
+   "title": "Max Verstappen’s true personality revealed by NASCAR star after private dinner",
+   "link": "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
+   "summary": "NASCAR driver Connor Zilisch has opened up about a dinner he shared with fellow Red Bull superstars Max Verstappen and Shane van Gisbergen in Texas.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7b357a4dd422988050ded142fa40e7a59e3f8fa9.jpg",
+   "date": "2026-12-18T21:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/",
    "title": "FIA verdict revealed on new Ferrari F1 car crash inspection",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-13T15:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094185/f1-testing-2027-bahrain-schedule-dates-session-times/",
-   "title": "F1 testing 2027: Schedule, dates and session times for Bahrain",
-   "link": "https://www.gpfans.com/en/f1-news/1094185/f1-testing-2027-bahrain-schedule-dates-session-times/",
-   "summary": "All F1 roads now lead to the 2027 season, and the countdown will really begin with four days of absolutely crucial testing in Bahrain.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/54eaabf2987bc90c5381480f4556747c1b2f0514.jpg",
-   "date": "2026-12-13T14:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
