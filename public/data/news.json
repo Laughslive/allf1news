@@ -1,10 +1,64 @@
 {
- "updated": "2026-12-18T19:17:44.464Z",
+ "updated": "2026-12-18T20:17:45.584Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
+   "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg",
+   "date": "2026-12-18T20:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Cadillac opens factory for F1 2030 V8 engines",
+   "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
+   "date": "2026-12-18T19:58:50.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project",
+   "title": "Cadillac takes major step towards F1 independence with new US headquarters opening",
+   "link": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project",
+   "summary": "Cadillac's ambition to build its own Formula 1 power unit has taken a major step forward with the opening of a huge new US engineering facility...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18195637/cadillac-gm-factory-2026-opening-120x120.jpg",
+   "date": "2026-12-18T19:58:42.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
+   "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
+   "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
+   "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton victory.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a1a96315577345daf9172662e4bd1e2072be3d22.jpg",
+   "date": "2026-12-18T19:51:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
+   "title": "What should F1 prioritize in its next set of technical regulations?",
+   "link": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
+   "summary": "Formula 1 recently confirmed it will move back to V8 engines for 2030, although the specifics of the next power unit and chassis formula remain to be defined. What do you think the priority of the new rules should…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltcd6451b06d0ea05e/6b258732a32f8224f2bd2b19/GettyImages-2306292848.jpg?environment=live",
+   "date": "2026-12-18T19:16:58.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/ferrari-senior-exit-toto-wolff-fred-vasseur-verdict",
    "title": "Ferrari announces second senior exit as Wolff claims Vasseur made ‘right choice’ – round-up",
@@ -5446,61 +5500,6 @@
    "summary": "In December 1994, Michael Schumacher, fresh off securing his first F1 World Championship, took part in a post-season...",
    "image": "https://f1i.com/wp-content/uploads/2024/12/potd-ligier-schumacher.jpg",
    "date": "2026-12-13T13:30:30.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
-   "title": "Lance Stroll grilled on potential Esteban Ocon role at Aston Martin",
-   "link": "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
-   "summary": "What next for Aston Martin?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13130243/IMAGE-WITH-COLOUR-NEON-53-120x120.jpg",
-   "date": "2026-12-13T13:15:15.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
-   "title": "Phenom? Generational talent? Where does Antonelli stand?",
-   "link": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
-   "summary": "He’s already established himself as a top talent in Formula 1, but with one title already in the books, how far can Kimi Antonelli go?",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blteb13e37230858f23/6b1ea0c4047e2eb48137e460/GettyImages-2308839420.jpg?environment=live",
-   "date": "2026-12-13T13:15:00.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
-   "link": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg",
-   "date": "2026-12-13T13:00:01.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094186/max-verstappen-f1-title-2027-statistics-jolyon-palmer/",
-   "title": "The terrifying stat which makes 'beast' Verstappen favourite for F1 2027 title",
-   "link": "https://www.gpfans.com/en/f1-news/1094186/max-verstappen-f1-title-2027-statistics-jolyon-palmer/",
-   "summary": "Max Verstappen was forced to play second fiddle to Kimi Antonelli in 2026, but F1 insider Jolyon Palmer believes 2027 could be a very different story.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cc158760329b44a8785c1acd8ade8f0396b0a821.jpg",
-   "date": "2026-12-13T12:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/580251-cheeky-banter-wolff-teases-fia-president-with-oily-v6-piston-gift.html",
-   "title": "Cheeky banter: Wolff teases FIA president with oily V6 piston gift",
-   "link": "https://f1i.com/images/580251-cheeky-banter-wolff-teases-fia-president-with-oily-v6-piston-gift.html",
-   "summary": "Before collecting Mercedes’ gleaming Constructors’ Championship trophy at Saturday’s FIA prize-giving gala in Shanghai, team principal Toto Wolff... The post Cheeky banter: Wolff teases FIA president with oily V6 piston…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-wolff-fia.jpg",
-   "date": "2026-12-13T12:45:08.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
