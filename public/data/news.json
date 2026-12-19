@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-19T06:47:48.496Z",
+ "updated": "2026-12-19T07:17:43.894Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
+   "title": "Lewis Hamilton Ferrari contract missing key Michael Schumacher element, says Ralf",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
+   "summary": "\"I really can’t explain why Lewis Hamilton doesn’t have something like that in his contract...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04141605/Lewis-Hamilton-F1-Abu-Dhabi-GP-2-120x120.jpg",
+   "date": "2026-12-19T07:06:15.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
    "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-13T15:30:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
-   "title": "‘Frustration, pain, tears’: Hadjar's unfiltered look back at his rise",
-   "link": "https://f1i.com/news/580255-frustration-pain-tears-hadjar-unfiltered-look-back-at-his-rise.html",
-   "summary": "Sitting in the pressurized hot seat alongside Max Verstappen at Red Bull Racing has broken many young drivers,...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1166532_1200px.jpg",
-   "date": "2026-12-13T15:09:37.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
