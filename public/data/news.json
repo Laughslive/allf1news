@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-19T15:47:49.291Z",
+ "updated": "2026-12-19T16:17:45.126Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
+   "link": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working microphone. Reflecting on a decade together during…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10883591-b707-2.jpg",
+   "date": "2026-12-19T16:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=EgJy-s1D194",
+   "title": "The Top Overtakes Of The 2026 F2 Season!",
+   "link": "https://www.youtube.com/watch?v=EgJy-s1D194",
+   "summary": "Bold moves, brilliant racecraft and breathtaking wheel-to-wheel battles. Relive the very best overtakes from the 2026 FIA Formula 2 season! For more F1® videos, visit: https://www.Formula1.com Visit our store…",
+   "image": "https://i2.ytimg.com/vi/EgJy-s1D194/hqdefault.jpg",
+   "date": "2026-12-19T16:00:04.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/fat-racing-department-agrees-full-acquisition-of-jhr-developments/",
+   "title": "FAT Racing Department agrees full acquisition of JHR Developments",
+   "link": "https://www.motorsportweek.com/2026/12/19/fat-racing-department-agrees-full-acquisition-of-jhr-developments/",
+   "summary": "FAT Racing Department (FRD), co-founded by former Formula 1 engineer Rob Smedley and Ferdinand Porsche, has agreed a full acquisition of JHR Developments. FRD has as a self imposed goal to “democratise motorsport”…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Rob-Smedley-FAT-Racing-Department-300x169.webp",
+   "date": "2026-12-19T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
    "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-14T09:27:53.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Vasseur resigns as Ferrari F1 team principal",
-   "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
-   "date": "2026-12-14T09:26:22.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
-   "link": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. The Scuderia announced that it had accepted Vasseur's resignation on Monday morning, and will…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXypjp76/s6/frederic-vasseur-ferrari.jpg",
-   "date": "2026-12-14T09:25:07.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
-   "title": "Vasseur resigns as Ferrari team principal | Formula 1",
-   "link": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
-   "summary": "Ferrari team principal Frederic Vasseur has resigned his position with immediate effect, citing \"personal reasons\".",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-28-13-14-01-3-15-japan-gp-2026-saturday_fc656068-2f6e-488d-9bdb-98d3ab59490a.jpg",
-   "date": "2026-12-14T09:21:09.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
