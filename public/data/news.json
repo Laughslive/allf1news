@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-19T19:17:45.453Z",
+ "updated": "2026-12-19T20:16:53.550Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/why-winless-f1-2026-has-oscar-piastri-confident-of-2027-rebound",
+   "title": "Why winless F1 2026 has Oscar Piastri confident of 2027 rebound",
+   "link": "https://www.planetf1.com/news/why-winless-f1-2026-has-oscar-piastri-confident-of-2027-rebound",
+   "summary": "The F1 2026 season wasn't the easiest for Oscar Piastri.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19122032/oscar-piastri-mclaren-120x120.jpg",
+   "date": "2026-12-19T20:01:31.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094453/ferrari-strict-conditions-fred-vasseur-replacement-team-principal/",
+   "title": "Ferrari set strict conditions for Fred Vasseur’s replacement",
+   "link": "https://www.gpfans.com/en/f1-news/1094453/ferrari-strict-conditions-fred-vasseur-replacement-team-principal/",
+   "summary": "Ferrari CEO and interim F1 boss Benedetto Vigna has set out strict criteria in the team's search for a new team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/53f01ebc2c80d346029d0fc6f342b04e8c670ac3.jpg",
+   "date": "2026-12-19T19:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/19/kimi-antonelli-italy-homecoming-celebrations/",
    "title": "Kimi Antonelli given hero’s welcome with Italy homecoming",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-14T10:52:41.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
-   "title": "Who will be the next Ferrari F1 team principal? Five options to replace Fred Vasseur",
-   "link": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
-   "summary": "Who will replace Fred Vasseur as Ferrari's next F1 team principal following the Frenchman's shock resignation?",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1339400_hires.jpg?width=1200",
-   "date": "2026-12-14T10:52:41.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy",
-   "link": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Reality television star and SKIMS co-founder Kim Kardashian has addressed the two talking points of her first Formula 1 weekend: her awkward first encounter with former F1 driver and Sky Sports pundit Martin Brundle and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10882718-b708-2.jpg",
-   "date": "2026-12-14T10:38:24.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
