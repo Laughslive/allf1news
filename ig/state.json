@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
   "https://www.motorsportweek.com/2026/12/18/ferrari-christian-horner-obstacle/",
   "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
   "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
@@ -148,12 +149,23 @@
   "ferrari": 7,
   "mclaren": 2,
   "generic": 2,
-  "redbull": 2,
+  "redbull": 3,
   "mercedes": 3,
   "cadillac": 1
  },
- "last_post": "20261218-1547",
+ "last_post": "20261218-1947",
  "posted_words": [
+  [
+   "dinner",
+   "max",
+   "nascar",
+   "personality",
+   "private",
+   "revealed",
+   "star",
+   "true",
+   "verstappen"
+  ],
   [
    "boss",
    "confident",
@@ -286,5 +298,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-18T20:48:05+00:00"
+ "last_post_time": "2026-12-19T00:48:11+00:00"
 }
