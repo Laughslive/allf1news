@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-19T09:47:46.810Z",
+ "updated": "2026-12-19T10:17:47.790Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-indepedent-benedetto-vigna",
+   "title": "Ferrari CEO dispels Fred Vasseur myth as top priority emerges",
+   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-indepedent-benedetto-vigna",
+   "summary": "Ferrari CEO Benedetto Vigna clarified the influence of Fred Vasseur, with his successor to receive the same treatment.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18151712/fred-vasseur-ferrari-abu-dhabi-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-19T10:00:15.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094444/f1-toto-wolff-mercedes-lewis-hamilton-kimi-antonelli-2018-successor-identified/",
+   "title": "Toto Wolff identified Lewis Hamilton's Mercedes successor in 2018",
+   "link": "https://www.gpfans.com/en/f1-news/1094444/f1-toto-wolff-mercedes-lewis-hamilton-kimi-antonelli-2018-successor-identified/",
+   "summary": "Toto Wolff has revealed the moment he first realised that Kimi Antonelli could win the F1 championship, and it's much sooner than you think.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a80413b3ffaaa28f790af04cfedc273260a88277.jpg",
+   "date": "2026-12-19T09:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580433-adrian-sutil-facing-six-years-in-prison-for-bizarre-luxury-car-fraud.html",
+   "title": "Adrian Sutil facing six years in prison for bizarre luxury car fraud",
+   "link": "https://f1i.com/news/580433-adrian-sutil-facing-six-years-in-prison-for-bizarre-luxury-car-fraud.html",
+   "summary": "Between the glamour of Monaco’s private garages, whispered threats from Russian mercenaries, and a vintage Mercedes-Benz once owned... The post Adrian Sutil facing six years in prison for bizarre luxury car fraud…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/sutil.jpg",
+   "date": "2026-12-19T09:52:04.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
    "title": "F1 Academy star announces racing retirement to chase new path",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-13T18:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fia-lewis-hamilton-jenson-button",
-   "title": "Major FIA change confirmed as Jenson Button makes Lewis Hamilton claim – round-up",
-   "link": "https://www.planetf1.com/news/fia-lewis-hamilton-jenson-button",
-   "summary": "Your Sunday news round-up is go, go, go!",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13155143/IMAGE-WITH-COLOUR-NEON-54-120x120.jpg",
-   "date": "2026-12-13T18:05:07.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/",
-   "title": "Did you ever hear the tragedy of George Russell in F1 2026?",
-   "link": "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/",
-   "summary": "For Star Wars fans, a few of you will have read that headline in Emperor Palpatine’s voice; in which case, bravo, you got the reference- and will likely enjoy reading this feature. The post Did you ever hear the tragedy…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/George-Russell-F1-Qatar-GP-2-300x169.webp",
-   "date": "2026-12-13T18:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/",
-   "title": "Kimi Antonelli faces fan backlash as Meloni video sparks political storm",
-   "link": "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/",
-   "summary": "Kimi Antonelli became the youngest ever driver to hoist the F1 drivers' championship trophy in Shanghai on Saturday, and then became the centre of a social media storm almost immediately.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0648de7366a8830d068dc60ed15d016f982ae271.jpg",
-   "date": "2026-12-13T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
