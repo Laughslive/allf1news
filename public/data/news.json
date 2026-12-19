@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-19T18:17:47.970Z",
+ "updated": "2026-12-19T18:47:43.378Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
+   "title": "Which drivers made the most profit for bettors in 2026?",
+   "link": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
+   "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar____Qualifying/2307257056.webp",
+   "date": "2026-12-19T18:47:43.343Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094461/kimi-antonelli-stunned-homecoming-imola-mercedes/",
+   "title": "Welcome to Kimola! Antonelli stunned as 20,000 turn out for epic homecoming",
+   "link": "https://www.gpfans.com/en/f1-news/1094461/kimi-antonelli-stunned-homecoming-imola-mercedes/",
+   "summary": "Mercedes star Kimi Antonelli rounded out his year with an emotional last F1 outing in front of an adoring home crowd at Imola on Sunday, with reports suggesting as many as 20,000 people were present.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/22f9c954276ab988a370e006b55982761c66a8a1.jpg",
+   "date": "2026-12-19T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
    "title": "Ex-F1 star suggests radical idea for 12th team",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-14T10:32:52.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
-   "title": "Fernando Alonso reveals Adrian Newey car performance sixth sense",
-   "link": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
-   "summary": "Fernando Alonso has revealed the unique sixth sense Aston Martin Formula 1 Team Principal Adrian Newey possesses over car performance. Newey is a legend in F1, having designed some of the sport’s most iconic and…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Adrian-Newey-F1-Mexico-City-GP-300x169.webp",
-   "date": "2026-12-14T10:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580279-brown-convinced-mclaren-will-retain-mercedes-engines-in-2030.html",
-   "title": "Brown convinced McLaren will retain Mercedes engines in 2030",
-   "link": "https://f1i.com/news/580279-brown-convinced-mclaren-will-retain-mercedes-engines-in-2030.html",
-   "summary": "McLaren CEO Zak Brown has expressed his total conviction that his team will emerge as Mercedes’ sole remaining...",
-   "image": "https://f1i.com/wp-content/uploads/2026/10/XPB_1448576_1200px.jpg",
-   "date": "2026-12-14T10:27:52.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
