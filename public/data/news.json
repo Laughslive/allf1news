@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T15:17:46.149Z",
+ "updated": "2026-12-19T15:47:49.291Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
+   "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar",
+   "link": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
+   "summary": "With a move Stateside on the horizon, Alex Dunne is going to be keeping one eye on the ovals, and one on Formula 1",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Alex-Dunne-1-300x169.webp",
+   "date": "2026-12-19T15:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/imola-kimola-kimi-antonelli-celebration-event",
    "title": "Imola becomes ‘Kimola’ amid Kimi Antonelli celebration event",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T09:21:09.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
-   "title": "Vasseur resigns as Ferrari team principal",
-   "link": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
-   "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
-   "image": "https://e0.365dm.com/26/09/1920x1080/skysports-ferrari-frederic-vasseur_7363897.jpg?20260929110534",
-   "date": "2026-12-14T09:21:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
