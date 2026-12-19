@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T17:07:31.492Z",
+ "updated": "2026-12-19T17:19:04.793Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/christian-horner-under-consideration-ferrari-team-principal-reports/",
+   "title": "Christian Horner under consideration for Ferrari Team Principal role – reports",
+   "link": "https://www.motorsportweek.com/2026/12/19/christian-horner-under-consideration-ferrari-team-principal-reports/",
+   "summary": "Christian Horner is reportedly under consideration for the vacant Ferrari F1 Team Principal role, despite concerns about his difficult relationship with Lewis Hamilton. The post Christian Horner under consideration for…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-F1-British-GP-300x169.webp",
+   "date": "2026-12-19T17:08:46.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/Z31BHwUlnVg",
    "title": "Ranking The Craziest Car Control Moments Of 2026! 😱",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T09:50:24.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
-   "title": "Ferrari announce shock resignation of Vasseur as team boss",
-   "link": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
-   "summary": "Ferrari have announced that they have accepted the resignation of Fred Vasseur from his role as Team Principal and General Manager of Scuderia Ferrari with immediate effect.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil/2304145947.webp",
-   "date": "2026-12-14T09:47:47.679Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
