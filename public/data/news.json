@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-18T23:17:45.677Z",
+ "updated": "2026-12-19T06:12:53.935Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
+   "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli",
+   "link": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
+   "summary": "Kimi Antonelli received online criticism after a video message was played at a political event.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18122231/kimi-antonelli-mercedes-pit-wall-look-planetf1-120x120.jpg",
+   "date": "2026-12-19T06:02:59.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
    "title": "Max Verstappen’s true personality revealed by NASCAR star after private dinner",
@@ -5492,17 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/",
-   "title": "The best [worst] travel stories from Motorsport Week in 2026",
-   "link": "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/",
-   "summary": "Attending Formula 1 races in 2026 has been nothing short of a privilege. Travelling to them, however, has been somewhat challenging at times. The post The best [worst] travel stories from Motorsport Week in 2026…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-Paddock-300x169.webp",
-   "date": "2026-12-13T15:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
   }
  ]
 }
