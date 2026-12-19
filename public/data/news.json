@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-19T11:47:45.322Z",
+ "updated": "2026-12-19T12:12:40.061Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
+   "title": "Whatever happened to these one-time Grand Prix racers?",
+   "link": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
+   "summary": "It would be difficult to find a racer who’d say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/One-time%20racers%20header.webp",
+   "date": "2026-12-19T12:12:39.681Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/",
+   "title": "Perez and Bottas left hoping 2027 will offer more after unrewarding first season at Cadillac | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/",
+   "summary": "Sergio Perez and Valtteri Bottas were team mates to championship contenders in 2021. But this year revealed little about how they stack up against each other.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-cadillac.jpg",
+   "date": "2026-12-19T11:50:29.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/honda-first-details-f1-2027-engine",
+   "title": "Honda releases first insight into hotly-anticipated F1 2027 engine",
+   "link": "https://www.planetf1.com/news/honda-first-details-f1-2027-engine",
+   "summary": "Good news for Aston Martin fans!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/26163322/fernando-alonso-aston-martin-honda-austin-planetf1-120x120.jpg",
+   "date": "2026-12-19T11:49:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094445/f1-angela-cullen-max-verstappen-cooldown-room-confrontation-saudi-2021/",
    "title": "Angela Cullen's F1 cooldown room confrontation with Max Verstappen",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-13T21:27:26.000Z",
    "source": "The Guardian",
    "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-   "title": "Aston Martin ditch sponsor that supplies Israeli army",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-   "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
-   "date": "2026-12-13T21:14:00.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
-   "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
-   "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
-   "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
-   "date": "2026-12-13T20:59:13.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
-   "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
-   "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
-   "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
-   "date": "2026-12-13T20:59:13.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
