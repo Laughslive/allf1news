@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-19T12:18:07.774Z",
+ "updated": "2026-12-19T12:48:04.653Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"",
+   "link": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver Eddie Irvine believes four-time champion Max Verstappen stands alone in the current field, despite the Red Bull driver ending a second successive season as runner-up. Verstappen lost the 2025…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883901-b707-2.jpg",
+   "date": "2026-12-19T12:35:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/364787-one-final-battle-between-senna-and-prost.html",
+   "title": "One final epic battle between Senna and Prost",
+   "link": "https://f1i.com/images/364787-one-final-battle-between-senna-and-prost.html",
+   "summary": "Thirty-three years ago, F1 legends Ayrton Senna and Alain Prost enjoyed their final on-track battle against each other....",
+   "image": "https://f1i.com/wp-content/uploads/2019/12/POTD-Bercy.v1.jpg",
+   "date": "2026-12-19T12:21:31.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/felipe-massa-lewis-hamilton-2008-title-court",
+   "title": "Lewis Hamilton 2008 title faces fresh Felipe Massa court challenge",
+   "link": "https://www.planetf1.com/news/felipe-massa-lewis-hamilton-2008-title-court",
+   "summary": "Almost two decades on, Felipe Massa will have his day in court.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19101438/lewis-Hamilton-2008-world-championship-120x120.jpg",
+   "date": "2026-12-19T12:20:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
    "title": "Whatever happened to these one-time Grand Prix racers?",
@@ -5470,39 +5502,6 @@
    "date": "2026-12-14T06:38:47.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
-   "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-f1-2026-ferrari-progress",
-   "summary": "Lewis Hamilton had his say after Ferrari boss Fred Vasseur declared a breakthrough in performance and collaboration.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/12124416/lewis-hamilton-ferrari-abu-dhabi-gp-2026-planetf1-120x120.jpg",
-   "date": "2026-12-14T05:40:07.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/aston-martin-sponsor-ondas-backlash",
-   "title": "Aston Martin takes immediate action after sponsor backlash",
-   "link": "https://www.planetf1.com/news/aston-martin-sponsor-ondas-backlash",
-   "summary": "Aston Martin has issued a statement after receiving backlash over one of its sponsors.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13232759/aston-martin-lance-stroll-abu-dhabi-120x120.jpg",
-   "date": "2026-12-13T23:39:34.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
-   "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
-   "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
-   "summary": "Several staff members had quit F1 team in protest Partnership ended after divisions made public Aston Martin terminated a commercial and engineering deal with the Israeli drone maker Ondas on Sunday night following the…",
-   "image": "https://i.guim.co.uk/img/media/cb69e2172b5911aa9435e170a4e0a7845ac3e54f/330_0_3987_3190/master/3987.jpg?width=140&quality=85&auto=format&fit=max&s=60b27e82028271acb8f5aabcaf2c8922",
-   "date": "2026-12-13T21:27:26.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
    "type": "news"
   }
  ]
