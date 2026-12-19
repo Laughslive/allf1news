@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-19T14:17:45.789Z",
+ "updated": "2026-12-19T14:47:45.530Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
+   "link": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming series of the Netflix show. Collins was promoting the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg",
+   "date": "2026-12-19T14:30:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/former-ferrari-f1-driver-warns-risk-prioritising-hamilton-leclerc/",
+   "title": "Former Ferrari F1 driver warns of risks of choosing to prioritise Lewis Hamilton or Charles Leclerc",
+   "link": "https://www.motorsportweek.com/2026/12/19/former-ferrari-f1-driver-warns-risk-prioritising-hamilton-leclerc/",
+   "summary": "Former Ferrari F1 driver Eddie Irvine has urged the Scuderia to exercise caution before choosing to prioritise Lewis Hamilton and Charles Leclerc in 2027. The post Former Ferrari F1 driver warns of risks of choosing to…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Charles-Leclerc-F1-Abu-Dhabi-GP-300x169.webp",
+   "date": "2026-12-19T14:28:49.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
+   "title": "Ferrari F1 announce 2027 season launch date after Fred Vasseur resignation",
+   "link": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
+   "summary": "Ferrari have confirmed the date of their 2027 F1 season launch despite the fact that they are currently without a permanent team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/dd4ab1e253e9a93ccc238394043330aa76cca8b7.jpg",
+   "date": "2026-12-19T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/js5JJsDLb-U",
    "title": "F1 Animated 2026 - Part Two 🍿",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-14T09:01:06.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/14/aston-martin-ends-sponsorship-deal-with-israeli-drone-supplier-following-staff-walkout",
-   "title": "Aston Martin ends sponsorship deal with Israeli drone supplier following staff walkout",
-   "link": "https://racer.com/2026/12/14/aston-martin-ends-sponsorship-deal-with-israeli-drone-supplier-following-staff-walkout",
-   "summary": "Aston Martin announced the termination of a sponsorship deal with Ondas, a defense company contracted to build drones for the Israeli military, following online backlash and reported staff walkouts.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt6677d20b2ffc5748/6b1fb1d024b18e22965c59a3/GettyImages-2308379358.jpg?environment=live",
-   "date": "2026-12-14T08:54:58.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
-   "title": "Staff revolt prompts Aston Martin to terminate Ondas partnership",
-   "link": "https://f1i.com/news/580265-staff-revolt-prompts-aston-martin-to-terminate-ondas-partnership.html",
-   "summary": "Less than a month after unveiling a high-profile commercial alliance, the Aston Martin Aramco F1 team has abruptly...",
-   "image": "https://f1i.com/wp-content/uploads/2026/10/aston-martin-alonso-scaled.jpg",
-   "date": "2026-12-14T08:51:57.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/",
-   "title": "Aston Martin cancels deal with “global partner” Ondas after less than a month | Formula 1",
-   "link": "https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/",
-   "summary": "Aston Martin has cancelled its sponsorship deal with arms manufacturer Ondas following public criticism and reports some staff had quit.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/aston-martin-odas.jpg",
-   "date": "2026-12-14T08:46:16.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
