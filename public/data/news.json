@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T20:16:53.550Z",
+ "updated": "2026-12-19T20:47:57.135Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094455/sergio-perez-names-title-favourite-f1-2027/",
+   "title": "Sergio Perez names title favourite for 2027 F1 season: 'Best engine there is'",
+   "link": "https://www.gpfans.com/en/f1-news/1094455/sergio-perez-names-title-favourite-f1-2027/",
+   "summary": "Kimi Antonelli was a runaway F1 champion in 2026, but the young Italian may have a short reign if Cadillac star Sergio Perez is to be believed.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/78e09d10a880ab5e79c8ea2c793d2061ba899b8e.jpg",
+   "date": "2026-12-19T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/why-winless-f1-2026-has-oscar-piastri-confident-of-2027-rebound",
    "title": "Why winless F1 2026 has Oscar Piastri confident of 2027 rebound",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T10:52:59.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur",
-   "title": "Who will be the next Ferrari F1 team principal? Four options to replace Fred Vasseur",
-   "link": "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur",
-   "summary": "Who will replace Fred Vasseur as Ferrari's next F1 team principal following the Frenchman's shock resignation?",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1339400_hires.jpg?width=1200",
-   "date": "2026-12-14T10:52:41.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]

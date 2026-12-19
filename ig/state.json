@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
+  "https://www.planetf1.com/news/felipe-massa-lewis-hamilton-2008-title-court",
   "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
   "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -154,15 +156,27 @@
   "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
  ],
  "rotation": {
-  "ferrari": 8,
+  "ferrari": 9,
   "mclaren": 2,
   "generic": 2,
   "redbull": 3,
   "mercedes": 3,
   "cadillac": 2
  },
- "last_post": "20261219-1148",
+ "last_post": "20261219-1547",
  "posted_words": [
+  [
+   "2008",
+   "challenge",
+   "court",
+   "faces",
+   "felipe",
+   "fresh",
+   "hamilton",
+   "lewis",
+   "massa",
+   "title"
+  ],
   [
    "2030",
    "cadillac",
@@ -328,5 +342,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-19T16:48:13+00:00"
+ "last_post_time": "2026-12-19T20:48:06+00:00"
 }
