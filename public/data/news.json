@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-19T06:12:53.935Z",
+ "updated": "2026-12-19T06:47:48.496Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
+   "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
+   "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton race victory.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d8a1a9298604b07519458afccc27582a823c9242.jpg",
+   "date": "2026-12-19T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
    "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli",
@@ -5492,17 +5504,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=vEg5tEG0kSw",
-   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
-   "link": "https://www.youtube.com/watch?v=vEg5tEG0kSw",
-   "summary": "Settle in for a three hour marathon of ALL the F1 race highlights from a historic 2026 season! 00:00 - Australia 08:03 - China 16:07 - Japan 24:06 - Miami 32:22 - Canada 40:25 - Monaco 48:37 - Barcelona-Catalunya 56:35…",
-   "image": "https://i3.ytimg.com/vi/vEg5tEG0kSw/hqdefault.jpg",
-   "date": "2026-12-13T15:00:34.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
