@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T10:17:47.790Z",
+ "updated": "2026-12-19T10:47:44.614Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fia-president-chinese-f1-team-expressions-interest",
+   "title": "FIA reveals the one condition for a Chinese team to join F1 as 12th constructor",
+   "link": "https://www.planetf1.com/news/fia-president-chinese-f1-team-expressions-interest",
+   "summary": "The FIA President has weighed in on the prospect of another new Formula 1 team.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17113003/3FYR5D5-1-120x120.jpg",
+   "date": "2026-12-19T10:35:54.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-indepedent-benedetto-vigna",
    "title": "Ferrari CEO dispels Fred Vasseur myth as top priority emerges",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-13T18:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/",
-   "title": "Lando Norris excited for better racing with future F1 regulations",
-   "link": "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/",
-   "summary": "Lando Norris excited to go 'a bit more back to normality' with new F1 regulations after the 2026 season's end.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-300x169.webp",
-   "date": "2026-12-13T18:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
