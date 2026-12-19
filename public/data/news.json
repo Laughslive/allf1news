@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T13:47:44.595Z",
+ "updated": "2026-12-19T14:17:45.789Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/js5JJsDLb-U",
+   "title": "F1 Animated 2026 - Part Two 🍿",
+   "link": "https://www.youtube.com/shorts/js5JJsDLb-U",
+   "summary": "F1 Animated is back for another year of hilariously reimagined team radio moments. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
+   "image": "https://i3.ytimg.com/vi/js5JJsDLb-U/hqdefault.jpg",
+   "date": "2026-12-19T14:00:39.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://f1i.com/news/580436-wolff-antonelli-surge-the-most-incredible-growth-hes-ever-seen.html",
    "title": "Wolff: Antonelli surge ‘the most incredible' growth he's ever seen",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T08:46:16.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094195/f1-lance-stroll-breaks-silence-esteban-ocon-aston-martin-link/",
-   "title": "Lance Stroll breaks silence on surprise Aston Martin driver link",
-   "link": "https://www.gpfans.com/en/f1-news/1094195/f1-lance-stroll-breaks-silence-esteban-ocon-aston-martin-link/",
-   "summary": "Lance Stroll has spoken about the possibility of one of his good friends on the grid joining him at Aston Martin.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a77914ea78bd98aa1e51be6cbbdeb2d4a72e4e88.jpg",
-   "date": "2026-12-14T08:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
