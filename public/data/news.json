@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-19T10:47:44.614Z",
+ "updated": "2026-12-19T11:17:42.413Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison",
+   "link": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Days after Fred Vasseur resigned with immediate effect from Ferrari on 14 December, citing \"personal reasons\", former Haas boss Guenther Steiner offered a blunt verdict on Ferrari’s blockbuster driver gamble. Asked by…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7ZkA1Y/s6/lewis-hamilton-ferrari-a10883864-b704-2.jpg",
+   "date": "2026-12-19T11:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
+   "title": "Lando Norris loses number one on his car despite ‘best year in F1’",
+   "link": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
+   "summary": "Lando Norris believes 2026 was his \"best year\" yet in F1.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1453957_hires.jpg?width=1200",
+   "date": "2026-12-19T11:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/audi-adds-junior-superstar-olivieri-to-its-f1-development-programme/",
+   "title": "Emanuele Olivieri boosts Audi F1 driver development programme in 2027",
+   "link": "https://www.motorsportweek.com/2026/12/19/audi-adds-junior-superstar-olivieri-to-its-f1-development-programme/",
+   "summary": "Audi has added another young superstar to its Formula 1 driver development programme, with Formula Regional Champion Emanuele Olivieri. The post Emanuele Olivieri boosts Audi F1 driver development programme in 2027…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Emmanuel-Olivieri-Formula-3-Audi-F1-Development-programme--300x169.webp",
+   "date": "2026-12-19T11:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "George Russell teases January reveal for \"summery\" new car he came up with in 2023",
+   "link": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Mercedes Formula 1 driver George Russell has teased a new car that nobody has seen yet, and he says it will be revealed in January. The Briton mentioned it in a winter break clip filmed at Yas Marina over the season…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqXQGY/s6/george-russell-mercedes-a10883898-b708-2.jpg",
+   "date": "2026-12-19T10:49:31.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fia-president-chinese-f1-team-expressions-interest",
    "title": "FIA reveals the one condition for a Chinese team to join F1 as 12th constructor",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-13T19:45:48.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
-   "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
-   "date": "2026-12-13T19:33:21.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
-   "link": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
-   "date": "2026-12-13T19:28:59.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/jack-doohan-haas-toyota-f1-2027-super-formula-test",
-   "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 driver decision",
-   "link": "https://www.planetf1.com/news/jack-doohan-haas-toyota-f1-2027-super-formula-test",
-   "summary": "\"It’s a great platform for the future.”",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13090119/jack-doohan-haas-f1-2026-season-120x120.jpg",
-   "date": "2026-12-13T19:02:32.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/",
-   "title": "Max Verstappen Mercedes transfer revelation teased by Dutch F1 insider",
-   "link": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/",
-   "summary": "Top Dutch F1 insider Jack Plooij has dropped an intriguing hint about a Max Verstappen transfer revelation which he says WILL be made public soon.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cc4733a04d6420d1b2ee67cb055b1e643084f716.jpg",
-   "date": "2026-12-13T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
