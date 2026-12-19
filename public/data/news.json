@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T17:47:51.614Z",
+ "updated": "2026-12-19T18:17:47.970Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
+   "title": "Ex-F1 star suggests radical idea for 12th team",
+   "link": "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
+   "summary": "Ralf Schumacher has suggested F1 to field its \"own junior team\" as discussions ramp up for the addition of a 12th Constructor on the grid. The post Ex-F1 star suggests radical idea for 12th team appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2024/08/BelgianGP-Schumacher-300x200.jpg",
+   "date": "2026-12-19T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/",
    "title": "Hamilton and Leclerc warned to 'stop playing mind games' as Ferrari chief demands 'discipline'",
@@ -138,9 +149,9 @@
   },
   {
    "id": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
-   "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar",
+   "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar switch",
    "link": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
-   "summary": "With a move Stateside on the horizon, Alex Dunne is going to be keeping one eye on the ovals, and one on Formula 1",
+   "summary": "With a move Stateside on the horizon, Alex Dunne is going to be keeping one eye on the ovals, and one on Formula 1 The post Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar switch appeared first on…",
    "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Alex-Dunne-1-300x169.webp",
    "date": "2026-12-19T15:30:00.000Z",
    "source": "Motorsport Week",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T10:27:52.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
-   "title": "FIA president makes major F1 announcement as Chinese team talks emerge",
-   "link": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
-   "summary": "Mohammed Ben Sulayem has claimed that F1 'needs' a Chinese team, possibly as a 12th team on the grid.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2076ee4af2f7fd9c8d085acca3c114ba68ad6236.jpg",
-   "date": "2026-12-14T10:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
