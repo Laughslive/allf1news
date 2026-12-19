@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-19T14:47:45.530Z",
+ "updated": "2026-12-19T15:17:46.149Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/imola-kimola-kimi-antonelli-celebration-event",
+   "title": "Imola becomes ‘Kimola’ amid Kimi Antonelli celebration event",
+   "link": "https://www.planetf1.com/news/imola-kimola-kimi-antonelli-celebration-event",
+   "summary": "Imola has become 'Kimola' as Kimi Antonelli celebrates his world title win.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19144825/kimi-antonelli-imola-120x120.jpg",
+   "date": "2026-12-19T15:11:14.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580451-general-motors-cuts-the-ribbon-on-cadillacs-2030-f1-engine-hub.html",
+   "title": "GM cuts the ribbon on Cadillac’s 2030 F1 engine hub in N.C.",
+   "link": "https://f1i.com/news/580451-general-motors-cuts-the-ribbon-on-cadillacs-2030-f1-engine-hub.html",
+   "summary": "General Motors has officially planted its flag in North Carolina’s racing heartland, cutting the ribbon this week on...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/GM-F1-engine-HQ.jpeg",
+   "date": "2026-12-19T15:09:52.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
+   "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
+   "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton race victory.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d8a1a9298604b07519458afccc27582a823c9242.jpg",
+   "date": "2026-12-19T15:00:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
+   "link": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport. Andrea Kimi Antonelli set Autodromo Enzo e Dino Ferrari ablaze with passion on…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg",
+   "date": "2026-12-19T14:46:39.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
@@ -431,17 +475,6 @@
    "date": "2026-12-19T07:06:15.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
-   "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
-   "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton race victory.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d8a1a9298604b07519458afccc27582a823c9242.jpg",
-   "date": "2026-12-19T06:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5469,39 +5502,6 @@
    "date": "2026-12-14T09:21:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
-   "title": "BREAKING: Fred Vasseur quits as Ferrari Team Principal",
-   "link": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
-   "summary": "Ferrari has announced that its Formula 1 Team Principal Fred Vasseur has resigned from his post, effective immediately. The Frenchman joined the Scuderia in 2023, and in that time, oversaw two second-place finishes in…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-1-300x169.webp",
-   "date": "2026-12-14T09:19:13.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/",
-   "title": "Charles Leclerc raises concerns over expanding F1 calendar",
-   "link": "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/",
-   "summary": "Charles Leclerc has raised concerns over the expanding F1 calendar, as more countries attempt to cash in on the sport's increasing popularity. The post Charles Leclerc raises concerns over expanding F1 calendar appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Charles-Leclerc-F1-Abu-Dhabi-testing-300x169.webp",
-   "date": "2026-12-14T09:08:35.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/best-grand-prix-f1-2026-championship",
-   "title": "Best Grand Prix of the F1 2026 championship",
-   "link": "https://www.planetf1.com/features/best-grand-prix-f1-2026-championship",
-   "summary": "Why F1's \"unmitigated disaster\" was the best Grand Prix of the season, or should Las Vegas take the honours?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/21174907/f1-spanish-gp-madrid-start-planetf1-120x120.jpg",
-   "date": "2026-12-14T09:01:06.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
