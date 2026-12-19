@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-19T12:48:04.653Z",
+ "updated": "2026-12-19T13:19:02.448Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=eFeqpSTpNCA",
+   "title": "The Best Moves Of The 2026 F3 Season!",
+   "link": "https://www.youtube.com/watch?v=eFeqpSTpNCA",
+   "summary": "From sensational sends to spectacular scraps, watch the most memorable overtakes as the FIA Formula 3 Championship went racing in 2026! For more F1® videos, visit: https://www.Formula1.com Visit our store…",
+   "image": "https://i2.ytimg.com/vi/eFeqpSTpNCA/hqdefault.jpg",
+   "date": "2026-12-19T13:00:34.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit",
+   "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value. Speaking to host Jake Humphrey on an emergency episode of High Performance Racing hours…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883099-b704-2.jpg",
+   "date": "2026-12-19T13:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094448/ferrari-f1-benedetto-vigna-fred-vasseur-interim-replacement/",
+   "title": "Ferrari CEO discusses taking Fred Vasseur's F1 job after stunning week",
+   "link": "https://www.gpfans.com/en/f1-news/1094448/ferrari-f1-benedetto-vigna-fred-vasseur-interim-replacement/",
+   "summary": "Ferrari have a new man in charge at Maranello after a seismic F1 week which began with the stunning resignation of Fred Vasseur - enter Benedetto Vigna.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b4fb076b56c7d79d4539152c8372ac31130e7452.jpg",
+   "date": "2026-12-19T12:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-14T07:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
-   "title": "Claire Williams sends message after major F1 2027 TV change confirmed",
-   "link": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
-   "summary": "Former Williams F1 boss Claire Williams has described her stint as \"one of my favourite pieces of work.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/18102302/claire-williams-f1-2026-italian-grand-prix-2019-monza-120x120.jpg",
-   "date": "2026-12-14T07:43:25.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094196/f1-liam-lawson-lewis-hamilton-music-team-up-stress/",
-   "title": "Liam Lawson reveals Lewis Hamilton talks over unlikely partnership",
-   "link": "https://www.gpfans.com/en/f1-news/1094196/f1-liam-lawson-lewis-hamilton-music-team-up-stress/",
-   "summary": "Liam Lawson probably isn't going to be rocking up at Maranello in Rosso Scuderia to partner Lewis Hamilton at Ferrari any time soon, but the Kiwi has revealed that he's spoken to the seven-time F1 champion about a…",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2cf7c9cabcf4bf9663ad23ddb06e469585ea85d0.jpg",
-   "date": "2026-12-14T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/adrian-newey-aston-martin-secret",
-   "title": "Adrian Newey confirms worst-kept secret after Jonathan Wheatley announcement",
-   "link": "https://www.planetf1.com/news/adrian-newey-aston-martin-secret",
-   "summary": "Jonathan Wheatley will take over from Adrian Newey as Aston Martin team principal.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/13073014/adrian-newey-jonathan-wheatley-aston-martin-f1-2026-united-states-grand-prix-120x120.jpg",
-   "date": "2026-12-14T06:38:47.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
