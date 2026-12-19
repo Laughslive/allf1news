@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-19T17:19:04.793Z",
+ "updated": "2026-12-19T17:47:51.614Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/",
+   "title": "Hamilton and Leclerc warned to 'stop playing mind games' as Ferrari chief demands 'discipline'",
+   "link": "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/",
+   "summary": "F1 stars Lewis Hamilton and Charles Leclerc have been warned by the Italian media that their 'mind games' will not be tolerated under the leadership of Ferrari CEO Benedetto Vigna.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/96d901de7c6d6e891fd39809516def319db7e0f5.jpg",
+   "date": "2026-12-19T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
+   "title": "Court date set for Felipe Massa’s legal challenge against Lewis Hamilton’s 2008 F1 title",
+   "link": "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
+   "summary": "The British Supreme Court will hear the lawsuit brought forward by Felipe Massa against Lewis Hamilton's maiden F1 title in early 2027. The post Court date set for Felipe Massa’s legal challenge against Lewis Hamilton’s…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2024/10/Felipe-Massa-and-Lewis-Hamilton-shake-hands-ahead-of-the-2008-F1-finale-300x169.webp",
+   "date": "2026-12-19T17:39:06.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/19/christian-horner-under-consideration-ferrari-team-principal-reports/",
    "title": "Christian Horner under consideration for Ferrari Team Principal role – reports",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-14T10:27:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-   "title": "Vasseur resigns as Ferrari team boss after difficult season",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
-   "date": "2026-12-14T10:08:56.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons",
-   "title": "Vasseur resigns as Ferrari team principal with immediate effect ‘for personal reasons’",
-   "link": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons",
-   "summary": "The Frenchman helped steer the team to second in the F1 constructors' championship this year, but also had to manage an increasingly volatile relationship between drivers Lewis Hamilton and Charles Leclerc.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltdb456fd12a9a4d83/6b1fbcdcdbadc99c0a818644/GettyImages-2163590990.jpg?environment=live",
-   "date": "2026-12-14T09:50:24.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
