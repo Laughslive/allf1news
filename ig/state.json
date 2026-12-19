@@ -1,5 +1,9 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
+  "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
   "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/",
   "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094335/f1-ferrari-rene-arnoux-fred-vasseur-replacement-christian-horner/",
@@ -155,10 +159,17 @@
   "generic": 2,
   "redbull": 3,
   "mercedes": 3,
-  "cadillac": 1
+  "cadillac": 2
  },
- "last_post": "20261219-0748",
+ "last_post": "20261219-1148",
  "posted_words": [
+  [
+   "2030",
+   "cadillac",
+   "engines",
+   "factory",
+   "opens"
+  ],
   [
    "brundle",
    "chalice",
@@ -317,5 +328,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-19T12:48:16+00:00"
+ "last_post_time": "2026-12-19T16:48:13+00:00"
 }

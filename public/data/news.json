@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-19T16:17:45.126Z",
+ "updated": "2026-12-19T16:48:02.607Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
+   "title": "Check out the best photos from Antonelli’s Imola homecoming",
+   "link": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
+   "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mercedes/GettyImages-2309905315.webp",
+   "date": "2026-12-19T16:48:02.568Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094452/red-bull-sign-kasper-schormans/",
+   "title": "Red Bull sign Dutch wonderkid in search of next Max Verstappen",
+   "link": "https://www.gpfans.com/en/f1-news/1094452/red-bull-sign-kasper-schormans/",
+   "summary": "Red Bull have placed a big bet on Dutch teenager Kasper Schormans as they search for the next Max Verstappen.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d89f5c92aa5151e2d31572d8b9e150122bf26b95.png",
+   "date": "2026-12-19T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580458-szafnauer-offers-ferrari-plan-for-taming-hamilton-and-leclerc.html",
+   "title": "Szafnauer offers Ferrari plan for taming Hamilton and Leclerc",
+   "link": "https://f1i.com/news/580458-szafnauer-offers-ferrari-plan-for-taming-hamilton-and-leclerc.html",
+   "summary": "For Ferrari, managing Lewis Hamilton and Charles Leclerc next season will first and foremost be about defusing a...",
+   "image": "https://f1i.com/wp-content/uploads/2026/03/hamilton-leclerc.jpg",
+   "date": "2026-12-19T16:37:23.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
+   "title": "Cadillac opens dedicated power unit facility ahead of 2030 debut",
+   "link": "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
+   "summary": "The Cadillac F1 Team has opened a new power unit facility in North Carolina ahead of debuting its own engine in 2030. The post Cadillac opens dedicated power unit facility ahead of 2030 debut appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/10/XPB_1444449_HiRes-1-1.webp",
+   "date": "2026-12-19T16:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/alex-dunne-franco-colapinto-f1-2028-alpine",
+   "title": "Why IndyCar-bound F2 champion Alex Dunne could still replace Franco Colapinto at Alpine",
+   "link": "https://www.planetf1.com/news/alex-dunne-franco-colapinto-f1-2028-alpine",
+   "summary": "Could Alex Dunne still find a way onto the F1 grid?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19161356/franco-colapinto-alpine-120x120.jpg",
+   "date": "2026-12-19T16:29:00.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
@@ -5447,61 +5502,6 @@
    "date": "2026-12-14T09:39:46.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
-   "title": "Fred Vasseur resigns as Ferrari F1 team principal",
-   "link": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
-   "summary": "Fred Vasseur has resigned as Ferrari F1 team principal.",
-   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1418893_hires.jpg?width=1200",
-   "date": "2026-12-14T09:34:32.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
-   "link": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0419%2Fr1480888_1296x729_16%2D9.jpg",
-   "date": "2026-12-14T09:31:33.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down",
-   "link": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Ferrari has accepted Fred Vasseur's resignation as team principal and general manager of Scuderia Ferrari HP, with immediate effect. The announcement came on Monday, a week after the season finale in Abu Dhabi, and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10882697-b704-2.jpg",
-   "date": "2026-12-14T09:31:11.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/",
-   "title": "Ferrari team principal Fred Vasseur resigns with immediate effect",
-   "link": "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/",
-   "summary": "Ferrari have announced that Fred Vasseur has resigned from his role as team principal, effective immediately.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/53f01ebc2c80d346029d0fc6f342b04e8c670ac3.jpg",
-   "date": "2026-12-14T09:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari",
-   "title": "Fred Vasseur quits Ferrari as interim replacement announced",
-   "link": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari",
-   "summary": "Vasseur is gone.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14092024/fred-vasseur-resignation-ferrari-120x120.jpg",
-   "date": "2026-12-14T09:27:53.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
