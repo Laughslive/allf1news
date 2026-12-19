@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T09:17:44.318Z",
+ "updated": "2026-12-19T09:47:46.810Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
+   "title": "F1 Academy star announces racing retirement to chase new path",
+   "link": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
+   "summary": "Racing alongside Formula 1 is a dream for many, but after a year in F1 Academy, Kaylee Countryman has decided to divert her path elsewhere. The post F1 Academy star announces racing retirement to chase new path appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kaylee-Countryman-F1-Academy-Haas-departure-300x169.webp",
+   "date": "2026-12-19T09:32:50.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-tom-hart-requirement-gp-lambiase-red-bull-departure",
    "title": "Max Verstappen submits request to new engineer after Lambiase departure",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-13T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
-   "title": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
-   "link": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
-   "summary": "Oscar Piastri has proved he's one of the Formula 1 grid's top talents, but is his future away from McLaren?",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1-300x169.webp",
-   "date": "2026-12-13T17:32:06.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
