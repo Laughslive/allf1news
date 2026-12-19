@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-19T07:17:43.894Z",
+ "updated": "2026-12-19T07:47:45.859Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/",
+   "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
+   "link": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/",
+   "summary": "Ferrari have hinted that they are ready to consider Christian Horner as their new F1 team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-19T07:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
    "title": "Lewis Hamilton Ferrari contract missing key Michael Schumacher element, says Ralf",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-13T15:40:34.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
-   "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
-   "summary": "Christian Horner has come under heavy fire from Italian media for those Ferrari comments he made earlier this year.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ea0c325113a079fd1865921e9027652f0f0846f9.jpg",
-   "date": "2026-12-13T15:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
