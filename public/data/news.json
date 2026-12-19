@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-19T07:47:45.859Z",
+ "updated": "2026-12-19T08:17:46.110Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094439/f1-honda-aston-martin-2027-engine-honda-yoichiro-fukao-adrian-newey/",
+   "title": "Aston Martin and Adrian Newey given Honda F1 engine lifeline: 'Finding good things'",
+   "link": "https://www.gpfans.com/en/f1-news/1094439/f1-honda-aston-martin-2027-engine-honda-yoichiro-fukao-adrian-newey/",
+   "summary": "Honda believe they observing positive developments regarding their troublesome power unit for the Aston Martin F1 team.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c2130250a0e1f9fd01f5f868c333204c7302122c.png",
+   "date": "2026-12-19T08:13:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/nico-rosberg-frosties-f1-2016-title",
+   "title": "Nico Rosberg forced into ‘Frosties’ diet ahead of 2016 title win",
+   "link": "https://www.planetf1.com/news/nico-rosberg-frosties-f1-2016-title",
+   "summary": "Only Frosties would do for Nico Rosberg...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/16132639/nico-rosberg-mercedes-f1-2026-malaysian-grand-prix-2016-sepang-120x120.jpg",
+   "date": "2026-12-19T08:01:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/",
    "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
@@ -86,7 +107,7 @@
    "id": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Cadillac opens factory for F1 2030 V8 engines",
    "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
+   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
    "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
    "date": "2026-12-18T19:58:50.000Z",
    "source": "Motorsport.com",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-13T16:00:03.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "The story behind F1's world championship trophy",
-   "link": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-   "date": "2026-12-13T16:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
-   "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’",
-   "link": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
-   "summary": "Adrian Newey is known as the man who can 'see air', but Fernando Alonso marked him out for more than that.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/09133704/adrian-newey-mexico-paddock-aston-martin-planetf1-120x120.jpg",
-   "date": "2026-12-13T15:40:34.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
