@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T18:47:43.378Z",
+ "updated": "2026-12-19T19:17:45.453Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/19/kimi-antonelli-italy-homecoming-celebrations/",
+   "title": "Kimi Antonelli given hero’s welcome with Italy homecoming",
+   "link": "https://www.motorsportweek.com/2026/12/19/kimi-antonelli-italy-homecoming-celebrations/",
+   "summary": "Kimi Antonelli was greeted by 20,000 people to herald his historic triumph as the new Formula 1 World Champion",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-Imola-300x169.webp",
+   "date": "2026-12-19T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
    "title": "Which drivers made the most profit for bettors in 2026?",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T10:38:24.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/ranked-greatest-f1-team-principals-all-time",
-   "title": "Ranked: The greatest F1 team principals of all time revealed",
-   "link": "https://www.planetf1.com/features/ranked-greatest-f1-team-principals-all-time",
-   "summary": "With drivers taking all the credit, who'd be a team principal?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2024/08/14101138/jean-todt-christian-horner-grid-planetf1-120x120.jpg",
-   "date": "2026-12-14T10:32:52.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
