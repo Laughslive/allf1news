@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T20:47:57.135Z",
+ "updated": "2026-12-19T21:47:45.787Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094449/racing-talent-16-quits-career-immediately-and-wants-to-become-an-astronaut/",
+   "title": "US racing prodigy retires at 16 to become an astronaut",
+   "link": "https://www.gpfans.com/en/f1-news/1094449/racing-talent-16-quits-career-immediately-and-wants-to-become-an-astronaut/",
+   "summary": "Sixteen-year-old American racing driver Kaylee Countryman is stepping away from competitive racing after just one season in the F1 Academy, and now she has much much higher goals.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/fb89a1f37cd6ee865d8a0bedaf2d12fc4291bcc5.jpg",
+   "date": "2026-12-19T21:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094455/sergio-perez-names-title-favourite-f1-2027/",
    "title": "Sergio Perez names title favourite for 2027 F1 season: 'Best engine there is'",
@@ -5489,17 +5500,6 @@
    "summary": "Fred Vasseur's final week as Ferrari team principal was spent talking about building for the 2027 Formula 1 season and about Lewis Hamilton, eight days before his resignation. The Maranello outfit announced on Monday…",
    "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10882725-b704-2.jpg",
    "date": "2026-12-14T10:58:43.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Did Fred Vasseur really make Ferrari better than his predecessors?",
-   "link": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "For almost exactly four years, Fred Vasseur was Ferrari’s Formula 1 team principal at Ferrari. On 13 December 2022, the Scuderia named Vasseur as its new team principal, taking over from Mattia Binotto; on 14 December…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
-   "date": "2026-12-14T10:52:59.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
