@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/",
+  "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
   "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
   "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
   "https://www.planetf1.com/news/liam-lawson-request-full-season-f1-2027",
@@ -166,13 +168,27 @@
  "rotation": {
   "ferrari": 10,
   "mclaren": 2,
-  "generic": 3,
+  "generic": 4,
   "redbull": 4,
   "mercedes": 3,
   "cadillac": 2
  },
- "last_post": "20261220-1148",
+ "last_post": "20261220-1547",
  "posted_words": [
+  [
+   "12th",
+   "dilemma",
+   "facing",
+   "fix",
+   "idea",
+   "major",
+   "proposes",
+   "radical",
+   "ralf",
+   "schumacher",
+   "sport",
+   "team"
+  ],
   [
    "2027",
    "amid",
@@ -382,5 +398,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-20T16:48:18+00:00"
+ "last_post_time": "2026-12-20T20:48:05+00:00"
 }

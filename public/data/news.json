@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T20:17:43.896Z",
+ "updated": "2026-12-20T20:47:57.351Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
+   "title": "F1 named its best-dressed drivers of 2026 - Lewis Hamilton and Max Verstappen made the list",
+   "link": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
+   "summary": "The 2026 F1 season might be over, but as we head into the festive period, the stars of the sport continue to occupy our timelines.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0eac9c975cf443a17ad6fd34af9a9f4591128df1.jpg",
+   "date": "2026-12-20T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
    "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T20:08:08.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/",
-   "title": "So…let's talk about Christian Horner and Ferrari",
-   "link": "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/",
-   "summary": "It's fair to say that we didn't see this one coming.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0dbdadc7674ca0d306099f58696c7bed95d8173e.png",
-   "date": "2026-12-14T19:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
