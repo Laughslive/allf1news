@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-20T14:33:17.954Z",
+ "updated": "2026-12-20T14:47:54.708Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
+   "link": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "McLaren Formula 1 driver Oscar Piastri has tempered expectations for 2027 after finishing a difficult 2026 season with three consecutive podiums. The Australian driver claimed next year's McLaren is unlikely to fix the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg",
+   "date": "2026-12-20T14:30:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/20/george-russell-targeting-reset-after-2026-f1-title-woes/",
+   "title": "George Russell targeting ‘reset’ after 2026 F1 title woes",
+   "link": "https://www.motorsportweek.com/2026/12/20/george-russell-targeting-reset-after-2026-f1-title-woes/",
+   "summary": "George Russell has revealed he plans to “reset” following a disastrous failed title bid that saw him lose the Formula 1 championship to teammate Kimi Antonelli. Russell started 2026 in dominant style, taking a…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/George-Russell-Abu-Dhabi-300x169.webp",
+   "date": "2026-12-20T14:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/",
    "title": "Cadillac F1 team confirms 'world class' power unit plans as new state-of-the-art facility opens",
@@ -25,6 +47,17 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
+  },
+  {
+   "id": "https://f1i.com/images/288774-day-senna-considered-ride-indycar.html",
+   "title": "Senna and Penske, a near match made in heaven",
+   "link": "https://f1i.com/images/288774-day-senna-considered-ride-indycar.html",
+   "summary": "On this day in 1992, Ayrton Senna enjoyed a secret track day with Team Penske at Firebird Raceway,...",
+   "image": "https://f1i.com/wp-content/uploads/2017/12/12-20-Senna-In-Penske4-At-Firebird.jpg",
+   "date": "2026-12-20T13:42:53.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
   },
   {
    "id": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-14T16:37:21.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/",
-   "title": "Spotlight: Brown addresses McLaren’s fans in annual end-of-season open letter | Brief",
-   "link": "https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/",
-   "summary": "Brown issues his latest open letter to McLaren's fans",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-09-12-17-04-36-1-2294884329.jpg",
-   "date": "2026-12-14T16:32:02.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094249/f1-ferrari-mercedes-fred-vasseur-statement-exit/",
-   "title": "Mercedes F1 issue statement after Ferrari boss exits team",
-   "link": "https://www.gpfans.com/en/f1-news/1094249/f1-ferrari-mercedes-fred-vasseur-statement-exit/",
-   "summary": "Mercedes have paid tribute to Fred Vasseur following his resignation as Ferrari team principal on Monday.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bee74b17c095e4db427ca1808f9aa8947f9eb4d2.png",
-   "date": "2026-12-14T16:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The repeated clashes between seven-time Formula 1 champion Lewis Hamilton and his team-mate Charles Leclerc played a part in Fred Vasseur's decision to quit as Ferrari team principal, according to Sky Sports' Craig…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgP87yY/s6/charles-leclerc-ferrari-lewis-a10882808-b704-2.jpg",
-   "date": "2026-12-14T16:22:29.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
