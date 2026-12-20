@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-20T18:47:46.464Z",
+ "updated": "2026-12-20T20:17:43.896Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
+   "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
+   "link": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
+   "summary": "\"It's not surprising that it's been a more challenging season.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20101543/oscar-piastri-mclaren-bogey-tracks-120x120.jpg",
+   "date": "2026-12-20T20:01:07.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
+   "title": "Ferrari were stunned by Vasseur bombshell - now the clock is ticking",
+   "link": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
+   "summary": "Fred Vasseur's resignation leaves Ferrari facing another crisis ahead of the 2027 F1 season, according to reports from Italy.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6c85ecb13b02d40aea8c8b9e2130167a1c8ca9da.jpg",
+   "date": "2026-12-20T19:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/",
    "title": "Ferrari facing major rejection as team principal target wants 'no involvement in F1'",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-14T19:55:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
-   "link": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Red Bull closed its first season as a Formula 1 engine maker with a win in Abu Dhabi, yet its biggest Milton Keynes factory upgrade remains months away. Speaking to the media after the season finale at Yas Marina, team…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10882788-b707-2.jpg",
-   "date": "2026-12-14T19:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/jonathan-wheatley-aston-martin-f1-team-principal/",
-   "title": "Aston Martin has a gem in its new F1 Team Principal",
-   "link": "https://www.motorsportweek.com/2026/12/14/jonathan-wheatley-aston-martin-f1-team-principal/",
-   "summary": "Can Jonathan Wheatley take Aston Martin back towards the right end of the Formula 1 field? Motorsport Week's Editor Jack Oliver Smith thinks so. The post Aston Martin has a gem in its new F1 Team Principal appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jonathan-Wheatley-Aston-Martin-1-300x169.webp",
-   "date": "2026-12-14T19:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
