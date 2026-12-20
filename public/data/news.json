@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T08:11:52.422Z",
+ "updated": "2026-12-20T08:47:44.468Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
+   "title": "Which team produced the best (and worst) special livery design of 2026? | Debates and Polls",
+   "link": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
+   "summary": "Dozens of different liveries appeared on almost every Formula 1 car during the 2026 season. Which did you enjoy the most - and least? Join in this week's poll.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/four-liveries.jpg",
+   "date": "2026-12-20T08:15:31.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
    "title": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T11:50:46.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
-   "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
-   "link": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
-   "summary": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Italy/2293766165.webp",
-   "date": "2026-12-14T11:47:41.028Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
