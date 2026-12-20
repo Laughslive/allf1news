@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-20T10:47:43.431Z",
+ "updated": "2026-12-20T11:17:46.156Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
+   "link": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2303040947-1.webp",
+   "date": "2026-12-20T11:17:46.098Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+   "title": "Why each F1 driver chose their racing number",
+   "link": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/RussellAbuDhabiPostSeason.webp",
+   "date": "2026-12-20T11:17:46.098Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/20/former-f1-team-principal-claims-fred-vasseur-regrets-signing-lewis-hamilton/",
+   "title": "Former F1 Team Principal claims Fred Vasseur ‘regrets’ signing Lewis Hamilton",
+   "link": "https://www.motorsportweek.com/2026/12/20/former-f1-team-principal-claims-fred-vasseur-regrets-signing-lewis-hamilton/",
+   "summary": "Former Haas F1 Team Principal Guenther Steiner has hinted that Fred Vasseur may have \"regrets\" over signing Lewis Hamilton to drive for Ferrari. The post Former F1 Team Principal claims Fred Vasseur ‘regrets’ signing…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Fred-Vasseur-300x169.webp",
+   "date": "2026-12-20T11:03:37.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+   "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
+   "link": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+   "summary": "David Coulthard weighs in on Ferrari's sparring drivers.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/21-bra-gp-2026-sat_84e7ef89-263a-4fac-ba66-d7283b2289b5.jpg?width=1200",
+   "date": "2026-12-20T11:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lando-norris-mclaren-radio-lying-tyres",
    "title": "Inside McLaren’s secret Lando Norris radio bluff to fool F1 rivals",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-14T13:17:48.612Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
-   "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-   "summary": "General manager cites ‘personal reasons’ for exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal for personal reasons after a season marred by public clashes and…",
-   "image": "https://i.guim.co.uk/img/media/746da27253a14dd5858831d06ba83c75f138adb5/537_125_4765_3812/master/4765.jpg?width=140&quality=85&auto=format&fit=max&s=6c5d6af50cfa90672e85394dcf6ffd85",
-   "date": "2026-12-14T13:05:23.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
-   "title": "Controversial F1 sponsor issues statement after Aston Martin axe",
-   "link": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
-   "summary": "Ondas has issued an official statement after its controversial sponsorship of Aston Martin's F1 outfit was brought to an immediate halt on Sunday.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4acd87e21c776c36133af4f1a292432ef4bb984f.jpg",
-   "date": "2026-12-14T13:04:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
-   "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759870_1296x729_16%2D9.jpg",
-   "date": "2026-12-14T12:57:08.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-john-elkann-response-fred-vasseur-resignation",
-   "title": "Ferrari chairman responds after Fred Vasseur resignation",
-   "link": "https://www.planetf1.com/news/ferrari-john-elkann-response-fred-vasseur-resignation",
-   "summary": "Ferrari chairman John Elkann has responded after Fred Vasseur tendered his resignation with the Scuderia.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14123422/john-elkann-ferrari-fred-vasseur-monza-planetf1-120x120.jpg",
-   "date": "2026-12-14T12:47:55.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
