@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-20T16:48:06.799Z",
+ "updated": "2026-12-20T17:47:43.807Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/",
+   "title": "F1's 12th team: Ralf Schumacher proposes radical idea to fix major dilemma facing the sport",
+   "link": "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/",
+   "summary": "Six-time grand prix winner turned Sky Sports F1 pundit Ralf Schumacher has proposed a radical idea for a 12th team to join the F1 grid.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/11c2e388706be981016fee32053c89c3b5d49b22.jpg",
+   "date": "2026-12-20T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
+   "title": "Liam Lawson save in spotlight as Racing Bulls boss wins Sky F1 award",
+   "link": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
+   "summary": "Alan Permane was credited for playing a crucial role in keeping Liam Lawson on the grid.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/15144835/liam-lawson-racing-bulls-brazil-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-20T17:35:53.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
+   "title": "Hamilton and Leclerc given Ferrari warning as Horner hopes boosted - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
+   "summary": "F1 stars Lewis Hamilton and Charles Leclerc have been warned by the Italian media that their 'mind games' will not be tolerated under the leadership of Ferrari CEO Benedetto Vigna.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5a5767bd934d4d4589ee6852bfc72ae0f39540f2.jpg",
+   "date": "2026-12-20T17:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/",
    "title": "Aston Martin set for major F1 boost as Mercedes facing setback after dominant season",
@@ -541,17 +574,6 @@
    "date": "2026-12-20T07:00:41.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
-   "title": "Hamilton and Leclerc given Ferrari warning as Horner hopes boosted - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
-   "summary": "F1 stars Lewis Hamilton and Charles Leclerc have been warned by the Italian media that their 'mind games' will not be tolerated under the leadership of Ferrari CEO Benedetto Vigna.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5a5767bd934d4d4589ee6852bfc72ae0f39540f2.jpg",
-   "date": "2026-12-20T06:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5481,28 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
-   "link": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "After a punishing first year under Formula 1’s 2026 regulations, Oscar Piastri gave McLaren a timely reminder of his ceiling when it mattered most. Speaking to Sky Sports F1 following the Abu Dhabi Grand Prix, team…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7b3OR0/s6/oscar-piastri-mclaren-a10882802-b706-2.jpg",
-   "date": "2026-12-14T18:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/best-sounding-f1-cars-in-recent-history/",
-   "title": "The best-sounding cars of F1’s recent history",
-   "link": "https://www.motorsportweek.com/2026/12/14/best-sounding-f1-cars-in-recent-history/",
-   "summary": "Motorsport Week Deputy Editor James Phillips gives his own take on the most ‘eargasmic’ Formula 1 cars of recent times. We’ve covered a lot in our classic F1 segment this year, from our favourite cars to stories of…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-2004-300x169.webp",
-   "date": "2026-12-14T18:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
   }
  ]
 }
