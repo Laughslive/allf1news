@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-20T12:48:00.734Z",
+ "updated": "2026-12-20T13:18:27.986Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "F1 2027 pre-season testing: All dates, details and key information",
+   "link": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
+   "date": "2026-12-20T13:00:03.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+   "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started. Sitting beside Max Verstappen one last time on Red Bull Racing’s Talking Bull podcast following their final race together in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
+   "date": "2026-12-20T13:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+   "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
+   "date": "2026-12-20T13:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094460/george-russell-ridiculed-max-verstappen-f1-feud-nelson-piquet-junior/",
+   "title": "George Russell brutally ridiculed over Max Verstappen F1 feud: 'Sits at home crying'",
+   "link": "https://www.gpfans.com/en/f1-news/1094460/george-russell-ridiculed-max-verstappen-f1-feud-nelson-piquet-junior/",
+   "summary": "George Russell has been ridiculed over his F1 feud with four-time world champion Max Verstappen.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/94e6dca887aaf11b0e7d556565c0f2184119f684.jpg",
+   "date": "2026-12-20T12:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/580471-a-nations-new-hero-antonelli-turns-imola-into-kimola-for-a-day.html",
    "title": "A nation’s new hero: Antonelli turns Imola into ‘Kimola’ for a day",
@@ -5459,50 +5503,6 @@
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/feature/1112386/1/big-questions-hanging-over-ferrari-after-fred-vasseurs-bombshell-exit",
-   "title": "The big questions hanging over Ferrari after Fred Vasseur’s bombshell exit",
-   "link": "https://www.crash.net/f1/feature/1112386/1/big-questions-hanging-over-ferrari-after-fred-vasseurs-bombshell-exit",
-   "summary": "What Fred Vasseur's sudden, bombshell exit means for Ferrari.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/abu-dhabi-gp-2026-friday-report04_c4948478-dee6-41bf-92d4-f079b6a52947.jpg?width=1200",
-   "date": "2026-12-14T15:30:46.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580291-ecclestone-claims-hamilton-and-leclerc-got-rid-of-vasseur.html",
-   "title": "Ecclestone claims Hamilton and Leclerc ‘got rid’ of Vasseur",
-   "link": "https://f1i.com/news/580291-ecclestone-claims-hamilton-and-leclerc-got-rid-of-vasseur.html",
-   "summary": "Former Formula 1 supremo Bernie Ecclestone has poured gasoline onto the fire engulfing Maranello, alleging that Lewis Hamilton... The post Ecclestone claims Hamilton and Leclerc ‘got rid’ of Vasseur appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/hamilton-leclerc.jpg",
-   "date": "2026-12-14T15:26:06.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
-   "title": "The key moments of Vasseur’s stint as Ferrari team boss",
-   "link": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
-   "summary": "On Monday morning, Ferrari made the shock announcement that they had accepted Fred Vasseur’s resignation as Team Principal – ending a four-year stint full of highs, lows and everything in between. With the dust settling…",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Great_Britain/2284768021.webp",
-   "date": "2026-12-14T15:17:41.646Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/ShuCiaT6I7w",
-   "title": "Fred Vasseur's Best Bits As Ferrari Team Principal ❤️",
-   "link": "https://www.youtube.com/shorts/ShuCiaT6I7w",
-   "summary": "Fred Vasseur enjoyed eight Grand Prix wins and countless laughs off the track in his four years as Ferrari boss. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow…",
-   "image": "https://i4.ytimg.com/vi/ShuCiaT6I7w/hqdefault.jpg",
-   "date": "2026-12-14T15:14:27.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
