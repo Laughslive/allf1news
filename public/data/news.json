@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-20T07:48:09.883Z",
+ "updated": "2026-12-20T08:11:52.422Z",
  "failed": [
-  "The Race",
-  "RaceFans",
-  "F1i",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
+   "title": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack",
+   "link": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
+   "summary": "Jeremy Clarkson has followed in the footsteps of the world's richest man Elon Musk by verbally attacking Lewis Hamilton.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20080002/lewis-hamilton-jeremy-clarkson-united-states-2026-planetf1-120x120.jpg",
+   "date": "2026-12-20T08:05:27.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/",
+   "title": "Why Ferrari really fired another senior F1 figure, and where Lewis Hamilton fits in",
+   "link": "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/",
+   "summary": "Ferrari has seen two senior departures from the team in the last week, with team principal Fred Vasseur followed out of the Maranello exit door by head of track engineering Matteo Togninalli.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ff7bcb3619988189d6366e0d5504546eeaecf987.jpg",
+   "date": "2026-12-20T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+   "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+   "summary": "Esteban Ocon got a rough deal when he lost his F1 seat eight years ago, but made a comeback. This time around looks rather different.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-11-20-07-17-3-2299657564-857.jpg",
+   "date": "2026-12-20T07:16:33.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094450/max-verstappen-f1-abu-dhabi-gp-2021-lewis-hamilton-overtake/",
    "title": "Verstappen reveals secret behind momentous Lewis Hamilton overtake at Abu Dhabi 2021",
@@ -5472,39 +5502,6 @@
    "date": "2026-12-14T11:47:41.028Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/496438-the-brickyard-an-enduring-symbol-of-speed-and-glory.html",
-   "title": "The Indianapolis Motor Speedway: Born on this day in 1909",
-   "link": "https://f1i.com/images/496438-the-brickyard-an-enduring-symbol-of-speed-and-glory.html",
-   "summary": "On this day in 1909, the Indianapolis Motor Speedway in Indiana was finally completed. The iconic oval, conceived...",
-   "image": "https://f1i.com/wp-content/uploads/2023/12/lb-speedway.jpg",
-   "date": "2026-12-14T11:45:24.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
-   "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
-   "link": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
-   "summary": "Ryanair has landed a jab at Ferrari following Fred Vasseur's exit.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1445319_hires.jpg?width=1200",
-   "date": "2026-12-14T11:37:33.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-replacement-five-ferrari-team-principal-candidates",
-   "title": "Ferrari’s next boss? Five intriguing names who could replace Fred Vasseur",
-   "link": "https://www.planetf1.com/news/fred-vasseur-replacement-five-ferrari-team-principal-candidates",
-   "summary": "Ferrari has five potential names to consider as it searches for a successor to Fred Vasseur.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/06/17161849/fred-vasseur-ferrari-f1-2025-logo-cracked-120x120.png",
-   "date": "2026-12-14T11:18:43.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
