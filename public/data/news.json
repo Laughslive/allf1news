@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T15:47:44.660Z",
+ "updated": "2026-12-20T16:17:46.939Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
+   "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans. Reflecting on a decade together during their farewell episode of Red Bull Racing’s Talking Bull podcast, outgoing race…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
+   "date": "2026-12-20T16:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
    "title": "Honda reveals aims to catch Red Bull Powertrains in 2027",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T17:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-quotes",
-   "title": "Fred Vasseur quotes resurface amid Ferrari exit",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-quotes",
-   "summary": "Vasseur's best soundbites.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14111536/IMAGE-WITH-COLOUR-NAVY-120x120.jpg",
-   "date": "2026-12-14T17:21:06.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
