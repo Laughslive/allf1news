@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-20T11:47:44.989Z",
+ "updated": "2026-12-20T12:17:46.561Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
+   "link": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Eddie Irvine has dismissed the long-held view that Michael Schumacher’s work ethic was what set him apart, insisting his former Ferrari team-mate’s success came down to \"talent\". Schumacher’s reputation for relentless…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg",
+   "date": "2026-12-20T12:04:48.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
+   "link": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the spotlight also belongs inside the cockpit. Speaking to…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg",
+   "date": "2026-12-20T12:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
+   "title": "Eye-opening Honda comments resurface after F1 2027 engine breakthrough",
+   "link": "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
+   "summary": "Honda made very positive observations regarding its Bahrain F1 2027 ICE, and its upgrade roadmap is eye-opening.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/27160638/aston-martin-fernando-alonso-2026-united-states-grand-prix-120x120.jpg",
+   "date": "2026-12-20T11:55:54.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580467-fia-president-ben-sulayem-reveals-his-ideal-12th-team-in-f1.html",
+   "title": "FIA president Ben Sulayem reveals his ideal 12th team in F1",
+   "link": "https://f1i.com/news/580467-fia-president-ben-sulayem-reveals-his-ideal-12th-team-in-f1.html",
+   "summary": "Having just watched Cadillac expand the Formula 1 paddock to 11 teams in 2026, FIA president Mohammed Ben...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/2293663660-1201x800-5b2df79-2.jpg",
+   "date": "2026-12-20T11:51:36.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "title": "Sainz asserts himself in second year alongside Albon – as Williams take a huge step backwards | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "summary": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
+   "date": "2026-12-20T11:45:52.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
@@ -5447,61 +5502,6 @@
    "date": "2026-12-14T14:15:40.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "link": "https://www.youtube.com/watch?v=1hAWuKaGkyI",
-   "summary": "Christian Hewgill and Alex Jacques discuss the resignation of Fred Vasseur as Ferrari Team Principal, and ask who'll replace him in the sport's most high-pressure role. Read more reaction and analysis at F1.com or on…",
-   "image": "https://i2.ytimg.com/vi/1hAWuKaGkyI/hqdefault.jpg",
-   "date": "2026-12-14T14:15:35.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://f1i.com/news/580288-lawson-credits-permane-for-saving-2027-f1-seat-amid-contract-saga.html",
-   "title": "Lawson credits Permane for saving 2027 F1 seat amid contract saga",
-   "link": "https://f1i.com/news/580288-lawson-credits-permane-for-saving-2027-f1-seat-amid-contract-saga.html",
-   "summary": "Liam Lawson spent most of the 2026 Formula 1 campaign driving like a man whose future was beyond...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1453496_1200px.jpg",
-   "date": "2026-12-14T14:12:39.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=8O9FVa-OE-s",
-   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
-   "link": "https://www.youtube.com/watch?v=8O9FVa-OE-s",
-   "summary": "Ugo Ugochukwu's season was one of close battles and fightbacks. A record-breaking win in the Silverstone Sprint and a tremendous recovery drive in the Monza Feature Race typified his tenacity shown from Round 1 in…",
-   "image": "https://i1.ytimg.com/vi/8O9FVa-OE-s/hqdefault.jpg",
-   "date": "2026-12-14T14:00:24.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
-   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759827_1296x729_16%2D9.jpg",
-   "date": "2026-12-14T13:45:23.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
-   "link": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Ferrari has begun its search for a new Formula 1 team principal following Fred Vasseur’s resignation from the role with immediate effect. As per the statement announcing Vasseur’s departure, Ferrari CEO Benedetto Vigna…",
-   "image": "https://cdn-1.motorsport.com/images/amp/254qaPD0/s6/christian-horner-team-principa.jpg",
-   "date": "2026-12-14T13:44:47.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
