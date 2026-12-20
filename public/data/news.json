@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-20T09:47:56.899Z",
+ "updated": "2026-12-20T10:17:48.269Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094456/fernando-alonso-surprise-ferrari-f1-outing-barcelona/",
+   "title": "Fernando Alonso makes surprise Ferrari F1 return in Barcelona outing",
+   "link": "https://www.gpfans.com/en/f1-news/1094456/fernando-alonso-surprise-ferrari-f1-outing-barcelona/",
+   "summary": "Two-time world champion Fernando Alonso recently made a surprise return to the cockpit of one of his old Ferrari F1 cars.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c8362226f78b98b83d5a6f23617bff7cc5d6939d.jpg",
+   "date": "2026-12-20T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
    "title": "Why Mercedes’ title-winning advantage could vanish under F1 2027 rules",
@@ -106,7 +116,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/aston-martin-massive-failure-f1-2026-bernie-collins",
-   "title": "Honda not the sole culprit in Aston Martin ‘massive failure’",
+   "title": "Former Aston Martin figure defends Honda in ‘massive failure’ theory",
    "link": "https://www.planetf1.com/news/aston-martin-massive-failure-f1-2026-bernie-collins",
    "summary": "\"'Let's just rewrite the script, and we'll 100 per cent do it better than we did before.' And it has been a massive failure...\"",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19101121/fernando-alonso-aston-martin-abu-dhabi-2026-planetf1-120x120.jpg",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-14T12:37:38.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Fred Vasseur’s exit alone won’t change Ferrari’s fortunes in F1",
-   "link": "https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Amid Fred Vasseur’s resignation as Ferrari’s Formula 1 team principal, there's a question that goes beyond his successor’s profile. The problem with constantly changing people, as Ferrari president John Elkann is…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
-   "date": "2026-12-14T12:25:56.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
