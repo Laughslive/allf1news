@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-20T08:47:44.468Z",
+ "updated": "2026-12-20T09:17:44.714Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
+   "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
+   "link": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
+   "summary": "Lewis Hamilton highlights key area of Ferrari improvement for F1 2027.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200",
+   "date": "2026-12-20T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
    "title": "Which team produced the best (and worst) special livery design of 2026? | Debates and Polls",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-14T11:57:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
-   "title": "Data: How often does Ferrari change team principals compared to its rivals? | Formula 1",
-   "link": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
-   "summary": "Toto Wolff's stable reign at Mercedes contrasts with Ferrari, which has gone through four different team principals over the same period.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/team-principals.jpg",
-   "date": "2026-12-14T11:50:46.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
