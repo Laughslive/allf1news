@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T21:47:45.787Z",
+ "updated": "2026-12-20T06:17:49.620Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-past-peak-ferrari-nico-rosberg",
+   "title": "Charles Leclerc not facing peak Lewis Hamilton at Ferrari, says Rosberg",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-past-peak-ferrari-nico-rosberg",
+   "summary": "Nico Rosberg believes it is \"only natural\" for Lewis Hamilton to experience this.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19141203/lewis-hamilton-ferrari-nico-rosberg-mexico-2026-planetf1-120x120.jpg",
+   "date": "2026-12-20T06:01:43.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094449/racing-talent-16-quits-career-immediately-and-wants-to-become-an-astronaut/",
    "title": "US racing prodigy retires at 16 to become an astronaut",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T11:04:24.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation",
-   "link": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Fred Vasseur's final week as Ferrari team principal was spent talking about building for the 2027 Formula 1 season and about Lewis Hamilton, eight days before his resignation. The Maranello outfit announced on Monday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10882725-b704-2.jpg",
-   "date": "2026-12-14T10:58:43.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
