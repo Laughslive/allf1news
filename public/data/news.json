@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-20T14:47:54.708Z",
+ "updated": "2026-12-20T15:17:45.340Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580476-ferrari-eyeing-dual-leader-overhaul-with-both-rivola-and-coletta.html",
+   "title": "Ferrari eyeing dual-leader overhaul with both Rivola and Coletta",
+   "link": "https://f1i.com/news/580476-ferrari-eyeing-dual-leader-overhaul-with-both-rivola-and-coletta.html",
+   "summary": "Following Fred Vasseur’s shock resignation as Ferrari’s team principal last Monday, Maranello has been scrambling to chart a... The post Ferrari eyeing dual-leader overhaul with both Rivola and Coletta appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_956126_1200px.jpg",
+   "date": "2026-12-20T15:09:51.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=-lhC55rjgf8",
+   "title": "EVERY Sprint Highlight Of The 2026 Season",
+   "link": "https://www.youtube.com/watch?v=-lhC55rjgf8",
+   "summary": "We've been treated to some extremely exciting racing across six Sprints in 2026... relive the key moments from every single one now! 00:00 - China 08:02 - Miami 15:03 - Canada 22:53 - Great Britain 30:55 - Netherlands…",
+   "image": "https://i2.ytimg.com/vi/-lhC55rjgf8/hqdefault.jpg",
+   "date": "2026-12-20T15:00:29.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
+   "link": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "With Ferrari searching for a permanent leader after Fred Vasseur’s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian dream target. Former Haas boss Guenther Steiner…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
+   "date": "2026-12-20T15:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-14T17:16:04.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/kimi-antonelli-f1-title-defence/",
-   "title": "Kimi Antonelli makes mouthwatering prediction for ‘very close’ F1 2027 season",
-   "link": "https://www.motorsportweek.com/2026/12/14/kimi-antonelli-f1-title-defence/",
-   "summary": "Andrea Kimi Antonelli is not resting on his laurels as the youngest-ever F1 World Champion predicts a hotly contested 2027 season. The post Kimi Antonelli makes mouthwatering prediction for ‘very close’ F1 2027 season…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-F1-300x169.webp",
-   "date": "2026-12-14T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Four-time Formula 1 champion Max Verstappen says he does not yet know how he will retire from the series, but believes he will recognise the moment when it comes. The Red Bull driver was asked in the press conference…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7Aq7y6/s6/max-verstappen-red-bull-racing-a10882822-b707-2.jpg",
-   "date": "2026-12-14T16:59:12.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
-   "title": "Is Massimo Rivola really the right person to replace Fred Vasseur at Ferrari?",
-   "link": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
-   "summary": "The race is on to find Fred Vasseur’s Ferrari replacement, with numerous candidates being evaluated. One name that has cropped up is Massimo Rivola. The Aprilia CEO came from Ferrari when he joined MotoGP, so he has…",
-   "image": "https://www.crash.net/sites/default/files/2026-10/gng_1327285_hires_1600x900.jpg?width=1200",
-   "date": "2026-12-14T16:37:21.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
