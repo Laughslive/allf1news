@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-20T11:17:46.156Z",
+ "updated": "2026-12-20T11:47:44.989Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United States Grand Prix. The seven-time Formula 1 world…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg",
+   "date": "2026-12-20T11:27:00.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094457/jeremy-clarkson-rips-f1-star-lewis-hamilton-controversial-comments/",
+   "title": "Jeremy Clarkson tears into F1 star Lewis Hamilton: 'A tax exile living in a soulless apartment in Monaco'",
+   "link": "https://www.gpfans.com/en/f1-news/1094457/jeremy-clarkson-rips-f1-star-lewis-hamilton-controversial-comments/",
+   "summary": "Jeremy Clarkson has slammed Lewis Hamilton following the F1 star's comments on the super-rich.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/98de2019942b74a77380a981ecd7f9035e1c9ccf.jpg",
+   "date": "2026-12-20T11:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
    "title": "What Antonelli’s breakthrough F1 title win means to Italy",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-14T13:44:47.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/who-is-benedetto-vigna-ferrari-ceo",
-   "title": "Who is Benedetto Vigna? Ferrari’s new interim team boss as Vasseur resigns",
-   "link": "https://www.planetf1.com/news/who-is-benedetto-vigna-ferrari-ceo",
-   "summary": "Fred Vasseur has resigned as Ferrari team principal, with Benedetto Vigna taking over on an interim basis.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14132823/benedetto-vigna-ferrari-ceo-grid-sepang-planetf1-120x120.jpg",
-   "date": "2026-12-14T13:40:44.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
-   "title": "The statistics from Vasseur’s four-season reign at Ferrari",
-   "link": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
-   "summary": "F1.com takes a look at the key numbers and statistics from Fred Vasseur's time at Ferrari following news of the Frenchman's resignation.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Barcelona_Catalunya/2281560346.webp",
-   "date": "2026-12-14T13:17:48.612Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
