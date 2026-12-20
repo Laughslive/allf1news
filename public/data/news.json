@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T17:47:43.807Z",
+ "updated": "2026-12-20T18:17:43.365Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/20/gianpiero-lambiase-max-verstappen-first-impressions/",
+   "title": "Gianpiero Lambiase reveals first Max Verstappen impressions: ‘I could be this kid’s father!’",
+   "link": "https://www.motorsportweek.com/2026/12/20/gianpiero-lambiase-max-verstappen-first-impressions/",
+   "summary": "Gianpiero Lambiase and Max Verstappen enjoyed a long-lasting and successful partnership that yielded Formula 1 success. But first impressions weren't brilliant! The post Gianpiero Lambiase reveals first Max Verstappen…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-GP-300x169.webp",
+   "date": "2026-12-20T18:00:02.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/",
    "title": "F1's 12th team: Ralf Schumacher proposes radical idea to fix major dilemma facing the sport",
@@ -13,6 +24,17 @@
    "date": "2026-12-20T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/20/fred-vasseur-ferrari-f1-unncecessary/",
+   "title": "Fred Vasseur rues ‘unnecessary’ F1 upgrade in final Ferrari duty",
+   "link": "https://www.motorsportweek.com/2026/12/20/fred-vasseur-ferrari-f1-unncecessary/",
+   "summary": "Before heading out of the exit door, Fred Vasseur expressed regret at what Ferrari produced that could hinder its 2027 season. Former Ferrari Team Principal Fred Vasseur rued what he described as a “not necessary”…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-26-300x169.webp",
+   "date": "2026-12-20T17:43:14.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   },
   {
@@ -5481,28 +5503,6 @@
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094245/adrian-newey-aston-martin-f1-secret-team-principal-temporary/",
-   "title": "Adrian Newey reveals Aston Martin F1 secret he was forced to keep for over a year",
-   "link": "https://www.gpfans.com/en/f1-news/1094245/adrian-newey-aston-martin-f1-secret-team-principal-temporary/",
-   "summary": "Adrian Newey has revealed he knew he was never going to be team principal at Aston Martin on a permanent basis, but admits he 'couldn't say' anything about it for over a year.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bdaa5e4de43f8e5a9f20d8f247c196b19e53dfdc.jpg",
-   "date": "2026-12-14T18:42:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=7WNQ7gfnv6E",
-   "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
-   "link": "https://www.youtube.com/watch?v=7WNQ7gfnv6E",
-   "summary": "Fred Vasseur's four-year tenure as Ferrari boss produced eight Grand Prix wins, plus a ninth in a Sprint. We're looking back at the best bits, following news of his departure. For more F1® videos, visit…",
-   "image": "https://i4.ytimg.com/vi/7WNQ7gfnv6E/hqdefault.jpg",
-   "date": "2026-12-14T18:03:44.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
