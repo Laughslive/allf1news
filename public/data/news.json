@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T20:47:57.351Z",
+ "updated": "2026-12-20T21:47:43.874Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
+   "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
+   "link": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
+   "summary": "Former F1 driver and Sky Sports pundit Karun Chandhok has praised Racing Bulls chief Alan Permane for battling hard to keep Liam Lawson.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b03e858829f88fccf66c81cbc6802f470d09359c.jpg",
+   "date": "2026-12-20T21:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
    "title": "F1 named its best-dressed drivers of 2026 - Lewis Hamilton and Max Verstappen made the list",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T20:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-lewis-hamilton-verdict",
-   "title": "Fred Vasseur makes shock Ferrari exit as Hamilton casts 2026 verdict – round-up",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-lewis-hamilton-verdict",
-   "summary": "All the news of the day from Monday!",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14170341/IMAGE-WITH-COLOUR-NEON-58-120x120.jpg",
-   "date": "2026-12-14T20:08:08.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
