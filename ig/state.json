@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
+  "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
+  "https://www.planetf1.com/news/liam-lawson-request-full-season-f1-2027",
   "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/",
   "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
   "https://www.motorsportweek.com/2026/12/19/former-ferrari-f1-driver-warns-risk-prioritising-hamilton-leclerc/",
@@ -164,12 +167,23 @@
   "ferrari": 10,
   "mclaren": 2,
   "generic": 3,
-  "redbull": 3,
+  "redbull": 4,
   "mercedes": 3,
   "cadillac": 2
  },
- "last_post": "20261220-0748",
+ "last_post": "20261220-1148",
  "posted_words": [
+  [
+   "2027",
+   "amid",
+   "breakthrough",
+   "bull",
+   "engine",
+   "honda",
+   "red",
+   "sets",
+   "sights"
+  ],
   [
    "boss",
    "charles",
@@ -368,5 +382,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-20T12:48:10+00:00"
+ "last_post_time": "2026-12-20T16:48:18+00:00"
 }
