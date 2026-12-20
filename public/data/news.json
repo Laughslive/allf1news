@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-20T09:17:44.714Z",
+ "updated": "2026-12-20T09:47:56.899Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
+   "title": "Why Mercedes’ title-winning advantage could vanish under F1 2027 rules",
+   "link": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
+   "summary": "Mercedes is predicting an F1 2027 shakeup.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19134103/mercedes-f1-2027-challenge-120x120.jpg",
+   "date": "2026-12-20T09:31:12.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
+   "link": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need to follow from 2027 onwards. Vigna's message was…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg",
+   "date": "2026-12-20T09:26:36.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580461-rosberg-reveals-crucial-factor-behind-hamiltons-turnaround-in-2026.html",
+   "title": "Rosberg reveals crucial factor behind Hamilton’s turnaround in 2026",
+   "link": "https://f1i.com/news/580461-rosberg-reveals-crucial-factor-behind-hamiltons-turnaround-in-2026.html",
+   "summary": "Ten years after their legendary Mercedes rivalry culminated in an epic championship battle, Nico Rosberg still keeps a... The post Rosberg reveals crucial factor behind Hamilton’s turnaround in 2026 appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1450109_1200px.jpg",
+   "date": "2026-12-20T09:12:15.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
    "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
@@ -5470,39 +5503,6 @@
    "date": "2026-12-14T12:25:56.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
-   "title": "VOTE: Choose your favourite race of the 2026 Formula 1 season",
-   "link": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
-   "summary": "A new generation of cars, a new World Champion and plenty of memorable moments – the 2026 Formula 1 season has given us plenty to look back on. But which race was your favourite? Watch the highlights and cast your vote…",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Singapore/GettyImages-2299659080.webp",
-   "date": "2026-12-14T12:17:45.652Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/lance-stroll-confirms-stance-on-esteban-ocon-potentially-joining-aston-martin/",
-   "title": "Lance Stroll confirms stance on Esteban Ocon potentially joining Aston Martin",
-   "link": "https://www.motorsportweek.com/2026/12/14/lance-stroll-confirms-stance-on-esteban-ocon-potentially-joining-aston-martin/",
-   "summary": "Lance Stroll has confirmed his stance on Esteban Ocon potentially joining Aston Martin in the future, as the Frenchman seeks to reignite his Formula 1 career. Ocon will spend 2027 on the sidelines, having lost his seat…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/11/Lance-Stroll-F1-Qatar-GP-300x169.webp",
-   "date": "2026-12-14T12:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/",
-   "title": "F1 TV shock as major broadcasters walk away from the sport",
-   "link": "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/",
-   "summary": "F1 fans in Germany will have to reach for a different button on their remote control to watch the sport from the 2028 season onward.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e48f269597e22191e2811145d694775a0f37e34d.jpg",
-   "date": "2026-12-14T11:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
