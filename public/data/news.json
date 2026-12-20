@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T18:17:43.365Z",
+ "updated": "2026-12-20T18:47:46.464Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/",
+   "title": "Ferrari facing major rejection as team principal target wants 'no involvement in F1'",
+   "link": "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/",
+   "summary": "Ferrari look set to miss out on one of their major targets to replace Fred Vasseur as team principal at Maranello.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
+   "date": "2026-12-20T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/20/gianpiero-lambiase-max-verstappen-first-impressions/",
    "title": "Gianpiero Lambiase reveals first Max Verstappen impressions: ‘I could be this kid’s father!’",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T19:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
-   "title": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict",
-   "link": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
-   "summary": "\"That's what he has to do.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/06172016/oscar-piastri-mclaren-2026-abu-dhabi-gp-120x120.jpg",
-   "date": "2026-12-14T18:55:59.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
