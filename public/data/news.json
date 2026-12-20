@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-20T06:47:44.392Z",
+ "updated": "2026-12-20T07:17:44.739Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094450/max-verstappen-f1-abu-dhabi-gp-2021-lewis-hamilton-overtake/",
+   "title": "Verstappen reveals secret behind momentous Lewis Hamilton overtake at Abu Dhabi 2021",
+   "link": "https://www.gpfans.com/en/f1-news/1094450/max-verstappen-f1-abu-dhabi-gp-2021-lewis-hamilton-overtake/",
+   "summary": "It was the move which decided the most epic title race in F1 history, and now Max Verstappen has revealed the secret behind his momentous overtake on Lewis Hamilton at Abu Dhabi in 2021.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c3b8a6dc484bf7ee60013e9918c0cab07dfefe24.jpg",
+   "date": "2026-12-20T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/aston-martin-massive-failure-f1-2026-bernie-collins",
+   "title": "Former Aston Martin figure declares ‘massive failure’ in stinging verdict",
+   "link": "https://www.planetf1.com/news/aston-martin-massive-failure-f1-2026-bernie-collins",
+   "summary": "\"'Let's just rewrite the script, and we'll 100 per cent do it better than we did before.' And it has been a massive failure...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19101121/fernando-alonso-aston-martin-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-20T07:07:00.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
    "title": "Hamilton and Leclerc given Ferrari warning as Horner hopes boosted - F1 News Today",
@@ -5479,28 +5501,6 @@
    "summary": "Ferrari has five potential names to consider as it searches for a successor to Fred Vasseur.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/06/17161849/fred-vasseur-ferrari-f1-2025-logo-cracked-120x120.png",
    "date": "2026-12-14T11:18:43.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/best-ferrari-team-bosses-fred-vasseur-rank",
-   "title": "Best Ferrari team bosses: Where does Fred Vasseur rank?",
-   "link": "https://www.planetf1.com/features/best-ferrari-team-bosses-fred-vasseur-rank",
-   "summary": "Where does Fred Vasseur rank about Ferrari's greatest team bosses?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14103405/fred-vasseur-ferrari-team-principal-120x120.jpg",
-   "date": "2026-12-14T11:09:23.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
-   "title": "F1 team principals: How long has each team boss been in charge?",
-   "link": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
-   "summary": "Only one team principal in F1 has been in post since before 2022...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/01/14111546/toto-wolff-british-gp-paddock-mercedes-planetf1-120x120.jpg",
-   "date": "2026-12-14T11:08:13.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
