@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-20T06:17:49.620Z",
+ "updated": "2026-12-20T06:47:44.392Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
+   "title": "Hamilton and Leclerc given Ferrari warning as Horner hopes boosted - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/",
+   "summary": "F1 stars Lewis Hamilton and Charles Leclerc have been warned by the Italian media that their 'mind games' will not be tolerated under the leadership of Ferrari CEO Benedetto Vigna.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5a5767bd934d4d4589ee6852bfc72ae0f39540f2.jpg",
+   "date": "2026-12-20T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-past-peak-ferrari-nico-rosberg",
    "title": "Charles Leclerc not facing peak Lewis Hamilton at Ferrari, says Rosberg",
@@ -5489,17 +5501,6 @@
    "summary": "Only one team principal in F1 has been in post since before 2022...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/01/14111546/toto-wolff-british-gp-paddock-mercedes-planetf1-120x120.jpg",
    "date": "2026-12-14T11:08:13.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/david-coulthard-warning-george-russell-oscar-piastri-f1-2026",
-   "title": "David Coulthard’s warning to F1 2026’s two ‘disappointments’, Russell and Piastri",
-   "link": "https://www.planetf1.com/news/david-coulthard-warning-george-russell-oscar-piastri-f1-2026",
-   "summary": "One was tipped for the world title, the other was expected to bounce back...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/04/07200451/george-russell-oscar-piastri-mclaren-planetf1-120x120.jpg",
-   "date": "2026-12-14T11:04:24.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
