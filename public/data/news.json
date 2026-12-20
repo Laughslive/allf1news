@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-20T14:17:47.934Z",
+ "updated": "2026-12-20T14:33:17.954Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/",
+   "title": "Cadillac F1 team confirms 'world class' power unit plans as new state-of-the-art facility opens",
+   "link": "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/",
+   "summary": "Another F1 team is set to ditch their current power unit supplier and create their own, with Cadillac targeting a 'world-class' engine for the 2030 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8eeded91cf8547bf3af3254677b8d4a15439894b.jpg",
+   "date": "2026-12-20T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/gdE9a74zB54",
    "title": "F1 Animated 2026 - Part Three 🤣",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-14T16:22:29.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/14/benedetto-vigna-f1-ferrari/",
-   "title": "Who is Benedetto Vigna, interim Ferrari F1 Team Principal?",
-   "link": "https://www.motorsportweek.com/2026/12/14/benedetto-vigna-f1-ferrari/",
-   "summary": "Motorsport Week takes a look at the man who is set to become Ferrari's interim boss after Fred Vasseur resigned from his F1 Team Principal role. The post Who is Benedetto Vigna, interim Ferrari F1 Team Principal?…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Vigna-F1-Ferrari-300x169.webp",
-   "date": "2026-12-14T16:03:17.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
