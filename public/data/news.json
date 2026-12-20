@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-20T12:17:46.561Z",
+ "updated": "2026-12-20T12:48:00.734Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/580471-a-nations-new-hero-antonelli-turns-imola-into-kimola-for-a-day.html",
+   "title": "A nation’s new hero: Antonelli turns Imola into ‘Kimola’ for a day",
+   "link": "https://f1i.com/images/580471-a-nations-new-hero-antonelli-turns-imola-into-kimola-for-a-day.html",
+   "summary": "Seventy-three years is a lifetime to wait for a hero, yet on a misty December Saturday in Emilia-Romagna,...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-Kimola-1.jpg",
+   "date": "2026-12-20T12:45:42.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/",
+   "title": "Former F1 driver warns ‘be careful what you wish for’ as Ferrari driver fallout continues",
+   "link": "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/",
+   "summary": "Former F1 driver David Coulthard has warned Ferrari fans to \"be careful what you wish for\", as the fallout from the team's warring drivers continues. The post Former F1 driver warns ‘be careful what you wish for’ as…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-2026-Abu-Dhabi-Grand-Prix-300x169.webp",
+   "date": "2026-12-20T12:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
@@ -28,7 +50,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
-   "title": "Eye-opening Honda comments resurface after F1 2027 engine breakthrough",
+   "title": "Honda sets sights on Red Bull amid F1 2027 engine breakthrough",
    "link": "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
    "summary": "Honda made very positive observations regarding its Bahrain F1 2027 ICE, and its upgrade roadmap is eye-opening.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/27160638/aston-martin-fernando-alonso-2026-united-states-grand-prix-120x120.jpg",
@@ -5481,28 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094239/f1-audi-nico-hulkenberg-mattia-binotto-2028-decision-hint/",
-   "title": "Audi hint they have already made an F1 driver decision for 2028",
-   "link": "https://www.gpfans.com/en/f1-news/1094239/f1-audi-nico-hulkenberg-mattia-binotto-2028-decision-hint/",
-   "summary": "Audi chief Mattia Binotto has claimed a decision may have already been made on the future of Nico Hulkenberg.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ac213e7537c6d55b219dd79fe0cc8820d0bb61e0.jpg",
-   "date": "2026-12-14T14:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112385/1/lewis-hamilton-and-charles-leclerc-got-rid-fred-vasseur-bernie-ecclestone-claims",
-   "title": "Lewis Hamilton and Charles Leclerc “got rid of” Fred Vasseur, Bernie Ecclestone claims",
-   "link": "https://www.crash.net/f1/news/1112385/1/lewis-hamilton-and-charles-leclerc-got-rid-fred-vasseur-bernie-ecclestone-claims",
-   "summary": "Bernie Ecclestone weighs in on Fred Vasseur's sudden exit from Ferrari.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458621_hires.jpg?width=1200",
-   "date": "2026-12-14T14:15:40.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
   }
  ]
 }

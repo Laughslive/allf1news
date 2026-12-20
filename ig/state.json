@@ -1,5 +1,9 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/",
+  "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+  "https://www.motorsportweek.com/2026/12/19/former-ferrari-f1-driver-warns-risk-prioritising-hamilton-leclerc/",
+  "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094449/racing-talent-16-quits-career-immediately-and-wants-to-become-an-astronaut/",
   "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
   "https://www.planetf1.com/news/felipe-massa-lewis-hamilton-2008-title-court",
@@ -157,15 +161,29 @@
   "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
  ],
  "rotation": {
-  "ferrari": 9,
+  "ferrari": 10,
   "mclaren": 2,
   "generic": 3,
   "redbull": 3,
   "mercedes": 3,
   "cadillac": 2
  },
- "last_post": "20261219-1948",
+ "last_post": "20261220-0748",
  "posted_words": [
+  [
+   "boss",
+   "charles",
+   "ferrari",
+   "hamilton",
+   "leclerc",
+   "lewis",
+   "needs",
+   "next",
+   "otmar",
+   "reveals",
+   "rule",
+   "szafnauer"
+  ],
   [
    "astronaut",
    "become",
@@ -350,5 +368,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-20T00:48:09+00:00"
+ "last_post_time": "2026-12-20T12:48:10+00:00"
 }
