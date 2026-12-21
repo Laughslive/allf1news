@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-21T06:48:02.375Z",
+ "updated": "2026-12-21T07:17:47.324Z",
  "failed": [
   "The Race",
-  "RaceFans"
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/",
+   "title": "James Vowles lifts the lid on Williams nightmare: 'That's your real bad news story'",
+   "link": "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/",
+   "summary": "Williams chief James Vowles has opened up on the Grove-based outfit's nightmare F1 season, revealing the exact moment he started to realise things were going wrong ahead of the campaign.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3b402dcf5bfc72e1c4de3b52a8f1eff250dfcb00.jpg",
+   "date": "2026-12-21T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
    "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
@@ -5490,17 +5501,6 @@
    "summary": "Ondas speaks out.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14130103/IMAGE-WITH-COLOUR-NEON-55-120x120.jpg",
    "date": "2026-12-15T07:05:20.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fia-steward-jobs",
-   "title": "Wanted: Permanent FIA steward as job advert emerges ahead of key F1 2027 change",
-   "link": "https://www.planetf1.com/news/fia-steward-jobs",
-   "summary": "Formula 1 will begin a phased introduction of permanent stewards in 2027.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/02082612/fia-logo-bahrain-gp-penalty-120x120.jpg",
-   "date": "2026-12-15T06:47:03.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
