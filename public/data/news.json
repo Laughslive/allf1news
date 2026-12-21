@@ -1,9 +1,75 @@
 {
- "updated": "2026-12-21T13:18:20.986Z",
+ "updated": "2026-12-21T13:47:44.763Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+   "title": "Andy Cowell departs as Aston Martin confirm new addition",
+   "link": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+   "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_Of_Singapore___Practice/2238951492.webp",
+   "date": "2026-12-21T13:47:44.475Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
+   "title": "Aston Martin announce two major F1 team changes after disaster 2026 season",
+   "link": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
+   "summary": "Aston Martin has confirmed the departure of Andy Cowell and announced a new senior technical appointment as they look to strengthen their partnership with Honda ahead of 2027",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459781_hires.jpg?width=1200",
+   "date": "2026-12-21T13:40:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+   "link": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
+   "date": "2026-12-21T13:38:29.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
+   "link": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
+   "date": "2026-12-21T13:33:23.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/288820-james-garner-and-lorenzo-bandini-get-ready-to-roll.html",
+   "title": "James Garner and Lorenzo Bandini get ready to roll",
+   "link": "https://f1i.com/images/288820-james-garner-and-lorenzo-bandini-get-ready-to-roll.html",
+   "summary": "Two commemorative dates come together on this day, and both are embodied by this picture of actor James...",
+   "image": "https://f1i.com/wp-content/uploads/2017/12/0d63ccea2c18db12a4ea1db4c72b37ca-lorenzo-bandini-actor-james.jpg",
+   "date": "2026-12-21T13:30:05.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
+   "title": "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1",
+   "link": "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
+   "summary": "Aston Martin has confirmed former Mercedes engine chief Andy Cowell will leave the team at the end of the year.",
+   "image": "https://www.racefans.net/wp-content/uploads/2025/02/racefansdotnet-24-02-27-10-44-36-7-ZM2_2100_Cnz3DUk5_20250227090707.jpg",
+   "date": "2026-12-21T13:21:55.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/aston-martin-andy-cowell-leaves",
    "title": "New Aston Martin announcement as Adrian Newey predecessor leaves",
@@ -1392,7 +1458,7 @@
   },
   {
    "id": "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/",
-   "title": "Perez and Bottas left hoping 2027 will offer more after unrewarding first season at Cadillac | 2026 F1 team mates head-to-head",
+   "title": "Perez and Bottas left hoping for more after unrewarding first season at Cadillac | 2026 F1 team mates head-to-head",
    "link": "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/",
    "summary": "Sergio Perez and Valtteri Bottas were team mates to championship contenders in 2021. But this year revealed little about how they stack up against each other.",
    "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-cadillac.jpg",
@@ -5436,72 +5502,6 @@
    "date": "2026-12-15T12:45:31.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement",
-   "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
-   "link": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement",
-   "summary": "Ferrari is making progress in the search for Fred Vasseur's replacement.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15115002/fred-vasseur-ferrari-f1-2026-abu-dhabi-grand-prix-press-conference-120x120.jpg",
-   "date": "2026-12-15T12:13:27.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/top-10-f1-drivers-2026/",
-   "title": "Motorsport Week’s Top 10 F1 Drivers of 2026",
-   "link": "https://www.motorsportweek.com/2026/12/15/top-10-f1-drivers-2026/",
-   "summary": "Motorsport Week has observed, it's considered and it has decided: This is our Top 10 F1 drivers of the 2026 season.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/MW-F1-2026-300x169.webp",
-   "date": "2026-12-15T12:05:01.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
-   "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "date": "2026-12-15T12:01:41.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
-   "link": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
-   "date": "2026-12-15T12:01:34.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP",
-   "link": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "24 hours after delivering the finest qualifying performance of his young Formula 1 career, Isack Hadjar had zero appetite for moral victories. Speaking in the media pen after the 2026 Abu Dhabi Grand Prix, the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NobEm0/s6/isack-hadjar-red-bull-racing-a10882779-b707-2.jpg",
-   "date": "2026-12-15T12:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
-   "title": "Ferrari urged to involve Lewis Hamilton in Fred Vasseur successor decision",
-   "link": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
-   "summary": "Ferrari has been urged to \"listen\" to Lewis Hamilton's view on who should be the Scuderia's next F1 team principal.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1461204_hires.jpg?width=1200",
-   "date": "2026-12-15T11:55:58.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
