@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-21T11:17:47.125Z",
+ "updated": "2026-12-21T11:47:45.949Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094496/f1-max-verstappen-red-bull-abu-dhabi-2021-lewis-hamilton-cramp-last-corner/",
+   "title": "Max Verstappen reveals how he nearly lost the F1 title on the last corner at Abu Dhabi 2021",
+   "link": "https://www.gpfans.com/en/f1-news/1094496/f1-max-verstappen-red-bull-abu-dhabi-2021-lewis-hamilton-cramp-last-corner/",
+   "summary": "Max Verstappen has revealed how he nearly lost the world championship in the most humiliating of fashions.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6d5cd8a44ee342d5c3dbcb5e5ae9e7006bc706b8.jpg",
+   "date": "2026-12-21T11:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
+   "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
+   "link": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
+   "summary": "Jeremy Clarkson has questioned the influence of social media on Lewis Hamilton's opinions and criticised the seven-time F1 world champion's recent comments on global wealth inequality",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458676_hires_0.jpg?width=1200",
+   "date": "2026-12-21T11:25:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
    "title": "The story behind 12 striking images from the 2026 season",
@@ -50,7 +72,7 @@
   },
   {
    "id": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
-   "title": "Former F1 driver facing prison sentence over alleged luxury car fraud",
+   "title": "Former F1 driver could face prison sentence over alleged luxury car fraud",
    "link": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
    "summary": "Adrian Sutil has gone on trial in Germany over fraud and embezzlement charges, with prosecutors alleging financial losses of at least €48 million in connection with his luxury car business",
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_725385_hires.jpg?width=1200",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-15T11:15:58.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Which top team lost the most laps to reliability in 2026?",
-   "link": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "On raw mileage alone, Red Bull looks like the most fragile frontrunner of Formula 1’s 2026 regulation reset. According to STATS F1, Milton Keynes logged 2,502 of a possible 2,772 grand prix laps across the 23-round…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjX97Y/s6/lando-norris-mclaren-oscar-pia-a10882872-b706-2.jpg",
-   "date": "2026-12-15T10:50:52.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580304-chandhok-ferrari-must-consult-hamilton-on-vasseurs-successor.html",
-   "title": "Chandhok: Ferrari must consult Hamilton on Vasseur’s successor",
-   "link": "https://f1i.com/news/580304-chandhok-ferrari-must-consult-hamilton-on-vasseurs-successor.html",
-   "summary": "Maranello is once again staring into a leadership void, and Sky Sports F1 analyst Karun Chandhok has a...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1415404_1200px.jpg",
-   "date": "2026-12-15T10:06:48.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
