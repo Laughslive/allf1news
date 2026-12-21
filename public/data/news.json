@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-21T07:17:47.324Z",
+ "updated": "2026-12-21T07:47:45.597Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-lewis-hamilton-charles-leclerc-prediction",
+   "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites",
+   "link": "https://www.planetf1.com/news/fred-vasseur-lewis-hamilton-charles-leclerc-prediction",
+   "summary": "Fred Vasseur resigned from his role as Ferrari team principal last week.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21071339/lewis-hamilton-charles-leclerc-ferrari-f1-2026-hungarian-grand-prix-qualifying-budapest-parc-ferme-120x120.jpg",
+   "date": "2026-12-21T07:24:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+   "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+   "summary": "Esteban Ocon got a rough deal when he lost his F1 seat eight years ago, but made a comeback. This time around looks rather different.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-11-20-07-17-3-2299657564-857.jpg",
+   "date": "2026-12-21T07:16:33.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/",
    "title": "James Vowles lifts the lid on Williams nightmare: 'That's your real bad news story'",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-15T07:15:06.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
-   "title": "Ferrari name Fred Vasseur replacement after shock resignation",
-   "link": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
-   "summary": "Ferrari have revealed who will lead their F1 team through the offseason, after the stunning resignation of Fred Vasseur on Monday morning.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/574e524f03dbb7688c94d2cc6dcdde30fc99ec5a.jpg",
-   "date": "2026-12-15T07:15:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/aston-martin-ondas-statement",
-   "title": "Controversial Aston Martin partner issues statement after sudden split",
-   "link": "https://www.planetf1.com/news/aston-martin-ondas-statement",
-   "summary": "Ondas speaks out.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14130103/IMAGE-WITH-COLOUR-NEON-55-120x120.jpg",
-   "date": "2026-12-15T07:05:20.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
