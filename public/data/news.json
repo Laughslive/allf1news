@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-21T15:47:46.988Z",
+ "updated": "2026-12-21T16:18:00.115Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/21/hadjar-verstappen-red-bull-f1/",
+   "title": "Isack Hadjar makes ‘not stupid’ assessment of his maiden F1 season with Red Bull",
+   "link": "https://www.motorsportweek.com/2026/12/21/hadjar-verstappen-red-bull-f1/",
+   "summary": "Isack Hadjar stepped up to partner Max Verstappen at Red Bull and fared better than his predecessors during the 2026 F1 season. The post Isack Hadjar makes ‘not stupid’ assessment of his maiden F1 season with Red Bull…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/08/Max-Verstappen-Isack-Hadjar-300x169.webp",
+   "date": "2026-12-21T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
    "title": "Guenther Steiner claims Fred Vasseur ‘regrets’ signing Lewis Hamilton for Ferrari",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-15T13:55:13.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/15/hynes-and-symonds-depart-cadillac",
-   "title": "Hynes and Symonds depart Cadillac",
-   "link": "https://racer.com/2026/12/15/hynes-and-symonds-depart-cadillac",
-   "summary": "After team principal Graeme Lowdon left in the summer, Cadillac has had two more high profile exits with the departures of Marc Hynes and Pat Symonds.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt6aa251143c087da0/6b2148f6fd6e8e10cc294f32/GettyImages-2261401758.jpg?environment=live",
-   "date": "2026-12-15T13:53:10.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
