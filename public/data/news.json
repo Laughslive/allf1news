@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-21T14:17:46.226Z",
+ "updated": "2026-12-21T14:48:03.856Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094515/f1-kimi-antonelli-giogia-meloni-meeting-pope-leo-fan-controversy-toto-wolff/",
+   "title": "Kimi Antonelli's Giorgia Meloni meeting confirmed after political controversy",
+   "link": "https://www.gpfans.com/en/f1-news/1094515/f1-kimi-antonelli-giogia-meloni-meeting-pope-leo-fan-controversy-toto-wolff/",
+   "summary": "Kimi Antonelli has a meeting confirmed with Italian prime minister Giorgia Meloni just days after the new F1 world champion caused controversy online.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/22f9c954276ab988a370e006b55982761c66a8a1.jpg",
+   "date": "2026-12-21T14:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles",
+   "title": "Ferrari told Lewis Hamilton does not deserve number one status over Charles Leclerc",
+   "link": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles",
+   "summary": "Former Ferrari driver Eddie Irvine believes Lewis Hamilton has not done enough to warrant number one status ahead of Charles Leclerc",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460256_hires_0.jpg?width=1200",
+   "date": "2026-12-21T14:25:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/f1-races-highest-attendance",
    "title": "Most popular F1 races: Which events drew the biggest attendances in F1 2026?",
@@ -35,6 +58,17 @@
    "date": "2026-12-21T14:00:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin",
+   "title": "Changes at the top, and a new focus on Honda partnership for Aston Martin",
+   "link": "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin",
+   "summary": "After a chastening 2026 F1 season, Aston Martin is parting with Chief Strategy Officer Andy Cowell and bringing David George on deck to manage the team's partnership with Honda.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltc17e9b416b73c1c6/6b2930525150366c7bc33e6c/GettyImages-2308379511.jpg?environment=live",
+   "date": "2026-12-21T13:48:55.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -255,6 +289,17 @@
    "date": "2026-12-21T09:57:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/facts-stats/how-to-become-f1-driver",
+   "title": "How to become an F1 driver: Money, dedication, talent and more",
+   "link": "https://www.planetf1.com/facts-stats/how-to-become-f1-driver",
+   "summary": "It takes a lot to become an F1 driver, and we have broken down exactly what prospective stars of the future need to get on the grid.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2023/05/11151930/charles-leclerc-max-verstappen-f1-karting-2012-planetf1-120x120.jpg",
+   "date": "2026-12-21T09:56:39.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -5458,50 +5503,6 @@
    "date": "2026-12-15T13:18:00.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU",
-   "title": "2026 has been ‘toughest’ season as Williams boss – Vowles",
-   "link": "https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU",
-   "summary": "James Vowles has reflected on the struggles he faced at the helm of Williams over the 2026 season.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308022192.webp",
-   "date": "2026-12-15T13:17:41.817Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi",
-   "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
-   "link": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi",
-   "summary": "Massimo Rivola is being increasingly linked as Ferrari's potential next team principal. Here is more on his backstory.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15121918/massimo-rivola-monza-paddock-planetf1-120x120.jpg",
-   "date": "2026-12-15T13:07:02.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112399/1/mclarens-zak-brown-sends-message-fred-vasseur-after-ferrari-exit",
-   "title": "McLaren’s Zak Brown sends message to Fred Vasseur after Ferrari exit",
-   "link": "https://www.crash.net/f1/news/1112399/1/mclarens-zak-brown-sends-message-fred-vasseur-after-ferrari-exit",
-   "summary": "McLaren's Zak Brown reacts to the news of Fred Vasseur's departure from Ferrari.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1443698_hires.jpg?width=1200",
-   "date": "2026-12-15T12:59:28.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/15/mclaren-optimistic-for-2027-after-late-season-momentum",
-   "title": "McLaren optimistic for 2027 after late season momentum",
-   "link": "https://racer.com/2026/12/15/mclaren-optimistic-for-2027-after-late-season-momentum",
-   "summary": "McLaren scored more points than any other team in the final four races of the season, giving cause for optimism going into 2027.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1976a16da3e315c5/6b213c710b476cca53529884/GettyImages-2308840066.jpg?environment=live",
-   "date": "2026-12-15T12:55:35.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
