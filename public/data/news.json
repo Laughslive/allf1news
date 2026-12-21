@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-21T12:17:45.194Z",
+ "updated": "2026-12-21T12:48:05.589Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
+   "link": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Sky Sports Formula 1 lead commentator David Croft has argued that McLaren's Lando Norris drove better in 2026 than he did during his title-winning campaign in 2025. Norris finished fourth in the championship on 284…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s6/lando-norris-mclaren-a10884191-b706-2.jpg",
+   "date": "2026-12-21T12:28:08.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580491-verstappen-gets-the-ultimate-gift-for-his-daytona-24-debut.html",
+   "title": "Verstappen gets the ultimate gift for his Daytona 24 debut",
+   "link": "https://f1i.com/news/580491-verstappen-gets-the-ultimate-gift-for-his-daytona-24-debut.html",
+   "summary": "If everything goes to script under the Florida sun next month, the Rolex 24 at Daytona is going...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612011022-scaled.jpg",
+   "date": "2026-12-21T11:56:16.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
    "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
@@ -31,7 +53,7 @@
    "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
    "link": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
    "summary": "Jeremy Clarkson has questioned the influence of social media on Lewis Hamilton's opinions and criticised the seven-time F1 world champion's recent comments on global wealth inequality",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458676_hires_0.jpg?width=1200",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1446858_hires.jpg?width=1200",
    "date": "2026-12-21T11:25:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-15T11:29:10.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094250/f1-supremo-bernie-ecclestone-warns-lewis-hamilton-ferrari-fred-vasseur-exit/",
-   "title": "F1 supremo warns Lewis Hamilton after Fred Vasseur's Ferrari exit: 'Nobody has ever done that'",
-   "link": "https://www.gpfans.com/en/f1-news/1094250/f1-supremo-bernie-ecclestone-warns-lewis-hamilton-ferrari-fred-vasseur-exit/",
-   "summary": "Former F1 chief Bernie Ecclestone has warned Lewis Hamilton that he faces an uphill task in changing how things work at Ferrari.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0c55ce579034c1d1905fdc97b8ae1815037b2b5a.jpg",
-   "date": "2026-12-15T11:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580308-brundle-reveals-horners-reaction-to-ferrari-text-message.html",
-   "title": "Brundle reveals Horner’s reaction to Ferrari text message",
-   "link": "https://f1i.com/news/580308-brundle-reveals-horners-reaction-to-ferrari-text-message.html",
-   "summary": "Martin Brundle knows firsthand how fast Formula 1’s rumor mill can hit a brick wall, having been left...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1329024_1200px.jpg",
-   "date": "2026-12-15T11:24:27.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
