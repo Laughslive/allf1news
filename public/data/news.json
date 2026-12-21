@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T08:17:45.269Z",
+ "updated": "2026-12-21T08:47:47.546Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/",
+   "title": "Felipe Massa's £64m F1 legal battle over Lewis Hamilton title heads back to court",
+   "link": "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/",
+   "summary": "Felipe Massa's ongoing F1 legal battle regarding the 2008 world championship title is set to continue in 2027, with the next hearing in the UK Supreme Court confirmed.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/dfb8954c34d53a4f377be2247cc199c83339eed1.jpg",
+   "date": "2026-12-21T08:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094469/massimo-rivola-charles-leclerc-revelation-highlights-huge-lewis-hamilton-challenge/",
    "title": "Ferrari team principal candidate's Leclerc revelation highlights huge Hamilton challenge",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T08:41:37.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094252/christian-horner-backed-ferrari-lewis-hamilton-new-boss/",
-   "title": "Christian Horner backed to take over as Lewis Hamilton's new Ferrari boss",
-   "link": "https://www.gpfans.com/en/f1-news/1094252/christian-horner-backed-ferrari-lewis-hamilton-new-boss/",
-   "summary": "Bernie Ecclestone has backed former Red Bull chief Christian Horner to replace Fred Vasseur at Ferrari and become Lewis Hamilton's new boss.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d63b9404c66255aca635eece98d2cd28e3a45c6.jpg",
-   "date": "2026-12-15T07:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
