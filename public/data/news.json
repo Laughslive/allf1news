@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-21T16:48:15.612Z",
+ "updated": "2026-12-21T17:19:16.669Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
+   "link": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Racing Bulls was arguably the biggest surprise of the 2026 Formula 1 season as the Red Bull ‘B team’ recorded its best finish with fifth in the constructors’ championship. The Faenza outfit often occupied the gap…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg",
+   "date": "2026-12-21T17:00:24.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
+   "link": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok, despite the team finishing second in the constructors’ championship. The…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgjMGY/s6/lewis-hamilton-ferrari-a10884270-b704-2.jpg",
+   "date": "2026-12-21T17:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/21/max-verstappen-lambiase-f1-abu-dhabi/",
+   "title": "Gianpiero Lambiase reveals ‘lost hope’ that turned to F1 glory for Max Verstappen at Abu Dhabi in 2021",
+   "link": "https://www.motorsportweek.com/2026/12/21/max-verstappen-lambiase-f1-abu-dhabi/",
+   "summary": "Max Verstappen's former race engineer, Gianpiero Lambiase has revealed that he had lost \"all hope\" of a maiden F1 title during the 2021 Abu Dhabi GP. The post Gianpiero Lambiase reveals ‘lost hope’ that turned to F1…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/07/Max-Verstappen-Gianpiero-Lambiase--300x169.webp",
+   "date": "2026-12-21T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
    "title": "Cadillac’s best and worst moments from 2026",
@@ -35,6 +68,17 @@
    "date": "2026-12-21T16:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580509-formula-1-closes-2026-with-record-attendance-and-audience-numbers.html",
+   "title": "Formula 1 closes 2026 with record attendance and audience numbers",
+   "link": "https://f1i.com/news/580509-formula-1-closes-2026-with-record-attendance-and-audience-numbers.html",
+   "summary": "Formula 1 has capped off its 2026 campaign with an unprecedented commercial and audience boom, according to its...",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1434633_1200px.jpg",
+   "date": "2026-12-21T16:44:24.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5458,50 +5502,6 @@
    "date": "2026-12-15T14:45:20.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
-   "title": "First Lewis Hamilton reaction after Fred Vasseur Ferrari exit",
-   "link": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
-   "summary": "With Ferrari now on the lookout for a new Team Principal, Lewis Hamilton has spoken out with his former boss gone.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Fred-Vasseur-1-300x169.webp",
-   "date": "2026-12-15T14:41:36.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-fred-vasseur-ferrari-tribute",
-   "title": "First Lewis Hamilton reaction amid Fred Vasseur Ferrari departure",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-fred-vasseur-ferrari-tribute",
-   "summary": "Lewis Hamilton has responded to Fred Vasseur's resignation.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15142251/fred-vasseur-lewis-hamilton-embrace-barcelona-planetf1-120x120.jpg",
-   "date": "2026-12-15T14:24:56.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
-   "title": "How Antonelli’s season compares to other young champions'",
-   "link": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
-   "summary": "F1.com crunches the numbers to see how Kimi Antonelli's 2026 season – one in which he became the sport's youngest-ever World Champion – matches up to those who came before him.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Monaco___Qualifying/2280187692.webp",
-   "date": "2026-12-15T14:17:42.525Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
-   "link": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg",
-   "date": "2026-12-15T14:13:12.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
