@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T07:47:45.597Z",
+ "updated": "2026-12-21T08:17:45.269Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094469/massimo-rivola-charles-leclerc-revelation-highlights-huge-lewis-hamilton-challenge/",
+   "title": "Ferrari team principal candidate's Leclerc revelation highlights huge Hamilton challenge",
+   "link": "https://www.gpfans.com/en/f1-news/1094469/massimo-rivola-charles-leclerc-revelation-highlights-huge-lewis-hamilton-challenge/",
+   "summary": "Lewis Hamilton could be facing a huge challenge at Ferrari if one of their candidates for team principal lands the role, and his recent comments about Charles Leclerc prove it.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/eaa3b6ec72ef3cca3778e318a7f32c1321c621de.jpg",
+   "date": "2026-12-21T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-lewis-hamilton-charles-leclerc-prediction",
    "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T07:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/",
-   "title": "Ferrari comes up short as Hamilton’s better second season leads to clashes with Leclerc | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/",
-   "summary": "Lewis Hamilton's second season at Ferrari was much more successful but it brought him into conflict with Charles Leclerc and created headaches at Ferrari.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-24-07-05-16-10-48-6-260705_R09_GRANBRETAGNA_DP_FGO09157.jpg",
-   "date": "2026-12-15T07:15:06.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
