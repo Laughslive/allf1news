@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-21T13:47:44.763Z",
+ "updated": "2026-12-21T14:17:46.226Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/f1-races-highest-attendance",
+   "title": "Most popular F1 races: Which events drew the biggest attendances in F1 2026?",
+   "link": "https://www.planetf1.com/news/f1-races-highest-attendance",
+   "summary": "F1 announced its biggest ever race attendances in 2026. Here is where proved most popular among fans...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21123510/f1-silverstone-2026-max-verstappen-lewis-hamilton-planetf1-120x120.jpg",
+   "date": "2026-12-21T14:00:57.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
+   "link": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP. Born from Ross Brawn’s famous £1 management buyout of Honda’s withdrawn team ahead of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QeLwNY/s6/jenson-button-brawn-gp-ross-br-a10883853-b708-2.jpg",
+   "date": "2026-12-21T14:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "title": "Ex-team boss Cowell leaves Aston Martin",
+   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-andy-cowell-aston-martin_7439312.jpg?20261221135555",
+   "date": "2026-12-21T14:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
    "title": "Andy Cowell departs as Aston Martin confirm new addition",
@@ -83,7 +116,7 @@
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094503/f1-fans-esteban-ocon-haas-season-review-video-fury/",
-   "title": "F1 fans furious at Haas after driver left out of season review video: 'Literally insane to Stalin him'",
+   "title": "F1 fans furious with Haas after driver left out of season review video: 'Literally insane to Stalin him'",
    "link": "https://www.gpfans.com/en/f1-news/1094503/f1-fans-esteban-ocon-haas-season-review-video-fury/",
    "summary": "Haas have had a mixed 2026 F1 season but it did end with their joint best constructors' championship finish since 2018's fifth place.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/9a6f8fd196a7e49a3c9741f16ef915011d8e5f90.jpg",
@@ -2158,17 +2191,6 @@
    "date": "2026-12-18T14:00:06.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "title": "Ferrari axe long-time senior figure days after Vasseur exit",
-   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matteo-togninalli_7436429.jpg?20261218110241",
-   "date": "2026-12-18T14:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-15T12:55:35.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094270/f1-red-bull-major-upgrade-timeline-wind-tunnel-2027/",
-   "title": "Red Bull expecting major upgrade 'some time' in 2027 season",
-   "link": "https://www.gpfans.com/en/f1-news/1094270/f1-red-bull-major-upgrade-timeline-wind-tunnel-2027/",
-   "summary": "You know what Red Bull's rivals need? For the team to be able to put an even better car underneath Max Verstappen.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7b357a4dd422988050ded142fa40e7a59e3f8fa9.jpg",
-   "date": "2026-12-15T12:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/288489-rega-larger-than-life-and-a-real-darling-of-the-fans.html",
-   "title": "Regazzoni: Larger than life and a darling of the fans",
-   "link": "https://f1i.com/images/288489-rega-larger-than-life-and-a-real-darling-of-the-fans.html",
-   "summary": "On this day in 2006, Formula 1 mourned the loss of Clay Regazzoni, one of the sport's larger-than-life...",
-   "image": "https://f1i.com/wp-content/uploads/2019/12/Regazzoni_1974_Monaco_04_PHC.v1.jpg",
-   "date": "2026-12-15T12:45:31.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
