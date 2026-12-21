@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T11:47:45.949Z",
+ "updated": "2026-12-21T12:17:45.194Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
+   "link": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "summary": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
+   "date": "2026-12-21T11:45:52.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094496/f1-max-verstappen-red-bull-abu-dhabi-2021-lewis-hamilton-cramp-last-corner/",
    "title": "Max Verstappen reveals how he nearly lost the F1 title on the last corner at Abu Dhabi 2021",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T11:24:27.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
-   "title": "Revealed: The factors behind Fred Vasseur’s decision to quit Ferrari",
-   "link": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
-   "summary": "The reported factors behind Fred Vasseur's Ferrari resignation have been shared.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1447286_hires.jpg?width=1200",
-   "date": "2026-12-15T11:15:58.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
