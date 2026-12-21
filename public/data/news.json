@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T09:47:47.140Z",
+ "updated": "2026-12-21T10:17:43.883Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094473/f1-honda-aston-martin-2027-upgrades-orihara/",
+   "title": "Honda could accelerate Aston Martin F1 upgrades in major 2027 boost",
+   "link": "https://www.gpfans.com/en/f1-news/1094473/f1-honda-aston-martin-2027-upgrades-orihara/",
+   "summary": "Aston Martin need Honda to finally bring their A game to the party when F1 returns in 2027, and there are some positive noises coming out of Japan.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5b2d8180fea649b3cccc75d83827123dd09c02cf.jpg",
+   "date": "2026-12-21T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
    "title": "Max Verstappen’s former race engineer had ‘given up all hope’ at 2021 Abu Dhabi GP",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T09:18:01.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/worst-grand-prix-f1-2026-championship",
-   "title": "Worst race of 2026: False Vegas hope, Spa sacrilege, double Madrid vote",
-   "link": "https://www.planetf1.com/features/worst-grand-prix-f1-2026-championship",
-   "summary": "You've read about our top picks; now here are the races that failed to impress.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/05222130/f1-1-billion-libert-media-120x120.jpg",
-   "date": "2026-12-15T09:01:05.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
