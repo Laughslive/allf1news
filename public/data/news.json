@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-21T20:48:12.765Z",
+ "updated": "2026-12-21T21:47:55.269Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
+   "title": "F1 champion Jacques Villeneuve secures full-time racing seat for 2027",
+   "link": "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
+   "summary": "F1 champion Jacques Villeneuve will make a return to full-time racing action in 2027.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/460813a8ed5f42c361c051c1676056ab284aaa8a.jpg",
+   "date": "2026-12-21T21:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094517/f1-commentator-brutal-attack-rtl-exit-heiko-wasser/",
    "title": "F1 commentator launches brutal attack after shock exit: 'Dumb and arrogant'",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-15T16:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
-   "title": "Williams announce 2027 season launch and livery reveal date",
-   "link": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
-   "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308795371.webp",
-   "date": "2026-12-15T15:47:42.532Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
