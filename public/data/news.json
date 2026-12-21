@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T08:47:47.546Z",
+ "updated": "2026-12-21T09:17:48.491Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/isack-hadjar-red-bull-doubts-max-verstappen-promotion",
+   "title": "‘I’m not stupid’ – Isack Hadjar makes honest Red Bull promotion admission",
+   "link": "https://www.planetf1.com/news/isack-hadjar-red-bull-doubts-max-verstappen-promotion",
+   "summary": "Isack Hadjar has been characteristically honest about his thoughts upon stepping up to Red Bull.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18155145/isack-hadjar-max-verstappen-foreground-red-bull-planetf1-120x120.jpg",
+   "date": "2026-12-21T08:59:07.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/",
    "title": "Felipe Massa's £64m F1 legal battle over Lewis Hamilton title heads back to court",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T08:43:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/bernie-ecclestone-lewis-hamilton-charles-leclerc-fred-vasseur-resigns",
-   "title": "Bernie Ecclestone points finger at Hamilton, Leclerc after Fred Vasseur resignation",
-   "link": "https://www.planetf1.com/news/bernie-ecclestone-lewis-hamilton-charles-leclerc-fred-vasseur-resigns",
-   "summary": "\"The one from Monaco was there for so many years and thought he could walk on water and finished up drowning.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15080130/fred-vasseur-lewis-hamilton-ferrari-f1-2026-resigns-120x120.jpg",
-   "date": "2026-12-15T08:41:37.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
