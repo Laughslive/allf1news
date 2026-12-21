@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-20T21:47:43.874Z",
+ "updated": "2026-12-21T00:17:58.309Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "F1i"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+   "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly matched in their second…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
+   "date": "2026-12-20T23:55:12.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
    "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
@@ -5489,17 +5501,6 @@
    "summary": "Racing Bulls star Liam Lawson has claimed that his Red Bull contract saga left him feeling like they were waiting for him to fail so that they could replace him.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/b03e858829f88fccf66c81cbc6802f470d09359c.jpg",
    "date": "2026-12-14T21:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094253/f1-kim-kardashian-monaco-martin-brundle-gridwalk-controversy/",
-   "title": "Kim Kardashian hits back over Martin Brundle controversy: 'Not in a million years'",
-   "link": "https://www.gpfans.com/en/f1-news/1094253/f1-kim-kardashian-monaco-martin-brundle-gridwalk-controversy/",
-   "summary": "Hey, maybe Kim Kardashian should be Ferrari's new team principal!",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/34fd7347459eff9e41ad9f31ac9f4ff23be49b2e.jpg",
-   "date": "2026-12-14T20:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
