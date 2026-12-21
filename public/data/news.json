@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-21T14:48:03.856Z",
+ "updated": "2026-12-21T15:17:44.346Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/franco-colapinto-carlos-tevez-football-testimonial",
+   "title": "Franco Colapinto ‘fulfils dream’ as Argentine football legend honoured",
+   "link": "https://www.planetf1.com/news/franco-colapinto-carlos-tevez-football-testimonial",
+   "summary": "Franco Colapinto was among a major sporting spectacle in Buenos Aires.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21112003/carlos-tevez-franco-colapinto-football-testimonial-planetf1-120x120.jpg",
+   "date": "2026-12-21T15:14:32.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580506-aston-martin-turns-to-honda-insider-as-cowell-exits-silverstone.html",
+   "title": "Aston Martin turns to Honda insider as Cowell exits Silverstone",
+   "link": "https://f1i.com/news/580506-aston-martin-turns-to-honda-insider-as-cowell-exits-silverstone.html",
+   "summary": "Aston Martin is looking to put some much-needed engineering muscle behind its troubled Honda partnership, recruiting a former... The post Aston Martin turns to Honda insider as Cowell exits Silverstone appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/david-george-aston-martin.webp",
+   "date": "2026-12-21T15:08:39.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/21/aston-martin-new-face-f1/",
+   "title": "Aston Martin adds new face in quest for F1 resurgence",
+   "link": "https://www.motorsportweek.com/2026/12/21/aston-martin-new-face-f1/",
+   "summary": "Aston Martin heralded its \"final piece of the jigsaw\" with the arrival of Jonathan Wheatley. Now, they are adding more.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Aston-Martin-David-George-300x169.webp",
+   "date": "2026-12-21T15:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094515/f1-kimi-antonelli-giogia-meloni-meeting-pope-leo-fan-controversy-toto-wolff/",
    "title": "Kimi Antonelli's Giorgia Meloni meeting confirmed after political controversy",
@@ -5470,39 +5502,6 @@
    "date": "2026-12-15T13:46:18.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
-   "title": "Antonelli finally collects F1 title trophy as Verstappen misses FIA gala",
-   "link": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
-   "summary": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758993_1296x729_16%2D9.jpg",
-   "date": "2026-12-15T13:46:18.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
-   "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
-   "link": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
-   "summary": "Christian Horner is a likely target for the team principal post, but whoever lands the role has a fearsome task Had the 2026 Formula One season not already been testing enough for Ferrari, the Scuderia proved once more…",
-   "image": "https://i.guim.co.uk/img/media/88bd5409bafc19899bfef2064f258508ee2b8e2a/263_0_2119_1695/master/2119.jpg?width=140&quality=85&auto=format&fit=max&s=fe207f5c27c643bf200ed3fab304f1bd",
-   "date": "2026-12-15T13:20:51.000Z",
-   "source": "The Guardian",
-   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-senior-staff-changes-2027-haas-alpine",
-   "title": "F1 teams make senior staff changes as 2027 reshuffle gathers pace",
-   "link": "https://www.planetf1.com/news/f1-senior-staff-changes-2027-haas-alpine",
-   "summary": "Several F1 teams are making senior staff changes ahead of the 2027 season, with Haas and Alpine among those bidding farewell to familiar faces...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14134715/alpine-sam-mallinson-haas-stuart-morrison-2026-120x120.jpg",
-   "date": "2026-12-15T13:18:00.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
