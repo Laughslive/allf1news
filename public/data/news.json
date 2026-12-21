@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-21T18:48:06.303Z",
+ "updated": "2026-12-21T19:17:46.319Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/mark-webber-helmut-marko-christian-horner-book",
+   "title": "‘I never knew you were so sensitive’ – Tense Mark Webber and Helmut Marko exchange in Horner book claim",
+   "link": "https://www.planetf1.com/news/mark-webber-helmut-marko-christian-horner-book",
+   "summary": "\"Sebastian nodded, but Mark stared out of the window.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21083102/mark-webber-red-bull-f1-2026-german-grand-prix-2010-hockenheim-120x120.jpg",
+   "date": "2026-12-21T19:03:13.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+   "link": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone. The Woking outfit finished the 2026 season…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s6/lando-norris-mclaren-oscar-pia-a10884291-b706-2.jpg",
+   "date": "2026-12-21T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/",
    "title": "BYD 'aims to buy an F1 team' as Red Bull-owned outfit targeted",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-15T15:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
-   "title": "Social Media: Williams to hold “season launch” before F1’s official event | Brief",
-   "link": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
-   "summary": "Williams to hold its 2027 launch before F1's official event",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/williams-launch.jpg",
-   "date": "2026-12-15T15:41:54.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
-   "link": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg",
-   "date": "2026-12-15T15:36:15.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
