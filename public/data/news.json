@@ -1,10 +1,33 @@
 {
- "updated": "2026-12-21T00:17:58.309Z",
+ "updated": "2026-12-21T06:18:08.650Z",
  "failed": [
   "The Race",
-  "F1i"
+  "RaceFans",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+   "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
+   "link": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+   "summary": "Some of the sport's greatest names didn't make the cut.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100637/max-verstappen-f1-greatest-driver-120x120.jpg",
+   "date": "2026-12-21T06:01:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+   "title": "Who are pundits' F1 driver and team boss of the year?",
+   "link": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+   "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-drivers-group_7436220.jpg?20261217234727",
+   "date": "2026-12-21T06:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
@@ -5481,28 +5504,6 @@
    "date": "2026-12-15T06:04:30.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
-   "title": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
-   "link": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
-   "summary": "Ferrari drivers Lewis Hamilton and Charles Leclerc will be \"shocked\" by Fred Vasseur's sudden departure from his role as team principal, according to Martin Brundle.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7433399.jpg?20261214214447",
-   "date": "2026-12-14T21:45:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
-   "title": "F1 star Liam Lawson makes stunning claim on Red Bull contract saga: 'Waiting for me to fail'",
-   "link": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
-   "summary": "Racing Bulls star Liam Lawson has claimed that his Red Bull contract saga left him feeling like they were waiting for him to fail so that they could replace him.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b03e858829f88fccf66c81cbc6802f470d09359c.jpg",
-   "date": "2026-12-14T21:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
