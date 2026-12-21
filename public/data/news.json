@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-21T06:18:08.650Z",
+ "updated": "2026-12-21T06:48:02.375Z",
  "failed": [
   "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
+   "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
+   "summary": "Jeremy Clarkson has slammed Lewis Hamilton following the F1 star's comments on the super-rich.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/98de2019942b74a77380a981ecd7f9035e1c9ccf.jpg",
+   "date": "2026-12-21T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
    "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
@@ -5491,17 +5501,6 @@
    "summary": "Formula 1 will begin a phased introduction of permanent stewards in 2027.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/02082612/fia-logo-bahrain-gp-penalty-120x120.jpg",
    "date": "2026-12-15T06:47:03.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
-   "title": "Lewis Hamilton’s blunt Christian Horner admission resurfaces amid Ferrari rumours",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
-   "summary": "Lewis Hamilton and Christian Horner spent many a year as rivals, but Ferrari now has a team principal vacancy.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14173547/christian-horner-lewis-hamilton-inset-planetf1-120x120.jpg",
-   "date": "2026-12-15T06:04:30.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
