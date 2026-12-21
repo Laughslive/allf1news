@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T19:17:46.319Z",
+ "updated": "2026-12-21T19:47:46.540Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/",
+   "title": "Komatsu to Ferrari: Haas F1 boss linked with shock Maranello move",
+   "link": "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/",
+   "summary": "Another day and another new name linked with the vacant team principal role at Ferrari, and this is one we definitely had not expected.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/21b6a5b38c351945b24e1760b3536f4004ff3ba5.jpg",
+   "date": "2026-12-21T19:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/mark-webber-helmut-marko-christian-horner-book",
    "title": "‘I never knew you were so sensitive’ – Tense Mark Webber and Helmut Marko exchange in Horner book claim",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T15:47:42.532Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094256/f1-news-today-lewis-hamilton-ferrari-mercedes-fred-vasseur-exit-maranello/",
-   "title": "Lewis Hamilton summoned to Ferrari as Mercedes release statement - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094256/f1-news-today-lewis-hamilton-ferrari-mercedes-fred-vasseur-exit-maranello/",
-   "summary": "Lewis Hamilton and Charles Leclerc made an appearance to address Ferrari employees just hours after Fred Vasseur departed as F1 team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61eb9e6da80ba0041d189e119736e9f44958f787.jpg",
-   "date": "2026-12-15T15:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
