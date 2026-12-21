@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-21T10:47:46.611Z",
+ "updated": "2026-12-21T11:17:47.125Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
+   "title": "The story behind 12 striking images from the 2026 season",
+   "link": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
+   "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/AOC%20feature%202/AOC%20Header.webp",
+   "date": "2026-12-21T11:17:46.820Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580487-wolff-warns-against-rushing-antonelli-into-f1s-pantheon.html",
+   "title": "Wolff warns against rushing Antonelli into F1’s pantheon",
+   "link": "https://f1i.com/news/580487-wolff-warns-against-rushing-antonelli-into-f1s-pantheon.html",
+   "summary": "Kimi Antonelli has already achieved what most Formula 1 drivers can only dream of, and he has done...",
+   "image": "https://f1i.com/wp-content/uploads/2026/10/XPB_1447627_1200px.jpg",
+   "date": "2026-12-21T10:47:58.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/21/max-verstappen-daytona-honour/",
+   "title": "Max Verstappen set to receive special honour during maiden Daytona 24 bow",
+   "link": "https://www.motorsportweek.com/2026/12/21/max-verstappen-daytona-honour/",
+   "summary": "According to one of his Daytona 24 Hour teammates, it will be \"the Max Verstappen show\"!",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Daytona-1-300x169.webp",
+   "date": "2026-12-21T10:46:24.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
    "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-15T10:06:48.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
-   "title": "Martin Brundle ignored by Christian Horner after text suggesting Ferrari move",
-   "link": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
-   "summary": "Martin Brundle reveals he was left on read by Christian Horner over a text about Ferrari.",
-   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1339163_hires.jpg?width=1200",
-   "date": "2026-12-15T10:05:29.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094251/f1-aston-martin-clash-honda-issues-adrian-newey-team-principal-change/",
-   "title": "Aston Martin 'clash' over Honda engine prompted Adrian Newey team principal change",
-   "link": "https://www.gpfans.com/en/f1-news/1094251/f1-aston-martin-clash-honda-issues-adrian-newey-team-principal-change/",
-   "summary": "Aston Martin's 2026 season has been so disastrous that it's difficult to pin the issues on just a single individual, but a new report has suggested that one man in particular may carry as least his share of blame.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bdaa5e4de43f8e5a9f20d8f247c196b19e53dfdc.jpg",
-   "date": "2026-12-15T09:56:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-press-conference-last",
-   "title": "Revealed: Fred Vasseur’s last press conference as Ferrari team principal",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-press-conference-last",
-   "summary": "Fred Vasseur resigned from his role on Monday.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15091400/fred-vasseur-ferrari-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
-   "date": "2026-12-15T09:50:12.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
