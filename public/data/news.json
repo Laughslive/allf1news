@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-21T10:17:43.883Z",
+ "updated": "2026-12-21T10:47:46.611Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
+   "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
+   "summary": "Jeremy Clarkson has slammed Lewis Hamilton following the F1 star's comments on the super-rich.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/98de2019942b74a77380a981ecd7f9035e1c9ccf.jpg",
+   "date": "2026-12-21T10:29:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+   "title": "Former F1 driver facing prison sentence over alleged luxury car fraud",
+   "link": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+   "summary": "Adrian Sutil has gone on trial in Germany over fraud and embezzlement charges, with prosecutors alleging financial losses of at least €48 million in connection with his luxury car business",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_725385_hires.jpg?width=1200",
+   "date": "2026-12-21T10:25:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094473/f1-honda-aston-martin-2027-upgrades-orihara/",
    "title": "Honda could accelerate Aston Martin F1 upgrades in major 2027 boost",
@@ -46,6 +68,17 @@
    "date": "2026-12-21T09:24:17.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580485-irvine-on-why-magnificent-verstappen-stands-alone-in-f1.html",
+   "title": "Irvine on why ‘magnificent’ Verstappen stands alone in F1",
+   "link": "https://f1i.com/news/580485-irvine-on-why-magnificent-verstappen-stands-alone-in-f1.html",
+   "summary": "For former Grand Prix driver Eddie Irvine, the 2026 Formula 1 standings – which officially crowned Mercedes prodigy...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1450472_1200px.jpg",
+   "date": "2026-12-21T09:21:08.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -110,17 +143,6 @@
    "summary": "Williams chief James Vowles has opened up on the Grove-based outfit's nightmare F1 season, revealing the exact moment he started to realise things were going wrong ahead of the campaign.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/3b402dcf5bfc72e1c4de3b52a8f1eff250dfcb00.jpg",
    "date": "2026-12-21T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
-   "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
-   "summary": "Jeremy Clarkson has slammed Lewis Hamilton following the F1 star's comments on the super-rich.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/98de2019942b74a77380a981ecd7f9035e1c9ccf.jpg",
-   "date": "2026-12-21T06:30:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
@@ -5480,28 +5502,6 @@
    "date": "2026-12-15T09:50:12.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/david-coulthard-hamilton-leclerc-ferrari-warning",
-   "title": "David Coulthard issues Ferrari warning after ‘horrible’ situation",
-   "link": "https://www.planetf1.com/news/david-coulthard-hamilton-leclerc-ferrari-warning",
-   "summary": "Ferrari's driver management was questionable at times in 2026.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/14161831/IMAGE-WITH-COLOUR-NEON-57-120x120.jpg",
-   "date": "2026-12-15T09:31:34.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
-   "title": "Martin Brundle delivers verdict on Fred Vasseur’s shock Ferrari exit",
-   "link": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
-   "summary": "Martin Brundle reacts to the news of Fred Vasseur's Ferrari resignation.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447828_hires.jpg?width=1200",
-   "date": "2026-12-15T09:18:01.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
