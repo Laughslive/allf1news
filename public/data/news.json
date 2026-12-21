@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-21T09:17:48.491Z",
+ "updated": "2026-12-21T09:47:47.140Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
+   "title": "Max Verstappen’s former race engineer had ‘given up all hope’ at 2021 Abu Dhabi GP",
+   "link": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
+   "summary": "Gianpiero Lambiase has admitted he had given up hope of Max Verstappen securing his maiden F1 world championship for much of the 2021 Abu Dhabi Grand Prix",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1126276_hires.jpg?width=1200",
+   "date": "2026-12-21T09:30:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
+   "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-21T09:24:52.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+   "link": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
+   "date": "2026-12-21T09:24:17.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/isack-hadjar-red-bull-doubts-max-verstappen-promotion",
    "title": "‘I’m not stupid’ – Isack Hadjar makes honest Red Bull promotion admission",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-15T09:01:05.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
-   "title": "Ferrari must involve Hamilton in decision over Vasseur replacement",
-   "link": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
-   "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154",
-   "date": "2026-12-15T09:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580300-browns-reflects-on-mclarens-rollercoaster-2026-campaign.html",
-   "title": "Browns reflects on McLaren’s rollercoaster 2026 campaign",
-   "link": "https://f1i.com/news/580300-browns-reflects-on-mclarens-rollercoaster-2026-campaign.html",
-   "summary": "Defending a championship double in 2026 was never going to be a straightforward affair for McLaren, especially when...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1452542_1200px.jpg",
-   "date": "2026-12-15T08:53:09.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094243/fred-vasseur-timeline-ferrari-rise-fall-team-principal-resignation/",
-   "title": "The Fred Vasseur project: The rise and fall of Ferrari's latest team principal failure",
-   "link": "https://www.gpfans.com/en/f1-news/1094243/fred-vasseur-timeline-ferrari-rise-fall-team-principal-resignation/",
-   "summary": "When Fred Vasseur arrived ahead of the 2023 campaign, he became the fourth Ferrari team principal tasked with bringing the Scuderia back to championship-winning ways.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/449e787f34f5d044f7c3fa83de403c22ec7b7e65.jpg",
-   "date": "2026-12-15T08:43:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
