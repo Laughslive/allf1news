@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-21T17:19:16.669Z",
+ "updated": "2026-12-21T17:47:45.945Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/",
+   "title": "Ferrari have a Christian Horner issue and there is nothing he can do about it",
+   "link": "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/",
+   "summary": "Christian Horner's chances of becoming Ferrari F1 team principal may already be damaged by factors well outside of his control.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b83ed21447c4ec36623bef1d25410feb8132e713.jpg",
+   "date": "2026-12-21T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/",
+   "title": "Nico Rosberg pinpoints key reason for Lewis Hamilton F1 revival in 2026",
+   "link": "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/",
+   "summary": "Nico Rosberg knows Lewis Hamilton inside-out, and believes that one specific reason saw him improve in 2026.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-2026-2-300x169.webp",
+   "date": "2026-12-21T17:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-15T14:59:24.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094275/f1-mclaren-boss-zak-brown-open-letter-papaya-family/",
-   "title": "McLaren boss pens emotive open letter to 'Papaya Family'",
-   "link": "https://www.gpfans.com/en/f1-news/1094275/f1-mclaren-boss-zak-brown-open-letter-papaya-family/",
-   "summary": "McLaren CEO Zak Brown has written an open letter to the team's fans at the end of a long 2026 season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/526d9af674fd78b585e54a6baefdc32d1c553903.jpg",
-   "date": "2026-12-15T14:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
-   "title": "Toto Wolff gifts surprise trophy to FIA president Mohammed Ben Sulayem at awards gala",
-   "link": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
-   "summary": "FIA president Mohammed Ben Sulayem received his own trophy from Mercedes boss Toto Wolff.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/4c007e84-60ce-0e8a-e8be-c7f49bf25b48.jpg?width=1200",
-   "date": "2026-12-15T14:45:20.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
