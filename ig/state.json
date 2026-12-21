@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
   "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/",
   "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
   "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
@@ -171,10 +172,24 @@
   "generic": 4,
   "redbull": 4,
   "mercedes": 3,
-  "cadillac": 2
+  "cadillac": 2,
+  "racingbulls": 1
  },
- "last_post": "20261220-1547",
+ "last_post": "20261220-1947",
  "posted_words": [
+  [
+   "battled",
+   "boss",
+   "bull",
+   "claims",
+   "insider",
+   "kept",
+   "lawson",
+   "liam",
+   "red",
+   "seat",
+   "team"
+  ],
   [
    "12th",
    "dilemma",
@@ -398,5 +413,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-20T20:48:05+00:00"
+ "last_post_time": "2026-12-21T00:48:07+00:00"
 }
