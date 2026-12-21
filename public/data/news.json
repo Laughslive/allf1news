@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-21T17:47:45.945Z",
+ "updated": "2026-12-21T18:17:47.678Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
+   "link": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team. The F1 Show’s review of the year, which was recorded…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s6/charles-leclerc-ferrari-lewis-a10884284-b704-2.jpg",
+   "date": "2026-12-21T18:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/21/david-tremayne-f1-interview-part-1/",
+   "title": "Paddock ‘agony aunt’ to F1 veteran: An interview with David Tremayne",
+   "link": "https://www.motorsportweek.com/2026/12/21/david-tremayne-f1-interview-part-1/",
+   "summary": "In the first part of a special interview with Motorsport Week, veteran Formula 1 journalist David Tremayne reveals his early exposure to the sport and some key advice to anyone wishing to follow his path As a motorsport…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/David-Tremayne-1-300x169.webp",
+   "date": "2026-12-21T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-cars-chassis-names",
+   "title": "F1 2027 cars: What name has each team given its chassis for the 2027 season?",
+   "link": "https://www.planetf1.com/news/f1-2027-cars-chassis-names",
+   "summary": "Several F1 2027 car chassis names have already been confirmed, as we look to the new year.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21162322/ferrari-front-wing-close-up-planetf1-120x120.jpg",
+   "date": "2026-12-21T17:48:19.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/",
    "title": "Ferrari have a Christian Horner issue and there is nothing he can do about it",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-15T15:03:33.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=R4rFolPz_sc",
-   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-   "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
-   "summary": "Alex Dunne proved that nothing is impossible on his way to the 2026 FIA Formula 2 Championship. It's all here, from daring overtakes to closely fought battles, the Alpine Academy Driver gave us plenty of fantastic…",
-   "image": "https://i3.ytimg.com/vi/R4rFolPz_sc/hqdefault.jpg",
-   "date": "2026-12-15T15:00:18.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-team-principal-massimo-rivola-charles-leclerc-quotes",
-   "title": "Ferrari team boss favourite told Charles Leclerc what he was missing in resurfaced quotes",
-   "link": "https://www.planetf1.com/news/ferrari-team-principal-massimo-rivola-charles-leclerc-quotes",
-   "summary": "Charles Leclerc knows one of the new Ferrari team principal candidates well.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15134249/charles-leclerc-massimo-rivola-120x120.jpg",
-   "date": "2026-12-15T14:59:52.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
-   "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
-   "link": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
-   "summary": "Lewis Hamilton has paid an emotional tribute to outgoing Ferrari team principal Fred Vasseur, saying his career would not have been the same without him.",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0614%2Fr1673029_1296x729_16%2D9.jpg",
-   "date": "2026-12-15T14:59:24.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
