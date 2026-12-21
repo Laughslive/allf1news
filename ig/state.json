@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+  "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
   "https://f1i.com/news/580506-aston-martin-turns-to-honda-insider-as-cowell-exits-silverstone.html",
   "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -177,15 +180,22 @@
  "rotation": {
   "ferrari": 11,
   "mclaren": 2,
-  "generic": 4,
+  "generic": 5,
   "redbull": 4,
   "mercedes": 3,
   "cadillac": 2,
   "racingbulls": 1,
   "aston": 1
  },
- "last_post": "20261221-1148",
+ "last_post": "20261221-1548",
  "posted_words": [
+  [
+   "2026",
+   "best",
+   "liveries",
+   "season",
+   "special"
+  ],
   [
    "aston",
    "cowell",
@@ -443,5 +453,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-21T16:48:28+00:00"
+ "last_post_time": "2026-12-21T20:48:25+00:00"
 }
