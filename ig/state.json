@@ -1,5 +1,10 @@
 {
  "posted": [
+  "https://f1i.com/news/580506-aston-martin-turns-to-honda-insider-as-cowell-exits-silverstone.html",
+  "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
+  "https://www.planetf1.com/news/aston-martin-massive-failure-f1-2026-bernie-collins",
   "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
   "https://www.gpfans.com/en/f1-news/1094457/jeremy-clarkson-rips-f1-star-lewis-hamilton-controversial-comments/",
   "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
@@ -176,10 +181,21 @@
   "redbull": 4,
   "mercedes": 3,
   "cadillac": 2,
-  "racingbulls": 1
+  "racingbulls": 1,
+  "aston": 1
  },
- "last_post": "20261221-0748",
+ "last_post": "20261221-1148",
  "posted_words": [
+  [
+   "aston",
+   "cowell",
+   "engineer",
+   "former",
+   "honda",
+   "joins",
+   "leaves",
+   "martin"
+  ],
   [
    "attack",
    "clarkson",
@@ -427,5 +443,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-21T12:48:16+00:00"
+ "last_post_time": "2026-12-21T16:48:28+00:00"
 }

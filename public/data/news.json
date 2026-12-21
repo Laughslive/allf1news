@@ -1,10 +1,64 @@
 {
- "updated": "2026-12-21T16:18:00.115Z",
+ "updated": "2026-12-21T16:48:15.612Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+   "title": "Cadillac’s best and worst moments from 2026",
+   "link": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Cadillac/TEAM%20PREVIEWSHALF%20TERM%20REPORTS%20V1%20(36).webp",
+   "date": "2026-12-21T16:48:15.585Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+   "title": "The best special liveries of the 2026 F1 season",
+   "link": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+   "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/Haas%201%20liveries.webp",
+   "date": "2026-12-21T16:48:15.585Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094511/aston-martin-f1-david-george-honda-andy-cowell-exit/",
+   "title": "Aston Martin recruit key Honda ally as major exit announced",
+   "link": "https://www.gpfans.com/en/f1-news/1094511/aston-martin-f1-david-george-honda-andy-cowell-exit/",
+   "summary": "Aston Martin have made two major moves in a bid to shore up their troubled F1 power unit partnership with Honda.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/87b17f54d85a095c184842b0dfc607ed3a55bdcf.jpg",
+   "date": "2026-12-21T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/charles-leclerc-dispels-popular-f1-myth-parenthood",
+   "title": "Charles Leclerc dispels popular F1 myth after huge life change",
+   "link": "https://www.planetf1.com/news/charles-leclerc-dispels-popular-f1-myth-parenthood",
+   "summary": "Charles Leclerc, a new father, was asked the age-old question of Formula 1 and parenthood.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21142657/charles-leclerc-pit-lane-exit-planetf1-120x120.jpg",
+   "date": "2026-12-21T16:31:32.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
+   "title": "Max Verstappen explains why new F1 race engineer doesn’t need to replicate Gianpiero Lambiase",
+   "link": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
+   "summary": "Max Verstappen has outlined his expectations for new race engineer Tom Hart as he prepares for life without Gianpiero Lambiase at Red Bull",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1446677_hires.jpg?width=1200",
+   "date": "2026-12-21T16:20:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/21/hadjar-verstappen-red-bull-f1/",
    "title": "Isack Hadjar makes ‘not stupid’ assessment of his maiden F1 season with Red Bull",
@@ -5448,61 +5502,6 @@
    "date": "2026-12-15T14:13:12.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580313-stroll-addresses-ocons-rumored-aston-martin-move.html",
-   "title": "Stroll addresses Ocon’s rumored Aston Martin move",
-   "link": "https://f1i.com/news/580313-stroll-addresses-ocons-rumored-aston-martin-move.html",
-   "summary": "Lance Stroll isn’t ruling out a potential reunion with his longtime friend Esteban Ocon at Aston Martin, though...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1404347_1200px.jpg",
-   "date": "2026-12-15T14:11:10.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/",
-   "title": "Social media: Hamilton pays tribute to Vasseur after his Ferrari exit | Brief",
-   "link": "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/",
-   "summary": "'My story wouldn't look the same without him': Hamilton on Vasseur",
-   "image": "https://www.racefans.net/wp-content/uploads/2025/03/racefansdotnet-24-03-22-04-07-00-3-250322_R02_CHINA_DP_EA019729_2326045b-c22d-4e75-9e19-d1713d584c32.jpg",
-   "date": "2026-12-15T14:09:48.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
-   "link": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
-   "date": "2026-12-15T14:00:10.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
-   "title": "Hamilton releases statement after Vasseur exit at Ferrari",
-   "link": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
-   "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ferrari-lewis-hamilton_7433769.jpg?20261215140751",
-   "date": "2026-12-15T13:57:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
-   "title": "Lewis Hamilton breaks silence on Fred Vasseur’s Ferrari resignation",
-   "link": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
-   "summary": "Lewis Hamilton responds in the wake of Fred Vasseur's shock exit from Ferrari.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460255_hires.jpg?width=1200",
-   "date": "2026-12-15T13:55:13.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
