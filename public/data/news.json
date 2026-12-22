@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-22T09:17:49.194Z",
+ "updated": "2026-12-22T09:47:46.087Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/",
+   "title": "Jeremy Clarkson criticises Lewis Hamilton for ‘weird view of the world’",
+   "link": "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/",
+   "summary": "Jeremy Clarkson has criticised seven-time F1 world champion Lewis Hamilton for having what he believes is a \"weird view of the world\". The post Jeremy Clarkson criticises Lewis Hamilton for ‘weird view of the world’…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jeremy-Clarkson-300x169.webp",
+   "date": "2026-12-22T09:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+   "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg",
+   "date": "2026-12-22T09:25:53.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Miami was the first sign Piastri needed driving style change",
+   "link": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9wGvDY/s6/oscar-piastri-mclaren.jpg",
+   "date": "2026-12-22T09:25:32.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-versus-charles-leclerc-ferrari-rivalry",
+   "title": "Lewis Hamilton vs Charles Leclerc: Has Rosberg found Ferrari’s solution?",
+   "link": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-versus-charles-leclerc-ferrari-rivalry",
+   "summary": "Nico Rosberg has found it \"very entertaining\" to watch the Lewis Hamilton and Charles Leclerc dynamic at Ferrari.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20114529/lewis-hamilton-charles-leclerc-ferrari-abu-dhabi-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-22T09:17:27.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580513-ferrari-boss-spells-out-what-the-scuderia-must-fix-to-win-again.html",
+   "title": "Ferrari boss spells out what the Scuderia must fix to win again",
+   "link": "https://f1i.com/news/580513-ferrari-boss-spells-out-what-the-scuderia-must-fix-to-win-again.html",
+   "summary": "Ferrari's next chapter in Formula 1 will require more than a change of command, insists interim team principal...",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1434084_1200px.jpg",
+   "date": "2026-12-22T09:11:08.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
    "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
@@ -5447,61 +5502,6 @@
    "date": "2026-12-15T17:17:49.048Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/ferrari-f1-team-principal-contender/",
-   "title": "Surprise contender emerges as favourite for Ferrari F1 hot seat",
-   "link": "https://www.motorsportweek.com/2026/12/15/ferrari-f1-team-principal-contender/",
-   "summary": "Several names have already been touted to replace Fred Vasseur at Ferrari, and now one appears to be the clear favourite. The post Surprise contender emerges as favourite for Ferrari F1 hot seat appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-F1--300x169.webp",
-   "date": "2026-12-15T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Ferrari drivers react to Vasseur's exit",
-   "link": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg",
-   "date": "2026-12-15T16:59:28.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
-   "title": "Charles Leclerc releases statement after Fred Vasseur leaves Ferrari",
-   "link": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
-   "summary": "Charles Leclerc issues statement in the wake of Fred Vasseur's Ferrari exit.",
-   "image": "https://www.crash.net/sites/default/files/2026-09/xpb_1428728_hires.jpg?width=1200",
-   "date": "2026-12-15T16:57:18.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
-   "date": "2026-12-15T16:57:11.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
-   "link": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-   "date": "2026-12-15T16:42:19.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
