@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T08:17:47.686Z",
+ "updated": "2026-12-22T08:47:46.315Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094518/f1-lewis-hamilton-elon-musk-joe-rogan-billionaire-world-hunger-comments/",
+   "title": "Lewis Hamilton brutally called out by Joe Rogan over Elon Musk criticism: 'Shut the f*** up, dude!'",
+   "link": "https://www.gpfans.com/en/f1-news/1094518/f1-lewis-hamilton-elon-musk-joe-rogan-billionaire-world-hunger-comments/",
+   "summary": "Lewis Hamilton has been told to stick to his F1 day job by Joe Rogan following his recent criticisms seemingly directed at Elon Musk.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f60cfeb408b901eea2f7371791804a324813b111.jpg",
+   "date": "2026-12-22T08:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/adrian-newey-christian-horner-red-bull-to-aston-martin",
    "title": "Inside Adrian Newey’s Red Bull exit: Horner ‘blindsided’, Eddie Jordan bombshell, Aston Martin press conference",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T16:40:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren reveals Gianpiero Lambiase’s start date",
-   "link": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg",
-   "date": "2026-12-15T16:38:48.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
