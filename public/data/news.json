@@ -1,9 +1,44 @@
 {
- "updated": "2026-12-22T06:47:44.867Z",
+ "updated": "2026-12-22T07:18:06.642Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-priority",
+   "title": "Lewis Hamilton names top Ferrari SF-27 ‘priority’ for F1 2027 season",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-priority",
+   "summary": "Project 679 will be officially launched on February 17.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21110837/lewis-hamilton-ferrari-sf-26-f1-2026-abu-dhabi-grand-prix-120x120.jpg",
+   "date": "2026-12-22T07:14:12.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094520/f1-ferrari-two-team-principals-fred-vasseur-massimo-rivola-antonello-coletta/",
+   "title": "Ferrari plot 'TWO F1 team boss' idea as replacement for Fred Vasseur takes big twist",
+   "link": "https://www.gpfans.com/en/f1-news/1094520/f1-ferrari-two-team-principals-fred-vasseur-massimo-rivola-antonello-coletta/",
+   "summary": "Ferrari are reportedly considering having two Ferrari F1 team bosses to replace the departed Fred Vasseur.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8393b44987ee6d600a71642a202e57dbc68e2cf2.jpg",
+   "date": "2026-12-22T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/motogp-unveils-new-2027-timetable-to-avoid-f1-clashes/",
+   "title": "MotoGP unveils new 2027 timetable to avoid F1 clashes",
+   "link": "https://www.motorsportweek.com/2026/12/22/motogp-unveils-new-2027-timetable-to-avoid-f1-clashes/",
+   "summary": "With Liberty Media now owning both MotoGP and Formula 1, the 2027 premier-class weekend schedule has been revised to keep the two championships from overlapping. The post MotoGP unveils new 2027 timetable to avoid F1…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/2025_12_GP_Germany_18549-300x169.jpg",
+   "date": "2026-12-22T07:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
    "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
@@ -5469,39 +5504,6 @@
    "date": "2026-12-15T16:28:58.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
-   "title": "McLaren reveals start date for Gianpiero Lambiase as Red Bull reshapes racing structure",
-   "link": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
-   "summary": "McLaren has revealed when Gianpiero Lambiase will join the team, as Red Bull reshapes its racing structure.",
-   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1431348_hires.jpg?width=1200",
-   "date": "2026-12-15T16:23:18.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/",
-   "title": "Spotlight: Lambiase to join McLaren in July, reporting to Stella | Brief",
-   "link": "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/",
-   "summary": "Hart to be Verstappen's engineer, Lambiase to join McLaren in July",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-12-20-31-2-SI202610110435.jpg",
-   "date": "2026-12-15T16:21:26.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094292/red-bull-announce-gianpiero-lambiase-exit-max-verstappen-new-race-engineer-confirmed/",
-   "title": "Red Bull announce Gianpiero Lambiase exit as Max Verstappen's new race engineer confirmed",
-   "link": "https://www.gpfans.com/en/f1-news/1094292/red-bull-announce-gianpiero-lambiase-exit-max-verstappen-new-race-engineer-confirmed/",
-   "summary": "Red Bull Racing have announced that Gianpiero Lambiase has now left the team, with Tom McCullough replacing him as Head of Racing, and Tom Hart confirmed as Max Verstappen's new race engineer.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/136d394a338b2df5b41483bbaeab0a265ea52a7b.jpg",
-   "date": "2026-12-15T16:18:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
