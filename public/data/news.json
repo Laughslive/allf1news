@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-22T07:18:06.642Z",
+ "updated": "2026-12-22T07:47:50.253Z",
  "failed": [
   "The Race",
-  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/",
+   "title": "Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1",
+   "link": "https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/",
+   "summary": "RaceFans readers rated every grand prix during 2026 but none of them received high enough scores to rank among the top 100 races.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-14-10-32-48-6-M629071_Motorsport__FIA_F1_Grand_Prix_of_Spain__Formula_1_2026.jpg",
+   "date": "2026-12-22T07:15:42.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-priority",
    "title": "Lewis Hamilton names top Ferrari SF-27 ‘priority’ for F1 2027 season",
@@ -5493,17 +5503,6 @@
    "date": "2026-12-15T16:29:32.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/red-bull-gianpiero-lambiase-replacement-start-dates",
-   "title": "GianPiero Lambiase McLaren start date revealed after Red Bull announcement",
-   "link": "https://www.planetf1.com/news/red-bull-gianpiero-lambiase-replacement-start-dates",
-   "summary": "GianPiero Lambiase has officially left Red Bull, with two replacements for his combined role.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/08/11152117/gianpiero-lambiase-red-bull-f1-2026-miami-grand-prix-120x120.jpg",
-   "date": "2026-12-15T16:28:58.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
