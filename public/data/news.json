@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T10:47:44.487Z",
+ "updated": "2026-12-22T11:17:45.445Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
+   "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
+   "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
+   "summary": "Dale Earnhardt Jr. believes Max Verstappen's Daytona 24 Hours entry could be the biggest for the event since his legendary father's appearance in 2001",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200",
+   "date": "2026-12-22T11:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
    "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T17:50:24.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580326-williams-announces-2027-livery-launch-date-for-fw50.html",
-   "title": "Williams announces 2027 livery launch date for FW50",
-   "link": "https://f1i.com/news/580326-williams-announces-2027-livery-launch-date-for-fw50.html",
-   "summary": "Williams may have spent the 2026 Formula 1 season lingering near the back of the grid – scraping...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1458995_1200px.jpg",
-   "date": "2026-12-15T17:49:58.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
