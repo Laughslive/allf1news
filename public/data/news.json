@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T20:17:45.159Z",
+ "updated": "2026-12-22T20:48:10.389Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094563/f1-geely-lotus-fia-talks-12-teams-2030-mohammed-ben-sulayem/",
+   "title": "Lotus could make sensational F1 return as 12th team tipped to join grid",
+   "link": "https://www.gpfans.com/en/f1-news/1094563/f1-geely-lotus-fia-talks-12-teams-2030-mohammed-ben-sulayem/",
+   "summary": "There could be a shock entrant on the card to become F1's 12th team, and potentially with it the return of an iconic brand to the grid.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/9b2e316a285c17d51044200fc993ecd29b81845b.jpg",
+   "date": "2026-12-22T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan",
    "title": "Jack Doohan reveals next racing move as 2027 plan confirmed",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-16T11:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
-   "title": "Charles Leclerc breaks silence on Fred Vasseur’s Ferrari departure in emotional social media post",
-   "link": "https://www.planetf1.com/news/charles-leclerc-fred-vasseur-ferrari-departure",
-   "summary": "Charles Leclerc has responded to Fred Vasseur's Ferrari departure.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16095437/charles-leclerc-fred-vasseur-monza-planetf1-120x120.jpg",
-   "date": "2026-12-16T10:44:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
