@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-22T11:17:45.445Z",
+ "updated": "2026-12-22T11:37:56.334Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/",
+   "title": "Ferrari timeline for Fred Vasseur replacement decision outlined as FIA rule delays process",
+   "link": "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/",
+   "summary": "Ferrari need a new team principal but the bad news for those of you who want this sorted by Christmas, it's probably not by happening then.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
+   "date": "2026-12-22T11:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=lMZk4Clv6RU",
+   "title": "The Story Of The 2026 F2 Season!",
+   "link": "https://www.youtube.com/watch?v=lMZk4Clv6RU",
+   "summary": "From the opening laps in Melbourne to the final chequered flag at Yas Marina, follow the twists and turns of the 2026 title fight as FIA Formula 2 celebrated its tenth season! For more F1® videos, visit…",
+   "image": "https://i1.ytimg.com/vi/lMZk4Clv6RU/hqdefault.jpg",
+   "date": "2026-12-22T11:00:04.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
    "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-15T18:29:03.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580334-merci-fred-leclerc-reflects-on-very-special-role-played-by-vasseur.html",
-   "title": "'Merci Fred': Leclerc reflects on ‘very special role’ played by Vasseur",
-   "link": "https://f1i.com/news/580334-merci-fred-leclerc-reflects-on-very-special-role-played-by-vasseur.html",
-   "summary": "Following Lewis Hamilton’s social media tribute earlier on Tuesday, Charles Leclerc has released a statement of his own... The post 'Merci Fred': Leclerc reflects on ‘very special role’ played by Vasseur appeared first…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_958364_1200px.jpg",
-   "date": "2026-12-15T18:21:01.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-resignation-martin-brundle",
-   "title": "Brundle reacts to Fred Vasseur Ferrari exit as Hamilton-Leclerc dynamic addressed",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-resignation-martin-brundle",
-   "summary": "Martin Brundle has had his say as Fred Vasseur exits as Ferrari team principal.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100605/fred-vasseur-ferrari-drink-logo-planetf1-120x120.jpg",
-   "date": "2026-12-15T17:50:24.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
