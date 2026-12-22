@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-22T18:47:48.847Z",
+ "updated": "2026-12-22T19:17:47.593Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/liam-lawson-red-bull-christian-horner-uncomfortable",
+   "title": "Liam Lawson ‘shouldn’t have been promoted in the first place’ in ‘uncomfortable’ Horner claim",
+   "link": "https://www.planetf1.com/news/liam-lawson-red-bull-christian-horner-uncomfortable",
+   "summary": "\"The pressure on Liam was unfair.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22092804/liam-lawson-christian-horner-red-bull-f1-2026-chinese-grand-prix-2025-shanghai-120x120.jpg",
+   "date": "2026-12-22T19:04:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/nxRhU9Nw-Zc",
+   "title": "The distances covered by F1 teams in 2026! 🏁💨",
+   "link": "https://www.youtube.com/shorts/nxRhU9Nw-Zc",
+   "summary": "Who drove the furthest over the course of the 2026 Formula 1 season? For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
+   "image": "https://i3.ytimg.com/vi/nxRhU9Nw-Zc/hqdefault.jpg",
+   "date": "2026-12-22T19:00:38.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+   "link": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen revealed one Imola…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg",
+   "date": "2026-12-22T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/motorsport-week-team-f1-driver-and-moments-2026/",
+   "title": "The Motorsport Week team’s F1 driver and moments of 2026",
+   "link": "https://www.motorsportweek.com/2026/12/22/motorsport-week-team-f1-driver-and-moments-2026/",
+   "summary": "The Motorsport Week Formula 1 writing staff has spoken: This is their picks for the best driver, and standout moment, of the 2026 season! The post The Motorsport Week team’s F1 driver and moments of 2026 appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/MW-F1-2026--300x169.webp",
+   "date": "2026-12-22T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094554/f1-adrian-sutil-nico-hulkenberg-alleged-fraud-trial-bugatti-veyron/",
    "title": "F1 star reportedly left without €1.75m Bugatti after alleged fraud",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-16T10:21:57.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
-   "title": "Leclerc pays tribute to Vasseur following resignation",
-   "link": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
-   "summary": "Responding to the news that Fred Vasseur has left his role as Team Principal of Ferrari, Charles Leclerc has thanked him for their personal and professional relationship.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Azerbaijan/GettyImages-2293764687.webp",
-   "date": "2026-12-16T10:17:41.497Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/",
-   "title": "Red Bull unveils new ‘racing structure’ after Gianpiero Lambiase exit",
-   "link": "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/",
-   "summary": "With Gianpiero Lambiase formally exiting Red Bull, it has a new line-up to herald a new era. Red Bull Racing has formally announced the departure of Max Verstappen’s race engineer Gianpiero Lambiase ahead of his move to…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Red-Bull-paddock-Bahrain-F1--300x169.webp",
-   "date": "2026-12-16T10:15:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
-   "title": "The RACER Mailbag, December 16",
-   "link": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
-   "summary": "Penske’s December surprise, an alternate oval racing formula and which drivers are data-phobic among topics in the RACER Mailbag this week.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt8cc46d79cf750ebb/67d4400c34c6be3ff1adb6ee/mailbag.jpg?environment=live",
-   "date": "2026-12-16T10:00:00.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094276/ferrari-boss-john-elkann-demand-employees-message-fred-vasseur-shock-exit/",
-   "title": "Ferrari boss issues demand to employees after shock Fred Vasseur exit",
-   "link": "https://www.gpfans.com/en/f1-news/1094276/ferrari-boss-john-elkann-demand-employees-message-fred-vasseur-shock-exit/",
-   "summary": "Ferrari chairman John Elkann has demanded that the team turn their passion into results following Fred Vasseur's shock exit this week.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/89d9d03791785ba58b0e85505d91bdc78953fb15.png",
-   "date": "2026-12-16T09:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
