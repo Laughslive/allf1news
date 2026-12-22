@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-22T10:17:47.458Z",
+ "updated": "2026-12-22T10:47:44.487Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
+   "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
+   "summary": "Christian Horner's hopes of returning to F1 as team principal at Ferrari face a major threat after the Scuderia held talks with a top target.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
+   "date": "2026-12-22T10:36:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580518-why-hadjar-finally-knows-where-he-stands-against-verstappen.html",
+   "title": "Why Hadjar finally knows where he stands against Verstappen",
+   "link": "https://f1i.com/news/580518-why-hadjar-finally-knows-where-he-stands-against-verstappen.html",
+   "summary": "For years, the garage across from Max Verstappen has been Formula 1’s ultimate career shredder. Promoted out of...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460014_1200px.jpg",
+   "date": "2026-12-22T10:34:47.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/liam-lawson-sets-sight-on-future-daytona-24-hours-entry/",
+   "title": "Liam Lawson sets sight on future Daytona 24 Hours entry",
+   "link": "https://www.motorsportweek.com/2026/12/22/liam-lawson-sets-sight-on-future-daytona-24-hours-entry/",
+   "summary": "Liam Lawson has revealed his plans to race outside F1, with the famous Daytona 24 Hours at the top of his wishlist.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Liam-Lawson-F1-Abu-Dhabi-GP-2-300x169.webp",
+   "date": "2026-12-22T10:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-partnership-almost-never-happened",
+   "title": "How Max Verstappen and GP Lambiase partnership almost never happened",
+   "link": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-partnership-almost-never-happened",
+   "summary": "Max Verstappen and GP Lambiase almost never happened as a partnership, according to the engineer...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21170321/3G9DJBK-1-120x120.jpg",
+   "date": "2026-12-22T10:27:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
    "title": "How the pecking order changed throughout 2026",
@@ -178,17 +222,6 @@
    "date": "2026-12-22T07:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
-   "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
-   "summary": "Christian Horner's hopes of returning to F1 as team principal at Ferrari face a major threat after the Scuderia held talks with a top target.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
-   "date": "2026-12-22T06:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5469,39 +5502,6 @@
    "date": "2026-12-15T17:49:58.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
-   "title": "Which drivers made the overall 2026 Power Rankings list?",
-   "link": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
-   "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the…",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Power%20Rankings%202026/Power%20Rankings%20Hero%20Image%202026%20DISPLAY.webp",
-   "date": "2026-12-15T17:47:46.427Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094289/lewis-hamilton-statement-fred-vasseur-ferrari-departure/",
-   "title": "Lewis Hamilton issues statement on Fred Vasseur following Ferrari departure",
-   "link": "https://www.gpfans.com/en/f1-news/1094289/lewis-hamilton-statement-fred-vasseur-ferrari-departure/",
-   "summary": "Seven-time F1 world champion Lewis Hamilton has issued a heartfelt statement on his former Ferrari boss Fred Vasseur following his surprise exit from the team this week.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c921df1ca932124a4ea5eafc7262161c8173b18d.jpg",
-   "date": "2026-12-15T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss",
-   "title": "Verstappen race engineer Lambiase to join McLaren in July",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss",
-   "summary": "McLaren reach a deal with Red Bull for Max Verstappen's former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c2/live/90626e00-f8a8-11f1-94a5-a7bbb50a8a75.jpg",
-   "date": "2026-12-15T17:35:05.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
