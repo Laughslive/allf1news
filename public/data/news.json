@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T16:48:01.964Z",
+ "updated": "2026-12-22T17:19:15.789Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/",
+   "title": "Fernando Alonso drops major F1 retirement hint",
+   "link": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/",
+   "summary": "Fernando Alonso has dropped his biggest hint yet as to when he will retire from F1 following a disastrous 2026 season for Aston Martin. The post Fernando Alonso drops major F1 retirement hint appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fernando-Alonso-F1-Abu-Dhabi-GP-300x169.webp",
+   "date": "2026-12-22T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
    "title": "Our writers on the best drivers and stories from 2026",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-16T09:28:08.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580338-coulthard-picks-wildcard-candidiate-for-ferraris-vacant-seat.html",
-   "title": "Coulthard picks wildcard candidiate for Ferrari’s vacant seat",
-   "link": "https://f1i.com/news/580338-coulthard-picks-wildcard-candidiate-for-ferraris-vacant-seat.html",
-   "summary": "As pundits chime in on Ferrari’s drama, David Coulthard has added a surprising name to the list of...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1266790_1200px.jpg",
-   "date": "2026-12-16T09:21:45.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
