@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-22T00:48:44.049Z",
+ "updated": "2026-12-22T06:17:54.787Z",
  "failed": [
   "The Race",
-  "RaceFans"
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/f1-greatest-teams-ranked-ferrari-mclaren-mercedes",
+   "title": "No Lotus, no Brabham: F1’s 10 greatest teams ranked",
+   "link": "https://www.planetf1.com/features/f1-greatest-teams-ranked-ferrari-mclaren-mercedes",
+   "summary": "We've ranked the 10 greatest F1 teams of all time.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20120220/best-f1-team-ever-mclaren-senna-prost-120x120.jpg",
+   "date": "2026-12-22T06:02:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
    "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-15T16:17:41.949Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/williams-50th-f1-anniversary-details/",
-   "title": "Williams reveals key detail in plans for 50th F1 anniversary celebrations",
-   "link": "https://www.motorsportweek.com/2026/12/15/williams-50th-f1-anniversary-details/",
-   "summary": "Williams will mark half-a-century in Formula 1 with a series of special events, starting in February.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Williams-celebration-300x169.webp",
-   "date": "2026-12-15T16:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
