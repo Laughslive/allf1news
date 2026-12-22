@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-22T17:47:46.345Z",
+ "updated": "2026-12-22T18:17:45.275Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/aston-martin-sky-f1-ferrari-announcement",
+   "title": "Verstappen crowned best driver, Mercedes the best team, further Aston Martin changes – roundup",
+   "link": "https://www.planetf1.com/news/aston-martin-sky-f1-ferrari-announcement",
+   "summary": "Tuesday's fast-paced F1 news wrap is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22124852/max-verstappen-red-bull-f1-2026-dutch-grand-prix-2023-podium-120x120.jpg",
+   "date": "2026-12-22T18:07:54.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/gianpiero-lambiase-reveals-how-max-verstappen-partnership-almost-didnt-happen/",
+   "title": "Gianpiero Lambiase reveals how Max Verstappen partnership almost didn’t happen",
+   "link": "https://www.motorsportweek.com/2026/12/22/gianpiero-lambiase-reveals-how-max-verstappen-partnership-almost-didnt-happen/",
+   "summary": "Gianpiero Lambiase has revealed how his famed F1 partnership with Max Verstappen almost didn't happen, with the Dutchman being the cause. The post Gianpiero Lambiase reveals how Max Verstappen partnership almost didn’t…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Gianpiero-Lambiase-Max-Verstappen-2026-F1-departure--300x169.webp",
+   "date": "2026-12-22T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/",
    "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T09:52:37.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
-   "title": "Lewis Hamilton Ferrari contract control detail spilled by Martin Brundle",
-   "link": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
-   "summary": "A key detail about Lewis Hamilton's Ferrari contract has been revealed by Martin Brundle.",
-   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1444166_hires.jpg?width=1200",
-   "date": "2026-12-16T09:49:46.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
-   "title": "Cadillac loses two senior figures as major F1 restructure continues",
-   "link": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
-   "summary": "Two of Cadillac's key appointments ahead of their Formula 1 debut have departed the team as Marcin Budkowski continues to reshape the American outfit ahead of 2027",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459790_hires.jpg?width=1200",
-   "date": "2026-12-16T09:45:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
