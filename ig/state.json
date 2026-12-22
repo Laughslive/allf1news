@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
   "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
   "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
@@ -180,15 +181,26 @@
  "rotation": {
   "ferrari": 11,
   "mclaren": 2,
-  "generic": 5,
+  "generic": 6,
   "redbull": 4,
   "mercedes": 3,
   "cadillac": 2,
   "racingbulls": 1,
   "aston": 1
  },
- "last_post": "20261221-1548",
+ "last_post": "20261221-1948",
  "posted_words": [
+  [
+   "2027",
+   "champion",
+   "full",
+   "jacques",
+   "racing",
+   "seat",
+   "secures",
+   "time",
+   "villeneuve"
+  ],
   [
    "2026",
    "best",
@@ -453,5 +465,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-21T20:48:25+00:00"
+ "last_post_time": "2026-12-22T00:48:53+00:00"
 }
