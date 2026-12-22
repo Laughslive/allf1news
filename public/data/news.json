@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T12:17:45.976Z",
+ "updated": "2026-12-22T12:48:11.176Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
+   "title": "Alonso’s Aston Martin Dakar beast breaks cover",
+   "link": "https://f1i.com/images/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
+   "summary": "From the pixels of Call of Duty: Modern Warfare 4 straight to the dunes of Morocco – Aston...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-aston-dakar.jpg",
+   "date": "2026-12-22T12:26:44.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/christian-horner-ferrari-team-principal-debate",
    "title": "The big question Ferrari must answer before considering Christian Horner",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T19:13:36.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/lewis-hamilton-charles-leclerc-vasseur-ferrari-f1-exit/",
-   "title": "Bernie Ecclestone makes bold Ferrari F1 claim amid Fred Vasseur departure",
-   "link": "https://www.motorsportweek.com/2026/12/15/lewis-hamilton-charles-leclerc-vasseur-ferrari-f1-exit/",
-   "summary": "Ex-F1 boss Bernie Ecclestone has claimed Lewis Hamilton and Charles Leclerc 'got rid of' Fred Vasseur at Ferrari. The post Bernie Ecclestone makes bold Ferrari F1 claim amid Fred Vasseur departure appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/01/Lewis-Hamilton-Fred-Vasseur-Charles-Leclerc-300x169.webp",
-   "date": "2026-12-15T19:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]

@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
   "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
@@ -180,7 +182,7 @@
  ],
  "rotation": {
   "ferrari": 11,
-  "mclaren": 2,
+  "mclaren": 3,
   "generic": 6,
   "redbull": 4,
   "mercedes": 3,
@@ -188,8 +190,20 @@
   "racingbulls": 1,
   "aston": 1
  },
- "last_post": "20261221-1948",
+ "last_post": "20261222-0748",
  "posted_words": [
+  [
+   "2026",
+   "change",
+   "driving",
+   "first",
+   "miami",
+   "needed",
+   "piastri",
+   "sign",
+   "style",
+   "why"
+  ],
   [
    "2027",
    "champion",
@@ -465,5 +479,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-22T00:48:53+00:00"
+ "last_post_time": "2026-12-22T12:48:20+00:00"
 }
