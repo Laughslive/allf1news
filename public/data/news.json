@@ -1,16 +1,37 @@
 {
- "updated": "2026-12-22T06:17:54.787Z",
+ "updated": "2026-12-22T06:47:44.867Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
   {
+   "id": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
+   "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/",
+   "summary": "Christian Horner's hopes of returning to F1 as team principal at Ferrari face a major threat after the Scuderia held talks with a top target.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
+   "date": "2026-12-22T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+   "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
+   "link": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+   "summary": "Some of the sport's greatest names didn't make the cut.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100637/max-verstappen-f1-greatest-driver-120x120.jpg",
+   "date": "2026-12-22T06:23:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.planetf1.com/features/f1-greatest-teams-ranked-ferrari-mclaren-mercedes",
-   "title": "No Lotus, no Brabham: F1’s 10 greatest teams ranked",
+   "title": "F1’s greatest teams ranked: Mercedes crowned ahead of Schumacher-era Ferrari",
    "link": "https://www.planetf1.com/features/f1-greatest-teams-ranked-ferrari-mclaren-mercedes",
    "summary": "We've ranked the 10 greatest F1 teams of all time.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20120220/best-f1-team-ever-mclaren-senna-prost-120x120.jpg",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22062926/lewis-hamilton-mercedes-f1-2026-italian-grand-prix-2018-monza-original-120x120.jpg",
    "date": "2026-12-22T06:02:06.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
@@ -762,17 +783,6 @@
    "date": "2026-12-21T07:14:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
-   "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
-   "link": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
-   "summary": "Some of the sport's greatest names didn't make the cut.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100637/max-verstappen-f1-greatest-driver-120x120.jpg",
-   "date": "2026-12-21T06:01:48.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -5492,17 +5502,6 @@
    "date": "2026-12-15T16:18:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-   "title": "Red Bull confirm departure of Lambiase as new structure announced",
-   "link": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-   "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Practice/2298164615.webp",
-   "date": "2026-12-15T16:17:41.949Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
