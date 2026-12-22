@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T13:47:46.748Z",
+ "updated": "2026-12-22T14:17:48.145Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/cadillac-former-f1-engine-base-reports/",
+   "title": "Cadillac seeks out former major F1 base as new engine facility – reports",
+   "link": "https://www.motorsportweek.com/2026/12/22/cadillac-former-f1-engine-base-reports/",
+   "summary": "Cadillac has opened its new power unit facility in the United States, but could a former engine base in Europe be another key element in its progress? The post Cadillac seeks out former major F1 base as new engine…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Cadillac-F1-paddock--300x169.webp",
+   "date": "2026-12-22T14:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://racer.com/2026/12/22/new-ferrari-team-principal-will-retain-autonomy---vigna",
    "title": "New Ferrari team principal will retain autonomy - Vigna",
@@ -19,7 +30,7 @@
    "id": "https://f1i.com/news/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
    "title": "Alonso’s Aston Martin Dakar beast breaks cover",
    "link": "https://f1i.com/news/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
-   "summary": "From the pixels of Call of Duty: Modern Warfare 4 straight to the dunes of Morocco – Aston...",
+   "summary": "From the pixels of 'Call of Duty: Modern Warfare 4' straight to the dunes of Morocco – Aston...",
    "image": "https://f1i.com/wp-content/uploads/2026/12/potd-aston-dakar-2.jpg",
    "date": "2026-12-22T13:19:44.000Z",
    "source": "F1i",
@@ -5489,17 +5500,6 @@
    "summary": "Sergio Perez has backed his old team and team-mate to return to the pinnacle of F1 next season.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/5245387a1a077a1f4aac57d94425b253de8a9ec6.jpg",
    "date": "2026-12-15T21:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
-   "title": "Fred Vasseur Ferrari exit details emerge as F1 insider says Maranello left stunned",
-   "link": "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
-   "summary": "Fred Vasseur is out as team principal at Ferrari, and his shock exit left Maranello stunned, according to F1 insider Lawrence Barretto.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/53f01ebc2c80d346029d0fc6f342b04e8c670ac3.jpg",
-   "date": "2026-12-15T20:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
