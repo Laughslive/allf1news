@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T18:17:45.275Z",
+ "updated": "2026-12-22T18:47:48.847Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094554/f1-adrian-sutil-nico-hulkenberg-alleged-fraud-trial-bugatti-veyron/",
+   "title": "F1 star reportedly left without €1.75m Bugatti after alleged fraud",
+   "link": "https://www.gpfans.com/en/f1-news/1094554/f1-adrian-sutil-nico-hulkenberg-alleged-fraud-trial-bugatti-veyron/",
+   "summary": "A Formula 1 star has reportedly been left without a €1.75million (£1.5m) Bugatti after becoming caught up in a major luxury car scandal involving former F1 driver Adrian Sutil.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/50f24fca2e1c9013ddeb684980a8c7e296df7f8f.jpg",
+   "date": "2026-12-22T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/aston-martin-sky-f1-ferrari-announcement",
    "title": "Verstappen crowned best driver, Mercedes the best team, further Aston Martin changes – roundup",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-16T09:55:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-promise-stefano-domenicali-future",
-   "title": "F1 boss makes ‘personal promise’ after divisive 2026 rule changes",
-   "link": "https://www.planetf1.com/news/f1-promise-stefano-domenicali-future",
-   "summary": "F1 boss Stefano Domenicali has given fans his word after a divisive 2026 season.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16093256/stefano-domenicali-f1-ceo-grid-planetf1-120x120.jpg",
-   "date": "2026-12-16T09:52:37.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
