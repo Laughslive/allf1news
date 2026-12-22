@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T08:47:46.315Z",
+ "updated": "2026-12-22T09:17:49.194Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
+   "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
+   "link": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
+   "summary": "New F1 world champion Kimi Antonelli admits he is ready for a break.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200",
+   "date": "2026-12-22T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094518/f1-lewis-hamilton-elon-musk-joe-rogan-billionaire-world-hunger-comments/",
    "title": "Lewis Hamilton brutally called out by Joe Rogan over Elon Musk criticism: 'Shut the f*** up, dude!'",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-15T16:42:19.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
-   "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
-   "link": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
-   "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7433911.jpg?20261215164806",
-   "date": "2026-12-15T16:40:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   }
  ]
