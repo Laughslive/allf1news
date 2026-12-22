@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-22T15:17:45.456Z",
+ "updated": "2026-12-22T15:47:45.081Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/alpine-f1-2027-launch-date-gucci-rebrand",
+   "title": "Alpine confirms new full name and launch date in F1 2027 rebrand",
+   "link": "https://www.planetf1.com/news/alpine-f1-2027-launch-date-gucci-rebrand",
+   "summary": "Alpine has a new title sponsor and full name for the F1 2027 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22153114/alpine-f1-logo-wall-planetf1-120x120.jpg",
+   "date": "2026-12-22T15:36:43.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/22/alpine-gucci-f1-launch-date/",
+   "title": "Alpine drops Gucci partnership teaser with F1 launch date announced",
+   "link": "https://www.motorsportweek.com/2026/12/22/alpine-gucci-f1-launch-date/",
+   "summary": "The exciting new dawn for Alpine and its Formula 1 team draws closer, with a date now set",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Alpine-Gucci-300x169.webp",
+   "date": "2026-12-22T15:26:16.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+   "link": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg",
+   "date": "2026-12-22T15:18:48.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
    "title": "Social Media: Alpine reveals new colours and 2027 launch plans | Brief",
@@ -13,6 +46,17 @@
    "date": "2026-12-22T15:15:05.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
+   "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
+   "link": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
+   "summary": "The first F1 2027 car launch date has been announced, so here is a look at when each team is currently due to unveil its new machine.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16105413/f1-car-silhouette-abu-dhabi-planetf1-120x120.jpg",
+   "date": "2026-12-22T15:14:51.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -4284,17 +4328,6 @@
    "type": "news"
   },
   {
-   "id": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
-   "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
-   "link": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
-   "summary": "The first F1 2027 car launch date has been announced, so here is a look at when each team is currently due to unveil its new machine.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16105413/f1-car-silhouette-abu-dhabi-planetf1-120x120.jpg",
-   "date": "2026-12-17T08:56:51.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
    "id": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
    "title": "F1 2026: The season review podcast",
    "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-16T07:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
-   "title": "Piastri takes a step backwards as Norris is McLaren’s only race-winner in 2026 | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
-   "summary": "Oscar Piastri pushed Lando Norris harder and harder over their first three seasons as team mates but his progress reversed as he struggled with McLaren's 2026 car.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
-   "date": "2026-12-16T07:15:43.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094285/charles-leclerc-breaks-silence-fred-vasseur-ferrari-f1-exit/",
-   "title": "Charles Leclerc breaks silence on Fred Vasseur's Ferrari F1 exit",
-   "link": "https://www.gpfans.com/en/f1-news/1094285/charles-leclerc-breaks-silence-fred-vasseur-ferrari-f1-exit/",
-   "summary": "F1 star Charles Leclerc has spoken publicly for the first time since it was confirmed that Fred Vasseur would no longer be Ferrari team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/bfcaa23a8d0bb6ca391f2c5f2ef8dea04223da61.jpg",
-   "date": "2026-12-16T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle",
-   "title": "Brundle quizzed on Christian Horner to Ferrari prospect as rumours swirl",
-   "link": "https://www.planetf1.com/news/christian-horner-ferrari-rumours-martin-brundle",
-   "summary": "Christian Horner has been rumoured among Ferrari's candidates, but would he want to make such a move?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/04/25143609/christian-horner-f1-2026-westminster-abbey-120x120.jpg",
-   "date": "2026-12-16T07:07:59.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
