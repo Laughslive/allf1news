@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-22T19:17:47.593Z",
+ "updated": "2026-12-22T20:17:45.159Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan",
+   "title": "Jack Doohan reveals next racing move as 2027 plan confirmed",
+   "link": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan",
+   "summary": "Jack Doohan will be back on track in the 2027 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/04/02155015/jack-doohan-haas-f1-2026-season-120x120.jpg",
+   "date": "2026-12-22T20:01:31.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+   "link": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg",
+   "date": "2026-12-22T20:00:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094564/f1-ferrari-massimo-rivola-no-meeting-phone-john-elkann-benedetto-vigna/",
+   "title": "Ferrari change plans over Rivola as expected meeting fails to materialise",
+   "link": "https://www.gpfans.com/en/f1-news/1094564/f1-ferrari-massimo-rivola-no-meeting-phone-john-elkann-benedetto-vigna/",
+   "summary": "Ferrari have reportedly changed their plans over their pursuit of Massimo Rivola as their next team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1244020ebaa8d0845405447bdd940cd811c62fff.jpg",
+   "date": "2026-12-22T19:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/liam-lawson-red-bull-christian-horner-uncomfortable",
    "title": "Liam Lawson ‘shouldn’t have been promoted in the first place’ in ‘uncomfortable’ Horner claim",
@@ -5467,39 +5500,6 @@
    "summary": "Charles Leclerc has responded to Fred Vasseur's Ferrari departure.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16095437/charles-leclerc-fred-vasseur-monza-planetf1-120x120.jpg",
    "date": "2026-12-16T10:44:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580343-cadillac-f1-overhaul-continues-as-simonds-and-hynes-exit-team.html",
-   "title": "Cadillac F1 overhaul continues as Simonds and Hynes exit team",
-   "link": "https://f1i.com/news/580343-cadillac-f1-overhaul-continues-as-simonds-and-hynes-exit-team.html",
-   "summary": "Less than a year after rolling onto the Formula 1 grid, Cadillac’s original inner circle is rapidly dissolving....",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1430735_1200px-1.jpg",
-   "date": "2026-12-16T10:43:38.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret",
-   "title": "Max Verstappen’s outgoing race engineer reveals his biggest radio regret",
-   "link": "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret",
-   "summary": "Gianpiero Lambiase has admitted that some of his radio exchanges with Max Verstappen during the 2024 Hungarian Grand Prix crossed the boundary of professionalism",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1327643_hires.jpg?width=1200",
-   "date": "2026-12-16T10:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/bernie-ecclestone-christian-horner-ferrari",
-   "title": "Bernie Ecclestone backs Christian Horner to Ferrari as leading candidate emerges",
-   "link": "https://www.planetf1.com/news/bernie-ecclestone-christian-horner-ferrari",
-   "summary": "Ferrari has been told how it would get the best out of Christian Horner as team boss.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/07/05125138/christian-horner-2026-british-grand-prix-120x120.jpg",
-   "date": "2026-12-16T10:21:57.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
