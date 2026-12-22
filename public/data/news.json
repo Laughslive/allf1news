@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T20:48:10.389Z",
+ "updated": "2026-12-22T21:47:47.012Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094555/danica-patrick-indy500-reunion-women-drivers-2026/",
+   "title": "'We have ovaries': Danica Patrick's epic response to 240mph challenge",
+   "link": "https://www.gpfans.com/en/f1-news/1094555/danica-patrick-indy500-reunion-women-drivers-2026/",
+   "summary": "Danica Patrick has returned to one of her happiest hunting grounds for a very special reunion.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3d4c578af333ab1498a29b8c5eade93711cfd98d.jpg",
+   "date": "2026-12-22T21:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094563/f1-geely-lotus-fia-talks-12-teams-2030-mohammed-ben-sulayem/",
    "title": "Lotus could make sensational F1 return as 12th team tipped to join grid",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-16T11:04:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/",
-   "title": "Charles Leclerc issues sentimental social media post after Fred Vasseur Ferrari exit",
-   "link": "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/",
-   "summary": "Charles Leclerc has taken to social media to share a message of gratitude following Fred Vasseur's resignation from the Ferrari F1 team. The post Charles Leclerc issues sentimental social media post after Fred Vasseur…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Charles-Leclerc-2024-Italian-Grand-Prix-300x169.webp",
-   "date": "2026-12-16T11:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
