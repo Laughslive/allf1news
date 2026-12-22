@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-22T13:18:18.573Z",
+ "updated": "2026-12-22T13:47:46.748Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://racer.com/2026/12/22/new-ferrari-team-principal-will-retain-autonomy---vigna",
+   "title": "New Ferrari team principal will retain autonomy - Vigna",
+   "link": "https://racer.com/2026/12/22/new-ferrari-team-principal-will-retain-autonomy---vigna",
+   "summary": "Ferrari CEO Benedetto Vigna insists the team principal at the Scuderia will always have autonomy to ensure they are accountable, as the search for a replacement for Fred Vasseur continues.Vasseur resigned from his…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltfc796418e27dd330/6b2a7a785150365ca2c34442/GettyImages-2264314976.jpg?environment=live",
+   "date": "2026-12-22T13:21:43.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
+   "title": "Alonso’s Aston Martin Dakar beast breaks cover",
+   "link": "https://f1i.com/news/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
+   "summary": "From the pixels of Call of Duty: Modern Warfare 4 straight to the dunes of Morocco – Aston...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-aston-dakar-2.jpg",
+   "date": "2026-12-22T13:19:44.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/22/ferrari-ceo-vasseur-resignation-reaction/",
    "title": "Ferrari CEO reveals reaction to Vasseur resignation: ‘You don’t ask questions’",
@@ -33,6 +55,17 @@
    "summary": "From the pixels of Call of Duty: Modern Warfare 4 straight to the dunes of Morocco – Aston...",
    "image": "https://f1i.com/wp-content/uploads/2026/12/potd-aston-dakar.jpg",
    "date": "2026-12-22T12:26:44.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/580534-a-helmet-for-the-holy-see-kimi-antonelli-meets-pope-leo-xiv.html",
+   "title": "A helmet for the Holy See: Kimi Antonelli meets Pope Leo XIV",
+   "link": "https://f1i.com/images/580534-a-helmet-for-the-holy-see-kimi-antonelli-meets-pope-leo-xiv.html",
+   "summary": "There aren't many victory laps that take a Formula 1 driver from scorching rubber at Imola straight to...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/AntonelliPope.webp",
+   "date": "2026-12-22T12:26:23.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
@@ -5469,39 +5502,6 @@
    "date": "2026-12-15T20:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
-   "title": "Ferrari team principal favourite emerges as Hamilton reacts to Vasseur exit – round-up",
-   "link": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
-   "summary": "Off-season? What off-season? Your latest dose of F1 news is go, go, go!",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/01092429/f1-ferrari-logo-2026-planetf1-120x120.jpg",
-   "date": "2026-12-15T20:02:02.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094287/f1-ferrari-fred-vasseur-replacements-christian-horner-andrea-stella-lewis-hamilton/",
-   "title": "7 potential replacements for Fred Vasseur as Ferrari's team principal",
-   "link": "https://www.gpfans.com/en/f1-news/1094287/f1-ferrari-fred-vasseur-replacements-christian-horner-andrea-stella-lewis-hamilton/",
-   "summary": "Who said the F1 off-season was quiet? The first weekend after the racing action wrapped up we had twin mini-scandals (Aston Martin’s Israeli military drone sponsor and Kimi Antonelli’s video message), before Monday…",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c921df1ca932124a4ea5eafc7262161c8173b18d.jpg",
-   "date": "2026-12-15T19:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
-   "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
-   "date": "2026-12-15T19:46:11.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
