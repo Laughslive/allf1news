@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-22T09:47:46.087Z",
+ "updated": "2026-12-22T10:17:47.458Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "title": "How the pecking order changed throughout 2026",
+   "link": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/16x9%20single%20image_datapeckingorder2026.webp",
+   "date": "2026-12-22T10:17:46.467Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
+   "title": "Which F1 team had the worst reliability in 2026?",
+   "link": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
+   "summary": "Which F1 team completed the fewest - and most - racing laps in 2026?",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200",
+   "date": "2026-12-22T10:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/",
+   "title": "'It was me or Max': Lambiase reveals extraordinary Red Bull departure decision",
+   "link": "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/",
+   "summary": "Gianpiero Lambiase has revealed his working relationship with Max Verstappen was always destined end with them splitting at Red Bull.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/136d394a338b2df5b41483bbaeab0a265ea52a7b.jpg",
+   "date": "2026-12-22T09:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/",
    "title": "Jeremy Clarkson criticises Lewis Hamilton for ‘weird view of the world’",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-15T17:35:05.000Z",
    "source": "BBC Sport",
    "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/egWoBOfZ8Dw",
-   "title": "Some Of The Stars That Waved The Chequered Flag! 🤩",
-   "link": "https://www.youtube.com/shorts/egWoBOfZ8Dw",
-   "summary": "Jack Black, Rafael Nadal and Chris Pratt are just some of the stars that have waved the chequered flag at this season's Grands Prix! For more F1® videos, visit: https://www.Formula1.com Visit our store…",
-   "image": "https://i2.ytimg.com/vi/egWoBOfZ8Dw/hqdefault.jpg",
-   "date": "2026-12-15T17:30:05.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/lando-norris-f1-title-psychological-struggles/",
-   "title": "Lando Norris details how F1 title win has helped solve psychological struggles",
-   "link": "https://www.motorsportweek.com/2026/12/15/lando-norris-f1-title-psychological-struggles/",
-   "summary": "Lando Norris has been outspoken about his own mental battles, but revealed his 2026 success was the tonic he needed. The post Lando Norris details how F1 title win has helped solve psychological struggles appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-2026-2-300x169.webp",
-   "date": "2026-12-15T17:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
-   "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
-   "link": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
-   "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Historic/GettyImages-2231351521.webp",
-   "date": "2026-12-15T17:17:49.048Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
