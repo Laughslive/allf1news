@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-22T07:47:50.253Z",
+ "updated": "2026-12-22T08:17:47.686Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/adrian-newey-christian-horner-red-bull-to-aston-martin",
+   "title": "Inside Adrian Newey’s Red Bull exit: Horner ‘blindsided’, Eddie Jordan bombshell, Aston Martin press conference",
+   "link": "https://www.planetf1.com/news/adrian-newey-christian-horner-red-bull-to-aston-martin",
+   "summary": "\"Eddie Jordan? I’d honestly thought he was joking.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22073821/adrian-newey-aston-martin-eddie-jordan-f1-2026-season-120x120.jpg",
+   "date": "2026-12-22T07:59:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094502/christian-horner-f1-return-threat-ferrari-elkann-rivola-talks/",
+   "title": "Christian Horner return threat as Ferrari target holds talks with Elkann",
+   "link": "https://www.gpfans.com/en/f1-news/1094502/christian-horner-f1-return-threat-ferrari-elkann-rivola-talks/",
+   "summary": "Christian Horner's hopes of returning to F1 as team principal at Ferrari face a major threat after the Scuderia held talks with a top target.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-22T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/",
    "title": "Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-15T16:38:48.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580329-red-bull-confirms-new-trackside-structure-for-2027-as-gp-departs.html",
-   "title": "Red Bull confirms new trackside structure for 2027 as ‘GP’ departs",
-   "link": "https://f1i.com/news/580329-red-bull-confirms-new-trackside-structure-for-2027-as-gp-departs.html",
-   "summary": "Red Bull Racing has confirmed trackside leadership for the 2027 F1 campaign, dividing Gianpiero Lambiase’s former responsibilities between... The post Red Bull confirms new trackside structure for 2027 as ‘GP’ departs…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612150611-scaled.jpg",
-   "date": "2026-12-15T16:37:51.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/15/mclaren-gianpier-lambiase-start-date/",
-   "title": "McLaren reveals Gianpiero Lambiase’s official start date in new F1 role",
-   "link": "https://www.motorsportweek.com/2026/12/15/mclaren-gianpier-lambiase-start-date/",
-   "summary": "McLaren has poached Max Verstappen's friend and race engineer and have now told us when he will officially be seen in papaya for the first time. The post McLaren reveals Gianpiero Lambiase’s official start date in new…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Gianpiero-Lambiase-McLaren-F1-300x169.webp",
-   "date": "2026-12-15T16:29:32.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
