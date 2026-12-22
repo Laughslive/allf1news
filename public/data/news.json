@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-22T17:19:15.789Z",
+ "updated": "2026-12-22T17:47:46.345Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/",
+   "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
+   "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/",
+   "summary": "Ferrari have reportedly opened talks with Christian Horner about him becoming their new team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d63b9404c66255aca635eece98d2cd28e3a45c6.jpg",
+   "date": "2026-12-22T17:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+   "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect of F1's newest team was compromised in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
+   "date": "2026-12-22T17:37:37.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/",
    "title": "Fernando Alonso drops major F1 retirement hint",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T09:45:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Ferrari's deficit in F1 is not just about power",
-   "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
-   "date": "2026-12-16T09:37:13.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/",
-   "title": "Domenicali claims he is “protecting this sport” in letter to Formula 1 fans | Formula 1",
-   "link": "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/",
-   "summary": "At the end of a season in which drivers criticised the lack of authenticity in the racing, Stefano Domenicali claimed he is \"protecting this sport\".",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/01/racefansdotnet-24-01-20-09-42-26-14-Stefano-Domenicali-at-the-Tokyo-event.jpg",
-   "date": "2026-12-16T09:28:08.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
