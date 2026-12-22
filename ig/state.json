@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.planetf1.com/news/adrian-sutil-trial-alleged-embezzlement",
+  "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
   "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
@@ -183,15 +185,25 @@
  "rotation": {
   "ferrari": 11,
   "mclaren": 3,
-  "generic": 6,
+  "generic": 7,
   "redbull": 4,
   "mercedes": 3,
   "cadillac": 2,
   "racingbulls": 1,
   "aston": 1
  },
- "last_post": "20261222-0748",
+ "last_post": "20261222-1148",
  "posted_words": [
+  [
+   "begins",
+   "could",
+   "driver",
+   "face",
+   "possible",
+   "prison",
+   "sentence",
+   "trial"
+  ],
   [
    "2026",
    "change",
@@ -479,5 +491,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-22T12:48:20+00:00"
+ "last_post_time": "2026-12-22T16:48:13+00:00"
 }

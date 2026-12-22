@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-22T16:17:49.870Z",
+ "updated": "2026-12-22T16:48:01.964Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
+   "title": "Our writers on the best drivers and stories from 2026",
+   "link": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
+   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/WritersOn2026header.webp",
+   "date": "2026-12-22T16:48:01.393Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/adrian-sutil-trial-alleged-embezzlement",
+   "title": "Ex-F1 driver could face possible prison sentence as trial begins",
+   "link": "https://www.planetf1.com/news/adrian-sutil-trial-alleged-embezzlement",
+   "summary": "Former F1 driver, Adrian Sutil, has appeared in court.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22162843/adrian-sutil-court-appearance-planetf1-120x120.jpg",
+   "date": "2026-12-22T16:29:55.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094542/f1-fia-winter-shutdown-explained-nine-days-2026/",
+   "title": "F1 teams forced to halt development under strict FIA shutdown rule",
+   "link": "https://www.gpfans.com/en/f1-news/1094542/f1-fia-winter-shutdown-explained-nine-days-2026/",
+   "summary": "If you were wondering if any F1 teams would be squeezing in some extra work on Christmas Eve to try and get a headstart on 2027, the answer is a flat no.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3c897453ba9f9fef5730015a691157b46a795807.jpg",
+   "date": "2026-12-22T16:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
    "title": "Aston Martin’s best and worst moments from 2026",
@@ -85,7 +118,7 @@
    "id": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
    "title": "Social Media: Alpine reveals new colours and 2027 launch plans | Brief",
    "link": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
-   "summary": "Alpine to hold launch event before Formula 1's official season opener",
+   "summary": "Alpine to hold launch event before F1's official season opener",
    "image": "https://www.racefans.net/wp-content/uploads/2026/12/alpine-colours.jpg",
    "date": "2026-12-22T15:15:05.000Z",
    "source": "RaceFans",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-16T09:21:45.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
-   "title": "A letter from Formula 1 President & CEO Stefano Domenicali",
-   "link": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
-   "summary": "Formula 1 President & CEO Stefano Domenicali has written a letter to all F1 fans, celebrating an extraordinary 2026 season and thanking them for the passion that makes the sport so special.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Stefano%20Domenicali,%20President%20&%20CEO%20of%20Formula%201.webp",
-   "date": "2026-12-16T09:17:41.603Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-former-ally-cadillac-f1-exits",
-   "title": "Lewis Hamilton former ally included in new Cadillac F1 departures – reports",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-former-ally-cadillac-f1-exits",
-   "summary": "Two key figures have left the Cadillac F1 team, including a former member of Lewis Hamilton's inner circle, it has been reported.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/01160035/sergio-perez-cadillac-qatar-2026-planetf1-120x120.jpg",
-   "date": "2026-12-16T09:07:56.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
-   "title": "Spotlight: FIA president Ben Sulayem wants F1’s 12th team to come from China | Brief",
-   "link": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
-   "summary": "F1 'needs a Chinese team' says FIA president Ben Sulayem",
-   "image": "https://www.racefans.net/wp-content/uploads/2024/04/racefansdotnet-7263419_HiRes.jpg",
-   "date": "2026-12-16T09:04:32.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
