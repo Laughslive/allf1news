@@ -1,11 +1,43 @@
 {
- "updated": "2026-12-23T06:48:00.921Z",
+ "updated": "2026-12-23T07:16:24.585Z",
  "failed": [
   "The Race",
-  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094550/ferrari-f1-hamilton-vs-leclerc-eddie-irvine-analysis/",
+   "title": "'Neither deserves it': Hamilton and Leclerc handed worrying Ferrari F1 verdict",
+   "link": "https://www.gpfans.com/en/f1-news/1094550/ferrari-f1-hamilton-vs-leclerc-eddie-irvine-analysis/",
+   "summary": "Former Ferrari star Eddie Irvine has given his take on the Lewis Hamilton vs Charles Leclerc rivalry at Maranello, and is worrying reading for the Tifosi.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5a5767bd934d4d4589ee6852bfc72ae0f39540f2.jpg",
+   "date": "2026-12-23T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-reveals-ferrari-f1-2026-engine-deficit",
+   "title": "Lewis Hamilton reveals moment he knew of Ferrari engine deficit for F1 2026",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-reveals-ferrari-f1-2026-engine-deficit",
+   "summary": "Ferrari struggled for straight-line speed throughout F1 2026...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22105331/Lewis-Hamilton-Ferrari-F1-2026-120x120.jpg",
+   "date": "2026-12-23T07:02:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/",
+   "title": "Kimi Antonelli enjoys private audience with Pope Leo XIV",
+   "link": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/",
+   "summary": "2026 F1 world champion Kimi Antonelli had an audience with Pope Leo XIV at the Vatican as celebrations for achieving his maiden title continue. The post Kimi Antonelli enjoys private audience with Pope Leo XIV appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/AntonelliPope-1-300x169.webp",
+   "date": "2026-12-23T07:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/",
    "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
@@ -5471,39 +5503,6 @@
    "date": "2026-12-16T11:52:40.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
-   "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’",
-   "link": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
-   "summary": "It wasn't always smooth sailing between Max Verstappen and GP Lambiase,",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15165601/max-verstappen-gp-lambiase-japanese-gp-grid-planetf1-120x120.jpg",
-   "date": "2026-12-16T11:30:59.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
-   "title": "Lewis Hamilton and Charles Leclerc ‘chaos’ led to Fred Vasseur’s Ferrari exit, claims Jacques Villeneuve",
-   "link": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
-   "summary": "Jacques Villeneuve believes Fred Vasseur lacked the authority to manage the tensions between Lewis Hamilton and Charles Leclerc",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1326673_hires.jpg?width=1200",
-   "date": "2026-12-16T11:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094294/f1-ferrari-team-principal-fred-vasseur-30-years-lewis-hamilton-charles-leclerc-decision/",
-   "title": "Ferrari's new team boss will be their biggest decision in 30 years, there is nowhere left to hide",
-   "link": "https://www.gpfans.com/en/f1-news/1094294/f1-ferrari-team-principal-fred-vasseur-30-years-lewis-hamilton-charles-leclerc-decision/",
-   "summary": "This is it now for Ferrari, what we might call a sliding doors moment in the history of the team for years to come.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c00b307a8549bf25f486742642c5c6e59764b408.jpg",
-   "date": "2026-12-16T11:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
