@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T08:17:47.175Z",
+ "updated": "2026-12-23T08:47:46.550Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094553/mclaren-f1-financial-blow-risk-t-mobile-cadillac-switch/",
+   "title": "McLaren face fresh financial blow after losing out to Red Bull",
+   "link": "https://www.gpfans.com/en/f1-news/1094553/mclaren-f1-financial-blow-risk-t-mobile-cadillac-switch/",
+   "summary": "McLaren, still reeling from the $10million blow of losing third place to Red Bull in the 2026 Constructors' standings, are facing the threat of another financial gut punch.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b9d32dedd352bf1ca9bdd2c12dc165b2cf80cdad.jpg",
+   "date": "2026-12-23T08:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-red-bull-competitive-advantage-laurent-mekies",
+   "title": "Max Verstappen gives Red Bull ‘massive competitive advantage’ beyond speed",
+   "link": "https://www.planetf1.com/news/max-verstappen-red-bull-competitive-advantage-laurent-mekies",
+   "summary": "On top of his speed, Max Verstappen is giving Red Bull a \"massive competitive advantage\" through another route.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/22081831/max-verstappen-champagne-spray-las-vegas-podium-planetf1-120x120.jpg",
+   "date": "2026-12-23T08:44:40.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/",
    "title": "Christian Horner linked with Williams as report claims Vowles faces ultimatum",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T12:30:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0",
-   "title": "2026 F1 Allwyn Global Community Award Champion crowned",
-   "link": "https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0",
-   "summary": "Following a two-week global fan vote, Canada’s La Tablée des Chefs has been named the 2026 Global Champion.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-partner/allwyn/F1AGCA_Canada_winner_6_fullhd.webp",
-   "date": "2026-12-16T12:17:43.226Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/jack-doohan-f1-future/",
-   "title": "Jack Doohan delivers confident prediction over F1 future",
-   "link": "https://www.motorsportweek.com/2026/12/16/jack-doohan-f1-future/",
-   "summary": "Jack Doohan expects to continue his Formula 1 reserve driver role with Haas into 2027, despite current contract uncertainty.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jack-Doohan-F1-Haas-2026-Reserve-driver-300x169.webp",
-   "date": "2026-12-16T12:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
