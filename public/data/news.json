@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T13:18:57.341Z",
+ "updated": "2026-12-23T14:17:46.742Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-targeting-time-for-myself-after-intense-year/",
+   "title": "Kimi Antonelli targeting ‘time for myself’ after ‘intense’ year",
+   "link": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-targeting-time-for-myself-after-intense-year/",
+   "summary": "2026 F1 world champion Kimi Antonelli is targeting relaxation time following a whirlwind of duties after securing his maiden title. The post Kimi Antonelli targeting ‘time for myself’ after ‘intense’ year appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/11/Kimi-Antonelli-300x169.webp",
+   "date": "2026-12-23T14:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/charles-leclerc-ferrari-fired-lewis-hamilton-clash-jody-scheckter",
+   "title": "Charles Leclerc fired by Ferrari if F1 icon had his way",
+   "link": "https://www.planetf1.com/news/charles-leclerc-ferrari-fired-lewis-hamilton-clash-jody-scheckter",
+   "summary": "\"I would fire one of them, and it wouldn't be Lewis...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23135550/charles-leclerc-ferrari-qatar-2026-planetf1-1-120x120.jpg",
+   "date": "2026-12-23T13:57:00.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/496928-happy-bert-day-to-f1i-founder-bertrand-gachot.html",
    "title": "Happy 'Bert Day' to F1i founder Bertrand Gachot",
@@ -204,9 +226,9 @@
   },
   {
    "id": "https://racer.com/2026/12/22/the-racer-mailbag-23-december",
-   "title": "The RACER Mailbag, 23 December",
+   "title": "The RACER Mailbag, December 23",
    "link": "https://racer.com/2026/12/22/the-racer-mailbag-23-december",
-   "summary": "Welcome to the RACER Mailbag. Questions for any of RACER’s writers can be sent to mailbag@racer.com. We love hearing your comments and opinions, but letters that include a question are more likely to be published…",
+   "summary": "What’s next for Bryan Herta, writers’ memories of Zanardi and how a young biochemist could get involved in racing among topics in the RACER Mailbag this week.",
    "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1cf241b64c513907/68115b6fc39b0fe676cbf81b/mailbag.jpg?environment=live",
    "date": "2026-12-23T10:00:00.000Z",
    "source": "RACER",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T16:49:01.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580362-no-sidelines-for-dunne-as-f2-champ-lands-2027-indycar-drive.html",
-   "title": "No sidelines for Dunne as F2 champ lands 2027 IndyCar drive",
-   "link": "https://f1i.com/news/580362-no-sidelines-for-dunne-as-f2-champ-lands-2027-indycar-drive.html",
-   "summary": "Fresh off conquering the 2026 FIA Formula 2 Championship, 21-year-olf Irishman Alex Dunne is heading west for a...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta.to_495711837_18501407677013080_811507294786943329_n.jpg",
-   "date": "2026-12-16T16:49:00.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
-   "title": "McLaren’s 2027 F1 car sells for millions before turning a wheel",
-   "link": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
-   "summary": "McLaren's 2027 F1 challenger has fetched millions at auction, but the successful bidder will have to wait until late 2029 to take delivery of the car",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457197_hires.jpg?width=1200",
-   "date": "2026-12-16T16:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
