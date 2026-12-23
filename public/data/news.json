@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T20:17:46.937Z",
+ "updated": "2026-12-23T21:18:25.596Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+   "link": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like. In a video posted by McLaren, the pair were asked to build their…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZxdbbY/s6/oscar-piastri-mclaren-lando-no-a10884676-b708-2.jpg",
+   "date": "2026-12-23T21:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094609/f1-christmas-replica-car-cost-who-sells/",
+   "title": "2026's hottest Christmas present - a full-size F1 car!",
+   "link": "https://www.gpfans.com/en/f1-news/1094609/f1-christmas-replica-car-cost-who-sells/",
+   "summary": "Is your Christmas shopping done yet? No? Well, maybe you'll consider sticking an IOU under the tree (in a nice card, have some decorum) and ordering someone an F1 car.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/275de4f329d5b99f129ae36d0065cd50b85957de.jpg",
+   "date": "2026-12-23T20:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/oscar-piastri-rejects-lewis-hamilton-comparison-f1-2026-struggles",
    "title": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T00:01:00.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094328/f1-aston-martin-honda-president-keiichi-yasuda-comeback/",
-   "title": "New Honda president targets huge Aston Martin comeback: 'We are vigorously preparing'",
-   "link": "https://www.gpfans.com/en/f1-news/1094328/f1-aston-martin-honda-president-keiichi-yasuda-comeback/",
-   "summary": "Incoming Honda Racing Corporation (HRC) president Keiichi Yasuda has insisted that the company is ready to fight back after a rough 2026 season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/677421ce03f104edd78a66c737e93b908ad66f19.jpg",
-   "date": "2026-12-16T21:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
-   "title": "McLaren announce Gianpiero Lambiase F1 role as Andrea Stella relieved of interim duties",
-   "link": "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
-   "summary": "Gianpiero Lambiase's official role at McLaren has been confirmed by the team ahead of his arrival.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/81c198e1c11cd7f0639704f0c98312157ef02eb9.jpg",
-   "date": "2026-12-16T20:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
