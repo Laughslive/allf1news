@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-23T11:47:44.709Z",
+ "updated": "2026-12-23T12:17:45.677Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s switch to Maranello a mistake - even after…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg",
+   "date": "2026-12-23T12:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580555-scheckters-blunt-fix-for-ferraris-civil-war-i-would-fire-one-of-them.html",
+   "title": "Scheckter’s blunt fix for Ferrari’s civil war: ‘I would fire one of them’",
+   "link": "https://f1i.com/news/580555-scheckters-blunt-fix-for-ferraris-civil-war-i-would-fire-one-of-them.html",
+   "summary": "Jody Scheckter knows a thing or two about winning in red, and the last man to ever deliver...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/hamilton.jpg",
+   "date": "2026-12-23T11:56:49.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/christian-horner-ferrari-update-massimo-rivola-demands",
+   "title": "Christian Horner receives Ferrari boost after demands of rival candidate emerge – report",
+   "link": "https://www.planetf1.com/news/christian-horner-ferrari-update-massimo-rivola-demands",
+   "summary": "Christian Horner appears to be back in the game as a Ferrari team principal contender...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23113625/christian-horner-ferrari-logo-london-2026-planetf1-120x120.jpg",
+   "date": "2026-12-23T11:49:36.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Official 2027 F1 entry list: What's new?",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-16T16:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/alex-dunne-f2-champion-indycar-move",
-   "title": "Alex Dunne confirms next career move away from F1 in historic announcement",
-   "link": "https://www.planetf1.com/news/alex-dunne-f2-champion-indycar-move",
-   "summary": "Alex Dunne is undertaking a first for a reigning Formula 2 champion.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16155409/alex-dunne-celebration-f2-title-planetf1-120x120.jpg",
-   "date": "2026-12-16T15:55:37.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
-   "title": "Why Antonelli felt his first win unlocked a new level",
-   "link": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
-   "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_China/2266596317.webp",
-   "date": "2026-12-16T15:47:41.886Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
-   "title": "F1 fashion picks for the Christmas wardrobe wish list",
-   "link": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
-   "summary": "Fashion editors, celebrity stylists and content creators reveal their favourite F1 merchandise and share their tips on how to wear it.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/DISPLAY%20Christmas%20wardrobe.webp",
-   "date": "2026-12-16T15:47:41.886Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
