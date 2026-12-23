@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T18:47:47.642Z",
+ "updated": "2026-12-23T19:17:44.768Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Arvid Lindblad and family volunteer at London homelessness charity",
+   "link": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Racing Bulls Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen last week, helping out at London homelessness charity The Passage with his mother and brother. The visit was revealed on Monday in a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAQvR6/s6/arvid-lindblad-racing-bulls-a10884666-b708-2.jpg",
+   "date": "2026-12-23T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/christian-horner-ferrari-f1-job-report/",
+   "title": "Christian Horner re-enters fray for Ferrari F1 hot seat – reports",
+   "link": "https://www.motorsportweek.com/2026/12/23/christian-horner-ferrari-f1-job-report/",
+   "summary": "Will Christian Horner become Ferrari's Formula 1 Team Principal after all?",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-Red-Bull-300x169.webp",
+   "date": "2026-12-23T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094590/ferrari-f1-legend-jody-scheckter-charles-leclerc-out-lewis-hamilton-clashes/",
    "title": "Ferrari legend wants Leclerc OUT after Hamilton clashes",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T19:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
-   "title": "F1 legend questions Fred Vasseur's Ferrari resignation: 'Did he jump or was he pushed?'",
-   "link": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
-   "summary": "Former F1 driver turned broadcaster Martin Brundle has issued his verdict on Fred Vasseur's Ferrari exit, questioning whether the Frenchman jumped or was pushed.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/82775938956e4c4b75ae2dcc800a1857b112a602.jpg",
-   "date": "2026-12-16T18:43:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580372-vigna-lays-down-the-law-ferrari-needs-leadership-not-big-names.html",
-   "title": "Vigna lays down the law: 'Ferrari needs leadership, not big names'",
-   "link": "https://f1i.com/news/580372-vigna-lays-down-the-law-ferrari-needs-leadership-not-big-names.html",
-   "summary": "Ferrari is not looking for a celebrity appointment to fill the void left by Fred Vasseur. It wants...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/hamilton-leclerc.jpg",
-   "date": "2026-12-16T18:36:15.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
