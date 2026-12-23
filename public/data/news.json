@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-23T09:47:49.280Z",
+ "updated": "2026-12-23T10:17:48.900Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
+   "title": "Alpine announce 2027 season launch date",
+   "link": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
+   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308372514.webp",
+   "date": "2026-12-23T10:17:48.128Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes",
+   "link": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Nearly half a century after delivering Enzo Ferrari’s final drivers’ championship, Jody Scheckter still believes Scuderia harmony requires an iron hand. Asked on the Road To Success podcast how the company’s founder…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmA3v10/s6/lewis-hamilton-ferrari-a10884487-b704-2.jpg",
+   "date": "2026-12-23T10:12:21.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/mclaren-reveals-f1-2026-deficit",
+   "title": "McLaren reveals eye-opening extent of early-season F1 2026 deficit",
+   "link": "https://www.planetf1.com/news/mclaren-reveals-f1-2026-deficit",
+   "summary": "McLaren began F1 2026 on the back foot relative to Mercedes.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22153910/McLaren-F1-2026-120x120.jpg",
+   "date": "2026-12-23T10:09:12.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
+   "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
+   "link": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
+   "summary": "Guenther Steiner believes George Russell would be better off leaving Mercedes.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200",
+   "date": "2026-12-23T10:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094560/sky-f1-matteo-bobbi-kimi-antonelli-team/",
+   "title": "Sky F1 pundit has unusual double life as part of Kimi Antonelli's inner circle",
+   "link": "https://www.gpfans.com/en/f1-news/1094560/sky-f1-matteo-bobbi-kimi-antonelli-team/",
+   "summary": "Kimi Antonelli's backroom team did a pretty spectacular job in 2026 as they supported the young Italian to a brilliant first world title success.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f1d6f87b48377109d27af3b4b00c0fbc3e1ab792.jpg",
+   "date": "2026-12-23T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
@@ -24,6 +79,17 @@
    "date": "2026-12-23T09:26:38.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580546-mclarens-brown-predicts-12-driver-title-fight-soon-in-f1.html",
+   "title": "McLaren's Brown predicts 12-driver title fight soon in F1",
+   "link": "https://f1i.com/news/580546-mclarens-brown-predicts-12-driver-title-fight-soon-in-f1.html",
+   "summary": "Formula 1 has spent more than four decades treating the two-car garage as sacred gospel, and that isn’t...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1433846_HiRes-1-scaled.jpg",
+   "date": "2026-12-23T09:21:09.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -64,7 +130,7 @@
    "title": "Max Verstappen gives Red Bull ‘massive competitive advantage’ beyond speed",
    "link": "https://www.planetf1.com/news/max-verstappen-red-bull-competitive-advantage-laurent-mekies",
    "summary": "On top of his speed, Max Verstappen is giving Red Bull a \"massive competitive advantage\" through another route.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/22081831/max-verstappen-champagne-spray-las-vegas-podium-planetf1-120x120.jpg",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/20145803/max-verstappen-red-bull-f1-2026-spanish-grand-prix-madrid-press-conference-120x120.jpg",
    "date": "2026-12-23T08:44:40.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
@@ -5436,72 +5502,6 @@
    "date": "2026-12-16T14:13:02.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
-   "title": "Villeneuve tears into Hamilton and Leclerc after Vasseur exit",
-   "link": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
-   "summary": "When Fred Vasseur abruptly walked away from the Ferrari pit wall citing \"personal reasons,\" Maranello’s familiar blame game... The post Villeneuve tears into Hamilton and Leclerc after Vasseur exit appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/Ferrari-Night-Race-Past-TAG-Heuer.png",
-   "date": "2026-12-16T14:07:55.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/",
-   "title": "Christian Horner receives Ferrari job backing by ex-F1 supremo",
-   "link": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/",
-   "summary": "Christian Horner has received another vote of confidence for taking the hot seat at Ferrari",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-300x169.webp",
-   "date": "2026-12-16T14:00:09.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
-   "title": "Ferrari team principals history: From Jean Todt to Fred Vasseur and who could be next",
-   "link": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
-   "summary": "Scuderia Ferrari's modern leadership history spans from Jean Todt's dominant championship era (1993–2007) through a turbulent 19-year Drivers' title drought under Stefano Domenicali, Marco Mattiacci, Maurizio…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Ferrari-26-300x169.webp",
-   "date": "2026-12-16T13:49:09.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/m-sport-banks-on-youth-and-experience-for-2027-wrc-campaign/",
-   "title": "M-Sport banks on youth and experience for 2027 WRC campaign",
-   "link": "https://www.motorsportweek.com/2026/12/16/m-sport-banks-on-youth-and-experience-for-2027-wrc-campaign/",
-   "summary": "M-Sport is mixing proven experience with fresh young talent as it prepares for a new-look 2027 FIA World Rally Championship, with one eye firmly on Ford’s full factory return in 2028. Josh McErlean and Eoin Treacy…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fiesta-300x184.jpg",
-   "date": "2026-12-16T13:33:35.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
-   "title": "Toto Wolff first believed Kimi Antonelli would be an F1 world champion in 2018",
-   "link": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
-   "summary": "Toto Wolff has revealed that he first saw F1 world championship potential in Kimi Antonelli during his karting days",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415173_hires.jpg?width=1200",
-   "date": "2026-12-16T13:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
-   "title": "QUIZ: 10 questions on Kimi Antonelli’s title-winning season",
-   "link": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
-   "summary": "Kimi Antonelli became the youngest World Champion in Formula 1 history in 2026, but how much can you recall about his title-winning year?",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mexico/GettyImages-2303040776.webp",
-   "date": "2026-12-16T13:19:17.964Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
