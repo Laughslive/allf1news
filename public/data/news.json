@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T15:17:47.593Z",
+ "updated": "2026-12-23T15:47:48.634Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580563-steiner-fears-a-ferrari-and-horner-deal-would-be-dead-on-arrival.html",
+   "title": "Steiner fears a Ferrari and Horner deal would be dead on arrival",
+   "link": "https://f1i.com/news/580563-steiner-fears-a-ferrari-and-horner-deal-would-be-dead-on-arrival.html",
+   "summary": "The ink was barely dry on Fred Vasseur’s December 14 resignation letter before Formula 1’s rumor mill crowned...",
+   "image": "https://f1i.com/wp-content/uploads/2025/03/ferarri-gantry.jpg",
+   "date": "2026-12-23T15:39:33.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/lewis-hamilton-ferrari-f1-engine-admission/",
+   "title": "Lewis Hamilton makes major Ferrari F1 2026 engine revelation",
+   "link": "https://www.motorsportweek.com/2026/12/23/lewis-hamilton-ferrari-f1-engine-admission/",
+   "summary": "Seven time world-champion Lewis Hamilton has revealed that he was aware Ferrari would be burdened with a considerable straight-line speed deficit even prior to the start of the 2026 Formula 1 season. The post Lewis…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-2026-2-300x169.webp",
+   "date": "2026-12-23T15:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/5BFsELzxxQc",
    "title": "Fernando's Gift For Lando Was So Smart! 🧠",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T17:15:05.678Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
-   "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
-   "link": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
-   "summary": "Ferrari does not need a \"big name\" signing to replace Fred Vasseur as team principal, the company's CEO Benedetto Vigna has said.",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760767_1296x729_16%2D9.jpg",
-   "date": "2026-12-16T17:08:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
-   "link": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
-   "date": "2026-12-16T17:07:40.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
