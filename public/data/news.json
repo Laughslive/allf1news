@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T09:17:46.759Z",
+ "updated": "2026-12-23T09:47:49.280Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+   "link": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-23T09:28:49.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+   "link": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-23T09:26:38.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
    "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T13:19:17.964Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/",
-   "title": "Max Verstappen is already back testing at an F1 track",
-   "link": "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/",
-   "summary": "It may be the Formula 1 winter break, but we are seeing Max Verstappen get behind the wheel of a racing car again.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3f4c99c65a18c274cc8578af113fb599469879b9.jpg",
-   "date": "2026-12-16T12:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
-   "link": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "As Ferrari searches for a permanent successor to Fred Vasseur before the 2027 Formula 1 season, Sky Sports pundit Karun Chandhok sees a clear frontrunner working just across Italy in MotoGP. Speaking on Sky Sports' The…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGRDgY/s6/sebastian-vettel-red-bull-raci-a10882959-b704-2.jpg",
-   "date": "2026-12-16T12:53:37.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
