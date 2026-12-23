@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/",
+  "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
   "https://f1i.com/news/580560-why-laurent-mekies-stands-by-red-bulls-brutal-2026-hangover.html",
   "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -199,10 +201,25 @@
   "mercedes": 4,
   "cadillac": 2,
   "racingbulls": 1,
-  "aston": 1
+  "aston": 1,
+  "williams": 1
  },
- "last_post": "20261223-1148",
+ "last_post": "20261223-1548",
  "posted_words": [
+  [
+   "2027",
+   "admits",
+   "albon",
+   "alex",
+   "big",
+   "catch",
+   "climb",
+   "have",
+   "midfield",
+   "mountain",
+   "rivals",
+   "williams"
+  ],
   [
    "2025",
    "2026",
@@ -549,5 +566,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-23T16:48:09+00:00"
+ "last_post_time": "2026-12-23T20:48:13+00:00"
 }
