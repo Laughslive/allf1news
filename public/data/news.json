@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-23T12:17:45.677Z",
+ "updated": "2026-12-23T12:47:58.118Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/george-russell-reveals-breakthrough-kimi-antonelli-observation",
+   "title": "George Russell winter boost revealed after breakthrough Kimi Antonelli observation",
+   "link": "https://www.planetf1.com/news/george-russell-reveals-breakthrough-kimi-antonelli-observation",
+   "summary": "Does George Russell have reason for optimism after a gruelling 2026?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23105105/George-Russell-Kimi-Antonelli-Mercedes-120x120.jpg",
+   "date": "2026-12-23T12:46:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-16T16:08:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
-   "title": "F2 champion confirms next career move with major signing",
-   "link": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
-   "summary": "Alex Dunne will make the switch to IndyCar in 2027 after securing the Formula 2 championship, joining Dale Coyne Racing",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460341_hires.jpg?width=1200",
-   "date": "2026-12-16T16:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]

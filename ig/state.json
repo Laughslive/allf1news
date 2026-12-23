@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/",
+  "https://f1i.com/images/580534-a-helmet-for-the-holy-see-kimi-antonelli-meets-pope-leo-xiv.html",
+  "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
   "https://www.gpfans.com/en/f1-news/1094555/danica-patrick-indy500-reunion-women-drivers-2026/",
   "https://www.planetf1.com/news/aston-martin-sky-f1-ferrari-announcement",
   "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
@@ -190,13 +193,24 @@
   "mclaren": 3,
   "generic": 8,
   "redbull": 5,
-  "mercedes": 3,
+  "mercedes": 4,
   "cadillac": 2,
   "racingbulls": 1,
   "aston": 1
  },
- "last_post": "20261222-1948",
+ "last_post": "20261223-0747",
  "posted_words": [
+  [
+   "antonelli",
+   "helmet",
+   "holy",
+   "kimi",
+   "leo",
+   "meets",
+   "pope",
+   "see",
+   "xiv"
+  ],
   [
    "240mph",
    "challenge",
@@ -517,5 +531,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-23T00:48:09+00:00"
+ "last_post_time": "2026-12-23T12:48:06+00:00"
 }
