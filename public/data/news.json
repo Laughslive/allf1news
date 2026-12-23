@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T08:47:46.550Z",
+ "updated": "2026-12-23T09:17:46.759Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
+   "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
+   "link": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
+   "summary": "Fernando Alonso ranks his top four F1 drivers on the current grid.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200",
+   "date": "2026-12-23T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/tense-mark-webber-and-helmut-marko-f1-exchange-revealed-in-christian-horner-memoir/",
+   "title": "Tense Mark Webber and Helmut Marko F1 exchange revealed in Christian Horner memoir",
+   "link": "https://www.motorsportweek.com/2026/12/23/tense-mark-webber-and-helmut-marko-f1-exchange-revealed-in-christian-horner-memoir/",
+   "summary": "Ex-Red Bull team principal Christian Horner has detailed a tense exchange that took place between Mark Webber and Helmut Marko during the 2010 Formula 1 season. The post Tense Mark Webber and Helmut Marko F1 exchange…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-Mark-Webber-300x169.webp",
+   "date": "2026-12-23T09:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094553/mclaren-f1-financial-blow-risk-t-mobile-cadillac-switch/",
    "title": "McLaren face fresh financial blow after losing out to Red Bull",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T12:53:37.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/288517-remembering-colin-chapman.html",
-   "title": "Remembering Colin Chapman, F1's great innovator",
-   "link": "https://f1i.com/images/288517-remembering-colin-chapman.html",
-   "summary": "Lotus team boss Colin Chapman passed away on this day in 1982, the legendary Briton suffering a fatal...",
-   "image": "https://f1i.com/wp-content/uploads/2017/12/potd-colin-chapman.jpg",
-   "date": "2026-12-16T12:30:38.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen",
-   "title": "A 12th team in F1? Here’s how the FIA boss thinks it should happen",
-   "link": "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen",
-   "summary": "FIA president Mohammed Ben Sulayem has revealed that discussions are taking place over greater Chinese involvement in Formula 1",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1423597_hires.jpg?width=1200",
-   "date": "2026-12-16T12:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
