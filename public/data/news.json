@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-23T19:17:44.768Z",
+ "updated": "2026-12-23T20:17:46.937Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/oscar-piastri-rejects-lewis-hamilton-comparison-f1-2026-struggles",
+   "title": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles",
+   "link": "https://www.planetf1.com/news/oscar-piastri-rejects-lewis-hamilton-comparison-f1-2026-struggles",
+   "summary": "Oscar Piastri's adaptation to the 2026 cars took longer than he envisaged.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23150819/Oscar-Piastri-Lewis-Hamilton-120x120.jpg",
+   "date": "2026-12-23T20:01:42.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
+   "link": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver Eddie Irvine has named Ferrari’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher’s ability to win in it showed just how far ahead of his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbP8WW0/s6/michael-schumacher-ferrari-a10884669-b708-2.jpg",
+   "date": "2026-12-23T20:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094593/f1-sebastian-vettel-teammate-race-of-champions-confirmed-maro-engel/",
+   "title": "Sebastian Vettel's new teammate confirmed as F1 champion set for racing return",
+   "link": "https://www.gpfans.com/en/f1-news/1094593/f1-sebastian-vettel-teammate-race-of-champions-confirmed-maro-engel/",
+   "summary": "Sebastian Vettel might've been out of F1 for a couple of years now, but he hasn't hung up his racing helmet just yet.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6556d298a73b587f51f8252843e97c155005abf3.jpg",
+   "date": "2026-12-23T19:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Arvid Lindblad and family volunteer at London homelessness charity",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-16T20:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
-   "title": "Lewis Hamilton 'wants' Christian Horner at Ferrari according to F1 insider",
-   "link": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
-   "summary": "Ralf Schumacher claims that Lewis Hamilton would not have an issue with Christian Horner joining him at Ferrari.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d63b9404c66255aca635eece98d2cd28e3a45c6.jpg",
-   "date": "2026-12-16T19:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/uvp0_ldquaQ",
-   "title": "\"I've Framed It!\" 🖼️🤩",
-   "link": "https://www.youtube.com/shorts/uvp0_ldquaQ",
-   "summary": "Kimi Antonelli looks back on his 2026 Drivers' Championship win, and the iconic moment on the podium with Max Verstappen and Lewis Hamilton. For more F1® videos, visit: https://www.Formula1.com Visit our store…",
-   "image": "https://i2.ytimg.com/vi/uvp0_ldquaQ/hqdefault.jpg",
-   "date": "2026-12-16T19:00:14.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/cadillac-overhaul-continues-with-two-further-exits-from-f1-team/",
-   "title": "Cadillac overhaul continues with two further exits from F1 team",
-   "link": "https://www.motorsportweek.com/2026/12/16/cadillac-overhaul-continues-with-two-further-exits-from-f1-team/",
-   "summary": "After its debut season in Formula 1, Cadillac continues to part ways with key figures and bring in new faces.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Cadillac-Abu-Dhabi-300x169.webp",
-   "date": "2026-12-16T19:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
