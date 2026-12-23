@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T06:17:46.578Z",
+ "updated": "2026-12-23T06:48:00.921Z",
  "failed": [
   "The Race",
+  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/",
+   "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/",
+   "summary": "Ferrari have reportedly opened talks with Christian Horner about him becoming their new team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1ad0d176cc3cc66ea4bf9df14bd7b9cc74c07dde.png",
+   "date": "2026-12-23T06:29:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/aston-martin-candid-honda-f1-2026-admission",
    "title": "Aston Martin makes candid admission over Honda woes in F1 2026",
@@ -5492,17 +5504,6 @@
    "date": "2026-12-16T11:28:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
-   "link": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdwQvVY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "date": "2026-12-16T11:15:09.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
