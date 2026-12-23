@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-23T14:17:46.742Z",
+ "updated": "2026-12-23T14:47:48.006Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/carlos-sainz-uncovers-drastic-williams-action-f1-2026",
+   "title": "Carlos Sainz uncovers drastic Williams action after challenging F1 2026",
+   "link": "https://www.planetf1.com/news/carlos-sainz-uncovers-drastic-williams-action-f1-2026",
+   "summary": "Williams has taken drastic measures to avoid a repeat of a dismal 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23125614/Carlos-Sainz-Williams-120x120.jpg",
+   "date": "2026-12-23T14:33:18.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094606/f1-franco-colapinto-lionel-messi-carlos-tevez-tribute-football-argentina/",
+   "title": "F1 star Colapinto shows off his speed alongside Messi before classy Tevez gesture",
+   "link": "https://www.gpfans.com/en/f1-news/1094606/f1-franco-colapinto-lionel-messi-carlos-tevez-tribute-football-argentina/",
+   "summary": "With the F1 season well and truly wrapped up, it's time for drivers to go sidequesting all over the world.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6ed8eba36d5d73af802f571abeb8a200990f240f.jpg",
+   "date": "2026-12-23T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580560-why-laurent-mekies-stands-by-red-bulls-brutal-2026-hangover.html",
+   "title": "Why Laurent Mekies stands by Red Bull’s brutal 2026 hangover",
+   "link": "https://f1i.com/news/580560-why-laurent-mekies-stands-by-red-bulls-brutal-2026-hangover.html",
+   "summary": "Chasing immortality in Formula 1 rarely comes cheap, and Red Bull team boss Laurent Mekies admits that, in...",
+   "image": "https://f1i.com/wp-content/uploads/2025/12/XPB_1391990_1200px-1.jpg",
+   "date": "2026-12-23T14:18:26.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-targeting-time-for-myself-after-intense-year/",
    "title": "Kimi Antonelli targeting ‘time for myself’ after ‘intense’ year",
@@ -5467,39 +5500,6 @@
    "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg",
    "date": "2026-12-16T17:00:02.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/16/lewis-hamilton-christian-horner-ferrari-rumour/",
-   "title": "Ex-F1 star makes bombshell Lewis Hamilton claim amid Christian Horner Ferrari rumours",
-   "link": "https://www.motorsportweek.com/2026/12/16/lewis-hamilton-christian-horner-ferrari-rumour/",
-   "summary": "Lewis Hamilton and Christian Horner have often been rivals, but could they make happy stablemates? The post Ex-F1 star makes bombshell Lewis Hamilton claim amid Christian Horner Ferrari rumours appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-Christian-Horner-F1-300x169.webp",
-   "date": "2026-12-16T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-   "link": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
-   "date": "2026-12-16T16:53:58.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-   "link": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
-   "date": "2026-12-16T16:49:01.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
