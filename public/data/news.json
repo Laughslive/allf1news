@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-23T10:48:08.345Z",
+ "updated": "2026-12-23T11:17:47.984Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+   "title": "5 of the most dramatic intra-team battle moments of 2026",
+   "link": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Las_Vegas/2306297114.webp",
+   "date": "2026-12-23T11:17:47.226Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title",
+   "link": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his farewell appearance on Red Bull Racing’s Talking Bull…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqA1vb6/s6/max-verstappen-red-bull-racing-a10883596-b707-2.jpg",
+   "date": "2026-12-23T11:00:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+   "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
+   "link": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+   "summary": "Alex Albon has highlighted the need for improvements beyond car performance as Williams look to address shortcomings ahead of the 2027 F1 season",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200",
+   "date": "2026-12-23T11:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580549-verstappen-brushes-off-superstar-billing-ahead-of-daytona-debut.html",
+   "title": "Verstappen brushes off superstar billing ahead of Daytona debut",
+   "link": "https://f1i.com/news/580549-verstappen-brushes-off-superstar-billing-ahead-of-daytona-debut.html",
+   "summary": "When a NASCAR icon compares your upcoming race at Daytona to one of the most hallowed moments in...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612090006-scaled.jpg",
+   "date": "2026-12-23T10:43:48.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/23/fernando-alonso-includes-himself-in-current-f1-grid-top-four-driver-reveal/",
    "title": "Fernando Alonso includes himself in current F1 grid top four driver reveal",
@@ -5459,50 +5502,6 @@
    "date": "2026-12-16T15:22:03.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
-   "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
-   "link": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
-   "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/GettyImages-2291534823.webp",
-   "date": "2026-12-16T15:17:42.953Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
-   "title": "David Coulthard defends Fred Vasseur after ‘unfair’ Ferrari treatment",
-   "link": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
-   "summary": "David Coulthard believes Fred Vasseur should not be held responsible for Ferrari's prolonged F1 championship drought",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1442824_hires.jpg?width=1200",
-   "date": "2026-12-16T15:15:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher",
-   "title": "Lewis Hamilton ‘in contact’ with Christian Horner as Ferrari rumour mill in overdrive",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher",
-   "summary": "Lewis Hamilton and Christian Horner at Ferrari?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16150537/lewis-hamilton-ferrari-christian-horner-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-16T15:09:00.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
-   "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad going toe to toe with the works' team. Following a dominant…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
-   "date": "2026-12-16T15:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
