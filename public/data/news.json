@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-23T17:19:02.462Z",
+ "updated": "2026-12-23T17:47:44.184Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094596/f1-aston-martin-david-george-signing-project-newey-honda/",
+   "title": "Why Aston Martin's latest signing could finally unlock Project Newey",
+   "link": "https://www.gpfans.com/en/f1-news/1094596/f1-aston-martin-david-george-signing-project-newey-honda/",
+   "summary": "Aston Martin cannot allow 2026 to happen again, and they are already doing the maximum to make sure it does not.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/677421ce03f104edd78a66c737e93b908ad66f19.jpg",
+   "date": "2026-12-23T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/",
+   "title": "Alex Albon delivers depressing Williams 2027 verdict: ‘We have a mountain to climb’",
+   "link": "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/",
+   "summary": "Alex Albon has admitted that Williams faces a \"mountain to climb\" in 2027 as it looks to progress up the competitive order after a challenging F1 2026 season. The post Alex Albon delivers depressing Williams 2027…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/08/Alex-Albon-F1-Dutch-GP.webp",
+   "date": "2026-12-23T17:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "F1 power units 2027: All engine suppliers and contract durations",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-16T18:15:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
-   "title": "Ferrari receive 'lots of approaches' to replace Vasseur",
-   "link": "https://www.skysports.com/f1/news/12433/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
-   "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking…",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-benedetto-vigna-lewis-hamilton_7435957.jpg?20261217191307",
-   "date": "2026-12-16T18:15:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
-   "title": "How Ferrari’s CEO aims to craft a winning culture in his F1 team’s post-Vasseur era",
-   "link": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
-   "summary": "What will it take to put championship trophies under Ferrari’s tree? Benedetto Vigna is confident he knows where to start",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt13fc766b615b746b/6b22d0847d5ac8220ca325f3/20261216_SF_MEDIA_LUNCH_PITSTOP_AEREA_JH_-07095.jpg?environment=live",
-   "date": "2026-12-16T18:06:23.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
