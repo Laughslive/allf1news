@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-23T07:16:24.585Z",
+ "updated": "2026-12-23T07:47:45.326Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
+   "title": "The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1",
+   "link": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
+   "summary": "Last year the whole field was covered by just 1.36% of lap time: this year only the top four was that close. Here's how all the teams compared.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-08-04-30-25-10-SI202603080124.jpg",
+   "date": "2026-12-23T07:15:27.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094550/ferrari-f1-hamilton-vs-leclerc-eddie-irvine-analysis/",
    "title": "'Neither deserves it': Hamilton and Leclerc handed worrying Ferrari F1 verdict",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-16T11:56:48.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
-   "title": "Williams breaks ranks from F1 2027 season launch in FW50 announcement",
-   "link": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
-   "summary": "Williams celebrates its 50th anniversary in 2027.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/11/19081544/williams-logo-f1-2025-120x120.png",
-   "date": "2026-12-16T11:52:40.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
