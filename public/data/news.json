@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-23T16:17:48.386Z",
+ "updated": "2026-12-23T16:48:00.415Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "title": "Williams’ best and worst moments from 2026",
+   "link": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Williams/TEAM%20PREVIEWSHALF%20TERM%20REPORTS%20V1%20(38).webp",
+   "date": "2026-12-23T16:47:59.534Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094599/f1-ferrari-interim-boss-benedetto-vigna-matteo-togninalli/",
+   "title": "Major Ferrari shake-up as Vigna flexes his muscles",
+   "link": "https://www.gpfans.com/en/f1-news/1094599/f1-ferrari-interim-boss-benedetto-vigna-matteo-togninalli/",
+   "summary": "If anybody thought that Ferrari's interim team principal Benedetto Vigna would be just a bus driver until the new guy arrives, they need to think again.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
+   "date": "2026-12-23T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/sergio-perez-max-verstappen-fernando-alonso-le-mans",
+   "title": "Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision",
+   "link": "https://www.planetf1.com/news/sergio-perez-max-verstappen-fernando-alonso-le-mans",
+   "summary": "Sergio Perez would love to reunite with Max Verstappen, and join forces with Fernando Alonso to tackle an iconic race.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23142050/sergio-perez-cadillac-max-verstappen-red-bull-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-23T16:30:06.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/23/valtteri-bottas-cadillac-f1-2027/",
+   "title": "Valtteri Bottas makes seismic Cadillac prediction for 2027 F1 season",
+   "link": "https://www.motorsportweek.com/2026/12/23/valtteri-bottas-cadillac-f1-2027/",
+   "summary": "The Cadillac Formula 1 Team endured a tough maiden season, but the American outfit's drivers are hopeful for an improvement in 2027. The post Valtteri Bottas makes seismic Cadillac prediction for 2027 F1 season appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Cadillac-F1-1-300x169.webp",
+   "date": "2026-12-23T16:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
    "title": "Did pole position prove profitable for bettors in 2026?",
@@ -5459,50 +5503,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
-   "title": "Ferrari reveal launch date and name of 2027 challenger",
-   "link": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
-   "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308389848.webp",
-   "date": "2026-12-16T17:47:41.816Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
-   "title": "The ultimate F1 Christmas gift guide for 2026",
-   "link": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
-   "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/f1%20christmas%20gift%20guide.webp",
-   "date": "2026-12-16T17:47:41.816Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094338/f1-lewis-hamilton-charles-leclerc-unacceptable-ferrari-fred-vasseur/",
-   "title": "Hamilton and Leclerc slammed for 'unforgivable' actions in wake of Vasseur's shock Ferrari exit",
-   "link": "https://www.gpfans.com/en/f1-news/1094338/f1-lewis-hamilton-charles-leclerc-unacceptable-ferrari-fred-vasseur/",
-   "summary": "A former Ferrari F1 star has spoken out against the behaviour of Lewis Hamilton and Charles Leclerc last season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/806f14b91c8df5f0bf731655841e343acdc8c36b.jpg",
-   "date": "2026-12-16T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=qh_ThKx5EZE",
-   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
-   "link": "https://www.youtube.com/watch?v=qh_ThKx5EZE",
-   "summary": "Kimi Antonelli made history in 2026, becoming the youngest ever Formula 1 World Champion in just his second season on the grid. How did Kimi make such a big step from his rookie year? Why was his first Grand Prix win…",
-   "image": "https://i2.ytimg.com/vi/qh_ThKx5EZE/hqdefault.jpg",
-   "date": "2026-12-16T17:30:32.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }

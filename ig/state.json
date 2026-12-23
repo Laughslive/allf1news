@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://f1i.com/news/580560-why-laurent-mekies-stands-by-red-bulls-brutal-2026-hangover.html",
+  "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/",
   "https://f1i.com/images/580534-a-helmet-for-the-holy-see-kimi-antonelli-meets-pope-leo-xiv.html",
   "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
@@ -192,14 +195,29 @@
   "ferrari": 11,
   "mclaren": 3,
   "generic": 8,
-  "redbull": 5,
+  "redbull": 6,
   "mercedes": 4,
   "cadillac": 2,
   "racingbulls": 1,
   "aston": 1
  },
- "last_post": "20261223-0747",
+ "last_post": "20261223-1148",
  "posted_words": [
+  [
+   "2025",
+   "2026",
+   "bull",
+   "compromise",
+   "led",
+   "mekies",
+   "never",
+   "push",
+   "red",
+   "regret",
+   "that",
+   "why",
+   "will"
+  ],
   [
    "antonelli",
    "helmet",
@@ -531,5 +549,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-23T12:48:06+00:00"
+ "last_post_time": "2026-12-23T16:48:09+00:00"
 }
