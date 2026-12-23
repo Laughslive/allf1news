@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-23T07:47:45.326Z",
+ "updated": "2026-12-23T08:17:47.175Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/",
+   "title": "Christian Horner linked with Williams as report claims Vowles faces ultimatum",
+   "link": "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/",
+   "summary": "Williams could be a shock landing spot for Christian Horner with a new report claiming the struggling team could provide his next role in F1.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ee9a8deeda5fe958192ed57d9fd661c3700fcd64.jpg",
+   "date": "2026-12-23T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
    "title": "The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-16T12:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580348-why-wolff-sees-much-easier-2027-campaign-for-russell.html",
-   "title": "Why Wolff sees ‘much easier’ 2027 campaign for Russell",
-   "link": "https://f1i.com/news/580348-why-wolff-sees-much-easier-2027-campaign-for-russell.html",
-   "summary": "Toto Wolff has thrown his full backing behind George Russell to rebound from a bruising 2026 Formula 1...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1400323_1200px.jpg",
-   "date": "2026-12-16T11:56:48.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
