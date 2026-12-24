@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-24T08:52:46.826Z",
+ "updated": "2026-12-24T09:17:45.182Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+   "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
+   "link": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+   "summary": "Lando Norris sheds light on his plans to build a future outside of F1.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200",
+   "date": "2026-12-24T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
@@ -13,6 +24,17 @@
    "date": "2026-12-24T08:39:51.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580596-a-big-mountain-to-climb-albon-issues-a-blunt-reality-check-for-williams.html",
+   "title": "‘A big mountain to climb’: Albon issues a blunt reality check for Williams",
+   "link": "https://f1i.com/news/580596-a-big-mountain-to-climb-albon-issues-a-blunt-reality-check-for-williams.html",
+   "summary": "Forget the comforting preseason PR lines. As Formula 1 shutters down for the winter, Alex Albon is looking...",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/albon-1.jpg",
+   "date": "2026-12-24T08:39:36.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5478,28 +5500,6 @@
    "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best…",
    "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
    "date": "2026-12-17T08:19:11.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
-   "date": "2026-12-17T08:18:08.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #13 George Russell",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
-   "date": "2026-12-17T08:16:35.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
