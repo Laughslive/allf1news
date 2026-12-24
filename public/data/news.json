@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-24T17:47:44.528Z",
+ "updated": "2026-12-24T18:17:45.701Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph. Footage of the moment was posted on Instagram in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg",
+   "date": "2026-12-24T18:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094612/fernando-alonso-dakar-rally-bold-target/",
+   "title": "Team chief reveals bold Dakar target for Aston Martin star Fernando Alonso",
+   "link": "https://www.gpfans.com/en/f1-news/1094612/fernando-alonso-dakar-rally-bold-target/",
+   "summary": "Aston Martin star Fernando Alonso will take part in the Dakar Rally in January, and there are lofty expectations about how the two-time F1 world champion might perform.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a6642ffeb084bc14eaad369faae4c4639b303b15.jpg",
+   "date": "2026-12-24T17:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T12:39:36.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
-   "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider. Verstappen's title rival Lewis Hamilton controlled the race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883470-b707-2.jpg",
-   "date": "2026-12-17T12:33:22.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
-   "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
-   "link": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
-   "summary": "Fred Vasseur has issued a farewell message to Ferrari's staff, fans and partners following the end of his four-year spell as the team's F1 team principal",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459787_hires.jpg?width=1200",
-   "date": "2026-12-17T12:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
