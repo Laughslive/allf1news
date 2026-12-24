@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-24T16:17:46.502Z",
+ "updated": "2026-12-24T17:19:51.620Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season. First up is last-placed Cadillac, which moved mountains to reach F1 only to find out the real summit is still looming in the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg",
+   "date": "2026-12-24T17:11:07.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/24/max-verstappen-f3-driver-jody-scheckter/",
+   "title": "Max Verstappen handed brutal ‘F3 driver’ verdict by legendary F1 champion",
+   "link": "https://www.motorsportweek.com/2026/12/24/max-verstappen-f3-driver-jody-scheckter/",
+   "summary": "Max Verstappen is widely regarded as one of the world's best racing drivers right now. But this Formula 1 legend thinks not. The post Max Verstappen handed brutal ‘F3 driver’ verdict by legendary F1 champion appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-dirty-300x169.webp",
+   "date": "2026-12-24T17:00:02.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
    "title": "FIA drops F1's 2027 entry list, and there’s one missing number",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T12:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/17/fia-president-f1-china/",
-   "title": "FIA president greenlights future 12th F1 team with wish for Chinese presence",
-   "link": "https://www.motorsportweek.com/2026/12/17/fia-president-f1-china/",
-   "summary": "Formula 1 opened its doors to an eleventh team in 2026, but FIA president Mohammed Ben Sulayem remains open to a 12th team in the future. The post FIA president greenlights future 12th F1 team with wish for Chinese…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/FIA-President-Mohammed-Ben-Sulayem-2026-Abu-Dhabi-Grand-Prix-300x169.webp",
-   "date": "2026-12-17T12:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
-   "title": "Colapinto makes amends for point-less 2025 with strong first full season for Alpine | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
-   "summary": "Franco Colapinto finally got his first full season in a Formula 1 car this year and delivered on the opportunity, making a useful contribution to Alpine's points tally.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-03-13-27-50-7-11-sunday-miami-2026.jpg",
-   "date": "2026-12-17T11:58:47.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
