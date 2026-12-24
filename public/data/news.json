@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-24T03:48:04.789Z",
+ "updated": "2026-12-24T06:17:46.356Z",
  "failed": [
-  "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-reveals-critical-ferrari-mistake",
+   "title": "Fred Vasseur reveals critical mistake that harmed final Ferrari season",
+   "link": "https://www.planetf1.com/news/fred-vasseur-reveals-critical-ferrari-mistake",
+   "summary": "Ferrari has plenty of room for improvement in 2027, according to Fred Vasseur.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23171424/Fred-Vasseur-Ferrari-120x120.jpg",
+   "date": "2026-12-24T06:02:57.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+   "title": "The 2026 Formula 1 awards",
+   "link": "https://www.skysports.com/f1/news/12433/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+   "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes.",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-max-verstappen_7394380.jpg?20261101232351",
+   "date": "2026-12-24T06:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
    "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
@@ -5482,28 +5502,6 @@
    "date": "2026-12-17T07:15:00.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094332/ferrari-f1-fred-vasseur-replacement-guenther-steiner-david-coulthard/",
-   "title": "David Coulthard names shock Ferrari replacement for Fred Vasseur",
-   "link": "https://www.gpfans.com/en/f1-news/1094332/ferrari-f1-fred-vasseur-replacement-guenther-steiner-david-coulthard/",
-   "summary": "Former Formula 1 driver David Coulthard has named Guenther Steiner as the ideal successor to Fred Vasseur at Ferrari.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/675d1b38887d1bf8c5efac6c54b0700ed65f23eb.jpg",
-   "date": "2026-12-17T07:15:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle",
-   "title": "Lewis Hamilton’s Ferrari future under spotlight as Martin Brundle makes contract clause claim",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-clause-2028-martin-brundle",
-   "summary": "Lewis Hamilton races on for Ferrari into F1 2027, but Martin Brundle 'understands' there's an important contract clause.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16131140/lewis-hamilton-ferrari-abu-dhabi-2026-planetf1-5-120x120.jpg",
-   "date": "2026-12-17T06:00:31.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
