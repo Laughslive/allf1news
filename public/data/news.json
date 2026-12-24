@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-24T10:18:06.577Z",
+ "updated": "2026-12-24T10:47:52.113Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/24/why-george-russell-needs-to-change-team-after-kimi-antonelli-title-loss/",
+   "title": "Why George Russell ‘needs to change team’ after Kimi Antonelli title loss",
+   "link": "https://www.motorsportweek.com/2026/12/24/why-george-russell-needs-to-change-team-after-kimi-antonelli-title-loss/",
+   "summary": "Former Haas F1 Team Principal Guenther Steiner has called on George Russell to change teams following his title loss to Kimi Antonelli in 2026. The post Why George Russell ‘needs to change team’ after Kimi Antonelli…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/George-Russell-F1-Abu-Dhabi-GP-1-300x169.webp",
+   "date": "2026-12-24T10:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
@@ -5490,17 +5500,6 @@
    "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by…",
    "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
    "date": "2026-12-17T08:30:27.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
-   "date": "2026-12-17T08:27:32.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
