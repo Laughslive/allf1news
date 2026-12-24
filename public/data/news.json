@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-24T06:17:46.356Z",
+ "updated": "2026-12-24T07:17:46.171Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+   "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
+   "link": "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+   "summary": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports’ big quiz of the year!",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-eoy-quiz_7440320.jpg?20261223084351",
+   "date": "2026-12-24T07:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-reveals-critical-ferrari-mistake",
    "title": "Fred Vasseur reveals critical mistake that harmed final Ferrari season",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-17T07:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/17/how-impressive-was-hadjars-first-season-alongside-verstappen/",
-   "title": "How impressive was Hadjar’s first season alongside Verstappen? | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/17/how-impressive-was-hadjars-first-season-alongside-verstappen/",
-   "summary": "Isack Hadjar did enough to earn a second season alongside Max Verstappen but did he really perform much better than his predecessors in the second Red Bull?",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-03-34-3-SI202611290794.jpg",
-   "date": "2026-12-17T07:15:00.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
