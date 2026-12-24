@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-24T18:17:45.701Z",
+ "updated": "2026-12-24T19:17:47.535Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
+   "title": "Lindblad’s true feelings emerge on Liam Lawson Racing Bulls stay",
+   "link": "https://www.planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
+   "summary": "Liam Lawson was retained by Racing Bulls for F1 2027. Teammate Arvid Lindblad shared his true feelings on that announcement.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24141227/liam-lawson-arvid-lindblad-racing-bulls-brazil-2026-planetf1-120x120.jpg",
+   "date": "2026-12-24T19:05:44.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/24/mercedes-f1-driver-daytona-drive-united-autosports/",
+   "title": "Groundbreaking Mercedes F1 driver handed major Daytona opportunity",
+   "link": "https://www.motorsportweek.com/2026/12/24/mercedes-f1-driver-daytona-drive-united-autosports/",
+   "summary": "A champion, a history-maker, and a vital part of the Mercedes setup. Now, she is back in one of the most prestigious endurance races in the world! The post Groundbreaking Mercedes F1 driver handed major Daytona…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Mercedes-F1-Doriane-300x169.webp",
+   "date": "2026-12-24T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T12:58:12.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094333/gianpiero-lambiase-red-bull-f1-exit-max-verstappen-admission/",
-   "title": "Lambiase makes emotional Verstappen admission after Red Bull exit: ‘It drained us both’",
-   "link": "https://www.gpfans.com/en/f1-news/1094333/gianpiero-lambiase-red-bull-f1-exit-max-verstappen-admission/",
-   "summary": "Gianpiero Lambiase has opened up about his departure from Red Bull and his upcoming move to McLaren.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/92f88f870802659974593886bf19e9c7175750ad.jpg",
-   "date": "2026-12-17T12:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lance-stroll-honda-power-aston-martin-write-offs",
-   "title": "Lance Stroll reveals why he knew certain F1 weekends would be a ‘write-off’",
-   "link": "https://www.planetf1.com/news/lance-stroll-honda-power-aston-martin-write-offs",
-   "summary": "Lance Stroll has reiterated his request to Honda for its F1 2027 engine.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/12082417/lance-stroll-aston-martin-brazil-2026-planetf1-120x120.jpg",
-   "date": "2026-12-17T12:39:36.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
