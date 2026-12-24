@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-24T07:17:46.171Z",
+ "updated": "2026-12-24T07:47:44.185Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
+   "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | Formula 1",
+   "link": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
+   "summary": "Andrea Kimi Antonelli had a record-smashing run to the title. Here are all the most notable statistics from the 2026 Formula 1 season.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-mexico-podium.jpg",
+   "date": "2026-12-24T07:15:21.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
    "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-17T08:00:40.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094343/f1-christian-horner-ferrari-issues-max-verstappen-signing/",
-   "title": "Christian Horner to Ferrari: Seven huge issues with dream move and one is Max Verstappen",
-   "link": "https://www.gpfans.com/en/f1-news/1094343/f1-christian-horner-ferrari-issues-max-verstappen-signing/",
-   "summary": "Fred Vasseur's resignation from Ferrari has had tongues wagging across F1, with the identity of his as-yet unknown replacement a hot topic.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cd3046fdc90875d1c69d736e671c4d6a00bf61fd.jpg",
-   "date": "2026-12-17T07:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
