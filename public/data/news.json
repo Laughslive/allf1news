@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-24T09:17:45.182Z",
+ "updated": "2026-12-24T09:47:45.643Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-reversed-metabolic-age-nico-rosberg",
+   "title": "Lewis Hamilton reversed age as Rosberg ‘not as good’ comment in spotlight",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-reversed-metabolic-age-nico-rosberg",
+   "summary": "Lewis Hamilton: \"I’m now like two-and-a-half years younger than I am...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23091048/lewis-hamilton-ferrari-nico-rosberg-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2026-12-24T09:30:03.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/24/jack-doohan-super-gt/",
+   "title": "Jack Doohan lands Toyota-backed seat after Haas F1 snub",
+   "link": "https://www.motorsportweek.com/2026/12/24/jack-doohan-super-gt/",
+   "summary": "Jack Doohan will race full-time for Toyota in Super GT after missing out on a F1 seat with Haas for the 2027 season.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/02/Jack-Doohan-Haas--300x169.webp",
+   "date": "2026-12-24T09:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
    "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
@@ -5478,28 +5500,6 @@
    "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a…",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
    "date": "2026-12-17T08:20:12.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
-   "date": "2026-12-17T08:20:02.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
-   "date": "2026-12-17T08:19:11.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
