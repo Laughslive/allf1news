@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-24T10:47:52.113Z",
+ "updated": "2026-12-24T11:17:46.244Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/christian-horner-ferrari-demands-jacques-villeneuve",
+   "title": "Christian Horner given stark Ferrari job warning with ‘price to pay’ for joining",
+   "link": "https://www.planetf1.com/news/christian-horner-ferrari-demands-jacques-villeneuve",
+   "summary": "Christian Horner appears to be back in the Ferrari team principal picture, but has been warned of the \"price to pay.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24101808/christian-horner-silverstone-2026-planetf1-120x120.jpg",
+   "date": "2026-12-24T11:03:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/xC3LhWtsA8Q",
+   "title": "New Albono meme content alert! 🚨 🎁",
+   "link": "https://www.youtube.com/shorts/xC3LhWtsA8Q",
+   "summary": "Alex Albon opens his secret santa present and gives the fans a gift of a new meme For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
+   "image": "https://i1.ytimg.com/vi/xC3LhWtsA8Q/hqdefault.jpg",
+   "date": "2026-12-24T11:00:16.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
+   "link": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Setting up camp beside Maranello’s factory gates will not automatically close Ferrari’s gap to the front, according to former Haas Formula 1 team principal Guenther Steiner. On The Red Flags Podcast, Steiner pushed back…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZoLn2/s6/charles-leclerc-ferrari-a10884288-b704-2.jpg",
+   "date": "2026-12-24T11:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/magazine/580541-f1is-2026-driver-rankings-the-grids-lower-half.html",
+   "title": "F1i's 2026 Driver Rankings: The grid's lower half",
+   "link": "https://f1i.com/magazine/580541-f1is-2026-driver-rankings-the-grids-lower-half.html",
+   "summary": "Another marathon F1 season is in the books, and with a brand-new regulatory era shaking up the pecking order,...",
+   "image": "https://f1i.com/wp-content/uploads/2026/08/XPB_1430743_1200px.jpg",
+   "date": "2026-12-24T10:47:15.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/24/why-george-russell-needs-to-change-team-after-kimi-antonelli-title-loss/",
    "title": "Why George Russell ‘needs to change team’ after Kimi Antonelli title loss",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-17T08:45:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/audi-reveals-double-f1-2027-target",
-   "title": "Audi reveals double F1 2027 target as championship roadmap takes shape",
-   "link": "https://www.planetf1.com/news/audi-reveals-double-f1-2027-target",
-   "summary": "Audi had its first season in Formula 1 in 2026, and has long said it wants to compete for titles by 2030.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15140704/audi-pit-stop-practice-hulkenberg-planetf1-120x120.jpg",
-   "date": "2026-12-17T08:44:15.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull/",
-   "title": "Gianpiero Lambiase reveals he didn't speak to Max Verstappen for days over radio squabble",
-   "link": "https://www.gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull/",
-   "summary": "Max Verstappen's departing race engineer Gianpiero Lambiase has opened up on one particularly fractious moment in the pair's relationship.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b55c05bd96455315141d950531653885c7371873.jpg",
-   "date": "2026-12-17T08:43:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580376-ferrari-reveals-launch-date-and-name-of-2027-contender.html",
-   "title": "Ferrari reveals launch date and name of 2027 contender",
-   "link": "https://f1i.com/news/580376-ferrari-reveals-launch-date-and-name-of-2027-contender.html",
-   "summary": "Ferrari has officially put a date in the diary for the next chapter of its Formula 1 ambitions,...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/benedetto-vigna-ferrari-ceo.webp",
-   "date": "2026-12-17T08:39:00.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
-   "date": "2026-12-17T08:30:27.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
