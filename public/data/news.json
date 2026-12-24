@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-24T14:47:47.292Z",
+ "updated": "2026-12-24T16:17:46.502Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
+   "title": "FIA drops F1's 2027 entry list, and there’s one missing number",
+   "link": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
+   "summary": "The FIA has finally blessed us with its most thrilling piece of December bureaucracy: the official entry list...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/Formula-1-Qatar-2026-Pit-Board-ok.jpg",
+   "date": "2026-12-24T16:12:05.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
+   "link": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "It took Karun Chandhok just three days to tear up his own 2026 driver rankings. Opening Sky Sports F1’s Season Review Podcast, the former F1 racer revealed he had flipped his number one pick after letting the season…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10884586-b707-2.jpg",
+   "date": "2026-12-24T16:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094610/zak-brown-fia-u-turn-mclaren-chief-honda-f1-warning/",
+   "title": "Zak Brown makes shock FIA U-turn as McLaren chief issues Honda F1 warning",
+   "link": "https://www.gpfans.com/en/f1-news/1094610/zak-brown-fia-u-turn-mclaren-chief-honda-f1-warning/",
+   "summary": "McLaren chief Zak Brown performed a surprising U-turn on a key FIA rule at the end of the 2026 F1 season, warning that Honda's 2026 struggles were not good for the sport.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3cedd1ed9f621e5efa732cb764eb8f606dad7283.jpg",
+   "date": "2026-12-24T15:53:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-f1-v8-engine-sound-power",
+   "title": "Lewis Hamilton sets clear F1 V8 objectives as new era confirmed",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-f1-v8-engine-sound-power",
+   "summary": "Lewis Hamilton says it is \"all good and well\" returning to a V8 engine, but highlighted the key objectives to achieve.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/29233437/lewis-hamilton-ferrari-mexico-2026-planetf1-120x120.jpg",
+   "date": "2026-12-24T15:50:45.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580607-perez-volunteers-for-verstappen-alonso-le-mans-dream-team.html",
    "title": "Perez volunteers for Verstappen-Alonso Le Mans dream team",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-17T11:58:47.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-   "title": "Ferrari want 'confident humility' from new team boss",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
-   "date": "2026-12-17T11:55:07.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/george-russell-whoop-heart-rate-max-verstappen",
-   "title": "George Russell spots problem as Max Verstappen breaks rank over F1 2027 change",
-   "link": "https://www.planetf1.com/news/george-russell-whoop-heart-rate-max-verstappen",
-   "summary": "George Russell has claimed a potential pitfall to the F1 2027 change, one rejected by Max Verstappen.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17104710/george-russell-mercedes-max-verstappen-red-bull-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-17T11:51:38.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Will Audi’s 2027 F1 season actually be a write-off?",
-   "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford and Audi. It hasn’t been easy for the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
-   "date": "2026-12-17T11:47:44.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
-   "title": "Vigna outlines Ferrari’s plan for greater harmony",
-   "link": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
-   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Las_Vegas___Qualifying/2306122454.webp",
-   "date": "2026-12-17T11:47:43.972Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
