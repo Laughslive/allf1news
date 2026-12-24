@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-24T09:47:45.643Z",
+ "updated": "2026-12-24T10:18:06.577Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
+   "link": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi. Speaking alongside Max Verstappen on Red Bull Racing’s farewell Talking Bull…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dE79deY/s6/max-verstappen-red-bull-racing-a10883603-b707-2.jpg",
+   "date": "2026-12-24T10:00:01.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094613/f1-lewis-hamilton-9g-fighter-jet-experience-adventure-air-force/",
+   "title": "Lewis Hamilton experiences incredible 9G force in latest adventure away from F1",
+   "link": "https://www.gpfans.com/en/f1-news/1094613/f1-lewis-hamilton-9g-fighter-jet-experience-adventure-air-force/",
+   "summary": "If you're an F1 driver, racing wheel-to-wheel at 200mph week after week in some of the most impressive machines created by human hands...you might have to go a little further than most to get a new adrenaline fix.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3fc588522ea207fd04604519dfc5f324a9ab5e4c.jpg",
+   "date": "2026-12-24T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580598-ferrari-reportedly-sounding-out-surprise-outsider-to-lead-scuderia.html",
+   "title": "Ferrari reportedly sounding out surprise outsider to lead Scuderia",
+   "link": "https://f1i.com/news/580598-ferrari-reportedly-sounding-out-surprise-outsider-to-lead-scuderia.html",
+   "summary": "Ferrari’s search for a new leader in F1 may have just taken an intriguing turn, with a new...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/florian-modlinger-scaled.jpg",
+   "date": "2026-12-24T09:52:13.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-reversed-metabolic-age-nico-rosberg",
    "title": "Lewis Hamilton reversed age as Rosberg ‘not as good’ comment in spotlight",
@@ -72,7 +106,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
-   "title": "Max Verstappen ‘Formula 3’ tactic called out by Ferrari icon as Hamilton, Russell praised",
+   "title": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised",
    "link": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
    "summary": "\"Verstappen just cuts everybody off, more like it was in Formula 3...\"",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24075111/max-verstappen-red-bull-las-vegas-2026-planetf1-120x120.jpg",
@@ -369,7 +403,7 @@
   },
   {
    "id": "https://f1i.com/news/580563-steiner-fears-a-ferrari-and-horner-deal-would-be-dead-on-arrival.html",
-   "title": "Steiner fears a Ferrari and Horner deal is dead on arrival",
+   "title": "Steiner fears a Ferrari-Horner deal would be dead on arrival",
    "link": "https://f1i.com/news/580563-steiner-fears-a-ferrari-and-horner-deal-would-be-dead-on-arrival.html",
    "summary": "The ink was barely dry on Fred Vasseur’s December 14 resignation letter before Formula 1’s rumor mill crowned...",
    "image": "https://f1i.com/wp-content/uploads/2025/03/ferarri-gantry.jpg",
@@ -5467,39 +5501,6 @@
    "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two…",
    "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
    "date": "2026-12-17T08:27:32.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg",
-   "date": "2026-12-17T08:23:16.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg",
-   "date": "2026-12-17T08:22:21.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
-   "date": "2026-12-17T08:20:12.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
