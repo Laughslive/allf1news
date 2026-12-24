@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-24T12:17:45.905Z",
+ "updated": "2026-12-24T13:18:27.504Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Haas's seventh place tells only half the story of its 2026 season",
+   "link": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end. Oliver Bearman’s 10th-place finish in Abu Dhabi secured seventh in the constructors’ championship for the American team, keeping…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrlDY/s6/oliver-bearman-haas-f1-team.jpg",
+   "date": "2026-12-24T13:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/toto-wolff-details-mercedes-process-lewis-hamilton-era",
+   "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era",
+   "link": "https://www.planetf1.com/news/toto-wolff-details-mercedes-process-lewis-hamilton-era",
+   "summary": "This Mercedes won a title without Lewis Hamilton for the first time in 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24123846/Toto-Wolff-Lewis-Hamilton-2-120x120.jpg",
+   "date": "2026-12-24T12:57:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/580602-lindblad-enjoys-a-shift-at-londons-the-passage-charity-kitchen.html",
    "title": "Lindblad enjoys a shift at London’s The Passage charity kitchen",
@@ -17,7 +39,7 @@
   },
   {
    "id": "https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
-   "title": "Littler, McIlroy, Putellas, Kane? Who was 2026's biggest sporting superstar?",
+   "title": "Who was 2026's biggest sporting superstar?",
    "link": "https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
    "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T10:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
-   "title": "Ferrari makes first F1 2027 announcement after Fred Vasseur resignation",
-   "link": "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
-   "summary": "Ferrari has told fans to save the date, as it looks ahead to the new season.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17093003/ferrari-2026-lewis-hamilton-deconstructed-planetf1-120x120.jpg",
-   "date": "2026-12-17T09:58:11.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094337/red-bull-f1-gianpiero-lambiase-replacement-tom-mccullogh-head-of-racing/",
-   "title": "Red Bull hail major signing after swoop for Lambiase replacement",
-   "link": "https://www.gpfans.com/en/f1-news/1094337/red-bull-f1-gianpiero-lambiase-replacement-tom-mccullogh-head-of-racing/",
-   "summary": "Red Bull have unveiled the future of their F1 operation after the departure of Gianpiero Lambiase - and it's fair to say they are very excited.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7b357a4dd422988050ded142fa40e7a59e3f8fa9.jpg",
-   "date": "2026-12-17T09:56:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
