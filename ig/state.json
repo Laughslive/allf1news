@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/24/sergio-perez-max-verstappen-le-mans/",
+  "https://www.planetf1.com/news/sergio-perez-max-verstappen-fernando-alonso-le-mans",
   "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/",
   "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
@@ -200,13 +202,25 @@
   "generic": 8,
   "redbull": 6,
   "mercedes": 4,
-  "cadillac": 2,
+  "cadillac": 3,
   "racingbulls": 1,
   "aston": 2,
   "williams": 1
  },
- "last_post": "20261223-1948",
+ "last_post": "20261224-0748",
  "posted_words": [
+  [
+   "amid",
+   "decision",
+   "max",
+   "perez",
+   "retirement",
+   "reunion",
+   "reveals",
+   "sergio",
+   "verstappen",
+   "wish"
+  ],
   [
    "alonso",
    "fernando",
@@ -578,5 +592,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-24T00:48:13+00:00"
+ "last_post_time": "2026-12-24T12:48:16+00:00"
 }
