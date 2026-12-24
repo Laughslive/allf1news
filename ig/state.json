@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
   "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
   "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsportweek.com/2026/12/24/sergio-perez-max-verstappen-le-mans/",
@@ -205,12 +206,23 @@
   "redbull": 6,
   "mercedes": 4,
   "cadillac": 3,
-  "racingbulls": 1,
+  "racingbulls": 2,
   "aston": 2,
   "williams": 1
  },
- "last_post": "20261224-1147",
+ "last_post": "20261224-1548",
  "posted_words": [
+  [
+   "bulls",
+   "emerge",
+   "feelings",
+   "lawson",
+   "liam",
+   "lindblad",
+   "racing",
+   "stay",
+   "true"
+  ],
   [
    "2027",
    "entry",
@@ -601,5 +613,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-24T16:48:07+00:00"
+ "last_post_time": "2026-12-24T20:48:14+00:00"
 }
