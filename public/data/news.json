@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-24T07:47:44.185Z",
+ "updated": "2026-12-24T08:17:44.858Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094587/christian-horner-john-elkann-favourite-ferrari-team-principal-massimo-rivola-talks-cool/",
+   "title": "Horner emerges as Elkann's Ferrari favourite after Rivola talks cool",
+   "link": "https://www.gpfans.com/en/f1-news/1094587/christian-horner-john-elkann-favourite-ferrari-team-principal-massimo-rivola-talks-cool/",
+   "summary": "John Elkann is reportedly pushing for Christian Horner to become the Scuderia's next team principal, with the Ferrari chairman said to be the primary backer of the former Red Bull boss.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2efd2dee2c0170150a16f3c255c31debeb8c7d3c.jpg",
+   "date": "2026-12-24T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
+   "title": "Max Verstappen ‘Formula 3’ tactic called out by Ferrari icon as Russell praised",
+   "link": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
+   "summary": "\"Verstappen just cuts everybody off, more like it was in Formula 3...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24075111/max-verstappen-red-bull-las-vegas-2026-planetf1-120x120.jpg",
+   "date": "2026-12-24T07:52:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
    "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | Formula 1",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-17T08:15:52.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
-   "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK48WY/s6/top-50-2026-dotcom10.jpg",
-   "date": "2026-12-17T08:15:33.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
-   "title": "Ferrari CEO drops ‘big names’ clue as Christian Horner rumours swirl",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-benedetto-vigna",
-   "summary": "Ferrari does not need \"big names\" in charge as team principal...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17075915/benedetto-vigna-ferrari-monza-2026-planetf1-120x120.jpg",
-   "date": "2026-12-17T08:00:40.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
