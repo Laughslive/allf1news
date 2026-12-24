@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-24T14:18:15.846Z",
+ "updated": "2026-12-24T14:47:47.292Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580607-perez-volunteers-for-verstappen-alonso-le-mans-dream-team.html",
+   "title": "Perez volunteers for Verstappen-Alonso Le Mans dream team",
+   "link": "https://f1i.com/news/580607-perez-volunteers-for-verstappen-alonso-le-mans-dream-team.html",
+   "summary": "Sergio Perez may have a few more years of Formula 1 business to attend to, but the Mexican...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1272800_1200px.jpg",
+   "date": "2026-12-24T14:43:32.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lando-norris-failed-f1-2026-title-defence-thoughts",
+   "title": "Lando Norris airs true thoughts on failed F1 2026 title defence",
+   "link": "https://www.planetf1.com/news/lando-norris-failed-f1-2026-title-defence-thoughts",
+   "summary": "Lando Norris has opened up on his failed title defence in 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24141215/Lando-Norris-McLaren-F1-2026-2-120x120.jpg",
+   "date": "2026-12-24T14:41:47.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/24/christian-horner-warned-ferrari-team-principal-role-has-price-to-pay/",
+   "title": "Christian Horner warned Ferrari Team Principal role has ‘price to pay’",
+   "link": "https://www.motorsportweek.com/2026/12/24/christian-horner-warned-ferrari-team-principal-role-has-price-to-pay/",
+   "summary": "1997 F1 world champion Jacques Villeneuve has warned Christian Horner that the Ferrari Team Principal role has \"a price to pay\", should he be successful in securing the job. The post Christian Horner warned Ferrari Team…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-1-300x169.webp",
+   "date": "2026-12-24T14:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-17T11:47:43.972Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094358/f1-kimi-antonelli-marco-bologna-court-imola-police-officer-new-january-trial/",
-   "title": "F1 champion Kimi Antonelli’s father faces court over Imola incident",
-   "link": "https://www.gpfans.com/en/f1-news/1094358/f1-kimi-antonelli-marco-bologna-court-imola-police-officer-new-january-trial/",
-   "summary": "Kimi Antonelli's father may have ended the year in one of the best ways by seeing his son crowned world champion, but 2027 won't start off with similar highs.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e1039531783c01b42a1cb6671b326550ddb4a486.jpg",
-   "date": "2026-12-17T11:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580385-lambiase-recalls-suzuka-telling-off-that-forged-verstappen-bond.html",
-   "title": "Lambiase recalls Suzuka ‘telling off’ that forged Verstappen bond",
-   "link": "https://f1i.com/news/580385-lambiase-recalls-suzuka-telling-off-that-forged-verstappen-bond.html",
-   "summary": "Every fiery relationship has a moment when someone finally lays down the law – and for Max Verstappen...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_810110_1200px.jpg",
-   "date": "2026-12-17T11:07:29.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
-   "link": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him over the team's achievements and failings in the 2026…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg",
-   "date": "2026-12-17T11:05:28.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
