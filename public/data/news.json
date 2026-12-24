@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-24T13:47:46.667Z",
+ "updated": "2026-12-24T14:18:15.846Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
+   "link": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new team principal. The Maranello outfit is searching…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s6/christian-horner-a10884737-b704-2.jpg",
+   "date": "2026-12-24T14:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094597/ferrari-kimi-antonelli-interest-inevitable-f1-ceo-stefano-domenicali/",
+   "title": "Ferrari move for Kimi Antonelli inevitable as F1 CEO Domenicali makes bold prediction",
+   "link": "https://www.gpfans.com/en/f1-news/1094597/ferrari-kimi-antonelli-interest-inevitable-f1-ceo-stefano-domenicali/",
+   "summary": "F1 CEO Stefano Domenicali believes that it is inevitable that Ferrari will make a move for Mercedes star Kimi Antonelli.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/414f7809c25ee049583d4cf5b1b8398c67d49994.png",
+   "date": "2026-12-24T13:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T11:05:28.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
-   "link": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Fred Vasseur’s Ferrari exit did not unfold quietly over email. Hours before Maranello confirmed his immediate resignation on Monday, 14 December, the 58-year-old stood beside executive chairman John Elkann inside the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10883052-b704-2.jpg",
-   "date": "2026-12-17T11:02:26.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-quit-message",
-   "title": "First Fred Vasseur reaction after Ferrari exit announcement",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-quit-message",
-   "summary": "The former Ferrari boss has spoken.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17104357/IMAGE-WITH-COLOUR-NAVY-1-120x120.jpg",
-   "date": "2026-12-17T11:00:05.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
