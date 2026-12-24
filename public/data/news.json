@@ -1,9 +1,22 @@
 {
- "updated": "2026-12-23T21:18:25.596Z",
+ "updated": "2026-12-24T00:18:13.016Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans",
+  "F1i"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+   "link": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris’s lost world title in F1’s annual drivers’ Secret Santa. The video, filmed during the Abu Dhabi season finale weekend, featured the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QgaK6/s6/lando-norris-mclaren-a10884690-b708-2.jpg",
+   "date": "2026-12-23T23:53:00.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
@@ -5491,17 +5504,6 @@
    "date": "2026-12-17T06:00:31.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/17/on-this-day-0/",
-   "title": "On This Day: Ben Sulayem wins FIA president election | Brief",
-   "link": "https://www.racefans.net/2026/12/17/on-this-day-0/",
-   "summary": "FIA elects Ben Sulayem - is he now president for life?",
-   "image": "https://www.racefans.net/wp-content/uploads/2021/12/racefansdotnet-21-12-15-21-35-40-4.jpg",
-   "date": "2026-12-17T00:01:00.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
