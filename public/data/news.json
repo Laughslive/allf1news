@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-24T11:47:56.786Z",
+ "updated": "2026-12-24T12:17:45.905Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/580602-lindblad-enjoys-a-shift-at-londons-the-passage-charity-kitchen.html",
+   "title": "Lindblad enjoys a shift at London’s The Passage charity kitchen",
+   "link": "https://f1i.com/images/580602-lindblad-enjoys-a-shift-at-londons-the-passage-charity-kitchen.html",
+   "summary": "Racing Bulls rookie Arvid Lindblad eased into Formula 1’s winter break with a stint alongside his mum and...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-arvid-lindblad-scaled.jpg",
+   "date": "2026-12-24T12:09:05.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
+   "title": "Littler, McIlroy, Putellas, Kane? Who was 2026's biggest sporting superstar?",
+   "link": "https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
+   "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723",
+   "date": "2026-12-24T12:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/24/lando-norris-reveals-source-of-inspiration-for-ln4-fusion/",
+   "title": "Lando Norris reveals source of inspiration for LN4 Fusion",
+   "link": "https://www.motorsportweek.com/2026/12/24/lando-norris-reveals-source-of-inspiration-for-ln4-fusion/",
+   "summary": "Lando Norris has revealed the source of his inspiration behind his LN4 Fusion race team as he plans for his post-F1 future.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-2026-Macca-300x169.webp",
+   "date": "2026-12-24T12:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094605/ferrari-f1-problems-beyond-engine-sf-26-chassis-under-scrutiny/",
+   "title": "Ferrari problems went beyond engine deficit as SF-26 chassis comes under scrutiny",
+   "link": "https://www.gpfans.com/en/f1-news/1094605/ferrari-f1-problems-beyond-engine-sf-26-chassis-under-scrutiny/",
+   "summary": "If you tuned into any of Lewis Hamilton's post-qualifying or post-race press conferences in 2026, you'll likely have heard him complain about one key problem at Ferrari - the team's power unit.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/9070a4ed7fa00f24dcf3e6d48bea4649bfbc0809.png",
+   "date": "2026-12-24T11:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
    "title": "Audi’s best and worst moments from 2026",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-17T09:56:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580380-norris-backs-mercedes-to-stay-ahead-but-fires-mclaren-warning.html",
-   "title": "Norris backs Mercedes to stay ahead but fires McLaren warning",
-   "link": "https://f1i.com/news/580380-norris-backs-mercedes-to-stay-ahead-but-fires-mclaren-warning.html",
-   "summary": "Lando Norris believes Mercedes will remain the benchmark in 2027, yet the McLaren driver is confident his team...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1456842_1200px-1.jpg",
-   "date": "2026-12-17T09:53:07.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
-   "title": "Ferrari outline requirements for next F1 team principal after Fred Vasseur’s exit",
-   "link": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
-   "summary": "Ferrari CEO Benedetto Vigna has outlined the leadership qualities he is looking for in Fred Vasseur's successor and revealed that discussions have already taken place with key figures within the team",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457683_hires.jpg?width=1200",
-   "date": "2026-12-17T09:45:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-lewis-hamilton-fred-vasseur-replacement-verdict",
-   "title": "Ferrari told Lewis Hamilton ‘has got to be in the room’ for next team boss talks",
-   "link": "https://www.planetf1.com/news/ferrari-lewis-hamilton-fred-vasseur-replacement-verdict",
-   "summary": "\"If you've gone through a lot of effort to hire Lewis Hamilton, you should be listening to him.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16142653/lewis-hamilton-sunglasses-abu-dhabi-grid-planetf1-120x120.jpg",
-   "date": "2026-12-17T09:25:03.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
-   "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
-   "link": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
-   "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/TGRHF1_iContact_Kokoro_Red_Background_Media_Site%20(1).webp",
-   "date": "2026-12-17T09:17:43.207Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
