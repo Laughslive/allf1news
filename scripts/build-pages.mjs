@@ -63,7 +63,8 @@ export function markdown(md) {
     flushTable();
     if (!line.trim()) { flushPara(); flushList(); continue; }
     if (/^<!--.*-->$/.test(line.trim())) continue; // notes to yourself, never shown
-    if ((m = line.trim().match(/^!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/))) { flushPara(); flushList(); out.push(`<figure><img src="${esc(m[2])}" alt="${esc(m[1].replace(/\s*Photo:.*$/i, ""))}" loading="lazy"><figcaption>${inline(m[1])}</figcaption></figure>`); continue; }
+    // a photo on its own line; the caption may contain links, e.g. ![Caption. Photo: [Name](https://...), CC BY 2.0](https://...jpg)
+    if ((m = line.trim().match(/^!\[((?:[^\[\]]|\[[^\[\]]*\]\([^()\s]*\))*)\]\((https?:\/\/[^)\s]+)\)$/))) { flushPara(); flushList(); out.push(`<figure><img src="${esc(m[2])}" alt="${esc(m[1].replace(/\s*Photo:.*$/i, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1"))}" loading="lazy"><figcaption>${inline(m[1])}</figcaption></figure>`); continue; }
     // "[▶ Title](https://www.youtube.com/watch?v=ID)" on its own line: a clickable video thumbnail that opens YouTube.
     // Use it for videos whose owner blocks playing them on other sites (official F1 videos do).
     if ((m = line.trim().match(/^\[▶\s*([^\]]+)\]\((https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})\S*)\)$/))) {
