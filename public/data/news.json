@@ -1,9 +1,54 @@
 {
- "updated": "2026-12-25T09:17:50.878Z",
+ "updated": "2026-12-25T10:18:02.768Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
+   "link": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1’s modern benchmark, Gianpiero Lambiase took one look at his new teenager in Milton Keynes and felt his age. Sitting…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqXrKY/s6/max-verstappen-red-bull-racing-a10883613-b707-2.jpg",
+   "date": "2026-12-25T10:05:01.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094514/nigel-mansell-key-advice-lando-norris-title-fight-2025/",
+   "title": "Nigel Mansell reveals key advice he gave Lando Norris in F1 title fight - and he was right",
+   "link": "https://www.gpfans.com/en/f1-news/1094514/nigel-mansell-key-advice-lando-norris-title-fight-2025/",
+   "summary": "Lando Norris found himself embroiled in an F1 title fight with his McLaren team-mate Oscar Piastri in 2025, and it turns out he got some key advice from 1992 world champion Nigel Mansell along the way.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0104c5a205a66c363595666b26148fda264f96f9.jpg",
+   "date": "2026-12-25T09:59:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+   "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+   "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+   "summary": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761201_1296x729_16%2D9.jpg",
+   "date": "2026-12-25T09:22:00.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+   "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+   "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+   "summary": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761562_1296x729_16%2D9.jpg",
+   "date": "2026-12-25T09:22:00.000Z",
+   "source": "ESPN",
+   "sourceUrl": "https://www.espn.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
    "title": "Haas’ best and worst moments from 2026",
@@ -640,28 +685,6 @@
    "date": "2026-12-24T06:00:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
-   "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
-   "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
-   "summary": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761201_1296x729_16%2D9.jpg",
-   "date": "2026-12-24T02:02:15.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
-   "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
-   "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
-   "summary": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761562_1296x729_16%2D9.jpg",
-   "date": "2026-12-24T02:02:15.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   },
   {
@@ -5480,28 +5503,6 @@
    "date": "2026-12-17T15:30:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/17/williams-f1-reserve-driver-luke-browning/",
-   "title": "Williams confirm 2027 F1 driver line-up amid plans to challenge Max Verstappen at Daytona",
-   "link": "https://www.motorsportweek.com/2026/12/17/williams-f1-reserve-driver-luke-browning/",
-   "summary": "Williams have announced Luke Browning as its 2027 F1 reserve driver with the Briton also set to take part in the 24H of Daytona in January. The post Williams confirm 2027 F1 driver line-up amid plans to challenge Max…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Luke-Browning-F1-Williams-300x169.webp",
-   "date": "2026-12-17T15:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/rob-smedley-ferrari-fred-vasseur-exit",
-   "title": "Ferrari insider reveals biggest stumbling block for Fred Vasseur successor",
-   "link": "https://www.planetf1.com/news/rob-smedley-ferrari-fred-vasseur-exit",
-   "summary": "Ferrari is on the lookout for a new team principal.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17144504/fred-vasseur-ferrari-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-17T15:00:46.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
