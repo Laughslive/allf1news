@@ -97,6 +97,7 @@
   .meta { font-size: 14px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
   .meta .from { font-weight: 700; color: var(--ink); text-decoration: none; text-transform: uppercase; letter-spacing: .04em; font-size: 13px; }
   .meta .from:hover { color: var(--yellow); }
+  .tag-orig { background: var(--yellow); color: #0B0B0D; font-weight: 700; font-size: 11px; padding: 1px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: .05em; }
   .tag-video { background: var(--red); color: #fff; font-weight: 700; font-size: 11px; padding: 1px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: .05em; }
 
   /* story list */
@@ -232,10 +233,12 @@
 
 <script>
 const PAGE = 20;
-const state = { items: [], type: "all", source: null, q: "", shown: PAGE, standings: null, champ: "drivers" };
+const state = { items: [], stories: [], type: "all", source: null, q: "", shown: PAGE, standings: null, champ: "drivers" };
 const $ = (id) => document.getElementById(id);
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const safeUrl = (u = "") => /^https?:\/\//i.test(u) ? u : "#";
+const safeUrl = (u = "") => /^https?:\/\//i.test(u) || /^\/stories\/[\w%-]+$/.test(u) ? u : "#";
+// our own stories open on this site, headlines open the publisher in a new tab
+const tgt = (it) => it.orig ? "" : ' target="_blank" rel="noopener"';
 
 function ago(iso) {
   const s = (Date.now() - new Date(iso)) / 1000;
@@ -258,6 +261,10 @@ function photo(it) {
   return `<div class="ph"><img src="${esc(big)}" alt="" loading="lazy" decoding="async"${big !== small ? ` data-small="${esc(small)}" onerror="if(this.dataset.small){this.src=this.dataset.small;this.removeAttribute('data-small')}"` : ""}></div>`;
 }
 function meta(it) {
+  if (it.orig) return `<div class="meta">
+    <span class="tag-orig">All F1 News original</span>
+    <time datetime="${esc(it.date)}">${new Date(it.date + "T12:00:00Z").toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" })}</time>
+  </div>`;
   return `<div class="meta">
     <a class="from" href="${esc(safeUrl(it.sourceUrl || it.link))}" target="_blank" rel="noopener">${esc(it.source)}</a>
     ${it.type === "video" ? '<span class="tag-video">Video</span>' : ""}
@@ -273,9 +280,25 @@ function filtered() {
     (!q || `${it.title} ${it.summary} ${it.source}`.toLowerCase().includes(q)));
 }
 
+// Our original stories, mixed into the headline list: one after every 5 headlines, newest first.
+// Owner's choice (Dec 24, 2026). Not in the Video tab or when one publisher is picked; a search only shows the ones that match.
+const MIX_EVERY = 5;
+function mixStories(list) {
+  if (state.type === "video" || state.source) return list;
+  const q = state.q.trim().toLowerCase();
+  const ours = state.stories
+    .map((s) => ({ orig: true, title: s.title, summary: s.summary, image: s.image, date: s.date, link: "/stories/" + encodeURIComponent(s.slug) }))
+    .filter((s) => !q || `${s.title} ${s.summary}`.toLowerCase().includes(q));
+  const out = []; let k = 0;
+  list.forEach((it, i) => { out.push(it); if ((i + 1) % MIX_EVERY === 0 && k < ours.length) out.push(ours[k++]); });
+  while (k < ours.length && list.length < MIX_EVERY) out.push(ours[k++]); // few headlines (e.g. a search): still show matching stories
+  return out;
+}
+
 function render() {
   const items = filtered();
-  const [lead, ...rest] = items;
+  const [lead, ...rest0] = items;
+  const rest = mixStories(rest0);
   $("lead").innerHTML = lead ? `
     <article class="lead">
       <a class="title-link" href="${esc(safeUrl(lead.link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${photo(lead)}</a>
@@ -287,11 +310,11 @@ function render() {
     </article>` : `<div class="empty-state"><strong>No stories match that.</strong>Try a different driver or team, or clear the filters.</div>`;
 
   $("list").innerHTML = rest.slice(0, state.shown).map((it) => `
-    <li class="story">
-      <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${photo(it)}</a>
+    <li class="story${it.orig ? " orig" : ""}">
+      <a href="${esc(safeUrl(it.link))}"${tgt(it)} tabindex="-1" aria-hidden="true">${photo(it)}</a>
       <div>
         ${meta(it)}
-        <a class="title-link" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener"><h3>${esc(it.title)}</h3></a>
+        <a class="title-link" href="${esc(safeUrl(it.link))}"${tgt(it)}><h3>${esc(it.title)}</h3></a>
         <p>${esc(it.summary)}</p>
       </div>
     </li>`).join("");
@@ -355,7 +378,9 @@ async function load() {
   if (!state.items.length) {
     $("lead").innerHTML = `<div class="empty-state"><strong>The first headlines are on their way.</strong>Stories appear here after the next hourly update.</div>`;
   } else { renderSources(); render(); }
-  renderStories(stories.stories || []);
+  state.stories = stories.stories || [];
+  if (state.items.length) render();
+  renderStories(state.stories);
   state.standings = standings; renderStandings();
 }
 load();
