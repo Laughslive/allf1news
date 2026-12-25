@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/25/lewis-hamilton-nico-rosberg-friendship/",
+  "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-never-friends-again",
   "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -206,7 +208,7 @@
   "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
  ],
  "rotation": {
-  "ferrari": 11,
+  "ferrari": 12,
   "mclaren": 4,
   "generic": 10,
   "redbull": 6,
@@ -216,8 +218,20 @@
   "aston": 2,
   "williams": 1
  },
- "last_post": "20261225-1148",
+ "last_post": "20261225-1548",
  "posted_words": [
+  [
+   "again",
+   "explains",
+   "friends",
+   "hamilton",
+   "lewis",
+   "never",
+   "nico",
+   "rosberg",
+   "why",
+   "will"
+  ],
   [
    "adapt",
    "career",
@@ -652,5 +666,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-25T16:48:52+00:00"
+ "last_post_time": "2026-12-25T20:48:20+00:00"
 }
