@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-25T16:17:45.572Z",
+ "updated": "2026-12-25T17:19:48.974Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fernando-alonso-indy-500-return",
+   "title": "Fernando Alonso drops Indy 500 tease as true Dakar 2027 intentions emerge",
+   "link": "https://www.planetf1.com/news/fernando-alonso-indy-500-return",
+   "summary": "Fernando Alonso made his feelings clear on another Indy 500 bid, while clarifying the intentions behind his Dakar Rally comeback.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/25143504/fernando-alonso-aston-martin-mexico-2026-planetf1-120x120.jpg",
+   "date": "2026-12-25T17:01:54.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-17T17:11:39.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-   "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships | Formula 1",
-   "link": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-   "summary": "Smedley's karting league FAT expands into single-seaters",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-17-17-00-49-1.jpg",
-   "date": "2026-12-17T17:11:14.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
