@@ -258,7 +258,13 @@ function bigImage(u) {
 function photo(it) {
   if (!it.image) return `<div class="ph empty" aria-hidden="true">F1</div>`;
   const small = safeUrl(it.image), big = safeUrl(bigImage(it.image));
-  return `<div class="ph"><img src="${esc(big)}" alt="" loading="lazy" decoding="async"${big !== small ? ` data-small="${esc(small)}" onerror="if(this.dataset.small){this.src=this.dataset.small;this.removeAttribute('data-small')}"` : ""}></div>`;
+  // referrerpolicy: some publishers (F1i) refuse their pictures when they can see another site is showing them
+  return `<div class="ph"><img src="${esc(big)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${big !== small ? ` data-small="${esc(small)}"` : ""} onerror="phFail(this)"></div>`;
+}
+// a picture that won't load: try the publisher's small version, then show the "F1" placeholder
+function phFail(img) {
+  if (img.dataset.small) { img.src = img.dataset.small; img.removeAttribute("data-small"); return; }
+  const box = img.parentNode; box.className = "ph empty"; box.setAttribute("aria-hidden", "true"); box.textContent = "F1";
 }
 function meta(it) {
   if (it.orig) return `<div class="meta">
