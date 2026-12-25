@@ -18,7 +18,7 @@ Headlines are collected automatically from each publication's public news feed. 
 
 ## Independent
 
-All F1 News is an independent fan site. We are not affiliated with Formula 1, the FIA or any team. F1 and Formula 1 are trademarks of Formula One Licensing B.V.
+All F1 News is an independent news website. We are not affiliated with Formula 1, the FIA or any team. F1 and Formula 1 are trademarks of Formula One Licensing B.V.
 
 ## Get in touch
 
