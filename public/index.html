@@ -86,11 +86,12 @@
 
   /* lead story */
   .lead { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; padding-bottom: 28px; margin-bottom: 8px; border-bottom: 3px solid var(--red); }
-  .lead .ph { aspect-ratio: 16/10; }
+  .lead .ph { aspect-ratio: 16/9; }
   .lead h3 { font: 700 clamp(25px, 3.1vw, 36px)/1.1 var(--body); margin: 6px 0 12px; letter-spacing: -.01em; }
   .lead p { margin: 0 0 12px; color: #D2D2D6; }
 
   .ph { text-decoration: none; background: var(--mist) center/cover no-repeat; border-radius: 4px; overflow: hidden; }
+  .ph img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
   .ph.empty { display: grid; place-items: center; color: var(--white); font: italic 800 30px var(--display);
     background: linear-gradient(135deg, var(--red) 0 46%, var(--mist) 46%); }
   .meta { font-size: 14px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
@@ -101,7 +102,7 @@
   /* story list */
   .list { list-style: none; margin: 0; padding: 0; }
   .story { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
-  .story .ph { aspect-ratio: 16/10; }
+  .story .ph { aspect-ratio: 16/9; }
   .story h3 { font: 600 19px/1.25 var(--body); margin: 3px 0 6px; }
   .story p { margin: 0; color: #B9B9C0; font-size: 15px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .title-link, .story > a, .lead > a { text-decoration: none; }
@@ -225,7 +226,7 @@
     <strong>All F1 News</strong>
     <span>Run a Formula 1 site and want your headlines listed? See our <a href="/contact">Contact</a> page.</span>
     <span><a href="/stories/">Stories</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy policy</a></span>
-    <small>All F1 News is an independent fan news site. It is not affiliated with Formula 1, the FIA or any team. F1 and Formula 1 are trademarks of Formula One Licensing B.V. Headlines link to and belong to their publishers.</small>
+    <small>All F1 News is an independent news website. It is not affiliated with Formula 1, the FIA or any team. F1 and Formula 1 are trademarks of Formula One Licensing B.V. Headlines link to and belong to their publishers.</small>
   </div>
 </footer>
 
@@ -244,10 +245,17 @@ function ago(iso) {
   return new Date(iso).toLocaleDateString(undefined, { month: "short", day: "numeric" });
 }
 
+// Some feeds only give a small thumbnail (PlanetF1 120x120, Motorsport Week 300x169, BBC 240x135).
+// Ask the publisher for its full-size picture instead, and fall back to the thumbnail if that fails.
+function bigImage(u) {
+  return String(u || "")
+    .replace(/-(\d{2,3})x(\d{2,3})(\.(?:jpe?g|png|webp))(\?.*)?$/i, (m, w, h, ext) => (+w < 700 ? ext : m))
+    .replace(/(ichef\.bbci\.co\.uk\/images\/ic\/)\d{2,3}x\d{2,3}\//, "$1976x549/");
+}
 function photo(it) {
-  return it.image
-    ? `<div class="ph" style="background-image:url('${esc(safeUrl(it.image))}')" role="img" aria-label=""></div>`
-    : `<div class="ph empty" aria-hidden="true">F1</div>`;
+  if (!it.image) return `<div class="ph empty" aria-hidden="true">F1</div>`;
+  const small = safeUrl(it.image), big = safeUrl(bigImage(it.image));
+  return `<div class="ph"><img src="${esc(big)}" alt="" loading="lazy" decoding="async"${big !== small ? ` data-small="${esc(small)}" onerror="if(this.dataset.small){this.src=this.dataset.small;this.removeAttribute('data-small')}"` : ""}></div>`;
 }
 function meta(it) {
   return `<div class="meta">
