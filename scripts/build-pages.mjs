@@ -64,6 +64,15 @@ export function markdown(md) {
     if (!line.trim()) { flushPara(); flushList(); continue; }
     if (/^<!--.*-->$/.test(line.trim())) continue; // notes to yourself, never shown
     if ((m = line.trim().match(/^!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/))) { flushPara(); flushList(); out.push(`<figure><img src="${esc(m[2])}" alt="${esc(m[1].replace(/\s*Photo:.*$/i, ""))}" loading="lazy"><figcaption>${inline(m[1])}</figcaption></figure>`); continue; }
+    // "[▶ Title](https://www.youtube.com/watch?v=ID)" on its own line: a clickable video thumbnail that opens YouTube.
+    // Use it for videos whose owner blocks playing them on other sites (official F1 videos do).
+    if ((m = line.trim().match(/^\[▶\s*([^\]]+)\]\((https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})\S*)\)$/))) {
+      flushPara(); flushList();
+      out.push(`<a class="video ytlink" href="${esc(m[2])}" target="_blank" rel="noopener" style="display:block;text-decoration:none;overflow:hidden;border-radius:6px;background:#000 url('https://i.ytimg.com/vi/${m[3]}/hqdefault.jpg') center/cover no-repeat">` +
+        `<span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#FF0000;border-radius:12px"><span style="position:absolute;left:27px;top:12px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent"></span></span>` +
+        `<span style="position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font-weight:700;line-height:1.3">${inline(m[1])}<br><span style="font-weight:400;font-size:.85em;opacity:.85">Watch on YouTube ↗</span></span></a>`);
+      continue;
+    }
     const yt = youtube(line);
     if (yt) { flushPara(); flushList(); out.push(yt); continue; }
     if ((m = line.match(/^(#{1,3})\s+(.*)$/))) { flushPara(); flushList(); const n = Math.min(m[1].length + 1, 4); out.push(`<h${n}>${inline(m[2])}</h${n}>`); continue; }
