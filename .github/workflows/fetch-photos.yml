@@ -1,0 +1,36 @@
+name: Fetch photos
+# Downloads the free (Wikimedia Commons) photos listed in assets/fetch-list.txt into assets/photos/
+# so slides for Instagram posts can be built from them. Run by hand from the Actions tab.
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          mkdir -p assets/photos
+          n=0
+          while read -r url; do
+            [ -z "$url" ] && continue
+            f=$(printf "assets/photos/%02d.jpg" $n)
+            curl -fsSL -A "AllF1NewsBot/1.0 (https://allf1news.com; allf1news@protonmail.com)" -o "$f" "$url"
+            echo "$f $(stat -c %s "$f") bytes  <- $url"
+            n=$((n+1))
+            sleep 1
+          done < assets/fetch-list.txt
+      - name: Commit
+        run: |
+          git config user.name "All F1 News bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/photos
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Fetch photos for Instagram slides"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
