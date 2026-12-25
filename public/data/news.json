@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-25T18:17:45.544Z",
+ "updated": "2026-12-25T19:17:45.510Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/25/f1-media-legend-david-tremayne-interview/",
+   "title": "F1 media legend details the dangers of influencers and AI",
+   "link": "https://www.motorsportweek.com/2026/12/25/f1-media-legend-david-tremayne-interview/",
+   "summary": "In the final part of a special interview with Motorsport Week, Formula 1 journalistic royalty, David Tremayne, speaks out on the risks posed to the sport by modernism. The post F1 media legend details the dangers of…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/David-Tremayne-F1-MW--300x169.webp",
+   "date": "2026-12-25T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/25/motorsport-weeks-bumper-f1-quiz/",
+   "title": "Motorsport Week’s bumper F1 quiz!",
+   "link": "https://www.motorsportweek.com/2026/12/25/motorsport-weeks-bumper-f1-quiz/",
+   "summary": "It’s been an unforgettable Formula 1 season in so many ways. But how much do you remember? Take Motorsport Week’s bumper quiz! Question 1: George Russell took pole position in the opening round in Australia, but who…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-quiz-300x169.webp",
+   "date": "2026-12-25T18:43:38.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/25/lewis-hamilton-nico-rosberg-friendship/",
    "title": "Nico Rosberg makes candid Lewis Hamilton admission",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
-   "link": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "A FaceTime call between an Austin content creator and her grandfather became one of the warmest fan stories of Formula 1's 2026 United States Grand Prix weekend. Caroline Dobbs posted the clip five days before the race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg",
-   "date": "2026-12-17T17:29:23.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
-   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0530%2Fr1500349_1296x729_16%2D9.jpg",
-   "date": "2026-12-17T17:23:28.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
