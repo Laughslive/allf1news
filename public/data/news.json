@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-24T19:17:47.535Z",
+ "updated": "2026-12-25T06:17:47.402Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/quizzes/f1-2026-quiz",
+   "title": "The ultimate F1 2026 quiz: Can you get all 20 questions right?",
+   "link": "https://www.planetf1.com/quizzes/f1-2026-quiz",
+   "summary": "Merry Christmas from all of us at PlanetF1.com! We know you like a Christmas quiz, after all...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22114535/f1-2026-grid-portrait-australia-planetf1-120x120.jpg",
+   "date": "2026-12-25T06:01:35.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
    "title": "Lindblad’s true feelings emerge on Liam Lawson Racing Bulls stay",
@@ -5489,17 +5501,6 @@
    "summary": "On paper, Christian Horner looks like the obvious answer to Ferrari’s sudden leadership crisis. Out of Formula 1 since Red Bull dismissed him in July 2025, the 53-year-old brings 20 years of pitwall command, six…",
    "image": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg",
    "date": "2026-12-17T13:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
-   "link": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer. The Italian publication has suggested an official announcement could wait until a new…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s6/charles-leclerc-ferrari-lewis-a10883475-b704-2.jpg",
-   "date": "2026-12-17T12:58:12.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
