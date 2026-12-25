@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-25T10:18:02.768Z",
+ "updated": "2026-12-25T10:34:11.907Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/288987-two-f1-racers-born-christmas-day.html",
+   "title": "Two Formula 1 racers born on Christmas day",
+   "link": "https://f1i.com/images/288987-two-f1-racers-born-christmas-day.html",
+   "summary": "One driver has a hugely famous name, the other is a special Grand Prix winner, and both were...",
+   "image": "https://f1i.com/wp-content/uploads/2019/12/LB.jpg",
+   "date": "2026-12-25T10:30:19.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
@@ -69,6 +80,17 @@
    "date": "2026-12-25T09:17:49.371Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
+   "title": "FIA drops F1's 2027 entry list, and there’s one missing number",
+   "link": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
+   "summary": "The FIA has finally blessed us with its most thrilling piece of December bureaucracy: the official entry list...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/Formula-1-Qatar-2026-Pit-Board-ok.jpg",
+   "date": "2026-12-25T09:12:05.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -245,17 +267,6 @@
    "date": "2026-12-24T17:00:02.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
-   "title": "FIA drops F1's 2027 entry list, and there’s one missing number",
-   "link": "https://f1i.com/news/580610-fia-drops-f1s-2027-entry-list-and-theres-one-missing-number.html",
-   "summary": "The FIA has finally blessed us with its most thrilling piece of December bureaucracy: the official entry list...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/Formula-1-Qatar-2026-Pit-Board-ok.jpg",
-   "date": "2026-12-24T16:12:05.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5492,17 +5503,6 @@
    "date": "2026-12-17T15:43:11.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112430/1/george-russell-tipped-much-easier-2027-f1-season-after-kimi-antonellis-title",
-   "title": "George Russell tipped for ‘much easier’ 2027 F1 season after Kimi Antonelli's title success",
-   "link": "https://www.crash.net/f1/news/1112430/1/george-russell-tipped-much-easier-2027-f1-season-after-kimi-antonellis-title",
-   "summary": "Mercedes boss Toto Wolff believes Kimi Antonelli's maiden F1 world championship triumph could ease the weight of expectation on George Russell heading into 2027",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1427248_hires.jpg?width=1200",
-   "date": "2026-12-17T15:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
