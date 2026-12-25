@@ -10,7 +10,7 @@ What makes a great season? Not one driver winning everything. The best years hav
 
 ## 1. 2008: Champion for 30 seconds
 
-![Felipe Massa's Ferrari at the 2008 Brazilian Grand Prix. Photo: Diogo Dubiella / Wikimedia Commons, CC BY-SA 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Felipe_Massa_2008_Brazilian_Grand_Prix.jpg/1280px-Felipe_Massa_2008_Brazilian_Grand_Prix.jpg)
+![Felipe Massa's Ferrari at the 2008 Brazilian Grand Prix. Photo: [Diogo Dubiella](https://commons.wikimedia.org/wiki/File:Felipe_Massa_2008_Brazilian_Grand_Prix.jpg), CC BY-SA 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Felipe_Massa_2008_Brazilian_Grand_Prix.jpg/1280px-Felipe_Massa_2008_Brazilian_Grand_Prix.jpg)
 
 **Champion:** Lewis Hamilton (McLaren) · **Margin:** 1 point over Felipe Massa
 
@@ -20,7 +20,7 @@ Massa did everything he could at his home race in Brazil and won it. As he cross
 
 ## 2. 2021: Verstappen vs Hamilton
 
-![Max Verstappen's Red Bull at the 2021 Austrian Grand Prix. Photo: Lukas Raich / Wikimedia Commons, CC BY-SA 4.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/FIA_F1_Austria_2021_Nr._33_Verstappen.jpg/1280px-FIA_F1_Austria_2021_Nr._33_Verstappen.jpg)
+![Max Verstappen's Red Bull at the 2021 Austrian Grand Prix. Photo: [Lukas Raich](https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2021_Nr._33_Verstappen.jpg), CC BY-SA 4.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/FIA_F1_Austria_2021_Nr._33_Verstappen.jpg/1280px-FIA_F1_Austria_2021_Nr._33_Verstappen.jpg)
 
 **Champion:** Max Verstappen (Red Bull) · **Margin:** 8 points over Lewis Hamilton
 
@@ -32,7 +32,7 @@ https://www.youtube.com/watch?v=qN49VWvMxCU
 
 ## 3. 2010: Four drivers, one race
 
-![Sebastian Vettel's Red Bull at the 2010 Abu Dhabi Grand Prix, the race that made him champion. Photo: Jitesh Jagadish / Wikimedia Commons, CC BY 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/RedBull_Racing_-_Sebastian_Vettel_%285178414496%29.jpg/1280px-RedBull_Racing_-_Sebastian_Vettel_%285178414496%29.jpg)
+![Sebastian Vettel's Red Bull at the 2010 Abu Dhabi Grand Prix, the race that made him champion. Photo: [Jitesh Jagadish](https://commons.wikimedia.org/wiki/File:RedBull_Racing_-_Sebastian_Vettel_%285178414496%29.jpg), CC BY 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/RedBull_Racing_-_Sebastian_Vettel_%285178414496%29.jpg/1280px-RedBull_Racing_-_Sebastian_Vettel_%285178414496%29.jpg)
 
 **Champion:** Sebastian Vettel (Red Bull) · **Margin:** 4 points over Fernando Alonso
 
@@ -42,7 +42,7 @@ Four drivers went to the final race in Abu Dhabi with a chance of the title: Alo
 
 ## 4. 1976: Hunt vs Lauda
 
-![James Hunt's McLaren at the 1976 British Grand Prix. Photo: 50DAG2026 / Wikimedia Commons, CC BY-SA 4.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/James_Hunt_PAN_UKgp76.jpg/1280px-James_Hunt_PAN_UKgp76.jpg)
+![James Hunt's McLaren at the 1976 British Grand Prix. Photo: [50DAG2026](https://commons.wikimedia.org/wiki/File:James_Hunt_PAN_UKgp76.jpg), CC BY-SA 4.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/James_Hunt_PAN_UKgp76.jpg/1280px-James_Hunt_PAN_UKgp76.jpg)
 
 **Champion:** James Hunt (McLaren) · **Margin:** 1 point over Niki Lauda
 
@@ -52,7 +52,7 @@ Lauda was leading the championship when he crashed at the Nürburgring in August
 
 ## 5. 1986: The Adelaide blowout
 
-![A Williams FW11 at the 1986 Hungarian Grand Prix. Photo: Mauritz Antin / Wikimedia Commons, CC BY 4.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Hungarian_Formula_One_Grand_Prix_in_1986_%28JOKAMAA2E-10%29.tif/lossy-page1-1280px-The_Hungarian_Formula_One_Grand_Prix_in_1986_%28JOKAMAA2E-10%29.tif.jpg)
+![A Williams FW11 at the 1986 Hungarian Grand Prix. Photo: [Mauritz Antin](https://commons.wikimedia.org/wiki/File:The_Hungarian_Formula_One_Grand_Prix_in_1986_%28JOKAMAA2E-10%29.tif), CC BY 4.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Hungarian_Formula_One_Grand_Prix_in_1986_%28JOKAMAA2E-10%29.tif/lossy-page1-1280px-The_Hungarian_Formula_One_Grand_Prix_in_1986_%28JOKAMAA2E-10%29.tif.jpg)
 
 **Champion:** Alain Prost (McLaren) · **Margin:** 2 points over Nigel Mansell
 
@@ -62,7 +62,7 @@ Williams had the best car, and its drivers Mansell and Nelson Piquet took points
 
 ## 6. 2007: From 17 points behind
 
-![Kimi Räikkönen's Ferrari on the way to winning the 2007 Brazilian Grand Prix and the title. Photo: Morio / Wikimedia Commons, CC BY-SA 3.0](https://upload.wikimedia.org/wikipedia/commons/8/87/Kimi_Raikkonen_won_2007_Brazil_GP.jpg)
+![Kimi Räikkönen's Ferrari on the way to winning the 2007 Brazilian Grand Prix and the title. Photo: [Morio](https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_won_2007_Brazil_GP.jpg), CC BY-SA 3.0](https://upload.wikimedia.org/wikipedia/commons/8/87/Kimi_Raikkonen_won_2007_Brazil_GP.jpg)
 
 **Champion:** Kimi Räikkönen (Ferrari) · **Margin:** 1 point over Lewis Hamilton and Fernando Alonso
 
@@ -72,7 +72,7 @@ McLaren's rookie Hamilton and its new signing, the two-time champion Alonso, spe
 
 ## 7. 1982: Eleven winners
 
-![Keke Rosberg's Williams at the 1982 British Grand Prix. Photo: Martin Lee / Wikimedia Commons, CC BY-SA 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Keke_Rosberg_1982_British_GP.jpg/1280px-Keke_Rosberg_1982_British_GP.jpg)
+![Keke Rosberg's Williams at the 1982 British Grand Prix. Photo: [Martin Lee](https://commons.wikimedia.org/wiki/File:Keke_Rosberg_1982_British_GP.jpg), CC BY-SA 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Keke_Rosberg_1982_British_GP.jpg/1280px-Keke_Rosberg_1982_British_GP.jpg)
 
 **Champion:** Keke Rosberg (Williams) · **Margin:** 5 points over Didier Pironi and John Watson
 
@@ -80,7 +80,7 @@ There were 16 races and 11 different winners. No driver won more than two races,
 
 ## 8. 1984: Half a point
 
-![Niki Lauda's McLaren MP4/2 at the 1984 Dallas Grand Prix. Photo: twm1340 / Wikimedia Commons, CC BY-SA 2.0](https://upload.wikimedia.org/wikipedia/commons/9/99/Lauda_McLaren_MP4-2_1984_Dallas_F1.jpg)
+![Niki Lauda's McLaren MP4/2 at the 1984 Dallas Grand Prix. Photo: [twm1340](https://commons.wikimedia.org/wiki/File:Lauda_McLaren_MP4-2_1984_Dallas_F1.jpg), CC BY-SA 2.0](https://upload.wikimedia.org/wikipedia/commons/9/99/Lauda_McLaren_MP4-2_1984_Dallas_F1.jpg)
 
 **Champion:** Niki Lauda (McLaren) · **Margin:** 0.5 points over Alain Prost
 
@@ -92,7 +92,7 @@ https://www.youtube.com/watch?v=aj21GS6aPu4
 
 ## 9. 2012: Seven winners in seven races
 
-![Sebastian Vettel's Red Bull at the 2012 Japanese Grand Prix. Photo: Michael Elleray / Wikimedia Commons, CC BY 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2012_Japan_GP_-_Vettel.jpg/1280px-2012_Japan_GP_-_Vettel.jpg)
+![Sebastian Vettel's Red Bull at the 2012 Japanese Grand Prix. Photo: [Michael Elleray](https://commons.wikimedia.org/wiki/File:2012_Japan_GP_-_Vettel.jpg), CC BY 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2012_Japan_GP_-_Vettel.jpg/1280px-2012_Japan_GP_-_Vettel.jpg)
 
 **Champion:** Sebastian Vettel (Red Bull) · **Margin:** 3 points over Fernando Alonso
 
@@ -102,7 +102,7 @@ The first seven races were won by seven different drivers from five different te
 
 ## 10. 1994: Triumph and tragedy
 
-![Michael Schumacher's Benetton at the 1994 British Grand Prix. Photo: Martin Lee / Wikimedia Commons, CC BY-SA 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Michael_Schumacher_1994_Silverstone_5.jpg/1280px-Michael_Schumacher_1994_Silverstone_5.jpg)
+![Michael Schumacher's Benetton at the 1994 British Grand Prix. Photo: [Martin Lee](https://commons.wikimedia.org/wiki/File:Michael_Schumacher_1994_Silverstone_5.jpg), CC BY-SA 2.0](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Michael_Schumacher_1994_Silverstone_5.jpg/1280px-Michael_Schumacher_1994_Silverstone_5.jpg)
 
 **Champion:** Michael Schumacher (Benetton) · **Margin:** 1 point over Damon Hill
 
@@ -118,16 +118,4 @@ https://www.youtube.com/watch?v=70EBz7vk_jY
 
 1988 and 1989 brought the best of the Senna-Prost rivalry. 1997 ended with Schumacher being thrown out of the championship for driving into Jacques Villeneuve at Jerez. In 2016, Nico Rosberg beat his teammate Hamilton by five points and retired five days later. Which season would you put at the top? Tell us: [allf1news@protonmail.com](mailto:allf1news@protonmail.com).
 
-## Photo credits
-
-- Top photo, Lewis Hamilton's Mercedes and Max Verstappen's Red Bull at the 2021 United States Grand Prix: [rsyphotography](https://commons.wikimedia.org/wiki/File:2021_United_States_Grand_Prix_23.jpg), CC BY 2.0
-- Felipe Massa's Ferrari at the 2008 Brazilian Grand Prix: [Diogo Dubiella](https://commons.wikimedia.org/wiki/File:Felipe_Massa_2008_Brazilian_Grand_Prix.jpg), CC BY-SA 2.0
-- Max Verstappen's Red Bull at the 2021 Austrian Grand Prix: [Lukas Raich](https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2021_Nr._33_Verstappen.jpg), CC BY-SA 4.0
-- Sebastian Vettel's Red Bull at the 2010 Abu Dhabi Grand Prix, the race that made him champion: [Jitesh Jagadish](https://commons.wikimedia.org/wiki/File:RedBull_Racing_-_Sebastian_Vettel_%285178414496%29.jpg), CC BY 2.0
-- James Hunt's McLaren at the 1976 British Grand Prix: [50DAG2026](https://commons.wikimedia.org/wiki/File:James_Hunt_PAN_UKgp76.jpg), CC BY-SA 4.0
-- A Williams FW11 at the 1986 Hungarian Grand Prix: [Mauritz Antin](https://commons.wikimedia.org/wiki/File:The_Hungarian_Formula_One_Grand_Prix_in_1986_%28JOKAMAA2E-10%29.tif), CC BY 4.0
-- Kimi Räikkönen's Ferrari on the way to winning the 2007 Brazilian Grand Prix and the title: [Morio](https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_won_2007_Brazil_GP.jpg), CC BY-SA 3.0
-- Keke Rosberg's Williams at the 1982 British Grand Prix: [Martin Lee](https://commons.wikimedia.org/wiki/File:Keke_Rosberg_1982_British_GP.jpg), CC BY-SA 2.0
-- Niki Lauda's McLaren MP4/2 at the 1984 Dallas Grand Prix: [twm1340](https://commons.wikimedia.org/wiki/File:Lauda_McLaren_MP4-2_1984_Dallas_F1.jpg), CC BY-SA 2.0
-- Sebastian Vettel's Red Bull at the 2012 Japanese Grand Prix: [Michael Elleray](https://commons.wikimedia.org/wiki/File:2012_Japan_GP_-_Vettel.jpg), CC BY 2.0
-- Michael Schumacher's Benetton at the 1994 British Grand Prix: [Martin Lee](https://commons.wikimedia.org/wiki/File:Michael_Schumacher_1994_Silverstone_5.jpg), CC BY-SA 2.0
+*Top photo: Lewis Hamilton's Mercedes and Max Verstappen's Red Bull at the 2021 United States Grand Prix. Photo: [rsyphotography](https://commons.wikimedia.org/wiki/File:2021_United_States_Grand_Prix_23.jpg), CC BY 2.0. All photos via Wikimedia Commons.*
