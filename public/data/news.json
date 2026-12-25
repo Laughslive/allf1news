@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-25T11:47:49.531Z",
+ "updated": "2026-12-25T12:17:44.485Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
+   "link": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027. Asked during The Red Flags Podcast’s year-end wrap which squad carries the sharpest momentum out of Abu Dhabi…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10884295-b707-2.jpg",
+   "date": "2026-12-25T12:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094509/michael-schumacher-lewis-hamilton-karting-2001-kerpen/",
+   "title": "A 32-year-old Michael Schumacher once took on a teenage Lewis Hamilton in karting - here's who won",
+   "link": "https://www.gpfans.com/en/f1-news/1094509/michael-schumacher-lewis-hamilton-karting-2001-kerpen/",
+   "summary": "The GOAT debate is one that exists in every sport, and Formula 1 is certainly no exception.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/28ce7612546b72ce9533ae5e091254107eef6342.jpg",
+   "date": "2026-12-25T12:00:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-never-friends-again",
+   "title": "Nico Rosberg explains why he and Lewis Hamilton will ‘never be friends again’",
+   "link": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-never-friends-again",
+   "summary": "Nico Rosberg made a heartbreaking admission over his lost Lewis Hamilton friendship.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24085945/lewis-hamilton-ferrari-nico-rosberg-austin-2026-planetf1-120x120.jpg",
+   "date": "2026-12-25T11:59:44.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/288987-two-f1-racers-born-christmas-day.html",
    "title": "Two Formula 1 racers born on Christmas day",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-17T16:17:38.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
-   "link": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Jeremy Clarkson has become the latest celebrity to take aim at Lewis Hamilton over the comments the seven-time Formula 1 world champion made about wealth during the Abu Dhabi Grand Prix weekend. Writing in The Sunday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10883520-b708-2.jpg",
-   "date": "2026-12-17T15:49:11.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580395-mclaren-bags-9m-in-abu-dhabi-auction-for-invisible-2027-car.html",
-   "title": "McLaren bags $9M in Abu Dhabi auction for 'invisible' 2027 car",
-   "link": "https://f1i.com/news/580395-mclaren-bags-9m-in-abu-dhabi-auction-for-invisible-2027-car.html",
-   "summary": "Most people get nervous ordering a pair of sneakers online without seeing them in person first – yet...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460905_1200px.jpg",
-   "date": "2026-12-17T15:43:20.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/home-page/ferrari-chief-reportedly-leave-fred-vasseur",
-   "title": "Ferrari chief reportedly set to leave after Fred Vasseur exit",
-   "link": "https://www.planetf1.com/home-page/ferrari-chief-reportedly-leave-fred-vasseur",
-   "summary": "Another headache for Ferrari.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17144941/IMAGE-WITH-COLOUR-NAVY-4-120x120.jpg",
-   "date": "2026-12-17T15:43:11.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
