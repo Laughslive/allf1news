@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-25T06:17:47.402Z",
+ "updated": "2026-12-25T08:17:47.412Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+   "title": "The stories that defined sport in 2026",
+   "link": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+   "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of…",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
+   "date": "2026-12-25T08:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094516/christian-horner-mum-christmas-crackers-harrods/",
+   "title": "Christian Horner's Mum sold Christmas crackers to Harrods and it inspired his F1 success",
+   "link": "https://www.gpfans.com/en/f1-news/1094516/christian-horner-mum-christmas-crackers-harrods/",
+   "summary": "If you're sitting down for a Christmas dinner today, the chances are you're going to pull several Christmas crackers with your loved ones as you do so.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/97f4324cbcfb42d046da61d15c3078b83e1ec42d.jpg",
+   "date": "2026-12-25T07:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/quizzes/f1-2026-quiz",
    "title": "The ultimate F1 2026 quiz: Can you get all 20 questions right?",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-17T13:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-bickering-fred-vasseur-exit-theory",
-   "title": "The Lewis Hamilton and Charles Leclerc Ferrari act that was ‘very damaging’ for Fred Vasseur",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-bickering-fred-vasseur-exit-theory",
-   "summary": "Fred Vasseur resigned as Ferrari team boss.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16135549/lewis-hamilton-charles-leclerc-ferrari-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-17T13:00:31.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
-   "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "On paper, Christian Horner looks like the obvious answer to Ferrari’s sudden leadership crisis. Out of Formula 1 since Red Bull dismissed him in July 2025, the 53-year-old brings 20 years of pitwall command, six…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg",
-   "date": "2026-12-17T13:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
