@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-25T12:17:44.485Z",
+ "updated": "2026-12-25T13:18:25.279Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://racer.com/2026/12/24/early-signs-to-watch-for-in-f1-s-2027-28-driver-market",
+   "title": "Early signs to watch for in F1’s 2027-28 driver market",
+   "link": "https://racer.com/2026/12/24/early-signs-to-watch-for-in-f1-s-2027-28-driver-market",
+   "summary": "Job security in Formula 1 has never been the norm for most and, to many on the grid, there are real threats and also potential opportunities.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt7ee678418eba7b79/6b2d38c09bd3c245eb8cf1e2/GettyImages-2297227292.jpg?environment=live",
+   "date": "2026-12-25T13:09:22.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/magazine/580583-f1is-2026-driver-rankings-the-grids-top-10.html",
+   "title": "F1i's 2026 Driver Rankings: The grid's top 10",
+   "link": "https://f1i.com/magazine/580583-f1is-2026-driver-rankings-the-grids-top-10.html",
+   "summary": "Having navigated and judged the growing pains, mid-season exits, and backmarker heartbreak of the lower half, it’s time to...",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/gasly-monza-scaled.jpg",
+   "date": "2026-12-25T12:48:28.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T16:40:37.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/17/wolff-confident-russell-will-rebound-in-2027",
-   "title": "Wolff confident Russell will rebound in 2027",
-   "link": "https://racer.com/2026/12/17/wolff-confident-russell-will-rebound-in-2027",
-   "summary": "Mercedes team principal Toto Wolff is confident George Russell can respond from the shock of being comprehensively beaten by Formula 1 teammate Kimi Antonelli this year.Russell entered the 2026 season as the drivers’…",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt3008c018b73d3d11/6b240f33d397c5154957189f/GettyImages-2308495418.jpg?environment=live",
-   "date": "2026-12-17T16:17:54.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
-   "link": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025. Prosecutors have charged him with aggravated fraud and embezzlement, both…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s6/adrian-sutil-force-india-f1-vj-a10883524-b708-2.jpg",
-   "date": "2026-12-17T16:17:38.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
