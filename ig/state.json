@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsportweek.com/2026/12/24/why-george-russell-needs-to-change-team-after-kimi-antonelli-title-loss/",
@@ -205,7 +207,7 @@
  ],
  "rotation": {
   "ferrari": 11,
-  "mclaren": 3,
+  "mclaren": 4,
   "generic": 10,
   "redbull": 6,
   "mercedes": 5,
@@ -214,8 +216,18 @@
   "aston": 2,
   "williams": 1
  },
- "last_post": "20261225-0748",
+ "last_post": "20261225-1148",
  "posted_words": [
+  [
+   "adapt",
+   "career",
+   "first",
+   "had",
+   "much",
+   "oscar",
+   "piastri",
+   "time"
+  ],
   [
    "2026",
    "complex",
@@ -640,5 +652,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-25T12:48:16+00:00"
+ "last_post_time": "2026-12-25T16:48:52+00:00"
 }
