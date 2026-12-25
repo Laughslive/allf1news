@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-25T17:19:48.974Z",
+ "updated": "2026-12-25T18:17:45.544Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/25/lewis-hamilton-nico-rosberg-friendship/",
+   "title": "Nico Rosberg makes candid Lewis Hamilton admission",
+   "link": "https://www.motorsportweek.com/2026/12/25/lewis-hamilton-nico-rosberg-friendship/",
+   "summary": "Nico Rosberg believes he can \"never be friends again\" with Lewis Hamilton despite their intense F1 rivalry having ended a decade ago. The post Nico Rosberg makes candid Lewis Hamilton admission appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/06/Nico-Rosberg-Lewis-Hamilton-300x169.webp",
+   "date": "2026-12-25T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094524/f1-star-lewis-hamilton-legal-battle-hamilton-swatch-group-lost/",
+   "title": "Lewis Hamilton took on luxury watch giant backed by $13bn owner in lengthy legal battle",
+   "link": "https://www.gpfans.com/en/f1-news/1094524/f1-star-lewis-hamilton-legal-battle-hamilton-swatch-group-lost/",
+   "summary": "F1 star Lewis Hamilton is used to his fair share of battles out on the track, but several years ago the British star found himself taking on a very different kind of competitor - a Swiss watchmaking giant backed by its…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/889de7bdc0ac5946679b9a33f293d91768f5503f.jpg",
+   "date": "2026-12-25T17:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fernando-alonso-indy-500-return",
    "title": "Fernando Alonso drops Indy 500 tease as true Dakar 2027 intentions emerge",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T17:23:28.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
-   "title": "Inside the Ferrari media summit days after Vasseur’s departure",
-   "link": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
-   "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Ferrari/20261216_SF_MEDIA_LUNCH_PITSTOP_AEREA_JH_-07475.webp",
-   "date": "2026-12-17T17:19:24.685Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580398-browning-retained-as-williams-reserve-joins-cadillac-for-rolex-24.html",
-   "title": "Browning retained as Williams reserve, joins Cadillac for Rolex 24",
-   "link": "https://f1i.com/news/580398-browning-retained-as-williams-reserve-joins-cadillac-for-rolex-24.html",
-   "summary": "Luke Browning’s calendar for 2027 is officially buzzing – and he isn't waiting until March to put his...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1440567_1200px.jpg",
-   "date": "2026-12-17T17:11:39.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
