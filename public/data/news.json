@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-25T14:17:46.046Z",
+ "updated": "2026-12-25T15:47:45.989Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Oscar Piastri: First time in my career I had to adapt so much",
+   "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
+   "date": "2026-12-25T15:30:05.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Oscar Piastri: First time in my career I had to adapt so much",
+   "link": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
+   "date": "2026-12-25T15:30:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-17T17:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
-   "title": "Fred Vasseur breaks silence on shock Ferrari F1 departure",
-   "link": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
-   "summary": "Ferrari had announced earlier this week that Fred Vasseur had stepped down from his role as Team Principal and leading its F1 operations. The post Fred Vasseur breaks silence on shock Ferrari F1 departure appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/11/Fred-Vasseur-300x169.webp",
-   "date": "2026-12-17T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
-   "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
-   "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
-   "summary": "Aprilia Racing CEO Massimo Rivola is reportedly set to meet with Ferrari chairman John Elkann on Sunday as the Italian marque continues its search for a new F1 team principal",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_726615_hires.jpg?width=1200",
-   "date": "2026-12-17T16:55:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
