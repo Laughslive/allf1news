@@ -2,6 +2,7 @@
 title: Verstappen saves his best for last with penultimate-lap Abu Dhabi win
 date: 2026-12-07
 summary: Max Verstappen charged from fourth on the grid to pass Oscar Piastri with a lap and a half to go, taking a record sixth Abu Dhabi victory in his final race with engineer Gianpiero Lambiase.
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026_Singapore_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Race.jpg/1280px-2026_Singapore_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Race.jpg
 author: Michael Lee
 ---
 
@@ -43,3 +44,5 @@ Norris crossed the line fourth but was given a five-second penalty after the rac
 | 8 | Isack Hadjar | Red Bull | +23.772s |
 | 9 | Pierre Gasly | Alpine | +74.443s |
 | 10 | Oliver Bearman | Haas | +83.174s |
+
+*Top photo: Max Verstappen's Red Bull at the 2026 Singapore Grand Prix. Photo: [Liauzh](https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Race.jpg), CC BY-SA 4.0, via Wikimedia Commons.*

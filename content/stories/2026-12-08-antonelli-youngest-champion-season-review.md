@@ -2,6 +2,7 @@
 title: "Kimi Antonelli's record year: how a 20-year-old conquered F1's new era"
 date: 2026-12-08
 summary: Ten wins, 442 points and the youngest title in Formula 1 history. A look back at the season that made Kimi Antonelli champion and returned Mercedes to the top.
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mercedes_W17_-_Kimi_Antonelli_approaches_Spoon_Curve_at_Suzuka_during_the_2026_Japanese_GP_%2855194289192%29.jpg/1280px-Mercedes_W17_-_Kimi_Antonelli_approaches_Spoon_Curve_at_Suzuka_during_the_2026_Japanese_GP_%2855194289192%29.jpg
 author: Michael Lee
 ---
 
@@ -44,3 +45,5 @@ The championship also grew to 11 teams. Cadillac made its debut with Sergio Pere
 | 8 | Isack Hadjar | Red Bull | 130 |
 | 9 | Liam Lawson | Racing Bulls | 91 |
 | 10 | Pierre Gasly | Alpine | 54 |
+
+*Top photo: Kimi Antonelli's Mercedes at Suzuka during the 2026 Japanese Grand Prix. Photo: [Martin Lee](https://commons.wikimedia.org/wiki/File:Mercedes_W17_-_Kimi_Antonelli_approaches_Spoon_Curve_at_Suzuka_during_the_2026_Japanese_GP_%2855194289192%29.jpg), CC BY-SA 4.0, via Wikimedia Commons.*

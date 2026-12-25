@@ -2,6 +2,7 @@
 title: "The 10 greatest F1 drivers of the last 50 years, ranked"
 date: 2026-12-09
 summary: Senna over Hamilton, Alonso above his trophy count, and the one rival Michael Schumacher never wanted to see in his mirrors. Our ranking of the best Formula 1 drivers since 1976.
+image: https://upload.wikimedia.org/wikipedia/commons/8/84/Ayrton_Senna_1988_Canada.jpg
 author: Michael Lee
 ---
 
@@ -92,3 +93,5 @@ Three titles with two teams, Brabham and Williams, in one of F1's most competiti
 ## Who did we get wrong?
 
 Jim Clark, Jackie Stewart and Juan Manuel Fangio would be in any all-time list, but they raced before our 50-year window. Nigel Mansell, Jenson Button and Kimi Räikkönen all have a case. Tell us who should be in and who should be out: [allf1news@protonmail.com](mailto:allf1news@protonmail.com).
+
+*Top photo: Ayrton Senna's McLaren MP4/4 at the 1988 Canadian Grand Prix. Photo: [Paul Lannuier](https://commons.wikimedia.org/wiki/File:Ayrton_Senna_1988_Canada.jpg), CC BY-SA 2.0, via Wikimedia Commons.*

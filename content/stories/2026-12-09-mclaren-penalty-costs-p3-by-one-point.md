@@ -2,6 +2,7 @@
 title: McLaren files to overturn the penalty that cost it third by one point
 date: 2026-12-09
 summary: McLaren has lodged a Right of Review petition against Lando Norris's Abu Dhabi penalty, which handed Red Bull third in the constructors' championship by a single point. Here's what happened, what's at stake and what the team has to prove.
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg/1280px-2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg
 author: Michael Lee
 ---
 
@@ -34,3 +35,5 @@ That is a high bar, and many petitions fail at that first step. McLaren hasn't s
 The stewards will first decide whether McLaren's petition clears that bar. If it does, they will hear the case and could cancel or change the penalty, which would put McLaren back into third and drop Red Bull to fourth. If it doesn't, the result stands.
 
 No date has been given for a decision. Until there is one, third and fourth in the 2026 constructors' table stay provisional. We'll update this story when the stewards rule.
+
+*Top photo: Lando Norris's McLaren at the 2026 Chinese Grand Prix. Photo: [Liauzh](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg), CC BY 4.0, via Wikimedia Commons.*
