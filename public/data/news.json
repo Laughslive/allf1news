@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-25T13:18:25.279Z",
+ "updated": "2026-12-25T14:17:46.046Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up. A new Honda partnership and a fresh set of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg",
+   "date": "2026-12-25T14:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094567/f1-films-movies-documentary-series-must-watch/",
+   "title": "The F1 films and documentaries every motorsport fan needs to watch",
+   "link": "https://www.gpfans.com/en/f1-news/1094567/f1-films-movies-documentary-series-must-watch/",
+   "summary": "As F1 fans, we are undoubtedly spoiled, with 24 grands prix throughout the season to keep us entertained on Sundays. But what about the rest of the year?",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ca989f60b50e7e0eacb3308363e64fa9f3e6ad2c.jpg",
+   "date": "2026-12-25T13:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-makes-ferrari-request-mercedes-comparison",
+   "title": "Lewis Hamilton makes winter Ferrari request amid Mercedes comparison",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-makes-ferrari-request-mercedes-comparison",
+   "summary": "Lewis Hamilton has laid down the gauntlet to Ferrari over the winter.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/24162859/Lewis-Hamilton-Ferrari-120x120.jpg",
+   "date": "2026-12-25T13:45:57.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://racer.com/2026/12/24/early-signs-to-watch-for-in-f1-s-2027-28-driver-market",
    "title": "Early signs to watch for in F1’s 2027-28 driver market",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-17T16:55:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Max Verstappen wiped away tears as he watched a compilation of his best moments with his now-former race engineer Gianpiero Lambiase, who he won four consecutive Formula 1 titles with. Their time together began with…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg",
-   "date": "2026-12-17T16:54:24.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094340/f1-lewis-hamilton-ally-cadillac-departures-marc-hynes-pat-symonds/",
-   "title": "Former Lewis Hamilton ally departs from F1 team in huge overhaul",
-   "link": "https://www.gpfans.com/en/f1-news/1094340/f1-lewis-hamilton-ally-cadillac-departures-marc-hynes-pat-symonds/",
-   "summary": "It's not been the most stable start to life in F1 for Cadillac.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ba6090fbe0bcda1f995f429ce5100e4cc108edbb.jpg",
-   "date": "2026-12-17T16:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/red-bull-post-f1-2027-plan-hint",
-   "title": "Cryptic Red Bull post hints at early F1 2027 plans",
-   "link": "https://www.planetf1.com/news/red-bull-post-f1-2027-plan-hint",
-   "summary": "Red Bull has told fans to 'stay tuned' over an event in Milan in February.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/09/24140037/IMAGE-WITH-COLOUR-NEON-3-120x120.jpg",
-   "date": "2026-12-17T16:40:37.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
