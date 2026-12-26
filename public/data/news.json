@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17:45.740Z",
+ "updated": "2026-12-26T16:26:07.633Z",
  "failed": [
   "The Race"
  ],
@@ -13,6 +13,17 @@
    "date": "2026-12-26T16:12:25.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+   "title": "Max Verstappen edges Lewis Hamilton in F1 2026 pay battle as Antonelli banks $24m bonus",
+   "link": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+   "summary": "Max Verstappen topped Forbes’ list of F1’s highest-paid drivers in 2026, edging Lewis Hamilton by just $1m.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26151745/max-verstappen-f1-2026-highest-earning-drivers-120x120.jpg",
+   "date": "2026-12-26T16:08:14.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T10:48:09.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580416-brundle-delivers-intriguing-verdict-on-hamiltons-ferrari-future.html",
-   "title": "Brundle delivers intriguing verdict on Hamilton's Ferrari future",
-   "link": "https://f1i.com/news/580416-brundle-delivers-intriguing-verdict-on-hamiltons-ferrari-future.html",
-   "summary": "Fred Vasseur’s unexpected departure from Ferrari has introduced a layer of uncertainty into Lewis Hamilton’s future with the... The post Brundle delivers intriguing verdict on Hamilton's Ferrari future appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1451457_1200px.jpg",
-   "date": "2026-12-18T10:46:56.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
