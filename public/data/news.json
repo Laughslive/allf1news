@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-26T18:17:44.705Z",
+ "updated": "2026-12-26T19:17:48.359Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/jack-doohan-f1-2027-announcement",
+   "title": "Jack Doohan at centre of double announcement ahead of 2027 season",
+   "link": "https://www.planetf1.com/news/jack-doohan-f1-2027-announcement",
+   "summary": "Jack Doohan spent the 2026 season as Haas's reserve driver.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26103720/jack-doohan-haas-f1-2026-jerez-test-120x120.jpg",
+   "date": "2026-12-26T19:04:24.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/26/freddie-hunt-le-mans/",
+   "title": "The Hunt for Le Mans: An interview with Freddie Hunt",
+   "link": "https://www.motorsportweek.com/2026/12/26/freddie-hunt-le-mans/",
+   "summary": "In the first part of a special interview with Motorsport Week, the son of 1976 F1 World Champion James Hunt, Freddie, discusses his early racing career amid his plans to take on \"the king of races\". The post The Hunt…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Freddie-Hunt-LMC-300x200.webp",
+   "date": "2026-12-26T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/26/oscar-piastri-mclaren-reality-check/",
    "title": "Oscar Piastri admits to F1 2026 being a ‘reality check’ for McLaren",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-18T11:44:53.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094391/benedetto-vigna-profile/",
-   "title": "Who is Benedetto Vigna? Meet Lewis Hamilton's new boss at Ferrari",
-   "link": "https://www.gpfans.com/en/f1-news/1094391/benedetto-vigna-profile/",
-   "summary": "Benedetto Vigna has spent much of his career developing technology rather than managing racing drivers, but the Italian businessman now finds himself at the centre of one of F1's biggest jobs.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b4fb076b56c7d79d4539152c8372ac31130e7452.jpg",
-   "date": "2026-12-18T11:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fernando-alonso-ferrari-f2012-barcelona",
-   "title": "Fernando Alonso reunites with historic V8 Ferrari in Barcelona drive",
-   "link": "https://www.planetf1.com/news/fernando-alonso-ferrari-f2012-barcelona",
-   "summary": "Fernando Alonso took a Ferrari for a spin, with a V8 soundtrack along with it.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17124406/fernando-alonso-ferrari-f2012-planetf1-120x120.jpg",
-   "date": "2026-12-18T11:24:17.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
