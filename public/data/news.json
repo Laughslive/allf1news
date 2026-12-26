@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-26T09:47:47.262Z",
+ "updated": "2026-12-26T10:00:06.217Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094539/f1-history-boxing-day-south-african-grand-prix/",
+   "title": "The extraordinary Grand Prix that took place on Boxing Day",
+   "link": "https://www.gpfans.com/en/f1-news/1094539/f1-history-boxing-day-south-african-grand-prix/",
+   "summary": "As you sit down to watch sports over the festive period, you'll have plenty of options to choose from this year.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8c96686fcbcb4132e161096756e5d5aee839dd0b.png",
+   "date": "2026-12-26T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Honda details the reasons behind its struggles in F1 2026",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T04:25:32.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
-   "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
-   "link": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
-   "summary": "McLaren CEO Zak Brown has reacted to the surprise departure of Fred Vasseur from Ferrari, putting out a respectful tribute to his former rival on social media.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3e29feb36213ea1ce25bb151f8eadb50c033862c.png",
-   "date": "2026-12-17T21:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
