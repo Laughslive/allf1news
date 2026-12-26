@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-26T14:17:49.438Z",
+ "updated": "2026-12-26T14:47:45.949Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/289047-we-wish-a-good-one-adrian-newey-obe.html",
+   "title": "Adrian Newey, the man who can see air",
+   "link": "https://f1i.com/images/289047-we-wish-a-good-one-adrian-newey-obe.html",
+   "summary": "Adrian Newey - the man who can see air - turns 68 today and it's a celebration of...",
+   "image": "https://f1i.com/wp-content/uploads/2020/12/potd-adrian-newey.jpg",
+   "date": "2026-12-26T14:30:22.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision",
+   "title": "Ferrari puts Christian Horner, Massimo Rivola team principal decision on hold – reports",
+   "link": "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision",
+   "summary": "Ferrari has hit pause on its F1 team principal hunt.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26142441/christian-horner-ferrari-team-principal-120x120.jpg",
+   "date": "2026-12-26T14:27:45.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
    "title": "The best Australian sporting moments – in pictures",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-18T10:12:07.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094415/f1-ferrari-statement-matteo-togninalli-exit-confirmed/",
-   "title": "Ferrari release statement as another F1 team chief exit announced",
-   "link": "https://www.gpfans.com/en/f1-news/1094415/f1-ferrari-statement-matteo-togninalli-exit-confirmed/",
-   "summary": "Ferrari have announced that another long standing member of their F1 team has departed in a big week of exits.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/574e524f03dbb7688c94d2cc6dcdde30fc99ec5a.jpg",
-   "date": "2026-12-18T09:54:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-says-max-verstappen-perfectionist-element-will-be-missed/",
-   "title": "Gianpiero Lambiase says Max Verstappen ‘perfectionist’ element will be missed",
-   "link": "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-says-max-verstappen-perfectionist-element-will-be-missed/",
-   "summary": "Gianpiero Lambiase has labelled consistent pursuit of 'perfection' in Formula 1 as the quality he will miss most about Max Verstappen. The post Gianpiero Lambiase says Max Verstappen ‘perfectionist’ element will be…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Gianpiero-Lambiase-Max-Verstappen-2026-F1-departure--300x169.webp",
-   "date": "2026-12-18T09:45:49.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
