@@ -147,6 +147,51 @@ def load_photo(p, photo_dir):
     return Image.open(path).convert("RGB")
 
 
+# Instagram accounts tagged on a Reel only when that driver or team is named in the post (checked on Instagram, Dec 2026).
+# Williams isn't here: its official account couldn't be confirmed.
+IG_ACCOUNTS = {
+    "norris": "lando", "piastri": "oscarpiastri", "leclerc": "charles_leclerc", "hamilton": "lewishamilton",
+    "verstappen": "maxverstappen1", "hadjar": "isackhadjar", "russell": "georgerussell63", "antonelli": "kimi.antonelli",
+    "alonso": "fernandoalo_oficial", "stroll": "lance_stroll", "gasly": "pierregasly", "colapinto": "francolapinto",
+    "albon": "alex_albon", "sainz": "carlossainz55", "lawson": "liamlawson30", "lindblad": "arvid.lindblad",
+    "bearman": "olliebearman", "ocon": "estebanocon", "hulkenberg": "hulkhulkenberg", "bortoleto": "gabrielbortoleto_",
+    "bottas": "valtteribottas", "perez": "schecoperez",
+    "mclaren": "mclaren", "ferrari": "scuderiaferrari", "red bull": "redbullracing", "mercedes": "mercedesamgf1",
+    "aston martin": "astonmartinf1", "alpine": "alpinef1team", "racing bulls": "visacashapprb", "haas": "haasf1team",
+    "audi": "audif1", "cadillac": "cadillacf1",
+}
+MAX_IG_TAGS = 5
+EXTRA_HASHTAGS = ["#Motorsport", "#FormulaOne", "#F12026", "#Racing"]
+
+
+def ig_tags_for(*texts):
+    """Accounts for the drivers/teams actually named in the post, in the order they first appear."""
+    raw = " ".join(x or "" for x in texts)
+    t = plain(raw)
+    hits = []
+    for name, handle in IG_ACCOUNTS.items():
+        if name in ("stroll", "alpine"):  # ordinary words too: only count them capitalised
+            m = re.search(r"\b" + name.title() + r"\b", raw)
+        else:
+            m = re.search(r"\b" + re.escape(name) + r"\b", t)
+        if m:
+            hits.append((m.start(), handle))
+    out = []
+    for _, h in sorted(hits):
+        if h not in out:
+            out.append(h)
+    return out[:MAX_IG_TAGS]
+
+
+def five_hashtags(tags):
+    """Exactly five hashtags: the given ones first, then fillers."""
+    out = []
+    for t in list(tags) + EXTRA_HASHTAGS:
+        if t and t.lower() not in [x.lower() for x in out]:
+            out.append(t)
+    return out[:5]
+
+
 # ---------- story picking ----------
 def plain(t):
     return t.lower().replace("ü", "u").replace("é", "e").replace("á", "a")
@@ -379,7 +424,7 @@ def caption(stories, photos_used, when_et):
         t = TEAM_TAGS.get(s.get("team") or "")
         if t and t not in tags:
             tags.append(t)
-    lines += ["", " ".join(tags)]
+    lines += ["", " ".join(five_hashtags(tags))]
     return "\n".join(lines)[:2150]
 
 
@@ -603,7 +648,10 @@ def reel_caption(story, others_sources, p, summary):
     t = TEAM_TAGS.get(story.get("team") or "")
     if t:
         tags.append(t)
-    lines += ["", " ".join(tags)]
+    d = driver_of(story["title"])
+    if d:
+        tags.append("#" + d.title())
+    lines += ["", " ".join(five_hashtags(tags))]
     return "\n".join(lines)
 
 
@@ -652,6 +700,7 @@ def main():
     manifest = {"id": post_id, "created": created, "type": "reel",
                 "video": f"{SITE}/ig/{post_id}/reel.mp4", "cover": f"{SITE}/ig/{post_id}/cover.jpg",
                 "images": [], "caption": reel_caption(story, [x["source"] for x in cluster], p, summary),
+                "user_tags": [{"username": h} for h in ig_tags_for(story["title"], summary)],
                 "story": {"id": story["id"], "title": story["title"], "source": story["source"], "link": story["link"],
                           "team": story["team"], "outlets": sorted({x["source"] for x in cluster}), "photo": p["file"],
                           "summary": summary, "fallback": others}}
