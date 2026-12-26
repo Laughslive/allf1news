@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-26T09:17:44.978Z",
+ "updated": "2026-12-26T09:47:47.262Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Honda details the reasons behind its struggles in F1 2026",
+   "link": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg",
+   "date": "2026-12-26T09:35:49.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+   "link": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg",
+   "date": "2026-12-26T09:30:31.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
    "title": "Alpine’s best and worst moments from 2026",
@@ -24,6 +46,17 @@
    "date": "2026-12-26T09:17:44.117Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580622-part-time-in-maranello-explosive-report-rocks-vasseurs-ferrari-exit.html",
+   "title": "Part-time in Maranello: Explosive report rocks Vasseur’s Ferrari exit",
+   "link": "https://f1i.com/news/580622-part-time-in-maranello-explosive-report-rocks-vasseurs-ferrari-exit.html",
+   "summary": "In Maranello, silence rarely stays quiet for long – and the aftermath of Fred Vasseur’s departure from Ferrari...",
+   "image": "https://f1i.com/wp-content/uploads/2025/06/fred-vasseur.jpg",
+   "date": "2026-12-26T09:11:31.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5469,39 +5502,6 @@
    "date": "2026-12-17T21:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
-   "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
-   "link": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
-   "summary": "Ferrari have revealed the deadline for when they will announce the replacement for departed team principal Fred Vasseur.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
-   "date": "2026-12-17T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
-   "title": "Former F1 star faces six-year jail threat in €48m luxury car scandal",
-   "link": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
-   "summary": "Former F1 driver Adrian Sutil is on trial facing accusations in relation to dealings with luxury cars with damages reported of around €48m (£37.8m)",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a5be9c8200f98340872ac19337b7c7d76c9b2697.jpg",
-   "date": "2026-12-17T19:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/17/lawson-joins-race-of-champions-line-up",
-   "title": "Lawson joins Race of Champions line-up",
-   "link": "https://racer.com/2026/12/17/lawson-joins-race-of-champions-line-up",
-   "summary": "Liam Lawson will race on home soil for the first time in nearly a decade when he suits up for Team New Zealand at the Race of Champions in Wellington in January.“I couldn't be more excited to be racing at the Race of…",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt6dca4b23b3775ee6/6b2436e1d4265f75e5559c01/GettyImages-2308072686.jpg?environment=live",
-   "date": "2026-12-17T19:15:23.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
