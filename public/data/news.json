@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-26T15:47:51.650Z",
+ "updated": "2026-12-26T16:17:45.740Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580641-why-norris-loves-hamiltons-approach-to-life-outside-f1.html",
+   "title": "Why Norris loves Hamilton’s approach to life outside F1",
+   "link": "https://f1i.com/news/580641-why-norris-loves-hamiltons-approach-to-life-outside-f1.html",
+   "summary": "When you spend your twenties hurtling around the globe at 200 miles per hour, it is easy to...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/norris-1-scaled.jpg",
+   "date": "2026-12-26T16:12:25.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094523/f1-medical-car-crash-monaco-grand-prix-2001-fia-sid-watkins-broken-ribs/",
+   "title": "F1 driver crashed medical car at Monaco and left FIA chief with three broken ribs",
+   "link": "https://www.gpfans.com/en/f1-news/1094523/f1-medical-car-crash-monaco-grand-prix-2001-fia-sid-watkins-broken-ribs/",
+   "summary": "F1 has seen more than enough big crashes over the years, but one of its most unusual incidents came at the turn of the century and involved a driver and a car that was supposed to be helping keep others safe.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/976bfcc224c1fc865b669b9566485a55583b9ffe.jpg",
+   "date": "2026-12-26T15:59:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-18T10:46:56.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
-   "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
-   "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
-   "summary": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761511_2_1296x729_16%2D9.jpg",
-   "date": "2026-12-18T10:45:51.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/ferrari-exodus-continues-with-new-key-role-exit-confirmed/",
-   "title": "Ferrari exodus continues with new key role exit confirmed",
-   "link": "https://www.motorsportweek.com/2026/12/18/ferrari-exodus-continues-with-new-key-role-exit-confirmed/",
-   "summary": "Just days after Team Principal Fred Vasseur resigned, the Ferrari F1 Team has confirmed the departure of Head of Track Engineering Matteo Togninalli. The post Ferrari exodus continues with new key role exit confirmed…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-300x169.webp",
-   "date": "2026-12-18T10:28:11.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
