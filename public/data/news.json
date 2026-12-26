@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-26T13:18:26.079Z",
+ "updated": "2026-12-26T14:17:49.438Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
+   "title": "The best Australian sporting moments – in pictures",
+   "link": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
+   "summary": "High-flying Winter Olympians, spectacular Socceroos and the NFL’s Australia debut are among the highlights from the 2026 year in sport",
+   "image": "https://i.guim.co.uk/img/media/c449cb3c1da93d0f48dd2330d5cf3467aae64d0e/395_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fcc27824c31f7c89f44476dd37a3a451",
+   "date": "2026-12-26T14:00:23.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094556/f1-2027-big-changes-regulations-calendar-personnel/",
+   "title": "F1 2027: The big changes you need to know about ahead of next season",
+   "link": "https://www.gpfans.com/en/f1-news/1094556/f1-2027-big-changes-regulations-calendar-personnel/",
+   "summary": "It has only been 20 days since the 2026 F1 season ended in Abu Dhabi, but 2027 is now on the horizon, and there are several big changes on the way.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/54eaabf2987bc90c5381480f4556747c1b2f0514.jpg",
+   "date": "2026-12-26T13:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/adrian-newey-aston-martin-strength-leadership",
    "title": "Hidden Adrian Newey strength identified amid Aston Martin leadership shuffle",
@@ -13,6 +35,17 @@
    "date": "2026-12-26T13:17:33.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/580637-batteries-not-included-ecclestone-has-a-christmas-wish-for-f1.html",
+   "title": "Batteries not included: Ecclestone has a Christmas wish for F1",
+   "link": "https://f1i.com/images/580637-batteries-not-included-ecclestone-has-a-christmas-wish-for-f1.html",
+   "summary": "Every December, while the rest of the Formula 1 paddock is busy untangling fairy lights, Bernie Ecclestone retreats...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-ecclestone-christmas.jpg",
+   "date": "2026-12-26T13:09:09.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5469,39 +5502,6 @@
    "date": "2026-12-18T09:45:49.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
-   "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
-   "link": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
-   "summary": "Ferrari has confirmed the departure of head of track engineering Matteo Togninalli, bringing an end to his association with the Italian F1 team spanning more than two decades",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1396265_hires.jpg?width=1200",
-   "date": "2026-12-18T09:25:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli",
-   "title": "Ferrari announces second high-profile departure in new statement",
-   "link": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli",
-   "summary": "Ferrari has made a new announcement.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18091656/matteo-togninalli-ferrari-planetf1-120x120.jpg",
-   "date": "2026-12-18T09:22:57.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
-   "link": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
-   "date": "2026-12-18T09:20:57.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
