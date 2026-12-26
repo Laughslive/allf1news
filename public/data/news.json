@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-26T10:00:06.217Z",
+ "updated": "2026-12-26T10:47:43.424Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580626-piastri-admits-his-f1-success-has-outpaced-expectations.html",
+   "title": "Piastri admits his F1 success has outpaced expectations",
+   "link": "https://f1i.com/news/580626-piastri-admits-his-f1-success-has-outpaced-expectations.html",
+   "summary": "Four years after strapping into a McLaren for his maiden Grand Prix in 2023, Oscar Piastri admits that...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1363705_1200px.jpg",
+   "date": "2026-12-26T10:36:09.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/daniel-ricciardo-red-bull-contract-christian-horner-helmut-marko",
+   "title": "‘Who agreed to that?’ – Daniel Ricciardo contract talks sparks Marko ‘fury’ in Horner book claim",
+   "link": "https://www.planetf1.com/news/daniel-ricciardo-red-bull-contract-christian-horner-helmut-marko",
+   "summary": "\"Helmut was furious when he heard the news.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26090621/daniel-ricciardo-red-bull-helmut-marko-f1-2026-2018-season-120x120.jpg",
+   "date": "2026-12-26T10:18:17.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094539/f1-history-boxing-day-south-african-grand-prix/",
    "title": "The extraordinary Grand Prix that took place on Boxing Day",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-18T07:14:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/christian-horner-ferrari-otmar-szafnauer",
-   "title": "Major Christian Horner to Ferrari barriers named in Vasseur replacement search",
-   "link": "https://www.planetf1.com/news/christian-horner-ferrari-otmar-szafnauer",
-   "summary": "What are the barriers to Christian Horner joining Ferrari?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17173106/IMAGE-WITH-COLOUR-NAVY-5-120x120.jpg",
-   "date": "2026-12-18T06:04:13.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
-   "link": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver Jack Doohan will embark on a full-season programme with Toyota in Japan’s Super GT series. The Australian will drive a Toyota Supra for Team SARD in the flagship GT500 category, sharing the #39…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
-   "date": "2026-12-18T04:25:32.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
