@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.planetf1.com/quizzes/f1-2026-quiz",
+  "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
   "https://www.motorsportweek.com/2026/12/25/lewis-hamilton-nico-rosberg-friendship/",
   "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-never-friends-again",
   "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -210,7 +212,7 @@
  "rotation": {
   "ferrari": 12,
   "mclaren": 4,
-  "generic": 10,
+  "generic": 11,
   "redbull": 6,
   "mercedes": 5,
   "cadillac": 3,
@@ -218,8 +220,19 @@
   "aston": 2,
   "williams": 1
  },
- "last_post": "20261225-1548",
+ "last_post": "20261225-1948",
  "posted_words": [
+  [
+   "2026",
+   "all",
+   "can",
+   "get",
+   "questions",
+   "quiz",
+   "right",
+   "ultimate",
+   "you"
+  ],
   [
    "again",
    "explains",
@@ -666,5 +679,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-25T20:48:20+00:00"
+ "last_post_time": "2026-12-26T00:48:13+00:00"
 }
