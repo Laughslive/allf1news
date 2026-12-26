@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-26T12:17:45.902Z",
+ "updated": "2026-12-26T13:18:26.079Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/adrian-newey-aston-martin-strength-leadership",
+   "title": "Hidden Adrian Newey strength identified amid Aston Martin leadership shuffle",
+   "link": "https://www.planetf1.com/news/adrian-newey-aston-martin-strength-leadership",
+   "summary": "\"You cannot quantify with a number.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26130345/adrian-newey-aston-martin-120x120.jpg",
+   "date": "2026-12-26T13:17:33.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+   "link": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg",
+   "date": "2026-12-26T13:00:03.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
+   "link": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
+   "date": "2026-12-26T13:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/26/fia-f1-regulations-frank-admission/",
+   "title": "FIA makes frank ‘complexity’ admission after debut year of new F1 regulations",
+   "link": "https://www.motorsportweek.com/2026/12/26/fia-f1-regulations-frank-admission/",
+   "summary": "The new Formula 1 regulations were one of the most polarising in history, and the FIA has reflected over its opening year. The post FIA makes frank ‘complexity’ admission after debut year of new F1 regulations appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/George-Russell-F1-Austrailian-GP-300x169.webp",
+   "date": "2026-12-26T13:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "F1 2026 recap: Williams fails to deliver",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-18T09:20:57.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
-   "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
-   "date": "2026-12-18T09:16:42.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580406-renault-moves-to-buy-back-otro-stake-in-alpine.html",
-   "title": "Renault moves to buy back Otro stake in Alpine",
-   "link": "https://f1i.com/news/580406-renault-moves-to-buy-back-otro-stake-in-alpine.html",
-   "summary": "Renault appears ready to hit the reset button on the ownership structure of its Alpine Formula 1 outfit....",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1447274_1200px.jpg",
-   "date": "2026-12-18T09:08:41.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094335/f1-ferrari-rene-arnoux-fred-vasseur-replacement-christian-horner/",
-   "title": "Ferrari F1 star backs Christian Horner for team principal, but only on one condition",
-   "link": "https://www.gpfans.com/en/f1-news/1094335/f1-ferrari-rene-arnoux-fred-vasseur-replacement-christian-horner/",
-   "summary": "Former Ferrari F1 star Rene Arnoux has weighed in on the team's search for a new team principal, after Fred Vasseur's surprise resignation on Monday.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/23fa9dfc46d29de03e5aac1115d2878083edf626.jpg",
-   "date": "2026-12-18T08:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/gianpiero-lambiase-max-verstappen-red-bull-exit-needed",
-   "title": "GianPiero Lambiase explains his ‘break away or Max Verstappen leaves’ Red Bull feeling",
-   "link": "https://www.planetf1.com/news/gianpiero-lambiase-max-verstappen-red-bull-exit-needed",
-   "summary": "GianPiero Lambiase will join new team McLaren in the summer.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18082715/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-2026-planetf1-120x120.jpg",
-   "date": "2026-12-18T08:29:55.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
