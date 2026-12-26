@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-26T16:26:07.633Z",
+ "updated": "2026-12-26T17:48:06.297Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/26/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/",
+   "title": "How Mercedes beat the December blues by signing Michael Schumacher",
+   "link": "https://www.motorsportweek.com/2026/12/26/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/",
+   "summary": "Back in 2009, a press release from Mercedes sent the world of F1 into a meltdown by confirming it had convinced Michael Schumacher to come out of retirement. The post How Mercedes beat the December blues by signing…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Michael-Schumacher-300x169.webp",
+   "date": "2026-12-26T17:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580641-why-norris-loves-hamiltons-approach-to-life-outside-f1.html",
    "title": "Why Norris loves Hamilton’s approach to life outside F1",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T10:55:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-toto-wolff-verdict",
-   "title": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari",
-   "link": "https://www.planetf1.com/news/fred-vasseur-ferrari-exit-toto-wolff-verdict",
-   "summary": "Toto Wolff has spoken after Fred Vasseur resigned from his position at Ferrari.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18103335/toto-wolff-fred-vasseur-abu-dhabi-grid-planetf1-120x120.jpg",
-   "date": "2026-12-18T10:48:09.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
