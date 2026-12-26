@@ -163,6 +163,67 @@ IG_ACCOUNTS = {
 MAX_IG_TAGS = 5
 EXTRA_HASHTAGS = ["#Motorsport", "#FormulaOne", "#F12026", "#Racing"]
 
+DRIVER_HASHTAGS = {
+    "norris": "#LandoNorris", "piastri": "#OscarPiastri", "leclerc": "#CharlesLeclerc", "hamilton": "#LewisHamilton",
+    "verstappen": "#MaxVerstappen", "hadjar": "#IsackHadjar", "russell": "#GeorgeRussell", "antonelli": "#KimiAntonelli",
+    "alonso": "#FernandoAlonso", "stroll": "#LanceStroll", "gasly": "#PierreGasly", "colapinto": "#FrancoColapinto",
+    "albon": "#AlexAlbon", "sainz": "#CarlosSainz", "lawson": "#LiamLawson", "lindblad": "#ArvidLindblad",
+    "bearman": "#OliverBearman", "ocon": "#EstebanOcon", "hulkenberg": "#NicoHulkenberg", "bortoleto": "#GabrielBortoleto",
+    "bottas": "#ValtteriBottas", "perez": "#ChecoPerez",
+}
+TEAM_HASHTAGS = {"mclaren": "#McLaren", "ferrari": "#ScuderiaFerrari", "red bull": "#RedBullRacing", "mercedes": "#MercedesAMGF1",
+                 "aston martin": "#AstonMartinF1", "alpine": "#AlpineF1", "williams": "#WilliamsRacing", "racing bulls": "#RacingBulls",
+                 "haas": "#HaasF1", "audi": "#AudiF1", "sauber": "#AudiF1", "cadillac": "#CadillacF1"}
+RACE_HASHTAGS = {"australia": "#AusGP", "melbourne": "#AusGP", "china": "#ChineseGP", "chinese": "#ChineseGP", "shanghai": "#ChineseGP",
+                 "japan": "#JapaneseGP", "japanese": "#JapaneseGP", "suzuka": "#JapaneseGP", "bahrain": "#BahrainGP",
+                 "saudi": "#SaudiArabianGP", "jeddah": "#SaudiArabianGP", "miami": "#MiamiGP", "canada": "#CanadianGP",
+                 "canadian": "#CanadianGP", "montreal": "#CanadianGP", "monaco": "#MonacoGP", "barcelona": "#SpanishGP",
+                 "spanish": "#SpanishGP", "madrid": "#SpanishGP", "austria": "#AustrianGP", "austrian": "#AustrianGP",
+                 "silverstone": "#BritishGP", "british gp": "#BritishGP", "british grand prix": "#BritishGP",
+                 "belgian": "#BelgianGP", "spa": "#BelgianGP", "hungary": "#HungarianGP", "hungarian": "#HungarianGP",
+                 "zandvoort": "#DutchGP", "dutch": "#DutchGP", "monza": "#ItalianGP", "italian gp": "#ItalianGP",
+                 "baku": "#AzerbaijanGP", "azerbaijan": "#AzerbaijanGP", "singapore": "#SingaporeGP", "austin": "#USGP",
+                 "cota": "#USGP", "mexico": "#MexicoGP", "mexican": "#MexicoGP", "brazil": "#BrazilGP", "interlagos": "#BrazilGP",
+                 "sao paulo": "#BrazilGP", "las vegas": "#LasVegasGP", "qatar": "#QatarGP", "abu dhabi": "#AbuDhabiGP",
+                 "yas marina": "#AbuDhabiGP"}
+TOPIC_HASHTAGS = [(r"\b(penalt\w*|stewards?|fia|appeal|protest|disqualif\w*)\b", "#FIA"),
+                  (r"\b(qualifying|pole)\b", "#F1Qualifying"), (r"\b(sprint)\b", "#F1Sprint"),
+                  (r"\b(testing|test)\b", "#F1Testing"), (r"\b(regulations?|rules?|engine|power unit)\b", "#F1Tech"),
+                  (r"\b(contract|signs?|signed|seat|replace\w*|move to|joins?|leaves?)\b", "#F1SillySeason"),
+                  (r"\b(champion\w*|title)\b", "#F1Champion"), (r"\b(2027)\b", "#F12027")]
+GENERAL_HASHTAGS = ["#F1", "#Formula1", "#F1News", "#Motorsport"]
+
+
+def relevant_hashtags(*texts):
+    """Five hashtags picked for this post: the drivers, teams, race and topic it's about, then #F1 / #Formula1."""
+    raw = " ".join(x or "" for x in texts)
+    t = plain(raw)
+    found = []
+    def hit(word, tag, case=False):
+        m = re.search(r"\b" + (word.title() if case else re.escape(word)) + r"\b", raw if case else t)
+        if m:
+            found.append((m.start(), tag))
+    for d, tag in DRIVER_HASHTAGS.items():
+        hit(d, tag, case=d == "stroll")
+    for team, tag in TEAM_HASHTAGS.items():
+        hit(team, tag, case=team == "alpine")
+    for w, tag in RACE_HASHTAGS.items():
+        hit(w, tag, case=w in ("spa", "dutch"))
+    specific = []
+    for _, tag in sorted(found):
+        if tag not in specific:
+            specific.append(tag)
+    for pat, tag in TOPIC_HASHTAGS:  # topics only fill what drivers/teams/race leave
+        if re.search(pat, t) and tag not in specific:
+            specific.append(tag)
+    out = specific[:3] + ["#F1"]
+    for tag in specific[3:] + GENERAL_HASHTAGS:
+        if len(out) >= 5:
+            break
+        if tag not in out:
+            out.append(tag)
+    return out[:5]
+
 
 def ig_tags_for(*texts):
     """Accounts for the drivers/teams actually named in the post, in the order they first appear."""
@@ -419,12 +480,7 @@ def caption(stories, photos_used, when_et):
         creds.append(f"{p['author']} ({p['license']})")
     lic = sorted({LICENSE_URL.get(p["license"], "") for p in photos_used} - {""})
     lines.append("📷 Photos via Wikimedia Commons, cropped: " + ", ".join(creds) + ". Licenses: " + ", ".join(lic))
-    tags = ["#F1", "#Formula1", "#F1News"]
-    for s in stories:
-        t = TEAM_TAGS.get(s.get("team") or "")
-        if t and t not in tags:
-            tags.append(t)
-    lines += ["", " ".join(five_hashtags(tags))]
+    lines += ["", " ".join(relevant_hashtags(*[x["title"] for x in stories]))]
     return "\n".join(lines)[:2150]
 
 
@@ -644,14 +700,7 @@ def reel_caption(story, others_sources, p, summary):
     lines += ["Full story: link in bio 👉 allf1news.com", ""]
     lic = LICENSE_URL.get(p["license"], "")
     lines.append(f"📷 {p['author']} via Wikimedia Commons, {p['license']}" + (" (cropped)" if p["license"] != "CC0" else "") + (f" – {lic}" if lic else ""))
-    tags = ["#F1", "#Formula1", "#F1News"]
-    t = TEAM_TAGS.get(story.get("team") or "")
-    if t:
-        tags.append(t)
-    d = driver_of(story["title"])
-    if d:
-        tags.append("#" + d.title())
-    lines += ["", " ".join(five_hashtags(tags))]
+    lines += ["", " ".join(relevant_hashtags(story["title"], summary))]
     return "\n".join(lines)
 
 
