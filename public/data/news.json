@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-26T11:17:44.597Z",
+ "updated": "2026-12-26T11:48:04.614Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/26/motorsport-weeks-feeder-series-drivers-and-moments-of-2026/",
+   "title": "Motorsport Week’s ‘feeder series’ drivers and moments of 2026",
+   "link": "https://www.motorsportweek.com/2026/12/26/motorsport-weeks-feeder-series-drivers-and-moments-of-2026/",
+   "summary": "The three leading feeder categories to Formula 1 saw high drama, excitement, and, of course, three new champions. Motorsport Week's feeder writers take a look back at their highlights. The post Motorsport Week’s ‘feeder…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F2-Baku-Feature-1-1024x576-1-300x169.webp",
+   "date": "2026-12-26T11:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580626-piastri-admits-his-f1-success-has-outpaced-expectations.html",
    "title": "Piastri admits his F1 success has outpaced expectations",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T07:14:01.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094380/fia-penalty-points-adjusted-abu-dhabi-grand-prix-2026/",
-   "title": "FIA adjusts F1 penalty points for drivers after Abu Dhabi Grand Prix",
-   "link": "https://www.gpfans.com/en/f1-news/1094380/fia-penalty-points-adjusted-abu-dhabi-grand-prix-2026/",
-   "summary": "The penalty points for every F1 driver have been updated by the FIA and we have the very latest as we begin the countdown to the 2027 season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e35bdec2573a01e9eb0049ab0fcb6ad70fd1b148.jpg",
-   "date": "2026-12-18T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
