@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-26T11:48:04.614Z",
+ "updated": "2026-12-26T12:17:45.902Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Williams fails to deliver",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16 points. It was certainly not what team boss James…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg",
+   "date": "2026-12-26T12:00:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094543/mclaren-chief-ron-dennis-bank-loan-funded-mclaren-f1-takeover/",
+   "title": "McLaren chief Ron Dennis turned a £1.5m 24-hour bank loan into an F1 empire",
+   "link": "https://www.gpfans.com/en/f1-news/1094543/mclaren-chief-ron-dennis-bank-loan-funded-mclaren-f1-takeover/",
+   "summary": "The Ron Dennis story at McLaren is a fascinating one, but the former F1 chief admitted that it would not have happened were it not for a £1.5million, 24-hour bank loan.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1cba0d867356c3186f285481555fbc0b607cf25d.jpg",
+   "date": "2026-12-26T11:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580629-nico-rosberg-opens-up-on-lost-f1-friendship-he-still-misses.html",
+   "title": "Nico Rosberg opens up on lost F1 friendship he still misses",
+   "link": "https://f1i.com/news/580629-nico-rosberg-opens-up-on-lost-f1-friendship-he-still-misses.html",
+   "summary": "Ten years after Nico Rosberg walked away from one of Formula 1’s fiercest intra-team rivalries, time has done...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/rosberg-hamilton-kubica.jpg",
+   "date": "2026-12-26T11:53:48.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/26/motorsport-weeks-feeder-series-drivers-and-moments-of-2026/",
    "title": "Motorsport Week’s ‘feeder series’ drivers and moments of 2026",
@@ -5468,39 +5500,6 @@
    "summary": "GianPiero Lambiase will join new team McLaren in the summer.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18082715/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-2026-planetf1-120x120.jpg",
    "date": "2026-12-18T08:29:55.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094371/f1-ferrari-lewis-hamilton-ferrari-matteo-togninalli-disagreements-fred-vasseur-exit/",
-   "title": "Another key Ferrari figure set to exit Maranello after many Lewis Hamilton 'disagreements'",
-   "link": "https://www.gpfans.com/en/f1-news/1094371/f1-ferrari-lewis-hamilton-ferrari-matteo-togninalli-disagreements-fred-vasseur-exit/",
-   "summary": "Another key figure is reported to be heading for the Ferrari exit following Fred Vasseur's departure as F1 team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d8a1a9298604b07519458afccc27582a823c9242.jpg",
-   "date": "2026-12-18T07:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
-   "title": "Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
-   "summary": "Andrea Kimi Antonelli lagged far behind George Russell in his debut season but produced a much better campaign in 2026 to win the title with ease.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-09-08-54-15-4-M651499_F1_Grand_Prix_of_Brazil.jpg",
-   "date": "2026-12-18T07:15:37.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/top-three-drivers-f1-2026-championship",
-   "title": "Kimi Antonelli won the title – but was he really the best F1 driver of 2026?",
-   "link": "https://www.planetf1.com/features/top-three-drivers-f1-2026-championship",
-   "summary": "Kimi Antonelli won the world title, but was the Mercedes driver the best of the best?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15045652/max-verstappen-and-lewis-hamilton-lift-kimi-antonelli-1-120x120.jpg",
-   "date": "2026-12-18T07:14:01.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
