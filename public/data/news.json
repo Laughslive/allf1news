@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:17:44.540Z",
+ "updated": "2026-12-26T15:47:51.650Z",
  "failed": [
   "The Race"
  ],
@@ -25,6 +25,17 @@
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=-alshl-fGt0",
+   "title": "Every 2026 Grill The Grid Episode!",
+   "link": "https://www.youtube.com/watch?v=-alshl-fGt0",
+   "summary": "Every Grill The Grid episode from the 2026 season all in one go! Enjoy a bumper two hours of laughs from the Formula 1 drivers and they compete to topple double Grill The Grid Champion, Oscar Piastri. Will they succeed…",
+   "image": "https://i2.ytimg.com/vi/-alshl-fGt0/hqdefault.jpg",
+   "date": "2026-12-26T15:00:01.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
   },
   {
    "id": "https://www.motorsportweek.com/2026/12/26/fernando-alonso-lewis-hamilton-f1-retirement/",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T10:28:11.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-   "title": "Ferrari fire head of track engineering Togninalli",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
-   "date": "2026-12-18T10:23:24.000Z",
-   "source": "BBC Sport",
-   "sourceUrl": "https://www.bbc.com/sport/formula1",
    "type": "news"
   }
  ]
