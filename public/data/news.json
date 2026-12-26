@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-26T19:17:48.359Z",
+ "updated": "2026-12-26T20:17:45.044Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
+   "link": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize. Asked on the F1 Show Season Review…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg",
+   "date": "2026-12-26T20:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/jack-doohan-f1-2027-announcement",
    "title": "Jack Doohan at centre of double announcement ahead of 2027 season",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T11:50:14.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Fred Vasseur breaks silence after Ferrari exit with message to Tifosi",
-   "link": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Ferrari team principal Fred Vasseur has called his time at the Maranello outfit a privilege in his first public words on his departure since the team's official statement on Monday. The Frenchman shared a message…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VwjKB2/s6/frederic-vasseur-ferrari-a10883697-b704-2.jpg",
-   "date": "2026-12-18T11:44:53.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
