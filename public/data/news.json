@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-25T19:17:45.510Z",
+ "updated": "2026-12-26T06:17:45.015Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fernando-alonso-lewis-hamilton-retire-response",
+   "title": "Fernando Alonso makes Lewis Hamilton retirement claim in defiant message",
+   "link": "https://www.planetf1.com/news/fernando-alonso-lewis-hamilton-retire-response",
+   "summary": "Fernando Alonso and Lewis Hamilton should retire? The Spaniard has responded.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16114347/fernando-alonso-aston-martin-lewis-hamilton-ferrari-las-vegas-abu-dhabi-2026-120x120.jpg",
+   "date": "2026-12-26T06:03:47.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/25/f1-media-legend-david-tremayne-interview/",
    "title": "F1 media legend details the dangers of influencers and AI",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-17T18:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/",
-   "title": "Max Verstappen breaks down in tears during TV interview",
-   "link": "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/",
-   "summary": "Max Verstappen broke down in tears during an interview with Dutch broadcaster Viaplay on Thursday.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f3940d01cea966a2b475820d274ef28b27ab6276.jpg",
-   "date": "2026-12-17T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
