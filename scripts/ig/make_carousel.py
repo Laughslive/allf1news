@@ -241,7 +241,9 @@ def ig_tags_for(*texts):
     for _, h in sorted(hits):
         if h not in out:
             out.append(h)
-    return out[:MAX_IG_TAGS]
+    if re.search(r"\b(academy|junior)\b", t):
+        out.append("redbullf1academy")
+    return out[:MAX_IG_TAGS - 1] + ["f1"]  # the official F1 account goes on every Reel (as on the user's hand-tagged posts)
 
 
 def five_hashtags(tags):
