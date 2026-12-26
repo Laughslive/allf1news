@@ -161,6 +161,7 @@ IG_ACCOUNTS = {
     "audi": "audif1", "cadillac": "cadillacf1",
 }
 MAX_IG_TAGS = 5
+OWN_ACCOUNTS = {"allf1_news", "allreggaenews", "livereggaemusic1", "laughslive1", "mikeleecomedy1"}
 EXTRA_HASHTAGS = ["#Motorsport", "#FormulaOne", "#F12026", "#Racing"]
 
 DRIVER_HASHTAGS = {
@@ -243,7 +244,8 @@ def ig_tags_for(*texts):
             out.append(h)
     if re.search(r"\b(academy|junior)\b", t):
         out.append("redbullf1academy")
-    return out[:MAX_IG_TAGS - 1] + ["f1"]  # the official F1 account goes on every Reel (as on the user's hand-tagged posts)
+    out = [h for h in out if h not in OWN_ACCOUNTS][:MAX_IG_TAGS]  # never tag our own accounts
+    return out or ["f1"]  # the official F1 account only when nobody else in the post can be tagged
 
 
 def five_hashtags(tags):
