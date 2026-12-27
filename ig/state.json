@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-evasive",
+  "https://www.gpfans.com/en/f1-news/1094565/christian-horner-daniel-ricciardo-joking-red-bull-exit-renault-2019/",
   "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
   "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
   "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
@@ -220,7 +222,7 @@
  "rotation": {
   "ferrari": 12,
   "mclaren": 5,
-  "generic": 11,
+  "generic": 12,
   "redbull": 6,
   "mercedes": 5,
   "cadillac": 3,
@@ -229,8 +231,20 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261226-1948",
+ "last_post": "20261227-0748",
  "posted_words": [
+  [
+   "bombshell",
+   "christian",
+   "clear",
+   "daniel",
+   "feelings",
+   "horner",
+   "makes",
+   "renault",
+   "ricciardo",
+   "taking"
+  ],
   [
    "2026",
    "alpine",
@@ -728,5 +742,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-27T00:48:13+00:00"
+ "last_post_time": "2026-12-27T12:48:14+00:00"
 }
