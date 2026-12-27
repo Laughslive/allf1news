@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:18:41.674Z",
+ "updated": "2026-12-27T13:47:46.760Z",
  "failed": [
   "The Race"
  ],
@@ -13,6 +13,17 @@
    "date": "2026-12-27T13:09:32.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/26/racer-s-top-5-moments-of-2026-formula-1-edition",
+   "title": "RACER’s Top 5 moments of 2026: Formula 1 edition",
+   "link": "https://racer.com/2026/12/26/racer-s-top-5-moments-of-2026-formula-1-edition",
+   "summary": "We asked our contributors to come up with their top five moments of the year from their respective championships, using any criteria they liked: on-track action, off-track intrigue, or simply moments that resonated with…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt76e1678a927a333a/6b303b4ea3d238d2d80ed741/GettyImages-2295034927.jpg?environment=live",
+   "date": "2026-12-27T13:01:44.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T15:39:17.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112440/1/max-verstappens-private-telling-marked-turning-point-gianpiero-lambiase",
-   "title": "Max Verstappen’s private ‘telling off’ marked turning point in Gianpiero Lambiase relationship",
-   "link": "https://www.crash.net/f1/news/1112440/1/max-verstappens-private-telling-marked-turning-point-gianpiero-lambiase",
-   "summary": "Gianpiero Lambiase has revealed how a private conversation at Suzuka over Max Verstappen's team radio behaviour helped strengthen their relationship during the early years of their Red Bull partnership",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_876042_hires.jpg?width=1200",
-   "date": "2026-12-18T15:25:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
