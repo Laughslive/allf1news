@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T18:17:47.088Z",
+ "updated": "2026-12-27T18:47:47.821Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
+   "title": "Adrian Newey's Aston Martin 2027 chassis 'could be the best on the F1 grid'",
+   "link": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
+   "summary": "Aston Martin could have the best chassis on the F1 grid for the start of the 2027 season according to reports in Spain.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/03f7e045fcf23f74a51ebfb1d7815f5431a88aea.jpg",
+   "date": "2026-12-27T18:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
    "title": "Oscar Piastri at odds with McLaren over F1 2026 difficulties",
@@ -5492,17 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/cadillac-f1-investigation/",
-   "title": "Cadillac F1 team handed major decision after criminal investigation concludes",
-   "link": "https://www.motorsportweek.com/2026/12/18/cadillac-f1-investigation/",
-   "summary": "Cadillac Formula 1 shareholder Mark Walter has been cleared from a criminal investigation into potential fraud between his insurance companies. The American businessman, who serves as CEO of TWG Global, had been named…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Cadillac-F1-2-300x169.webp",
-   "date": "2026-12-18T18:15:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
   }
  ]
 }
