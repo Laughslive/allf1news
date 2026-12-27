@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-27T13:47:46.760Z",
+ "updated": "2026-12-27T14:17:44.782Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fred-vasseur-reveals-ferrari-regret-that-could-have-big-f1-2027-implications",
+   "title": "Fred Vasseur reveals Ferrari regret that could have big F1 2027 implications",
+   "link": "https://www.planetf1.com/news/fred-vasseur-reveals-ferrari-regret-that-could-have-big-f1-2027-implications",
+   "summary": "Fred Vasseur regrets one decision from his final season in charge of Ferrari.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27135244/Fred-Vasseur-Ferrari-1-120x120.jpg",
+   "date": "2026-12-27T14:10:59.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/27/motorsport-weeks-sportscar-driver-and-moment-of-2026/",
+   "title": "Motorsport Week’s sportscar driver and moment of 2026",
+   "link": "https://www.motorsportweek.com/2026/12/27/motorsport-weeks-sportscar-driver-and-moment-of-2026/",
+   "summary": "In endurance racing, we saw the usual excitement, across the World Endurance Championship and IMSA, with a few side quests from Max Verstappen thrown in! The post Motorsport Week’s sportscar driver and moment of 2026…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/WEC-2026-300x169.webp",
+   "date": "2026-12-27T14:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/289077-a-forgotten-french-drivers-best-result-in-f1.html",
    "title": "A forgotten French driver's best result in F1",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-18T16:48:03.354Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094387/f1-brands-hatch-changes-johnny-herbert-bridge-formula-e-changes/",
-   "title": "F1 British GP track's historic landmark faces axe in controversial revamp",
-   "link": "https://www.gpfans.com/en/f1-news/1094387/f1-brands-hatch-changes-johnny-herbert-bridge-formula-e-changes/",
-   "summary": "The British former F1 track Brands Hatch has been subjected to public pushback following complaints over controversial planned circuit changes.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f80ac2ecb23c605db17e2778870cf3f460d88c2f.jpg",
-   "date": "2026-12-18T16:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580423-steiner-takes-a-pass-on-coulthards-ferrari-fantasy.html",
-   "title": "Steiner takes a pass on Coulthard’s Ferrari fantasy",
-   "link": "https://f1i.com/news/580423-steiner-takes-a-pass-on-coulthards-ferrari-fantasy.html",
-   "summary": "If you thought Formula 1’s hottest vacant seat was a dream job everyone would sprint toward, Guenther Steiner...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1211816_1200px.jpg",
-   "date": "2026-12-18T15:39:17.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
