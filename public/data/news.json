@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-27T18:47:47.821Z",
+ "updated": "2026-12-27T20:17:57.046Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "F1i"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/",
+   "title": "Lewis Hamilton reveals crucial factor needed for V8 engines when they return to F1",
+   "link": "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/",
+   "summary": "Seven-time F1 champion Lewis Hamilton has discussed the planned return of V8 engines to the sport in 2030.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/9070a4ed7fa00f24dcf3e6d48bea4649bfbc0809.png",
+   "date": "2026-12-27T19:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
    "title": "Adrian Newey's Aston Martin 2027 chassis 'could be the best on the F1 grid'",
@@ -5492,17 +5504,6 @@
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/ZGufld6s7HY",
-   "title": "Rafael Camara Wins 2026 Overtake of the Season With Epic Double Pass 🔥",
-   "link": "https://www.youtube.com/shorts/ZGufld6s7HY",
-   "summary": "Rafa's move on Albon & Alonso on the final lap of the season was voted as the very best of 2026! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
-   "image": "https://i3.ytimg.com/vi/ZGufld6s7HY/hqdefault.jpg",
-   "date": "2026-12-18T18:29:18.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
