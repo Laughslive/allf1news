@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-27T08:17:43.315Z",
+ "updated": "2026-12-27T09:18:02.495Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112419/1/jacques-villeneuve-pinpoints-why-f1-rivals-should-be-scared-max-verstappen",
+   "title": "Jacques Villeneuve pinpoints why F1 rivals should be scared of Max Verstappen",
+   "link": "https://www.crash.net/f1/news/1112419/1/jacques-villeneuve-pinpoints-why-f1-rivals-should-be-scared-max-verstappen",
+   "summary": "Jacques Villeneuve thinks Max Verstappen should have his F1 rivals seriously worried.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459685_hires.jpg?width=1200",
+   "date": "2026-12-27T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
    "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
@@ -259,7 +271,7 @@
   },
   {
    "id": "https://f1i.com/images/580637-batteries-not-included-ecclestone-has-a-christmas-wish-for-f1.html",
-   "title": "Batteries not included: Ecclestone has a Christmas wish for F1",
+   "title": "Batteries not included: Ecclestone has a New Year's wish for F1",
    "link": "https://f1i.com/images/580637-batteries-not-included-ecclestone-has-a-christmas-wish-for-f1.html",
    "summary": "Every December, while the rest of the Formula 1 paddock is busy untangling fairy lights, Bernie Ecclestone retreats...",
    "image": "https://f1i.com/wp-content/uploads/2026/12/potd-ecclestone-christmas.jpg",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T12:02:11.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Martin Brundle says Christian Horner won’t take the \"poisoned chalice\" Ferrari team chief role",
-   "link": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Martin Brundle did not wait long to test the waters after Fred Vasseur’s shock resignation from Ferrari on 14 December. Speaking on Sky Sports News, the former Formula 1 driver revealed he immediately messaged free…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXwZQRY/s6/christian-horner-red-bull-raci-a10882952-b704-2.jpg",
-   "date": "2026-12-18T12:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
