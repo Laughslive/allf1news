@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T10:47:49.261Z",
+ "updated": "2026-12-27T11:17:46.870Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/red-bull-highlights-serious-rb22-issue",
+   "title": "Red Bull highlights ‘serious’ issue among ‘many things we are not happy with’",
+   "link": "https://www.planetf1.com/news/red-bull-highlights-serious-rb22-issue",
+   "summary": "Red Bull has identified a 'serious' issue with the RB22 that it wishes to resolve for 2027.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27103705/Red-Bull-F1-2026-120x120.jpg",
+   "date": "2026-12-27T10:59:21.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/27/franco-colapinto-reflects-on-big-step-in-2026/",
    "title": "Franco Colapinto reflects on ‘big step’ in 2026",
@@ -126,6 +137,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+   "title": "Max Verstappen edges Lewis Hamilton in F1 2026 pay battle as Antonelli banks $24m bonus",
+   "link": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+   "summary": "Max Verstappen topped Forbes’ list of F1’s highest-paid drivers in 2026, edging Lewis Hamilton by just $1m.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27104959/max-verstappen-red-bull-lewis-hamilton-ferrari-f1-2026-canadian-grand-prix-120x120.jpg",
+   "date": "2026-12-27T08:02:14.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
    "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
    "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
@@ -244,17 +266,6 @@
    "date": "2026-12-26T16:12:25.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
-   "title": "Max Verstappen edges Lewis Hamilton in F1 2026 pay battle as Antonelli banks $24m bonus",
-   "link": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
-   "summary": "Max Verstappen topped Forbes’ list of F1’s highest-paid drivers in 2026, edging Lewis Hamilton by just $1m.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26151745/max-verstappen-f1-2026-highest-earning-drivers-120x120.jpg",
-   "date": "2026-12-26T16:08:14.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   },
   {
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T13:26:22.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/former-ferrari-f1-engineer-rob-smedley-racing-takeover-porsche",
-   "title": "Former Ferrari F1 engineer Rob Smedley joins Porsche heir in major racing takeover",
-   "link": "https://www.planetf1.com/news/former-ferrari-f1-engineer-rob-smedley-racing-takeover-porsche",
-   "summary": "Rob Smedley and Ferdi Porsche have taken a major step towards transforming motorsport's traditional driver development pathway...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18113312/FAT-Rob-Smedley-2026-120x120.jpg",
-   "date": "2026-12-18T13:22:51.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
