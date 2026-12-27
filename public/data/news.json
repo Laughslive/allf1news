@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-27T21:47:48.079Z",
+ "updated": "2026-12-27T23:55:39.138Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+   "link": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the exact opposite philosophy. Speaking on the Road…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EZWMY/s6/lewis-hamilton-ferrari-a10884493-b704-2.jpg",
+   "date": "2026-12-27T23:47:31.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094636/f1-franco-colapinto-2026-alpine-growth-controversy-improvement/",
    "title": "F1 star admits he grew up 'a lot' in promising 2026 season",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T19:00:04.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/ferrari-christian-horner-obstacle/",
-   "title": "Ferrari handed F1 boss recommendation as crucial Christian Horner obstacle identified",
-   "link": "https://www.motorsportweek.com/2026/12/18/ferrari-christian-horner-obstacle/",
-   "summary": "Christian Horner is a favourite amongst many in Formula 1 for the Ferrari job, but some big stumbling blocks may occur. The post Ferrari handed F1 boss recommendation as crucial Christian Horner obstacle identified…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Horner-Red-Bull-F1-1-300x169.webp",
-   "date": "2026-12-18T19:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
