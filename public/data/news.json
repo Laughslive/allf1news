@@ -1,10 +1,86 @@
 {
- "updated": "2026-12-27T09:48:00.889Z",
+ "updated": "2026-12-27T10:17:45.662Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
+   "title": "Funniest moment and more – F1’s 2026 alternative awards",
+   "link": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
+   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/displayalternative%20awards.webp",
+   "date": "2026-12-27T10:17:45.125Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
+   "title": "Racing Bulls’ best and worst moments from 2026",
+   "link": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
+   "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Racing%20Bulls%20(VCARB)/TEAM%20PREVIEWSHALF%20TERM%20REPORTS%20V1%20(1).webp",
+   "date": "2026-12-27T10:17:45.125Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
+   "title": "The F1 drivers' best side quests of 2026",
+   "link": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
+   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/Driver%20Side%20Quests%20Main%20Image.webp",
+   "date": "2026-12-27T10:17:45.125Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
+   "link": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner. Appearing on The Red Flags Podcast, the former Haas team principal…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXRDxpY/s6/max-verstappen-red-bull-racing-a10884315-b708-2.jpg",
+   "date": "2026-12-27T10:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094584/fia-confirm-name-change-alpine-gucci-title-sponsorship/",
+   "title": "FIA confirm name change for F1 team after $150M deal",
+   "link": "https://www.gpfans.com/en/f1-news/1094584/fia-confirm-name-change-alpine-gucci-title-sponsorship/",
+   "summary": "The 2026 season is now in the rearview mirror, with all eyes on 2027 and what will unfold in the wonderful world of F1.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f2d4d8c0e3293e19cfcf9c03d61bde7090503185.jpg",
+   "date": "2026-12-27T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
+   "link": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5PwE7Y/s6/charles-leclerc-ferrari-lewis--3.jpg",
+   "date": "2026-12-27T09:54:44.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The one aspect of F1's rule change that hasn't been as bad as feared",
+   "link": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw5eX2/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-27T09:44:35.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-evasive",
    "title": "‘Was he taking the p*ss?’ – Christian Horner makes feelings clear on Daniel Ricciardo’s Renault bombshell",
@@ -14,6 +90,17 @@
    "date": "2026-12-27T09:27:48.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580645-alone-in-maranello-brundle-pinpoints-hamiltons-ferrari-handicap.html",
+   "title": "Alone in Maranello: Brundle pinpoints Hamilton’s Ferrari handicap",
+   "link": "https://f1i.com/news/580645-alone-in-maranello-brundle-pinpoints-hamiltons-ferrari-handicap.html",
+   "summary": "Moving to Ferrari was the ultimate high-stakes gamble for Lewis Hamilton, yet the Briton’s toughest hurdle hasn't been... The post Alone in Maranello: Brundle pinpoints Hamilton’s Ferrari handicap appeared first on…",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1438829_1200px.jpg",
+   "date": "2026-12-27T09:19:50.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5413,94 +5500,6 @@
    "summary": "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta, Dakar Rally driver Mattias Ekström and Formula E driver…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGqX1DY/s6/6-isack-hadjar-red-bull-a10883715-b708-2.jpg",
    "date": "2026-12-18T13:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
-   "title": "Toto Wolff delivers verdict on Fred Vasseur Ferrari exit",
-   "link": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
-   "summary": "Toto Wolff has delivered his verdict on the sudden departure of Fred Vasseur from the Ferrari Formula 1 team.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Toto-Wolff-Fred-Vasseur-1-300x169.webp",
-   "date": "2026-12-18T13:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/528010-when-third-gen-andretti-revved-up-for-f1-but-indy-came-first.html",
-   "title": "When third-gen Andretti revved up for F1 – but Indy came first",
-   "link": "https://f1i.com/images/528010-when-third-gen-andretti-revved-up-for-f1-but-indy-came-first.html",
-   "summary": "In December 2006, Marco Andretti made Formula 1 history as the sport's first-ever third-generation driver to get behind... The post When third-gen Andretti revved up for F1 – but Indy came first appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2024/12/potd-marco-andretti.v1.jpg",
-   "date": "2026-12-18T12:54:37.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
-   "title": "Guenther Steiner responds to David Coulthard after surprise Ferrari statement",
-   "link": "https://www.planetf1.com/news/guenther-steiner-david-coulthard-ferrari-team-principal",
-   "summary": "Guenther Steiner has made his feelings clear...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18115043/guenther-steiner-ferrari-badge-austin-2026-planetf1-120x120.jpg",
-   "date": "2026-12-18T12:45:27.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/",
-   "title": "Racing driver guilty of sexual assault on Michael Schumacher's nurse",
-   "link": "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/",
-   "summary": "An Australian racing driver has been sentenced to three-and-a-half years in prison after being convicted of a sexual offence involving a nurse who cared for Michael Schumacher.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c3d62b49fe6245333f45f7262308b07536688d39.jpg",
-   "date": "2026-12-18T12:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive",
-   "link": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Racing Bulls Formula 1 driver Liam Lawson picked a 1960s classic as his dream car when a young fan quizzed him at this year's Goodwood Festival of Speed. The clip, posted on Instagram by Two Fast Bros, shows the New…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25d3gGD0/s6/liam-lawson-racing-bulls-a10883705-b708-2.jpg",
-   "date": "2026-12-18T12:30:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-   "title": "Ferrari urged to listen to Lewis Hamilton when choosing Fred Vasseur’s successor",
-   "link": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-   "summary": "Ferrari has been urged to utilise Lewis Hamilton's championship-winning experience when deciding who should succeed Fred Vasseur as team principal",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457879_hires_0.jpg?width=1200",
-   "date": "2026-12-18T12:25:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
-   "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
-   "link": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
-   "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Hungary___Previews/2287336441.webp",
-   "date": "2026-12-18T12:18:01.869Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/how-a-hidden-doctors-stethoscope-gave-mclaren-a-boost-in-f1s-refuelling-era/10883709/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "How a hidden doctor's stethoscope gave McLaren a boost in F1's refuelling era",
-   "link": "https://www.motorsport.com/f1/news/how-a-hidden-doctors-stethoscope-gave-mclaren-a-boost-in-f1s-refuelling-era/10883709/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Formula 1 revolves around squeezing marginal gains from several areas at once. A great example of this is when McLaren found a way to gain time while refuelling its cars, all without touching the equipment every team…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68y7yBB0/s6/juan-pablo-montoya-mclaren-mp4-a10883709-b706-2.jpg",
-   "date": "2026-12-18T12:14:26.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
