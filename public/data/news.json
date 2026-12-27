@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-27T16:48:35.880Z",
+ "updated": "2026-12-27T17:47:48.255Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/",
+   "title": "Max Verstappen takes huge swipe at George Russell with Mercedes quip",
+   "link": "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/",
+   "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/eef151ab4cae6aade35d4d6050d2271abca97512.jpg",
+   "date": "2026-12-27T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/",
    "title": "McLaren 'change plans on new 2027 F1 car' and could now be last to unveil new design",
@@ -5493,17 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.planetf1.com/news/liam-lawson-request-full-season-f1-2027",
-   "title": "Liam Lawson reveals F1 2027 wish after Red Bull redemption",
-   "link": "https://www.planetf1.com/news/liam-lawson-request-full-season-f1-2027",
-   "summary": "Liam Lawson ticked off some important career milestones in 2026, but has a new scenario which he wants to experience in F1 2027.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18130249/liam-lawson-racing-bulls-las-vegas-2026-planetf1-120x120.jpg",
-   "date": "2026-12-18T18:02:04.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
   }
  ]
 }
