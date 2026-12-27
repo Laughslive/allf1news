@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-27T20:17:57.046Z",
+ "updated": "2026-12-27T20:47:57.170Z",
  "failed": [
-  "The Race",
-  "F1i"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/",
+   "title": "Championship-winning driver 'believes' F1 drive is in his future",
+   "link": "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/",
+   "summary": "Mercedes reserve driver Frederik Vesti has insisted that he believes there is an F1 seat in his future.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/19eafda0cf48ecd4cddd8f73013079b4ceafca0b.jpg",
+   "date": "2026-12-27T20:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/",
    "title": "Lewis Hamilton reveals crucial factor needed for V8 engines when they return to F1",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-18T18:49:17.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094423/fernando-alonso-aston-martin-f1-honda-nightmare-2027/",
-   "title": "Fernando Alonso faces another Honda nightmare as former chief fears F1 exit",
-   "link": "https://www.gpfans.com/en/f1-news/1094423/fernando-alonso-aston-martin-f1-honda-nightmare-2027/",
-   "summary": "Former Honda chief Yasuaki Asaki fears the Japanese giant could be forced to exit F1 after a disastrous partnership with Aston Martin.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/22bf4299ffdebd01cfa617050cc4bc74632a03bb.jpg",
-   "date": "2026-12-18T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
