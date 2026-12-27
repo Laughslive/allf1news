@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-27T06:17:46.627Z",
+ "updated": "2026-12-27T07:47:49.857Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/",
+   "title": "Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1",
+   "link": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/",
+   "summary": "RaceFans readers tipped which Formula 1 drivers would beat their team mates in 2026 - but they were surprised by results at three of the top teams.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/02/racefansdotnet-21-02-16-07-55-59-1.jpg",
+   "date": "2026-12-27T07:15:26.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/max-verstappen-fernando-alonso-f1-2026-best-driver",
    "title": "Max Verstappen beaten, Alonso shock as new F1 2026 ranking emerges",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-18T12:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/toto-wolff-regulation-naysayers-got-quieter-during-2026-f1-season/10883673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Toto Wolff: Regulation \"naysayers got quieter\" during 2026 F1 season",
-   "link": "https://www.motorsport.com/f1/news/toto-wolff-regulation-naysayers-got-quieter-during-2026-f1-season/10883673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Mercedes boss Toto Wolff reckons doubters of the new 2026 Formula 1 regulations “got quieter” during the season after watching entertaining races. F1 introduced a controversial regulation overhaul this year with…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbPgqZ0/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-18T11:59:30.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
