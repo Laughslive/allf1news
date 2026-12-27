@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-26T21:47:46.480Z",
+ "updated": "2026-12-27T06:17:46.627Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/max-verstappen-fernando-alonso-f1-2026-best-driver",
+   "title": "Max Verstappen beaten, Alonso shock as new F1 2026 ranking emerges",
+   "link": "https://www.planetf1.com/features/max-verstappen-fernando-alonso-f1-2026-best-driver",
+   "summary": "He might be rated the best driver in F1 history, but Max Verstappen wasn't the best in F1 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/26115229/max-verstappen-fernando-alonso-120x120.jpg",
+   "date": "2026-12-27T06:02:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T11:59:30.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/18/alonsos-points-scoring-is-the-only-upside-to-aston-martins-horrible-season/",
-   "title": "Alonso’s points-scoring is the only upside to Aston Martin’s horrible season | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/18/alonsos-points-scoring-is-the-only-upside-to-aston-martins-horrible-season/",
-   "summary": "Fernando Alonso has now out-qualified Lance Stroll 80-10 over their four years as team mates. But both were equally disappointed with Aston Martin's dire 2026 season.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/06/racefansdotnet-24-06-05-14-20-35-5-2279999005.jpg",
-   "date": "2026-12-18T11:50:14.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
