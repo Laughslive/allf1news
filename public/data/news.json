@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-27T15:47:46.064Z",
+ "updated": "2026-12-27T16:17:49.042Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
+   "title": "Verstappen would relish ‘exciting’ 2027 showdown with Antonelli",
+   "link": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
+   "summary": "Two consecutive runner-up finishes have done nothing to dull Max Verstappen’s appetite for a fifth Formula 1 world...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202611210070-scaled.jpg",
+   "date": "2026-12-27T16:12:01.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/sergio-perez-f1-2026-cadillac-than-red-bull",
+   "title": "Why Sergio Perez is driving better at Cadillac than Red Bull",
+   "link": "https://www.planetf1.com/news/sergio-perez-f1-2026-cadillac-than-red-bull",
+   "summary": "No points in 2026, but Sergio Perez believes he's driving better than ever.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27160112/sergio-perez-f1-2026-cadillac-120x120.jpg",
+   "date": "2026-12-27T16:08:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/",
    "title": "Red Bull confirms ‘serious’ problem ahead of 2027",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-18T18:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/",
-   "title": "Ferrari 'make F1 team principal offer' to leading candidate",
-   "link": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/",
-   "summary": "Ferrari have reportedly already identified their successor to Fred Vasseur as team principal by making a formal offer.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
-   "date": "2026-12-18T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/18/featured-comment-domenicalis-vision-for-f1-is-causing-fans-to-switch-off/",
-   "title": "Featured Comment: Domenicali’s vision for F1 is causing fans to switch off | Brief",
-   "link": "https://www.racefans.net/2026/12/18/featured-comment-domenicalis-vision-for-f1-is-causing-fans-to-switch-off/",
-   "summary": "Domenicali isn't \"protecting\" F1, he's driving fans away",
-   "image": "https://www.racefans.net/wp-content/uploads/2024/11/racefansdotnet-7660586_HiRes.jpg",
-   "date": "2026-12-18T17:19:22.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
