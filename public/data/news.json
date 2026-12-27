@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-27T09:18:02.495Z",
+ "updated": "2026-12-27T09:48:00.889Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-evasive",
+   "title": "‘Was he taking the p*ss?’ – Christian Horner makes feelings clear on Daniel Ricciardo’s Renault bombshell",
+   "link": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-evasive",
+   "summary": "\"I honestly thought he was joking. It didn't make any sense. I started laughing.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27091114/daniel-ricciardo-renault-christian-horner-red-bull-f1-2026-press-conference-120x120.jpg",
+   "date": "2026-12-27T09:27:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112419/1/jacques-villeneuve-pinpoints-why-f1-rivals-should-be-scared-max-verstappen",
    "title": "Jacques Villeneuve pinpoints why F1 rivals should be scared of Max Verstappen",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-18T12:14:26.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mclaren-mercedes-engine-plan-f1-v8",
-   "title": "McLaren explains Mercedes stance as major F1 V8 rule change mooted",
-   "link": "https://www.planetf1.com/news/mclaren-mercedes-engine-plan-f1-v8",
-   "summary": "McLaren has made its stance on Mercedes power clear, ahead of a potential major rule change under the F1 V8 era.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18095831/lando-norris-mclaren-las-vegas-2026-planetf1-120x120.jpg",
-   "date": "2026-12-18T12:02:11.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
