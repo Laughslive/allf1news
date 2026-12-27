@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T14:17:44.782Z",
+ "updated": "2026-12-27T14:39:34.587Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580658-horner-unpacks-the-day-daniel-ricciardo-walked-away-from-red-bull.html",
+   "title": "Horner unpacks the day Daniel Ricciardo walked away from Red Bull",
+   "link": "https://f1i.com/news/580658-horner-unpacks-the-day-daniel-ricciardo-walked-away-from-red-bull.html",
+   "summary": "Formula 1 rarely produces a plot twist as baffling – or as enduring – as Daniel Ricciardo’s 2018...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_970365_1200px.jpg",
+   "date": "2026-12-27T14:23:50.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fred-vasseur-reveals-ferrari-regret-that-could-have-big-f1-2027-implications",
    "title": "Fred Vasseur reveals Ferrari regret that could have big F1 2027 implications",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T16:50:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
-   "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
-   "link": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
-   "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship…",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/irvine-2026-feature-header.webp",
-   "date": "2026-12-18T16:48:03.354Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
