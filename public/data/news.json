@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-27T07:47:49.857Z",
+ "updated": "2026-12-27T08:17:43.315Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
+   "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
+   "link": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
+   "summary": "Former Red Bull boss Christian Horner is being heavily linked with becoming Ferrari's next F1 boss, and one key factor appears to be his ability to play the political game.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f7e685320cdc79e1d3e6a0d63354dd67611f2fcc.jpg",
+   "date": "2026-12-27T07:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/",
    "title": "Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-18T12:00:04.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/interim-ferrari-team-principal-outlines-goals-for-replacement/",
-   "title": "Interim Ferrari Team Principal outlines goals for replacement",
-   "link": "https://www.motorsportweek.com/2026/12/18/interim-ferrari-team-principal-outlines-goals-for-replacement/",
-   "summary": "Interim Ferrari F1 Team Principal Benedetto Vigna has outlined the goals for his long-term replacement as speculation over who will take the job at Maranello continues. The post Interim Ferrari Team Principal outlines…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-F1-Mexico-City-GP-300x169.webp",
-   "date": "2026-12-18T12:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
