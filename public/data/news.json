@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-27T16:17:49.042Z",
+ "updated": "2026-12-27T16:48:35.880Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/",
+   "title": "McLaren 'change plans on new 2027 F1 car' and could now be last to unveil new design",
+   "link": "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/",
+   "summary": "The McLaren team plans to take a completely different approach with the MCL41 in 2027 after a difficult championship defence.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3215e62cd45773000f90229fc650a1534c65cfae.jpg",
+   "date": "2026-12-27T16:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
    "title": "Verstappen would relish ‘exciting’ 2027 showdown with Antonelli",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-18T18:02:04.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-max-verstappen-red-bull/",
-   "title": "Gianpiero Lambiase explains why he is leaving Max Verstappen and Red Bull for McLaren",
-   "link": "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-max-verstappen-red-bull/",
-   "summary": "Gianpiero Lambiase opened up on the end of his ten-year run as Max Verstappen’s race engineer, explaining his move to McLaren as Chief Racing Officer. The post Gianpiero Lambiase explains why he is leaving Max…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/XPB_1420417_HiRes-300x169.jpg",
-   "date": "2026-12-18T18:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]

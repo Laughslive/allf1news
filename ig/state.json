@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/",
   "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-evasive",
   "https://www.gpfans.com/en/f1-news/1094565/christian-horner-daniel-ricciardo-joking-red-bull-exit-renault-2019/",
   "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
@@ -221,7 +222,7 @@
  ],
  "rotation": {
   "ferrari": 12,
-  "mclaren": 5,
+  "mclaren": 6,
   "generic": 12,
   "redbull": 6,
   "mercedes": 5,
@@ -231,8 +232,20 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261227-0748",
+ "last_post": "20261227-1148",
  "posted_words": [
+  [
+   "2027",
+   "car",
+   "change",
+   "could",
+   "design",
+   "last",
+   "mclaren",
+   "now",
+   "plans",
+   "unveil"
+  ],
   [
    "bombshell",
    "christian",
@@ -742,5 +755,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-27T12:48:14+00:00"
+ "last_post_time": "2026-12-27T16:48:44+00:00"
 }
