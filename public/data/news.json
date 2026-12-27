@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T15:17:47.001Z",
+ "updated": "2026-12-27T15:47:46.064Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/",
+   "title": "Red Bull confirms ‘serious’ problem ahead of 2027",
+   "link": "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/",
+   "summary": "Red Bull F1 Team Principal Laurent Mekies has confirmed a \"serious\" problem with the RB22 that needs addressing over the winter.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Abu-Dhabi-300x169.webp",
+   "date": "2026-12-27T15:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-f1-2026-rules-retirement",
    "title": "‘Unbearable’ rules prompted Max Verstappen F1 retirement talks",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-18T17:19:22.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
-   "title": "Lewis Hamilton F1 future predicted after Fred Vasseur Ferrari departure",
-   "link": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
-   "summary": "Martin Brundle believes Lewis Hamilton will not call it quits on his F1 career despite Fred Vasseur's shock decision to step down from from Ferrari. The post Lewis Hamilton F1 future predicted after Fred Vasseur Ferrari…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/09/Lewis-Hamilton-Vasseur-F1-Ferrari-300x169.webp",
-   "date": "2026-12-18T17:19:07.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
