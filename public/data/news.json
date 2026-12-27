@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T17:47:48.255Z",
+ "updated": "2026-12-27T18:17:47.088Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
+   "title": "Oscar Piastri at odds with McLaren over F1 2026 difficulties",
+   "link": "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
+   "summary": "Oscar Piastri had a hard time adapting to F1's new 2026 cars.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27153241/Oscar-Piastri-McLaren-2-120x120.jpg",
+   "date": "2026-12-27T18:09:17.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/",
    "title": "Max Verstappen takes huge swipe at George Russell with Mercedes quip",
@@ -5492,17 +5503,6 @@
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/tJETql9DMlw",
-   "title": "The Moment Bono Shared The Podium With Lewis & Kimi 🥹",
-   "link": "https://www.youtube.com/shorts/tJETql9DMlw",
-   "summary": "It was a special moment when Pete Bonnington got to stand on the podium with his former and current driver together. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/…",
-   "image": "https://i1.ytimg.com/vi/tJETql9DMlw/hqdefault.jpg",
-   "date": "2026-12-18T18:12:30.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
