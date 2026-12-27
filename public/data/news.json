@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T20:47:57.170Z",
+ "updated": "2026-12-27T21:47:48.079Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094636/f1-franco-colapinto-2026-alpine-growth-controversy-improvement/",
+   "title": "F1 star admits he grew up 'a lot' in promising 2026 season",
+   "link": "https://www.gpfans.com/en/f1-news/1094636/f1-franco-colapinto-2026-alpine-growth-controversy-improvement/",
+   "summary": "Alpine star Franco Colapinto has admitted that he grew up a lot over the course of his first full F1 season in 2026.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2ad0d7ce41327d2083d69e77d73effb8fc31bdc6.jpg",
+   "date": "2026-12-27T21:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/",
    "title": "Championship-winning driver 'believes' F1 drive is in his future",
@@ -5489,17 +5500,6 @@
    "summary": "Christian Horner is a favourite amongst many in Formula 1 for the Ferrari job, but some big stumbling blocks may occur. The post Ferrari handed F1 boss recommendation as crucial Christian Horner obstacle identified…",
    "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Horner-Red-Bull-F1-1-300x169.webp",
    "date": "2026-12-18T19:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/18/ex-f1-star-facing-prison-sentence-in-seismic-fraud-case/",
-   "title": "Ex-F1 star facing prison sentence in seismic fraud case",
-   "link": "https://www.motorsportweek.com/2026/12/18/ex-f1-star-facing-prison-sentence-in-seismic-fraud-case/",
-   "summary": "Former Formula 1 star Adrian Sutil is facing a prison sentence in what is a dramatic court case surrounding a fraud scheme.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Adrian-Sutil-300x169.webp",
-   "date": "2026-12-18T18:49:17.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
