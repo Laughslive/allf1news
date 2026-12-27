@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-27T12:17:46.905Z",
+ "updated": "2026-12-27T13:18:41.674Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/289077-a-forgotten-french-drivers-best-result-in-f1.html",
+   "title": "A forgotten French driver's best result in F1",
+   "link": "https://f1i.com/images/289077-a-forgotten-french-drivers-best-result-in-f1.html",
+   "summary": "French F1 driver Jean-Christophe Boullion was born on this day in 1969, in Saint Brieuc. A Williams test...",
+   "image": "https://f1i.com/wp-content/uploads/2017/12/WRI2_00004960-065-e1514371713156.jpg",
+   "date": "2026-12-27T13:09:32.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/27/christian-horner-daniel-ricciardo-red-bull-f1-exit/",
+   "title": "Christian Horner details shocking Daniel Ricciardo Red Bull F1 exit",
+   "link": "https://www.motorsportweek.com/2026/12/27/christian-horner-daniel-ricciardo-red-bull-f1-exit/",
+   "summary": "For Christian Horner, it seemed inconceivable and nonsensical for a star driver to make such a decision",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-Daniel-Ricciardo-300x169.webp",
+   "date": "2026-12-27T13:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094632/f1-nikita-mazepin-new-role-announced-triathlon-russian/",
+   "title": "Nikita Mazepin lands new role as former F1 exile makes surprise career move",
+   "link": "https://www.gpfans.com/en/f1-news/1094632/f1-nikita-mazepin-new-role-announced-triathlon-russian/",
+   "summary": "Former F1 driver Nikita Mazepin has revealed a new sporting role he's taking heading into 2027.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/71778e43ca213787fb1e392ae489a5d53317f7e2.jpg",
+   "date": "2026-12-27T12:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580651-no-more-excuses-colapintos-set-cleat-blueprint-for-2027.html",
    "title": "No more excuses: Colapinto sets clear blueprint for 2027",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-18T15:25:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
-   "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
-   "summary": "Max Verstappen broke down in tears during an interview with Dutch broadcaster Viaplay.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/128e0bc6511d4f80650d780f02f81a3ce9823de6.jpg",
-   "date": "2026-12-18T15:18:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
-   "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
-   "link": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
-   "summary": "Your favourite race from the 2026 F1 season has been revealed.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2306297430%20(1).webp",
-   "date": "2026-12-18T15:17:44.599Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/charles-leclerc-whoop-gadget-fia",
-   "title": "Charles Leclerc’s personal gadget hidden in Ferrari revealed after F1 announcement",
-   "link": "https://www.planetf1.com/news/charles-leclerc-whoop-gadget-fia",
-   "summary": "Charles Leclerc: \"Now there's an actual device also that is certified by the FIA...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05175508/Charles-Leclerc-F1-Abu-Dhabi-GP-1-120x120.jpg",
-   "date": "2026-12-18T15:03:49.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
