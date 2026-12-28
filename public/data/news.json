@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-28T18:17:51.655Z",
+ "updated": "2026-12-28T18:47:47.466Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094683/f1-max-verstappen-weight-overweight-2027-season-ideal/",
+   "title": "Max Verstappen reveals he is carrying weight problems heading into 2027 F1 season",
+   "link": "https://www.gpfans.com/en/f1-news/1094683/f1-max-verstappen-weight-overweight-2027-season-ideal/",
+   "summary": "Max Verstappen has admitted that he has one important thing to address before he steps back into an F1 car for pre-season testing in Bahrain.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/90de559ae08bb90f792b50ef9b76290ce2869f82.jpg",
+   "date": "2026-12-28T18:44:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-maiden-f1-title-win-challenge",
+   "title": "‘Stay relevant’ – Toto Wolff sets Kimi Antonelli challenge ahead of F1 2027 season",
+   "link": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-maiden-f1-title-win-challenge",
+   "summary": "Toto Wolff has challenged Kimi Antonelli after his maiden F1 title.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27164124/Kimi-Antonelli-Toto-Wolff-2-120x120.jpg",
+   "date": "2026-12-28T18:14:38.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-19T15:11:14.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580451-general-motors-cuts-the-ribbon-on-cadillacs-2030-f1-engine-hub.html",
-   "title": "GM cuts the ribbon on Cadillac’s 2030 F1 engine hub in N.C.",
-   "link": "https://f1i.com/news/580451-general-motors-cuts-the-ribbon-on-cadillacs-2030-f1-engine-hub.html",
-   "summary": "General Motors has officially planted its flag in North Carolina’s racing heartland, cutting the ribbon this week on...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/GM-F1-engine-HQ.jpeg",
-   "date": "2026-12-19T15:09:52.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
-   "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
-   "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton race victory.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d8a1a9298604b07519458afccc27582a823c9242.jpg",
-   "date": "2026-12-19T15:00:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
