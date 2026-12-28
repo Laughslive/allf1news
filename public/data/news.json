@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-28T11:47:45.274Z",
+ "updated": "2026-12-28T12:17:49.683Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580672-villeneuve-puts-f1-rivals-on-notice-after-verstappens-late-2026-surge.html",
+   "title": "Villeneuve puts F1 rivals on notice after Verstappen’s late 2026 surge",
+   "link": "https://f1i.com/news/580672-villeneuve-puts-f1-rivals-on-notice-after-verstappens-late-2026-surge.html",
+   "summary": "If the rest of the Formula 1 paddock plans to sleep soundly over the winter break, Jacques Villeneuve...",
+   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1437927_1200px.jpg",
+   "date": "2026-12-28T11:51:53.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/michael-schumacher-auction-bugatti-eb110-super-sport",
    "title": "Rare former Michael Schumacher supercar set for €7m auction",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-19T09:52:04.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
-   "title": "F1 Academy star announces racing retirement to chase new path",
-   "link": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
-   "summary": "Racing alongside Formula 1 is a dream for many, but after a year in F1 Academy, Kaylee Countryman has decided to divert her path elsewhere. The post F1 Academy star announces racing retirement to chase new path appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kaylee-Countryman-F1-Academy-Haas-departure-300x169.webp",
-   "date": "2026-12-19T09:32:50.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
