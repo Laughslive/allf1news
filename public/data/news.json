@@ -1,9 +1,43 @@
 {
- "updated": "2026-12-28T08:17:51.042Z",
+ "updated": "2026-12-28T08:47:57.866Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "title": "McLaren’s best and worst moments from 2026",
+   "link": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/McLaren/TEAMPREVIEWS_HALF%20TERMREPORTSV1McLaren.webp",
+   "date": "2026-12-28T08:47:56.685Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "title": "The key moments from an unforgettable 2026 season",
+   "link": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Key2026momentsheader.webp",
+   "date": "2026-12-28T08:47:56.685Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094645/new-f1-movie-release-date-announced-president-stefano-domenicali/",
+   "title": "New F1 movie and release date announced by president Stefano Domenicali",
+   "link": "https://www.gpfans.com/en/f1-news/1094645/new-f1-movie-release-date-announced-president-stefano-domenicali/",
+   "summary": "F1 CEO Stefano Domenicali has revealed plans for a sequel to a popular 2025 film about the sport.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a5ae22b234dc5c8694bd620dfc4f0fcc8fcacaae.jpg",
+   "date": "2026-12-28T08:43:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094637/f1-max-verstappen-ferrari-chaotic-situation-2026-daytona/",
    "title": "Max Verstappen gives verdict on 'chaotic situation' at Ferrari",
@@ -5469,39 +5503,6 @@
    "date": "2026-12-18T21:28:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/",
-   "title": "FIA verdict revealed on new Ferrari F1 car crash inspection",
-   "link": "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/",
-   "summary": "Ferrari are well ahead in their preparations for the 2027 season after their new chassis has already had clearance from the FIA.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ac64bfe7408dcb1717bfc66b3340324ad40fcd8d.jpg",
-   "date": "2026-12-18T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
-   "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg",
-   "date": "2026-12-18T20:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Cadillac opens factory for F1 2030 V8 engines",
-   "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
-   "date": "2026-12-18T19:58:50.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
