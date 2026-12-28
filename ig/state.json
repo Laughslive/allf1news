@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094636/f1-franco-colapinto-2026-alpine-growth-controversy-improvement/",
   "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
   "https://www.planetf1.com/news/adrian-newey-aston-martin-strength-leadership",
   "https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time",
@@ -226,7 +227,7 @@
  "rotation": {
   "ferrari": 12,
   "mclaren": 6,
-  "generic": 12,
+  "generic": 13,
   "redbull": 6,
   "mercedes": 5,
   "cadillac": 3,
@@ -235,8 +236,17 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261227-1547",
+ "last_post": "20261227-1948",
  "posted_words": [
+  [
+   "2026",
+   "admits",
+   "grew",
+   "lot",
+   "promising",
+   "season",
+   "star"
+  ],
   [
    "adrian",
    "amid",
@@ -770,5 +780,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-27T20:48:05+00:00"
+ "last_post_time": "2026-12-28T00:48:43+00:00"
 }
