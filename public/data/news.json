@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-27T23:55:39.138Z",
+ "updated": "2026-12-28T06:18:02.245Z",
  "failed": [
   "The Race",
-  "RaceFans"
+  "RaceFans",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/red-bull-rb23-max-verstappen-ill",
+   "title": "Red Bull ‘still a bit ill’ as Max Verstappen lifts lid on huge RB23 design ‘risk’",
+   "link": "https://www.planetf1.com/news/red-bull-rb23-max-verstappen-ill",
+   "summary": "Max Verstappen salvaged his season to end 2026 as runner-up to Kimi Antonelli.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27111358/max-verstappen-red-bull-f1-2026-las-vegas-grand-prix-fia-press-conference-120x120.jpg",
+   "date": "2026-12-28T06:02:43.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
@@ -5493,17 +5505,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1. On Saturday 12 December, the four-time Formula 1 world champion missed the 2026 FIA Awards in Shanghai…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEolPnY/s6/max-verstappen-red-bull-racing-a10882783-b707-2.jpg",
-   "date": "2026-12-18T19:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
   }
  ]
 }
