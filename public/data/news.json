@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-28T17:18:59.892Z",
+ "updated": "2026-12-28T17:47:47.471Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094678/f1-ferrari-christian-horner-team-principal-benedetto-vigna-alternate-plan-jerome-dambrosio/",
+   "title": "Ferrari CEO urging president against Christian Horner as new F1 team boss in favour of alternate plan",
+   "link": "https://www.gpfans.com/en/f1-news/1094678/f1-ferrari-christian-horner-team-principal-benedetto-vigna-alternate-plan-jerome-dambrosio/",
+   "summary": "Ferrari's interim F1 team principal is urging president John Elkann not to appoint Christian Horner as the teams' new boss.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1ad0d176cc3cc66ea4bf9df14bd7b9cc74c07dde.png",
+   "date": "2026-12-28T17:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-19T14:28:49.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
-   "title": "Ferrari F1 announce 2027 season launch date after Fred Vasseur resignation",
-   "link": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
-   "summary": "Ferrari have confirmed the date of their 2027 F1 season launch despite the fact that they are currently without a permanent team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/dd4ab1e253e9a93ccc238394043330aa76cca8b7.jpg",
-   "date": "2026-12-19T14:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
