@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-28T20:17:49.759Z",
+ "updated": "2026-12-28T20:48:38.701Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094682/f1-kimi-antonelli-ferrari-mercedes-stefano-domenicali-necessity-choice/",
+   "title": "F1 CEO pushes Kimi Antonelli move to Ferrari: 'By necessity or choice'",
+   "link": "https://www.gpfans.com/en/f1-news/1094682/f1-kimi-antonelli-ferrari-mercedes-stefano-domenicali-necessity-choice/",
+   "summary": "F1 president Stefano Domenicali has claimed it's just a matter of time before Kimi Antonelli joins Ferrari.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/414f7809c25ee049583d4cf5b1b8398c67d49994.png",
+   "date": "2026-12-28T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+   "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-28T20:25:41.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094690/f1-2027-season-hopes-predictions-max-verstappen-kimi-antonelli-title-fight/",
    "title": "7 things we want to see in the 2027 F1 season",
@@ -5481,28 +5504,6 @@
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
-   "link": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working microphone. Reflecting on a decade together during…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10883591-b707-2.jpg",
-   "date": "2026-12-19T16:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=EgJy-s1D194",
-   "title": "The Top Overtakes Of The 2026 F2 Season!",
-   "link": "https://www.youtube.com/watch?v=EgJy-s1D194",
-   "summary": "Bold moves, brilliant racecraft and breathtaking wheel-to-wheel battles. Relive the very best overtakes from the 2026 FIA Formula 2 season! For more F1® videos, visit: https://www.Formula1.com Visit our store…",
-   "image": "https://i2.ytimg.com/vi/EgJy-s1D194/hqdefault.jpg",
-   "date": "2026-12-19T16:00:04.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
