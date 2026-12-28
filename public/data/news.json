@@ -1,10 +1,44 @@
 {
- "updated": "2026-12-28T06:36:08.121Z",
+ "updated": "2026-12-28T07:17:57.282Z",
  "failed": [
   "The Race",
+  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094646/f1-ferrari-fred-vasseur-weakness-2026-team-principal-exit/",
+   "title": "Fred Vasseur was in position of 'great weakness' before Ferrari exit",
+   "link": "https://www.gpfans.com/en/f1-news/1094646/f1-ferrari-fred-vasseur-weakness-2026-team-principal-exit/",
+   "summary": "The end for Fred Vasseur at Ferrari may not have been far off anyway even if he didn't resign as team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8393b44987ee6d600a71642a202e57dbc68e2cf2.jpg",
+   "date": "2026-12-28T07:15:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-finds-unlikely-ally-in-ferrari-f1-2027-plea",
+   "title": "Lewis Hamilton finds unlikely ally in Ferrari F1 2027 plea",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-finds-unlikely-ally-in-ferrari-f1-2027-plea",
+   "summary": "Lewis Hamilton is not alone in hoping for an improved Ferrari engine in 2027.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/27121053/Lewis-Hamilton-Ferrari-1-120x120.jpg",
+   "date": "2026-12-28T07:09:22.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030",
+   "title": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
+   "link": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030",
+   "summary": "McLaren chief Zak Brown says his team will be \"all in\" with their attempts to remain a Mercedes engine customer in the event the Silver Arrows are forced to reduce the number of teams they supply in 2030.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-george-russell-mercedes_7427180.jpg?20261207151955",
+   "date": "2026-12-28T07:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
    "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
@@ -5470,39 +5504,6 @@
    "date": "2026-12-18T19:51:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
-   "title": "GM opens ‘Defender’ F1 power unit facility",
-   "link": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
-   "summary": "GM will develop a V8 turbo power unit for the new F1 regulations in just over three years’ time, and as part of the team’s ambitions, a new facility at Defender Way has now opened, with the 238,000 square feet providing…",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt86c6312bc348956e/6b258df73a001a543a256e05/GgGHyVXQ.jpeg?environment=live",
-   "date": "2026-12-18T19:36:47.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
-   "title": "What should F1 prioritize in its next set of technical regulations?",
-   "link": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
-   "summary": "Formula 1 recently confirmed it will move back to V8 engines for 2030, although the specifics of the next power unit and chassis formula remain to be defined. What do you think the priority of the new rules should…",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltcd6451b06d0ea05e/6b258732a32f8224f2bd2b19/GettyImages-2306292848.jpg?environment=live",
-   "date": "2026-12-18T19:16:58.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/ferrari-senior-exit-toto-wolff-fred-vasseur-verdict",
-   "title": "Ferrari announces second senior exit as Wolff claims Vasseur made ‘right choice’ – round-up",
-   "link": "https://www.planetf1.com/news/ferrari-senior-exit-toto-wolff-fred-vasseur-verdict",
-   "summary": "The change at Ferrari kept on coming on Friday, while Toto Wolff gave his verdict on Fred Vasseur's departure.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18170103/ferrari-charles-leclerc-pit-stop-practice-planetf1-120x120.jpg",
-   "date": "2026-12-18T19:08:47.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
