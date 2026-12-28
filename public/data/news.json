@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-28T07:17:57.282Z",
+ "updated": "2026-12-28T08:17:51.042Z",
  "failed": [
-  "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094637/f1-max-verstappen-ferrari-chaotic-situation-2026-daytona/",
+   "title": "Max Verstappen gives verdict on 'chaotic situation' at Ferrari",
+   "link": "https://www.gpfans.com/en/f1-news/1094637/f1-max-verstappen-ferrari-chaotic-situation-2026-daytona/",
+   "summary": "Max Verstappen has given a candid assessment of Ferrari, and it's not a glowing review.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e6c54ad885384343c7e612eaaa126abe380f1649.jpg",
+   "date": "2026-12-28T07:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
+   "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26 | Formula 1",
+   "link": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
+   "summary": "Esteban Ocon's Formula 1 career appears to be over after almost 200 races. Here's how he stacked up against his six different team mates.",
+   "image": "https://www.racefans.net/wp-content/uploads/2021/07/racefansdotnet-21-07-15-16-51-33-65.jpg",
+   "date": "2026-12-28T07:15:25.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094646/f1-ferrari-fred-vasseur-weakness-2026-team-principal-exit/",
    "title": "Fred Vasseur was in position of 'great weakness' before Ferrari exit",
@@ -5482,28 +5502,6 @@
    "date": "2026-12-18T19:58:50.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project",
-   "title": "Cadillac takes major step towards F1 independence with new US headquarters opening",
-   "link": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project",
-   "summary": "Cadillac's ambition to build its own Formula 1 power unit has taken a major step forward with the opening of a huge new US engineering facility...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18195637/cadillac-gm-factory-2026-opening-120x120.jpg",
-   "date": "2026-12-18T19:58:42.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
-   "title": "Axed Ferrari F1 chief 'convinced Lewis Hamilton to start on the wrong tyres', costing him race win",
-   "link": "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/",
-   "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton victory.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a1a96315577345daf9172662e4bd1e2072be3d22.jpg",
-   "date": "2026-12-18T19:51:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
