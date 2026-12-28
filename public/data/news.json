@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-28T19:17:47.298Z",
+ "updated": "2026-12-28T20:17:49.759Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094690/f1-2027-season-hopes-predictions-max-verstappen-kimi-antonelli-title-fight/",
+   "title": "7 things we want to see in the 2027 F1 season",
+   "link": "https://www.gpfans.com/en/f1-news/1094690/f1-2027-season-hopes-predictions-max-verstappen-kimi-antonelli-title-fight/",
+   "summary": "Hope you had a lovely Christmas and, to everyone reading this in that tricky time between Christmas and the New Year – call it Twixmas, call it the Merryneum, call it ‘what day do the bins go out again?’ – a happy New…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8f6c9f8c69e61bffd4103cd2a7db497e7bf5e259.jpg",
+   "date": "2026-12-28T19:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
@@ -5492,17 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/fat-racing-department-agrees-full-acquisition-of-jhr-developments/",
-   "title": "FAT Racing Department agrees full acquisition of JHR Developments",
-   "link": "https://www.motorsportweek.com/2026/12/19/fat-racing-department-agrees-full-acquisition-of-jhr-developments/",
-   "summary": "FAT Racing Department (FRD), co-founded by former Formula 1 engineer Rob Smedley and Ferdinand Porsche, has agreed a full acquisition of JHR Developments. FRD has as a self imposed goal to “democratise motorsport”…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Rob-Smedley-FAT-Racing-Department-300x169.webp",
-   "date": "2026-12-19T16:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
   }
  ]
 }
