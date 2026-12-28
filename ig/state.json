@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+  "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/",
+  "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
   "https://www.gpfans.com/en/f1-news/1094636/f1-franco-colapinto-2026-alpine-growth-controversy-improvement/",
   "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
   "https://www.planetf1.com/news/adrian-newey-aston-martin-strength-leadership",
@@ -228,7 +231,7 @@
   "ferrari": 12,
   "mclaren": 6,
   "generic": 13,
-  "redbull": 6,
+  "redbull": 7,
   "mercedes": 5,
   "cadillac": 3,
   "racingbulls": 2,
@@ -236,8 +239,22 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261227-1948",
+ "last_post": "20261228-0748",
  "posted_words": [
+  [
+   "2026",
+   "24m",
+   "antonelli",
+   "banks",
+   "battle",
+   "bonus",
+   "edges",
+   "hamilton",
+   "lewis",
+   "max",
+   "pay",
+   "verstappen"
+  ],
   [
    "2026",
    "admits",
@@ -780,5 +797,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-28T00:48:43+00:00"
+ "last_post_time": "2026-12-28T12:48:16+00:00"
 }
