@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-28T15:17:46.443Z",
+ "updated": "2026-12-28T15:47:47.175Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+   "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+   "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61a5071906d18168503de0e7059ec3d15326c069.jpg",
+   "date": "2026-12-28T15:39:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
@@ -277,17 +288,6 @@
    "date": "2026-12-28T10:28:33.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
-   "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
-   "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61a5071906d18168503de0e7059ec3d15326c069.jpg",
-   "date": "2026-12-28T10:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
