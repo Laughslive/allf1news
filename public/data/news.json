@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-28T11:17:56.375Z",
+ "updated": "2026-12-28T11:47:45.274Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/michael-schumacher-auction-bugatti-eb110-super-sport",
+   "title": "Rare former Michael Schumacher supercar set for €7m auction",
+   "link": "https://www.planetf1.com/news/michael-schumacher-auction-bugatti-eb110-super-sport",
+   "summary": "Fancy owning a rare supercar owned by Michael Schumacher? It will cost you at auction.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/28111650/michael-schumacher-bugatti-eb110-super-sport-planetf1-120x120.jpg",
+   "date": "2026-12-28T11:29:45.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094665/f1-aston-martin-insider-adrian-newey-impact-first-season-disaster/",
+   "title": "Aston Martin F1 insider hails incredible Adrian Newey impact",
+   "link": "https://www.gpfans.com/en/f1-news/1094665/f1-aston-martin-insider-adrian-newey-impact-first-season-disaster/",
+   "summary": "Aston Martin ambassador Pedro de la Rosa has hailed the impact that Adrian Newey has had on the team's F1 operation since joining last year.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/03f7e045fcf23f74a51ebfb1d7815f5431a88aea.jpg",
+   "date": "2026-12-28T11:29:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/mark-webber-christian-horner-sebastian-vettel-trust",
    "title": "‘Embarrassed’ Mark Webber ‘lost Red Bull trust’ as Horner uncovers tense Vettel exchange",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-19T09:32:50.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-tom-hart-requirement-gp-lambiase-red-bull-departure",
-   "title": "Max Verstappen submits request to new engineer after Lambiase departure",
-   "link": "https://www.planetf1.com/news/max-verstappen-tom-hart-requirement-gp-lambiase-red-bull-departure",
-   "summary": "Max Verstappen has addressed Tom Hart becoming his next race engineer.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/17165025/max-verstappen-red-bull-team-photo-planetf1-120x120.jpg",
-   "date": "2026-12-19T09:14:42.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
-   "link": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Finishing second in the constructors' championship is only one way of reading Ferrari's 2026 Formula 1 season. The Scuderia showed real potential during the middle part of the campaign, which however ended below…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
-   "date": "2026-12-19T09:12:29.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
