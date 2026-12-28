@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:47:48.990Z",
+ "updated": "2026-12-28T11:17:56.375Z",
  "failed": [
   "The Race"
  ],
@@ -13,6 +13,17 @@
    "date": "2026-12-28T10:44:44.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580670-hamilton-synergy-with-ferrari-still-building-but-were-right-there.html",
+   "title": "Hamilton: Synergy with Ferrari still building, but ‘we’re right there’’",
+   "link": "https://f1i.com/news/580670-hamilton-synergy-with-ferrari-still-building-but-were-right-there.html",
+   "summary": "Two years into his blockbuster chapter with Ferrari, Lewis Hamilton is flashing the kind of calm, steel-edged optimism... The post Hamilton: Synergy with Ferrari still building, but ‘we’re right there’’ appeared first…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/hamilton-ferrari.jpg",
+   "date": "2026-12-28T10:39:48.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5491,17 +5502,6 @@
    "date": "2026-12-19T09:12:29.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/feature/1112251/1/george-russell-faces-make-or-break-winter-after-f1-title-humiliation",
-   "title": "George Russell faces make-or-break winter after F1 title humiliation",
-   "link": "https://www.crash.net/f1/feature/1112251/1/george-russell-faces-make-or-break-winter-after-f1-title-humiliation",
-   "summary": "George Russell badly needs a winter reset ahead of a crucial 2027 F1 season.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460151_hires.jpg?width=1200",
-   "date": "2026-12-19T09:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
