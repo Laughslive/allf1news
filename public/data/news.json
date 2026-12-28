@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-28T18:47:47.466Z",
+ "updated": "2026-12-28T19:17:47.298Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVx9rJ0/s6/lewis-hamilton-ferrari-a10885343-b708-2.jpg",
+   "date": "2026-12-28T19:00:04.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/28/freddie-hunt-interview-part-two/",
+   "title": "We need to talk about Freddie Hunt",
+   "link": "https://www.motorsportweek.com/2026/12/28/freddie-hunt-interview-part-two/",
+   "summary": "In the second and final part of a special interview with Motorsport Week, Freddie Hunt discusses his plans to take on Le Mans, his projects away from the track and the upcoming documentary on his father: the 1976 F1…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Freddie-Hunt-Le-Mans-300x169.webp",
+   "date": "2026-12-28T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094683/f1-max-verstappen-weight-overweight-2027-season-ideal/",
    "title": "Max Verstappen reveals he is carrying weight problems heading into 2027 F1 season",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-19T16:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
-   "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar switch",
-   "link": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
-   "summary": "With a move Stateside on the horizon, Alex Dunne is going to be keeping one eye on the ovals, and one on Formula 1 The post Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar switch appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Alex-Dunne-1-300x169.webp",
-   "date": "2026-12-19T15:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/imola-kimola-kimi-antonelli-celebration-event",
-   "title": "Imola becomes ‘Kimola’ amid Kimi Antonelli celebration event",
-   "link": "https://www.planetf1.com/news/imola-kimola-kimi-antonelli-celebration-event",
-   "summary": "Imola has become 'Kimola' as Kimi Antonelli celebrates his world title win.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19144825/kimi-antonelli-imola-120x120.jpg",
-   "date": "2026-12-19T15:11:14.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
