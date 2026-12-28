@@ -1,10 +1,53 @@
 {
- "updated": "2026-12-28T08:47:57.866Z",
+ "updated": "2026-12-28T09:17:46.218Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The three factors behind Red Bull's slow start to F1 2026",
+   "link": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this year. It’s because Red Bull suffered a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmxvY/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-28T09:12:14.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
+   "title": "Verstappen would relish ‘exciting’ 2027 showdown with Antonelli",
+   "link": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
+   "summary": "Two consecutive runner-up finishes have done nothing to dull Max Verstappen’s appetite for a fifth Formula 1 world...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202611210070-scaled.jpg",
+   "date": "2026-12-28T09:12:01.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/aston-martin-fernando-alonso-borderline-unsafe",
+   "title": "Aston Martin grilled on eye-opening ‘borderline unsafe’ Fernando Alonso claim",
+   "link": "https://www.planetf1.com/news/aston-martin-fernando-alonso-borderline-unsafe",
+   "summary": "\"I didn’t feel safe sometimes.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/28085701/fernando-alonso-aston-martin-f1-2026-singapore-grand-prix-fia-press-conference-120x120.jpg",
+   "date": "2026-12-28T09:09:13.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign",
+   "title": "What Lando Norris has learned to accept after short-lived F1 reign",
+   "link": "https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign",
+   "summary": "Lando Norris opens up on his learnings from the 2026 F1 season.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459511_hires.jpg?width=1200",
+   "date": "2026-12-28T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
    "title": "McLaren’s best and worst moments from 2026",
@@ -201,17 +244,6 @@
    "date": "2026-12-27T16:28:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
-   "title": "Verstappen would relish ‘exciting’ 2027 showdown with Antonelli",
-   "link": "https://f1i.com/news/580665-verstappen-would-relish-exciting-2027-showdown-with-antonelli.html",
-   "summary": "Two consecutive runner-up finishes have done nothing to dull Max Verstappen’s appetite for a fifth Formula 1 world...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202611210070-scaled.jpg",
-   "date": "2026-12-27T16:12:01.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5468,39 +5500,6 @@
    "summary": "Ferrari have hinted that they are ready to consider Christian Horner as their new F1 team principal.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
    "date": "2026-12-19T07:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
-   "title": "Lewis Hamilton Ferrari contract missing key Michael Schumacher element, says Ralf",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
-   "summary": "\"I really can’t explain why Lewis Hamilton doesn’t have something like that in his contract...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04141605/Lewis-Hamilton-F1-Abu-Dhabi-GP-2-120x120.jpg",
-   "date": "2026-12-19T07:06:15.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
-   "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli",
-   "link": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
-   "summary": "Kimi Antonelli received online criticism after a video message was played at a political event.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18122231/kimi-antonelli-mercedes-pit-wall-look-planetf1-120x120.jpg",
-   "date": "2026-12-19T06:02:59.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
-   "title": "Max Verstappen’s true personality revealed by NASCAR star after private dinner",
-   "link": "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/",
-   "summary": "NASCAR driver Connor Zilisch has opened up about a dinner he shared with fellow Red Bull superstars Max Verstappen and Shane van Gisbergen in Texas.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/7b357a4dd422988050ded142fa40e7a59e3f8fa9.jpg",
-   "date": "2026-12-18T21:28:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
