@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-28T21:47:48.168Z",
+ "updated": "2026-12-28T22:17:48.006Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+   "title": "Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies",
+   "link": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+   "summary": "Red Bull has tied down the futures of two of its key F1 figures.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459300_hires.jpg?width=1200",
+   "date": "2026-12-28T21:55:11.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/28/red-bull-tie-down-key-technical-pair-wache-hodgkinson-with-long-term-deals",
+   "title": "Red Bull tie down key technical pair Wache, Hodgkinson with long-term deals",
+   "link": "https://racer.com/2026/12/28/red-bull-tie-down-key-technical-pair-wache-hodgkinson-with-long-term-deals",
+   "summary": "Red Bull has announced new long-term contracts for its two technical leads Pierre Wache and Ben Hodgkinson following a strong end to 2026.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt5aaebeecdf6a33cf/6b32d680d420354c3fd79cfe/GettyImages-2299671608.jpg?environment=live",
+   "date": "2026-12-28T21:32:59.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094685/f1-stefano-domenicali-michael-schumacher-ferrari-impressions-fragile/",
    "title": "F1 boss reveals first impressions of 'fragile' Michael Schumacher at Ferrari",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-19T16:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580458-szafnauer-offers-ferrari-plan-for-taming-hamilton-and-leclerc.html",
-   "title": "Szafnauer offers Ferrari plan for taming Hamilton and Leclerc",
-   "link": "https://f1i.com/news/580458-szafnauer-offers-ferrari-plan-for-taming-hamilton-and-leclerc.html",
-   "summary": "For Ferrari, managing Lewis Hamilton and Charles Leclerc next season will first and foremost be about defusing a...",
-   "image": "https://f1i.com/wp-content/uploads/2026/03/hamilton-leclerc.jpg",
-   "date": "2026-12-19T16:37:23.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
-   "title": "Cadillac opens dedicated power unit facility ahead of 2030 debut",
-   "link": "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
-   "summary": "The Cadillac F1 Team has opened a new power unit facility in North Carolina ahead of debuting its own engine in 2030. The post Cadillac opens dedicated power unit facility ahead of 2030 debut appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/10/XPB_1444449_HiRes-1-1.webp",
-   "date": "2026-12-19T16:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
