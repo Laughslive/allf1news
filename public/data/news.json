@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-28T16:17:45.911Z",
+ "updated": "2026-12-28T16:48:03.325Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094677/f1-honda-president-resigning-aston-martin-koji-watanabe-disaster-regrets/",
+   "title": "Honda president makes 'regrettable' admission ahead of stepping down after nightmare Aston Martin season",
+   "link": "https://www.gpfans.com/en/f1-news/1094677/f1-honda-president-resigning-aston-martin-koji-watanabe-disaster-regrets/",
+   "summary": "Outgoing Honda Racing Corporation president Koji Watanabe has admitted some regrets about the team's current F1 project.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/dedf1ece19d873f73cdbd01b2fb8041e0c708aa8.jpg",
+   "date": "2026-12-28T16:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+   "title": "Horner in the running to be Ferrari team boss",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg",
+   "date": "2026-12-28T16:25:32.000Z",
+   "source": "BBC Sport",
+   "sourceUrl": "https://www.bbc.com/sport/formula1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Bruno Senna: “No reason” a woman can’t be F1 champion",
+   "link": "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion. No woman has started a grand prix since Lella Lombardi in 1976. F1 Academy managing director Susie Wolff was the last…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0k7JKAj0/s6/1-rebellion-racing-rebellion-r-a10885324-b708-2.jpg",
+   "date": "2026-12-28T16:22:06.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580681-scheckter-takes-swipe-at-hamilton-hes-not-trying-hard-enough.html",
    "title": "Scheckter takes swipe at Hamilton: 'He's not trying hard enough'",
@@ -127,7 +160,7 @@
   },
   {
    "id": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Domenicali says F1 movie sequel is already being made with different projects following",
+   "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
    "link": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "summary": "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie. The Italian has confirmed that a sequel to the Hollywood hit starring Brad Pitt and Damson Idris is…",
    "image": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg",
@@ -5470,39 +5503,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mclaren-mercedes-f1-v8-bradley-lord",
-   "title": "McLaren F1 V8 boost as Mercedes responds to Zak Brown comment",
-   "link": "https://www.planetf1.com/news/mclaren-mercedes-f1-v8-bradley-lord",
-   "summary": "Zak Brown says McLaren remains all in on Mercedes F1 V8 power, triggering a response from the Silver Arrows.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19085832/lando-norris-mclaren-las-vegas-2026-planetf1-1-120x120.jpg",
-   "date": "2026-12-19T13:30:04.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him",
-   "link": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle has admitted that his famous F1 grid walk still leaves him nervous almost three decades after he first tried it. Speaking on The Chris Evans Breakfast Show on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10883907-b708-2.jpg",
-   "date": "2026-12-19T13:30:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=eFeqpSTpNCA",
-   "title": "The Best Moves Of The 2026 F3 Season!",
-   "link": "https://www.youtube.com/watch?v=eFeqpSTpNCA",
-   "summary": "From sensational sends to spectacular scraps, watch the most memorable overtakes as the FIA Formula 3 Championship went racing in 2026! For more F1® videos, visit: https://www.Formula1.com Visit our store…",
-   "image": "https://i2.ytimg.com/vi/eFeqpSTpNCA/hqdefault.jpg",
-   "date": "2026-12-19T13:00:34.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }

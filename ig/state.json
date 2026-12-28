@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
   "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/",
   "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
@@ -233,14 +235,23 @@
   "generic": 13,
   "redbull": 7,
   "mercedes": 5,
-  "cadillac": 3,
+  "cadillac": 4,
   "racingbulls": 2,
   "aston": 4,
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261228-0748",
+ "last_post": "20261228-1148",
  "posted_words": [
+  [
+   "cadillac",
+   "crucial",
+   "didn",
+   "expect",
+   "learn",
+   "lesson",
+   "perez"
+  ],
   [
    "2026",
    "24m",
@@ -797,5 +808,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-28T12:48:16+00:00"
+ "last_post_time": "2026-12-28T16:48:14+00:00"
 }
