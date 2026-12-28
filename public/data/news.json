@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-28T13:18:48.063Z",
+ "updated": "2026-12-28T13:47:47.356Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
+   "link": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "In the first part of our exclusive interview with Haas technical director Andrea De Zordo, we looked back on the American team's 2026 season and discussed why seventh place in the constructors' championship meant far…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7wWvB2/s6/oliver-bearman-haas-f1-team-2.jpg",
+   "date": "2026-12-28T13:30:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/365149-clark-closes-out-championship-banner-year-in-east-london.html",
    "title": "Clark closes out in East London banner year in F1",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-19T11:00:02.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
-   "title": "Lando Norris loses number one on his car despite ‘best year in F1’",
-   "link": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
-   "summary": "Lando Norris believes 2026 was his \"best year\" yet in F1.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1453957_hires.jpg?width=1200",
-   "date": "2026-12-19T11:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
