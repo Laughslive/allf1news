@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-28T20:48:38.701Z",
+ "updated": "2026-12-28T21:47:48.168Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094685/f1-stefano-domenicali-michael-schumacher-ferrari-impressions-fragile/",
+   "title": "F1 boss reveals first impressions of 'fragile' Michael Schumacher at Ferrari",
+   "link": "https://www.gpfans.com/en/f1-news/1094685/f1-stefano-domenicali-michael-schumacher-ferrari-impressions-fragile/",
+   "summary": "F1 CEO Stefano Domenicali has discussed his first impressions of Michael Schumacher, when the pair were both at Ferrari.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/397662e6268d01aacc74360d391105cefad1e0ba.jpg",
+   "date": "2026-12-28T21:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094682/f1-kimi-antonelli-ferrari-mercedes-stefano-domenicali-necessity-choice/",
    "title": "F1 CEO pushes Kimi Antonelli move to Ferrari: 'By necessity or choice'",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-19T16:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/alex-dunne-franco-colapinto-f1-2028-alpine",
-   "title": "Why IndyCar-bound F2 champion Alex Dunne could still replace Franco Colapinto at Alpine",
-   "link": "https://www.planetf1.com/news/alex-dunne-franco-colapinto-f1-2028-alpine",
-   "summary": "Could Alex Dunne still find a way onto the F1 grid?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19161356/franco-colapinto-alpine-120x120.jpg",
-   "date": "2026-12-19T16:29:00.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
