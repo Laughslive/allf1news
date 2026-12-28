@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-28T09:48:06.004Z",
+ "updated": "2026-12-28T10:17:44.345Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+   "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+   "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61a5071906d18168503de0e7059ec3d15326c069.jpg",
+   "date": "2026-12-28T10:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years",
+   "title": "Lewis Hamilton compares Ferrari and Mercedes experiences after two years at Maranello",
+   "link": "https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years",
+   "summary": "Lewis Hamilton believes his connection with Ferrari has reached a similar level to the one he enjoyed after two seasons with Mercedes, despite contrasting results on the track",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1435159_hires.jpg?width=1200",
+   "date": "2026-12-28T10:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094641/f1-max-verstappen-red-bull-mercedes-susie-wolff-2012-dtm-pink/",
+   "title": "Max Verstappen has bought a Mercedes DTM and it once belonged to his F1 rival's wife",
+   "link": "https://www.gpfans.com/en/f1-news/1094641/f1-max-verstappen-red-bull-mercedes-susie-wolff-2012-dtm-pink/",
+   "summary": "Max Verstappen has acquired a Class-1 Mercedes-AMG C63 DTM car and completed his first test laps with it last week at the Portimao circuit.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/10facae1d25c56eef01e6bcea5c7f7f7879634da.jpg",
+   "date": "2026-12-28T09:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "The factors behind Red Bull's slow start to F1 2026",
@@ -146,17 +178,6 @@
    "date": "2026-12-28T07:00:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
-   "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
-   "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61a5071906d18168503de0e7059ec3d15326c069.jpg",
-   "date": "2026-12-28T06:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5481,28 +5502,6 @@
    "date": "2026-12-19T08:15:22.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094439/f1-honda-aston-martin-2027-engine-honda-yoichiro-fukao-adrian-newey/",
-   "title": "Aston Martin and Adrian Newey given Honda F1 engine lifeline: 'Finding good things'",
-   "link": "https://www.gpfans.com/en/f1-news/1094439/f1-honda-aston-martin-2027-engine-honda-yoichiro-fukao-adrian-newey/",
-   "summary": "Honda believe they observing positive developments regarding their troublesome power unit for the Aston Martin F1 team.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c2130250a0e1f9fd01f5f868c333204c7302122c.png",
-   "date": "2026-12-19T08:13:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/nico-rosberg-frosties-f1-2016-title",
-   "title": "Nico Rosberg forced into bizarre diet ahead of 2016 title win",
-   "link": "https://www.planetf1.com/news/nico-rosberg-frosties-f1-2016-title",
-   "summary": "Only one thing would do for Nico Rosberg...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/16132639/nico-rosberg-mercedes-f1-2026-malaysian-grand-prix-2016-sepang-120x120.jpg",
-   "date": "2026-12-19T08:01:46.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
