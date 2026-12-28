@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-28T06:18:02.245Z",
+ "updated": "2026-12-28T06:36:08.121Z",
  "failed": [
   "The Race",
-  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+   "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
+   "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/61a5071906d18168503de0e7059ec3d15326c069.jpg",
+   "date": "2026-12-28T06:28:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/red-bull-rb23-max-verstappen-ill",
    "title": "Red Bull ‘still a bit ill’ as Max Verstappen lifts lid on huge RB23 design ‘risk’",
@@ -5494,17 +5504,6 @@
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/BsLbTRojpmo",
-   "title": "F1 Animated 2026 - Part One 🤩",
-   "link": "https://www.youtube.com/shorts/BsLbTRojpmo",
-   "summary": "F1 Animated is back for another year of hilariously reimagined team radio moments. For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
-   "image": "https://i3.ytimg.com/vi/BsLbTRojpmo/hqdefault.jpg",
-   "date": "2026-12-18T19:00:39.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
