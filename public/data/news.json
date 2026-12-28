@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-28T10:17:44.345Z",
+ "updated": "2026-12-28T10:47:48.990Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/mark-webber-christian-horner-sebastian-vettel-trust",
+   "title": "‘Embarrassed’ Mark Webber ‘lost Red Bull trust’ as Horner uncovers tense Vettel exchange",
+   "link": "https://www.planetf1.com/news/mark-webber-christian-horner-sebastian-vettel-trust",
+   "summary": "\"Ego and a personal vendetta had so nearly compromised the team's hard work.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/28101521/mark-webber-christian-horner-red-bull-f1-2026-british-grand-prix-2012-press-conference-120x120.jpg",
+   "date": "2026-12-28T10:44:44.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The hidden reasons that affected Alpine's 2026 F1 season",
+   "link": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "\"The last walk of shame of the year!\" With those words, Pierre Gasly walked into the Formula 1 paddock at the Yas Marina Circuit in Abu Dhabi on Sunday morning. The Frenchman was referring to the fact that Alpine’s…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg",
+   "date": "2026-12-28T10:30:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/28/oscar-piastri-casts-doubt-over-improving-his-form-after-winless-2026/",
+   "title": "Oscar Piastri casts doubt over improving his form after winless 2026",
+   "link": "https://www.motorsportweek.com/2026/12/28/oscar-piastri-casts-doubt-over-improving-his-form-after-winless-2026/",
+   "summary": "Oscar Piastri has cast doubt on the chances of him finding significant improvements in F1 in 2027 after enduring a winless season for McLaren. The post Oscar Piastri casts doubt over improving his form after winless…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1-300x169.webp",
+   "date": "2026-12-28T10:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/features/where-f1-teams-based",
+   "title": "F1 team HQs: Where each team is based and plan major upgrades",
+   "link": "https://www.planetf1.com/features/where-f1-teams-based",
+   "summary": "Here's where all 11 F1 constructors are based as well as the power unit suppliers.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2023/05/12163707/mercedes-brackleyhqplanetf1-120x120.jpg",
+   "date": "2026-12-28T10:28:33.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094644/f1-news-today-max-verstappen-george-russell-jab-lewis-hamilton-ferrari-boss/",
    "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
@@ -5458,50 +5502,6 @@
    "date": "2026-12-19T09:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094428/f1-lewis-hamilton-ferrari-juan-pablo-montoya-engine-boost-2027-fia-ban/",
-   "title": "Lewis Hamilton gets major Ferrari boost as 2027 engine set to benefit from FIA ban",
-   "link": "https://www.gpfans.com/en/f1-news/1094428/f1-lewis-hamilton-ferrari-juan-pablo-montoya-engine-boost-2027-fia-ban/",
-   "summary": "Juan Pablo Montoya believes Ferrari will have a better engine in 2027 thanks to changes to other elements of the car.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4b37ed1e45ff425e2fe82c3a74cc590e57efb96f.png",
-   "date": "2026-12-19T08:56:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580428-wolff-says-vasseur-made-right-decision-to-step-away-from-ferrari.html",
-   "title": "Wolff says Vasseur made ‘right decision’ to step away from Ferrari",
-   "link": "https://f1i.com/news/580428-wolff-says-vasseur-made-right-decision-to-step-away-from-ferrari.html",
-   "summary": "Mercedes team principal Toto Wolff has offered an empathetic defense of Fred Vasseur’s abrupt resignation from Ferrari, insisting... The post Wolff says Vasseur made ‘right decision’ to step away from Ferrari appeared…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1371491_1200px.jpg",
-   "date": "2026-12-19T08:38:40.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Cadillac opens factory for F1 2030 V8 engines",
-   "link": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
-   "date": "2026-12-19T08:18:07.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/",
-   "title": "Only one F1 team would have dithered over re-signing Lawson after a season like that | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/",
-   "summary": "Liam Lawson almost single-handedly ensured Racing Bulls scored their best championship finish but they made him wait for his new contract.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-06-21-54-21-2-SI202611020006.jpg",
-   "date": "2026-12-19T08:15:22.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
