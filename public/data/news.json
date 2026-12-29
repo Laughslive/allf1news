@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-29T06:47:56.080Z",
+ "updated": "2026-12-29T07:17:46.400Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094684/f1-lewis-hamilton-ferrari-sf27-completed-loic-serra-before-break/",
+   "title": "Lewis Hamilton boost as new Ferrari F1 car for 2027 is 'already finished'",
+   "link": "https://www.gpfans.com/en/f1-news/1094684/f1-lewis-hamilton-ferrari-sf27-completed-loic-serra-before-break/",
+   "summary": "While it looks like chaos at the Ferrari F1 team without a team principal, there does seem to be some good news coming out of Maranello.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6475450fdd65b636c12fa8aedf42e13968d613fc.jpg",
+   "date": "2026-12-29T07:14:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/fernando-alonso-f1-2015-2026-honda-comparison",
+   "title": "Fernando Alonso hopeful despite ‘unfortunately good similarities’ to 2015 campaign",
+   "link": "https://www.planetf1.com/news/fernando-alonso-f1-2015-2026-honda-comparison",
+   "summary": "The words 'GP2 engine' were synonymous with Fernando Alonso's 2015 season, but Honda has turned it around before.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/28160209/fernando-alonso-aston-martin-garage-planetf1-120x120.jpg",
+   "date": "2026-12-29T07:12:18.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094689/f1-news-today-max-verstappen-ferrari-christian-horner-verdict-move-team-principal/",
    "title": "Max Verstappen casts Ferrari verdict as Christian Horner not favoured for Maranello move - F1 News Today",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-19T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
-   "title": "Court date set for Felipe Massa’s legal challenge against Lewis Hamilton’s 2008 F1 title",
-   "link": "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
-   "summary": "The British Supreme Court will hear the lawsuit brought forward by Felipe Massa against Lewis Hamilton's maiden F1 title in early 2027. The post Court date set for Felipe Massa’s legal challenge against Lewis Hamilton’s…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2024/10/Felipe-Massa-and-Lewis-Hamilton-shake-hands-ahead-of-the-2008-F1-finale-300x169.webp",
-   "date": "2026-12-19T17:39:06.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/christian-horner-under-consideration-ferrari-team-principal-reports/",
-   "title": "Christian Horner under consideration for Ferrari Team Principal role – reports",
-   "link": "https://www.motorsportweek.com/2026/12/19/christian-horner-under-consideration-ferrari-team-principal-reports/",
-   "summary": "Christian Horner is reportedly under consideration for the vacant Ferrari F1 Team Principal role, despite concerns about his difficult relationship with Lewis Hamilton. The post Christian Horner under consideration for…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-F1-British-GP-300x169.webp",
-   "date": "2026-12-19T17:08:46.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
