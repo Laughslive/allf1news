@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-29T10:47:45.544Z",
+ "updated": "2026-12-29T11:17:44.968Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+   "title": "The F1 team bosses choose their top 10 drivers of 2026",
+   "link": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/teamboss_top10_header.webp",
+   "date": "2026-12-29T11:17:43.563Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "title": "Red Bull’s best and worst moments from 2026",
+   "link": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/Red%20Bull%20EOY%202026%20header.webp",
+   "date": "2026-12-29T11:17:43.563Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580693-wolffs-warning-to-antonelli-prove-2026-wasnt-a-one-hit-wonder.html",
+   "title": "Wolff’s warning to Antonelli: Prove 2026 wasn’t a ‘one-hit wonder’",
+   "link": "https://f1i.com/news/580693-wolffs-warning-to-antonelli-prove-2026-wasnt-a-one-hit-wonder.html",
+   "summary": "Kimi Antonelli has conquered the Formula 1 world championship at just 20 years and 66 days old, yet...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/M603413_F1_MONACO_GRAND_PRIX_2026.jpg",
+   "date": "2026-12-29T10:51:37.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fia-president-vision-f1-future",
    "title": "‘Less races, more teams’ – FIA president reveals vision for future of F1",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-20T09:31:12.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
-   "link": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need to follow from 2027 onwards. Vigna's message was…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg",
-   "date": "2026-12-20T09:26:36.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580461-rosberg-reveals-crucial-factor-behind-hamiltons-turnaround-in-2026.html",
-   "title": "Rosberg reveals crucial factor behind Hamilton’s turnaround in 2026",
-   "link": "https://f1i.com/news/580461-rosberg-reveals-crucial-factor-behind-hamiltons-turnaround-in-2026.html",
-   "summary": "Ten years after their legendary Mercedes rivalry culminated in an epic championship battle, Nico Rosberg still keeps a... The post Rosberg reveals crucial factor behind Hamilton’s turnaround in 2026 appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1450109_1200px.jpg",
-   "date": "2026-12-20T09:12:15.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
-   "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
-   "link": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
-   "summary": "Lewis Hamilton highlights key area of Ferrari improvement for F1 2027.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200",
-   "date": "2026-12-20T09:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
