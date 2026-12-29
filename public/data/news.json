@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T16:47:57.866Z",
+ "updated": "2026-12-29T17:19:45.151Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/",
+   "title": "Christian Horner faces ‘serious’ F1 rival for Ferrari job – reports",
+   "link": "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/",
+   "summary": "Ferrari Deputy Team Principal Jerome d’Ambrosio has a 'serious' chance of getting a vertical promotion within the F1 team. The post Christian Horner faces ‘serious’ F1 rival for Ferrari job – reports appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2024/02/F1Testing-Horner--300x200.jpg",
+   "date": "2026-12-29T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094704/sky-sports-f1-ted-kravitz-university-challenge-appearance-exeter/",
    "title": "Sky Sports F1 star Ted Kravitz makes surprise appearance on University Challenge",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T14:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/",
-   "title": "Cadillac F1 team confirms 'world class' power unit plans as new state-of-the-art facility opens",
-   "link": "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/",
-   "summary": "Another F1 team is set to ditch their current power unit supplier and create their own, with Cadillac targeting a 'world-class' engine for the 2030 season.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8eeded91cf8547bf3af3254677b8d4a15439894b.jpg",
-   "date": "2026-12-20T14:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
