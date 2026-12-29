@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-29T15:47:48.129Z",
+ "updated": "2026-12-29T16:17:46.736Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580706-ben-sulayem-floats-f1-driver-salary-cap-and-braces-for-backlash.html",
+   "title": "Ben Sulayem floats F1 driver salary cap – and braces for backlash",
+   "link": "https://f1i.com/news/580706-ben-sulayem-floats-f1-driver-salary-cap-and-braces-for-backlash.html",
+   "summary": "FIA president Mohammed Ben Sulayem has decided that Formula 1’s winter break needed a fresh grenade tossed from...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1359201_1200px.jpg",
+   "date": "2026-12-29T16:14:25.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/alpine-mclaren-target-f1-2027/",
+   "title": "Alpine sets McLaren-sized target for F1 2027",
+   "link": "https://www.motorsportweek.com/2026/12/29/alpine-mclaren-target-f1-2027/",
+   "summary": "Alpine de facto Team Principal Flavio Briatore has taken inspiration from McLaren to proclaim its F1 ambitions heading into next season.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2025/12/McLaren-Alpine-300x169.webp",
+   "date": "2026-12-29T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094689/f1-news-today-max-verstappen-ferrari-christian-horner-verdict-move-team-principal/",
    "title": "Horner doing 'everything possible' as Ferrari fans send emphatic message - F1 News Today",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-20T13:42:53.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
-   "link": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach differed from Michael Schumacher’s. Speaking on The…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24Qe79AY/s6/ayrton-senna-mclaren-a10884054-b708-2.jpg",
-   "date": "2026-12-20T13:30:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/20/lando-norris-reflects-on-my-best-year-in-f1-despite-failing-to-retain-title/",
-   "title": "Lando Norris reflects on ‘my best year in F1’ despite failing to retain title",
-   "link": "https://www.motorsportweek.com/2026/12/20/lando-norris-reflects-on-my-best-year-in-f1-despite-failing-to-retain-title/",
-   "summary": "Lando Norris has hailed 2026 as his best season in F1 despite losing his title after just one season to Mercedes' Kimi Antonelli. The post Lando Norris reflects on ‘my best year in F1’ despite failing to retain title…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-2026-2-300x169.webp",
-   "date": "2026-12-20T13:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
