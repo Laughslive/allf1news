@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:47:49.264Z",
+ "updated": "2026-12-29T22:47:45.745Z",
  "failed": [
   "The Race"
  ],
@@ -35,6 +35,17 @@
    "date": "2026-12-29T19:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/michael-schumachers-10-greatest-f1-performances/",
+   "title": "Michael Schumacher’s 10 greatest F1 performances",
+   "link": "https://www.motorsportweek.com/2026/12/29/michael-schumachers-10-greatest-f1-performances/",
+   "summary": "13 years since his life-changing skiing accident, Motorsport Week lists the greatest drives from one of Formula 1's greatest ever drivers - Michael Schumacher. The post Michael Schumacher’s 10 greatest F1 performances…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Michael-Schumacher-legend-300x169.webp",
+   "date": "2026-12-29T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   },
   {
@@ -5489,17 +5500,6 @@
    "summary": "F1 stars Lewis Hamilton and Charles Leclerc have been warned by the Italian media that their 'mind games' will not be tolerated under the leadership of Ferrari CEO Benedetto Vigna.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/5a5767bd934d4d4589ee6852bfc72ae0f39540f2.jpg",
    "date": "2026-12-20T17:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/",
-   "title": "Aston Martin set for major F1 boost as Mercedes facing setback after dominant season",
-   "link": "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/",
-   "summary": "Aston Martin are set for a major boost ahead of the 2027 F1 season, with the Silverstone-based outfit set to receive maximum capacity under the FIA's Aerodynamic Testing Restrictions (ATR).",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/66330cbc6494548aaa673830701d61b87d33a315.jpg",
-   "date": "2026-12-20T16:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
