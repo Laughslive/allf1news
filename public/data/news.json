@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-29T11:17:44.968Z",
+ "updated": "2026-12-29T11:47:45.748Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
+   "title": "F1 team bosses' top 10 drivers of 2026 vote revealed",
+   "link": "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
+   "summary": "F1 team bosses have ranked their top 10 drivers of the 2026 season.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460226_hires.jpg?width=1200",
+   "date": "2026-12-29T11:30:48.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/max-verstappen-makes-bold-2027-f1-title-claim/",
+   "title": "Max Verstappen makes bold 2027 F1 title claim",
+   "link": "https://www.motorsportweek.com/2026/12/29/max-verstappen-makes-bold-2027-f1-title-claim/",
+   "summary": "Max Verstappen has outlined his goal for next season after a surge in Red Bull's performance came too late to win the F 1 title in 2026. The post Max Verstappen makes bold 2027 F1 title claim appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-F1-2026-3-300x169.webp",
+   "date": "2026-12-29T11:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094693/red-bull-f1-signings-pierre-wache-ben-hodgkinson-contract-extensions/",
+   "title": "Red Bull announce major double signing in huge boost for 2027",
+   "link": "https://www.gpfans.com/en/f1-news/1094693/red-bull-f1-signings-pierre-wache-ben-hodgkinson-contract-extensions/",
+   "summary": "Red Bull have announced two more major deals as they continue to strengthen for the 2027 F1 season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6128449835352db5e1b36456dc9da8103caa663e.jpg",
+   "date": "2026-12-29T11:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
    "title": "The F1 team bosses choose their top 10 drivers of 2026",
@@ -24,6 +57,17 @@
    "date": "2026-12-29T11:17:43.563Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+   "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive Benedetto Vigna, according to a report. BBC…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6l9rvQ10/s6/christian-horner-red-bull-raci-a10885409-b704-2.jpg",
+   "date": "2026-12-29T11:16:50.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   },
   {
@@ -5458,50 +5502,6 @@
    "date": "2026-12-20T11:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lando-norris-mclaren-radio-lying-tyres",
-   "title": "Inside McLaren’s secret Lando Norris radio bluff to fool F1 rivals",
-   "link": "https://www.planetf1.com/news/lando-norris-mclaren-radio-lying-tyres",
-   "summary": "\"He has to be driving 200 miles an hour and go, ‘Ah, I need to give a different answer than how they're really doing...’\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/05130736/IMAGE-WITH-COLOUR-NEON-18-120x120.jpg",
-   "date": "2026-12-20T10:41:11.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580463-ruin-his-life-irvine-urges-russell-to-get-nasty-with-antonelli.html",
-   "title": "‘Ruin his life’: Irvine urges Russell to get nasty with Antonelli",
-   "link": "https://f1i.com/news/580463-ruin-his-life-irvine-urges-russell-to-get-nasty-with-antonelli.html",
-   "summary": "If George Russell wants to reclaim the upper hand against Kimi Antonelli at Mercedes next season, playing Mr....",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1434786_1200px.jpg",
-   "date": "2026-12-20T10:37:00.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094456/fernando-alonso-surprise-ferrari-f1-outing-barcelona/",
-   "title": "Fernando Alonso makes surprise Ferrari F1 return in Barcelona outing",
-   "link": "https://www.gpfans.com/en/f1-news/1094456/fernando-alonso-surprise-ferrari-f1-outing-barcelona/",
-   "summary": "Two-time world champion Fernando Alonso recently made a surprise return to the cockpit of one of his old Ferrari F1 cars.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c8362226f78b98b83d5a6f23617bff7cc5d6939d.jpg",
-   "date": "2026-12-20T09:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
-   "title": "Why Mercedes’ title-winning advantage could vanish under F1 2027 rules",
-   "link": "https://www.planetf1.com/news/mercedes-f1-2027-advantage-rules",
-   "summary": "Mercedes is predicting an F1 2027 shakeup.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/19134103/mercedes-f1-2027-challenge-120x120.jpg",
-   "date": "2026-12-20T09:31:12.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
