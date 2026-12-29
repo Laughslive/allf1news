@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T10:17:54.897Z",
+ "updated": "2026-12-29T10:47:45.544Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fia-president-vision-f1-future",
+   "title": "‘Less races, more teams’ – FIA president reveals vision for future of F1",
+   "link": "https://www.planetf1.com/news/fia-president-vision-f1-future",
+   "summary": "FIA president Mohammed Ben Sulayem is of the view that 'less races, more teams' is the way to go in Formula 1.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/28170256/mohammed-ben-sulayem-fia-awards-planetf1-120x120.jpg",
+   "date": "2026-12-29T10:39:11.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/29/red-bull-f1-major-announcement/",
    "title": "Red Bull makes major announcement as future of key F1 figures secured",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T09:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
-   "title": "Which team produced the best (and worst) special livery design of 2026? | Debates and Polls",
-   "link": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
-   "summary": "Dozens of different liveries appeared on almost every Formula 1 car during the 2026 season. Which did you enjoy the most - and least? Join in this week's poll.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/12/four-liveries.jpg",
-   "date": "2026-12-20T08:15:31.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
