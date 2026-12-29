@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-29T12:17:49.876Z",
+ "updated": "2026-12-29T12:48:00.965Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Sepang denies talks over hosting F1’s 2027 season opener",
+   "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from European outlets in recent days had…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
+   "date": "2026-12-29T12:39:40.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2026-best-driver-team-principals-anonymous-vote",
+   "title": "Best driver of F1 2026 selected in anonymous team principal vote",
+   "link": "https://www.planetf1.com/news/f1-2026-best-driver-team-principals-anonymous-vote",
+   "summary": "Team principals have had their say on the best drivers of the F1 2026 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/06151428/IMAGE-WITH-COLOUR-NEON-120x120.jpg",
+   "date": "2026-12-29T12:31:37.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/fernando-alonso-makes-unfortunate-honda-comparison-to-mclaren-similarities/",
+   "title": "Fernando Alonso makes ‘unfortunate’ Honda comparison to McLaren ‘similarities’",
+   "link": "https://www.motorsportweek.com/2026/12/29/fernando-alonso-makes-unfortunate-honda-comparison-to-mclaren-similarities/",
+   "summary": "Fernando Alonso has outlined \"similarities\" between Honda's existing F1 struggles with Aston Martin and those he experienced with the manufacturer at McLaren. The post Fernando Alonso makes ‘unfortunate’ Honda…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fernando-Alonso-Abu-Dhabi-300x169.webp",
+   "date": "2026-12-29T12:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-20T11:55:54.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580467-fia-president-ben-sulayem-reveals-his-ideal-12th-team-in-f1.html",
-   "title": "FIA president Ben Sulayem reveals his ideal 12th team in F1",
-   "link": "https://f1i.com/news/580467-fia-president-ben-sulayem-reveals-his-ideal-12th-team-in-f1.html",
-   "summary": "Having just watched Cadillac expand the Formula 1 paddock to 11 teams in 2026, FIA president Mohammed Ben...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/2293663660-1201x800-5b2df79-2.jpg",
-   "date": "2026-12-20T11:51:36.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
-   "title": "Sainz asserts himself in second year alongside Albon – as Williams take a huge step backwards | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
-   "summary": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
-   "date": "2026-12-20T11:45:52.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United States Grand Prix. The seven-time Formula 1 world…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg",
-   "date": "2026-12-20T11:27:00.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]

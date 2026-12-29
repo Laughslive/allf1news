@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2026/12/29/fernando-alonso-makes-unfortunate-honda-comparison-to-mclaren-similarities/",
+  "https://www.planetf1.com/news/fernando-alonso-f1-2015-2026-honda-comparison",
   "https://www.gpfans.com/en/f1-news/1094685/f1-stefano-domenicali-michael-schumacher-ferrari-impressions-fragile/",
   "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -241,12 +243,22 @@
   "mercedes": 5,
   "cadillac": 4,
   "racingbulls": 2,
-  "aston": 4,
+  "aston": 5,
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261228-2012",
+ "last_post": "20261229-0748",
  "posted_words": [
+  [
+   "alonso",
+   "assessment",
+   "aston",
+   "centre",
+   "martin",
+   "mclaren",
+   "similarities",
+   "unfortunate"
+  ],
   [
    "boss",
    "ferrari",
@@ -836,5 +848,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-29T01:13:00+00:00"
+ "last_post_time": "2026-12-29T12:48:09+00:00"
 }
