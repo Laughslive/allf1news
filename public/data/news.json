@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-29T13:18:35.859Z",
+ "updated": "2026-12-29T13:47:49.279Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque. The photos, taken by Ferrari USA and shared by…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
+   "date": "2026-12-29T13:35:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/28/why-i-race-valtteri-bottas",
+   "title": "Why I Race: Valtteri Bottas",
+   "link": "https://racer.com/2026/12/28/why-i-race-valtteri-bottas",
+   "summary": "Valtteri Bottas has nothing left to prove. He’s won 10 grands prix, started from pole position 20 times, and was a key player at Mercedes-Benz from 2017 to ’21, when it dominated Formula 1. Even if he might not have…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltf2ffc3c2f1538828/6b327919d32bddd0f3dc1fa4/GettyImages-2306273527.jpg?environment=live",
+   "date": "2026-12-29T13:00:00.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094698/ferrari-f1-fans-want-christian-horner-social-media-message/",
    "title": "Ferrari fans want Christian Horner as Tifosi send emphatic message to Maranello",
@@ -68,6 +90,17 @@
    "date": "2026-12-29T12:08:08.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "title": "Key Red Bull duo sign long-term contract extensions",
+   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302",
+   "date": "2026-12-29T12:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -391,7 +424,7 @@
   },
   {
    "id": "https://www.planetf1.com/news/michael-schumacher-accident-what-happened-condition",
-   "title": "Michael Schumacher accident: Separating facts from fiction",
+   "title": "Michael Schumacher accident, 13 years on: Separating facts from fiction",
    "link": "https://www.planetf1.com/news/michael-schumacher-accident-what-happened-condition",
    "summary": "Here are the known facts about Michael Schumacher's life and recovery from the severe injuries he suffered in a skiing accident.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/01/31193825/michael-schumacher-accident-facts-fiction-planetf1-120x120.jpg",
@@ -4746,17 +4779,6 @@
    "type": "news"
   },
   {
-   "id": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "title": "Ex-team boss Cowell leaves Aston Martin",
-   "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-andy-cowell-aston-martin_7439312.jpg?20261221135555",
-   "date": "2026-12-21T14:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
    "id": "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin",
    "title": "Changes at the top, and a new focus on Honda partnership for Aston Martin",
    "link": "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-20T12:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
-   "link": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Eddie Irvine has dismissed the long-held view that Michael Schumacher’s work ethic was what set him apart, insisting his former Ferrari team-mate’s success came down to \"talent\". Schumacher’s reputation for relentless…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg",
-   "date": "2026-12-20T12:04:48.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
-   "link": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the spotlight also belongs inside the cockpit. Speaking to…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg",
-   "date": "2026-12-20T12:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
