@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
   "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsportweek.com/2026/12/29/fernando-alonso-makes-unfortunate-honda-comparison-to-mclaren-similarities/",
@@ -240,7 +241,7 @@
  "rotation": {
   "ferrari": 13,
   "mclaren": 6,
-  "generic": 13,
+  "generic": 14,
   "redbull": 9,
   "mercedes": 5,
   "cadillac": 4,
@@ -249,8 +250,21 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261229-1147",
+ "last_post": "20261229-1547",
  "posted_words": [
+  [
+   "2027",
+   "before",
+   "calendar",
+   "change",
+   "could",
+   "even",
+   "face",
+   "has",
+   "major",
+   "season",
+   "started"
+  ],
   [
    "2026",
    "about",
@@ -860,5 +874,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-29T16:48:06+00:00"
+ "last_post_time": "2026-12-29T20:48:06+00:00"
 }

@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T19:47:51.745Z",
+ "updated": "2026-12-29T20:47:57.886Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
+   "title": "F1 could face major 2027 calendar change before season has even started",
+   "link": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
+   "summary": "F1’s 2027 calendar could be set for a shake-up before the season has even started, according to reports in Italy.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/54eaabf2987bc90c5381480f4556747c1b2f0514.jpg",
+   "date": "2026-12-29T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/",
    "title": "Ferrari's Christian Horner approach confirmed as BBC reveal stunning financial details",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T16:37:22.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/20/lewis-hamilton-charles-leclerc-ferrari-clash/",
-   "title": "Ex-F1 champion delivers ‘disrespectful’ verdict on Lewis Hamilton-Charles Leclerc Ferrari clash",
-   "link": "https://www.motorsportweek.com/2026/12/20/lewis-hamilton-charles-leclerc-ferrari-clash/",
-   "summary": "Jenson Button has delivered his unequivocal suggestion to Ferrari to quell its intra-team F1 rivalry between Lewis Hamilton and Charles Leclerc. The post Ex-F1 champion delivers ‘disrespectful’ verdict on Lewis…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/11/Charles-lewis-300x169.webp",
-   "date": "2026-12-20T16:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
