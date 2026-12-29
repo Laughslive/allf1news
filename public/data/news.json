@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-29T06:17:48.017Z",
+ "updated": "2026-12-29T06:47:56.080Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094689/f1-news-today-max-verstappen-ferrari-christian-horner-verdict-move-team-principal/",
+   "title": "Max Verstappen casts Ferrari verdict as Christian Horner not favoured for Maranello move - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094689/f1-news-today-max-verstappen-ferrari-christian-horner-verdict-move-team-principal/",
+   "summary": "Max Verstappen has given a candid assessment of Ferrari, and it's not a glowing review.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/39d50220735a9c747be74f92f5f109a54920dac3.jpg",
+   "date": "2026-12-29T06:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-george-russell-dig-title-fight-question",
    "title": "Max Verstappen lands fresh George Russell dig after title fight question",
@@ -5492,17 +5504,6 @@
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/Z31BHwUlnVg",
-   "title": "Ranking The Craziest Car Control Moments Of 2026! 😱",
-   "link": "https://www.youtube.com/shorts/Z31BHwUlnVg",
-   "summary": "We've seen incredible spinning saves and near-misses from the very beginning of the 2026 season! For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
-   "image": "https://i3.ytimg.com/vi/Z31BHwUlnVg/hqdefault.jpg",
-   "date": "2026-12-19T17:00:15.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
