@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-29T09:37:14.001Z",
+ "updated": "2026-12-29T10:17:54.897Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/red-bull-f1-major-announcement/",
+   "title": "Red Bull makes major announcement as future of key F1 figures secured",
+   "link": "https://www.motorsportweek.com/2026/12/29/red-bull-f1-major-announcement/",
+   "summary": "Red Bull managed to keep hold of Max Verstappen, and now it has retained two of its backroom staff",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Red-Bull-26-300x169.webp",
+   "date": "2026-12-29T10:06:27.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
+   "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
+   "link": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
+   "summary": "A former F1 driver has reflected on the changing landscape of Formula 1 under Liberty Media whilst delivering a damning verdict on the sport's current engine regulations",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
+   "date": "2026-12-29T10:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
+   "title": "Ferrari ‘approached Horner over team principal role’ – report | Formula 1",
+   "link": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
+   "summary": "Ferrari is reportedly considering former Red Bull team principal Christian Horner as a replacement for Frederic Vasseur.",
+   "image": "https://www.racefans.net/wp-content/uploads/2025/05/racefansdotnet-24-05-03-11-20-55-1-SI202504181037.jpg",
+   "date": "2026-12-29T09:55:55.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094667/f1-max-verstappen-jos-kelly-piquet-retirement-red-bull-2026/",
+   "title": "Max Verstappen reveals thoughts on quitting F1: 'I said this might be my last year'",
+   "link": "https://www.gpfans.com/en/f1-news/1094667/f1-max-verstappen-jos-kelly-piquet-retirement-red-bull-2026/",
+   "summary": "Max Verstappen has revealed how he seriously considered quitting Formula 1 at the start of last season.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/90de559ae08bb90f792b50ef9b76290ce2869f82.jpg",
+   "date": "2026-12-29T09:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580688-red-bull-keeps-core-intact-as-wache-hodgkinson-sign-new-deals.html",
+   "title": "Red Bull keeps core intact as Waché, Hodgkinson sign new deals",
+   "link": "https://f1i.com/news/580688-red-bull-keeps-core-intact-as-wache-hodgkinson-sign-new-deals.html",
+   "summary": "Just days before the calendar flips to 2027, Red Bull Racing has sent an unmistakable signal to the...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202602112388-scaled.jpg",
+   "date": "2026-12-29T09:34:54.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
    "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson | Spotlight",
@@ -13,17 +68,6 @@
    "date": "2026-12-29T09:31:12.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580688-red-bull-keeps-core-intact-as-wache-hodgkinson-sign-new-deals.html",
-   "title": "Red Bull keeps core intact as Waché, Hodgkinson sign new deals",
-   "link": "https://f1i.com/news/580688-red-bull-keeps-core-intact-as-wache-hodgkinson-sign-new-deals.html",
-   "summary": "Just days before the calendar flips to 2027, Red Bull Racing has sent an unmistakable signal to the...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202602112388-scaled.jpg",
-   "date": "2026-12-29T09:24:54.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5458,50 +5502,6 @@
    "date": "2026-12-20T08:15:31.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
-   "title": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack",
-   "link": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
-   "summary": "Jeremy Clarkson has followed in the footsteps of the world's richest man Elon Musk by verbally attacking Lewis Hamilton.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20080002/lewis-hamilton-jeremy-clarkson-united-states-2026-planetf1-120x120.jpg",
-   "date": "2026-12-20T08:05:27.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/",
-   "title": "Why Ferrari really fired another senior F1 figure, and where Lewis Hamilton fits in",
-   "link": "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/",
-   "summary": "Ferrari has seen two senior departures from the team in the last week, with team principal Fred Vasseur followed out of the Maranello exit door by head of track engineering Matteo Togninalli.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ff7bcb3619988189d6366e0d5504546eeaecf987.jpg",
-   "date": "2026-12-20T07:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
-   "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
-   "summary": "Esteban Ocon got a rough deal when he lost his F1 seat eight years ago, but made a comeback. This time around looks rather different.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-11-20-07-17-3-2299657564-857.jpg",
-   "date": "2026-12-20T07:16:33.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094450/max-verstappen-f1-abu-dhabi-gp-2021-lewis-hamilton-overtake/",
-   "title": "Verstappen reveals secret behind momentous Lewis Hamilton overtake at Abu Dhabi 2021",
-   "link": "https://www.gpfans.com/en/f1-news/1094450/max-verstappen-f1-abu-dhabi-gp-2021-lewis-hamilton-overtake/",
-   "summary": "It was the move which decided the most epic title race in F1 history, and now Max Verstappen has revealed the secret behind his momentous overtake on Lewis Hamilton at Abu Dhabi in 2021.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c3b8a6dc484bf7ee60013e9918c0cab07dfefe24.jpg",
-   "date": "2026-12-20T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
