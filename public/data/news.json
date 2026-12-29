@@ -1,14 +1,25 @@
 {
- "updated": "2026-12-29T12:48:00.965Z",
+ "updated": "2026-12-29T13:18:35.859Z",
  "failed": [
   "The Race"
  ],
  "items": [
   {
+   "id": "https://www.gpfans.com/en/f1-news/1094698/ferrari-f1-fans-want-christian-horner-social-media-message/",
+   "title": "Ferrari fans want Christian Horner as Tifosi send emphatic message to Maranello",
+   "link": "https://www.gpfans.com/en/f1-news/1094698/ferrari-f1-fans-want-christian-horner-social-media-message/",
+   "summary": "Ferrari have been left in no doubt about who their fans want as new team principal, it's Christian Horner.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3e0178d395b6c9a2a6963a2bc45a257c48e4c5ac.jpg",
+   "date": "2026-12-29T12:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
    "id": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Sepang denies talks over hosting F1’s 2027 season opener",
    "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from European outlets in recent days had…",
+   "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from a number of European recently had…",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
    "date": "2026-12-29T12:39:40.000Z",
    "source": "Motorsport.com",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T12:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
-   "title": "Honda sets sights on Red Bull amid F1 2027 engine breakthrough",
-   "link": "https://www.planetf1.com/news/honda-f1-2027-engine-upgrade-targets",
-   "summary": "Honda made very positive observations regarding its Bahrain F1 2027 ICE, and its upgrade roadmap is eye-opening.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/27160638/aston-martin-fernando-alonso-2026-united-states-grand-prix-120x120.jpg",
-   "date": "2026-12-20T11:55:54.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
