@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-28T22:17:48.006Z",
+ "updated": "2026-12-29T02:47:44.630Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/red-bull-pierre-wache-ben-hodgkinson-new-contracts",
+   "title": "Red Bull secure futures of two key figures with major new deals",
+   "link": "https://www.planetf1.com/news/red-bull-pierre-wache-ben-hodgkinson-new-contracts",
+   "summary": "Red Bull has moved to secure the futures of two key technical figures, with Pierre Waché and Ben Hodgkinson both agreeing long-term contract extensions...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/29022827/red-bull-ben-hodgkinson-laurent-mekies-pierre-wache-2026-120x120.jpg",
+   "date": "2026-12-29T02:32:04.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
    "title": "Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-19T16:48:02.568Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094452/red-bull-sign-kasper-schormans/",
-   "title": "Red Bull sign Dutch wonderkid in search of next Max Verstappen",
-   "link": "https://www.gpfans.com/en/f1-news/1094452/red-bull-sign-kasper-schormans/",
-   "summary": "Red Bull have placed a big bet on Dutch teenager Kasper Schormans as they search for the next Max Verstappen.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d89f5c92aa5151e2d31572d8b9e150122bf26b95.png",
-   "date": "2026-12-19T16:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
