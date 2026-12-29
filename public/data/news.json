@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-29T17:19:45.151Z",
+ "updated": "2026-12-29T17:47:48.495Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/",
+   "title": "F1 team principals rank every driver in 2026 with some notable surprises",
+   "link": "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/",
+   "summary": "Just as they do after every F1 season, the sport’s team bosses have cast their votes on the best drivers on the grid, and this year, there are some surprise inclusions in the top 10.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d950747e75b980c0f488828e3003459e39fe785a.png",
+   "date": "2026-12-29T17:47:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+   "link": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive. With a regulatory change of such magnitude…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg",
+   "date": "2026-12-29T17:31:43.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/29/f1-influencers-crap-engine-regulations/",
+   "title": "Ex-F1 driver weighs in on rising popularity and ‘crap’ engine regulations",
+   "link": "https://www.motorsportweek.com/2026/12/29/f1-influencers-crap-engine-regulations/",
+   "summary": "As this former Formula 1 driver points out, the sport is very different to how it was back in his day.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-influencers-300x169.webp",
+   "date": "2026-12-29T17:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/",
    "title": "Christian Horner faces ‘serious’ F1 rival for Ferrari job – reports",
@@ -5470,39 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
-   "link": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "With Ferrari searching for a permanent leader after Fred Vasseur’s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian dream target. Former Haas boss Guenther Steiner…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
-   "date": "2026-12-20T15:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
-   "link": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "McLaren Formula 1 driver Oscar Piastri has tempered expectations for 2027 after finishing a difficult 2026 season with three consecutive podiums. The Australian driver claimed next year's McLaren is unlikely to fix the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg",
-   "date": "2026-12-20T14:30:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/20/george-russell-targeting-reset-after-2026-f1-title-woes/",
-   "title": "George Russell targeting ‘reset’ after 2026 F1 title woes",
-   "link": "https://www.motorsportweek.com/2026/12/20/george-russell-targeting-reset-after-2026-f1-title-woes/",
-   "summary": "George Russell has revealed he plans to “reset” following a disastrous failed title bid that saw him lose the Formula 1 championship to teammate Kimi Antonelli. Russell started 2026 in dominant style, taking a…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/George-Russell-Abu-Dhabi-300x169.webp",
-   "date": "2026-12-20T14:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
   }
  ]
 }
