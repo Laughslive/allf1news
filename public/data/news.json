@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T17:47:48.495Z",
+ "updated": "2026-12-29T18:17:47.526Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/red-bull-christian-horner-announcement-threat",
+   "title": "Double Red Bull announcement, serious Ferrari candidate, Verstappen lands new Russell dig – roundup",
+   "link": "https://www.planetf1.com/news/red-bull-christian-horner-announcement-threat",
+   "summary": "Tuesday's fast-paced F1 news wrap is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/29102058/christian-horner-red-bull-f1-2026-miami-grand-prix-2025-press-conference-120x120.jpg",
+   "date": "2026-12-29T18:07:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/",
    "title": "F1 team principals rank every driver in 2026 with some notable surprises",
@@ -5492,17 +5503,6 @@
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=-lhC55rjgf8",
-   "title": "EVERY Sprint Highlight Of The 2026 Season",
-   "link": "https://www.youtube.com/watch?v=-lhC55rjgf8",
-   "summary": "We've been treated to some extremely exciting racing across six Sprints in 2026... relive the key moments from every single one now! 00:00 - China 08:02 - Miami 15:03 - Canada 22:53 - Great Britain 30:55 - Netherlands…",
-   "image": "https://i2.ytimg.com/vi/-lhC55rjgf8/hqdefault.jpg",
-   "date": "2026-12-20T15:00:29.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
