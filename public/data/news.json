@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T14:17:46.836Z",
+ "updated": "2026-12-29T14:47:47.338Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/580703-espresso-yourself-hamilton-pairs-nyc-coffee-run-with-ferrari-amalfi.html",
+   "title": "Espresso yourself: Hamilton pairs NYC coffee run with Ferrari Amalfi",
+   "link": "https://f1i.com/images/580703-espresso-yourself-hamilton-pairs-nyc-coffee-run-with-ferrari-amalfi.html",
+   "summary": "Most people grab a morning coffee and hope they don't spill it on their sweatpants. Lewis Hamilton grabs...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SnapInsta-Ai_4058370699156070292.jpg",
+   "date": "2026-12-29T14:43:25.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
@@ -24,6 +35,17 @@
    "date": "2026-12-29T13:35:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580696-mick-schumacher-has-zero-regrets-about-switching-to-indycar.html",
+   "title": "Mick Schumacher has zero regrets about switching to IndyCar",
+   "link": "https://f1i.com/news/580696-mick-schumacher-has-zero-regrets-about-switching-to-indycar.html",
+   "summary": "Mick Schumacher has stopped waiting for a second call from Formula 1 – and by the sound of...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/mick-schumacher-indycar-2-scaled.jpg",
+   "date": "2026-12-29T13:26:38.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-20T13:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094460/george-russell-ridiculed-max-verstappen-f1-feud-nelson-piquet-junior/",
-   "title": "George Russell brutally ridiculed over Max Verstappen F1 feud: 'Sits at home crying'",
-   "link": "https://www.gpfans.com/en/f1-news/1094460/george-russell-ridiculed-max-verstappen-f1-feud-nelson-piquet-junior/",
-   "summary": "George Russell has been ridiculed over his F1 feud with four-time world champion Max Verstappen.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/94e6dca887aaf11b0e7d556565c0f2184119f684.jpg",
-   "date": "2026-12-20T12:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/580471-a-nations-new-hero-antonelli-turns-imola-into-kimola-for-a-day.html",
-   "title": "A nation’s new hero: Antonelli turns Imola into ‘Kimola’ for a day",
-   "link": "https://f1i.com/images/580471-a-nations-new-hero-antonelli-turns-imola-into-kimola-for-a-day.html",
-   "summary": "Seventy-three years is a lifetime to wait for a hero, yet on a misty December Saturday in Emilia-Romagna,...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-Kimola-1.jpg",
-   "date": "2026-12-20T12:45:42.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
