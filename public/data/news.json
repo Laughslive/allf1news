@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T18:17:47.526Z",
+ "updated": "2026-12-29T18:47:54.181Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/",
+   "title": "Max Verstappen reveals what he told partner Kelly Piquet during darkest F1 moment",
+   "link": "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/",
+   "summary": "Red Bull star Max Verstappen has revealed that he told his partner Kelly Piquet that 2026 might be his final F1 season after experiencing big frustration with the sport's controversial new regulations.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/144923a75de51e0cc7bd229de4266e0d9b27a10d.jpg",
+   "date": "2026-12-29T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/red-bull-christian-horner-announcement-threat",
    "title": "Double Red Bull announcement, serious Ferrari candidate, Verstappen lands new Russell dig – roundup",
@@ -24,6 +35,17 @@
    "date": "2026-12-29T17:47:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+   "title": "Ferrari hold talks with Horner and other candidates",
+   "link": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+   "summary": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-christian-horner_7443817.jpg?20261229182037",
+   "date": "2026-12-29T17:42:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-20T16:00:04.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
-   "title": "Honda reveals aims to catch Red Bull Powertrains in 2027",
-   "link": "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
-   "summary": "Honda has revealed its bold aim to catch Red Bull Powertrains in 2027 despite a dire season F1 with Aston Martin in 2026.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/09/Honda-F1-1-300x169.webp",
-   "date": "2026-12-20T15:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580476-ferrari-eyeing-dual-leader-overhaul-with-both-rivola-and-coletta.html",
-   "title": "Ferrari eyeing dual-leader overhaul with both Rivola and Coletta",
-   "link": "https://f1i.com/news/580476-ferrari-eyeing-dual-leader-overhaul-with-both-rivola-and-coletta.html",
-   "summary": "Following Fred Vasseur’s shock resignation as Ferrari’s team principal last Monday, Maranello has been scrambling to chart a... The post Ferrari eyeing dual-leader overhaul with both Rivola and Coletta appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_956126_1200px.jpg",
-   "date": "2026-12-20T15:09:51.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
