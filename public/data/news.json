@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T20:47:57.886Z",
+ "updated": "2026-12-29T21:47:49.264Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094732/max-verstappen-f1-effect-daytona-24-hours-historic-interest/",
+   "title": "Max Verstappen effect sparks historic surge in iconic Daytona race",
+   "link": "https://www.gpfans.com/en/f1-news/1094732/max-verstappen-f1-effect-daytona-24-hours-historic-interest/",
+   "summary": "Max Verstappen's decision to participate in the Rolex 24 at Daytona in January has sparked historic levels of interest in the big race Stateside.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d682b1f7c184dd1145e55527df54bdfa31396e1b.jpg",
+   "date": "2026-12-29T21:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
    "title": "F1 could face major 2027 calendar change before season has even started",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T16:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580481-massa-gets-date-in-supreme-court-for-crashgate-showdown.html",
-   "title": "Massa gets date in Supreme Court for Crashgate showdown",
-   "link": "https://f1i.com/news/580481-massa-gets-date-in-supreme-court-for-crashgate-showdown.html",
-   "summary": "Nearly two decades after a single night under the Singapore floodlights threw the 2008 Formula 1 title race...",
-   "image": "https://f1i.com/wp-content/uploads/2016/09/XPB_273749_1200px.jpg",
-   "date": "2026-12-20T16:37:22.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
