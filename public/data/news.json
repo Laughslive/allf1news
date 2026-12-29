@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T02:47:44.630Z",
+ "updated": "2026-12-29T06:17:48.017Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-george-russell-dig-title-fight-question",
+   "title": "Max Verstappen lands fresh George Russell dig after title fight question",
+   "link": "https://www.planetf1.com/news/max-verstappen-george-russell-dig-title-fight-question",
+   "summary": "Max Verstappen was asked about a title battle with Kimi Antonelli, and made an indirect jab.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/22065351/max-verstappen-v-george-russell-1-120x120.jpg",
+   "date": "2026-12-29T06:02:26.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/red-bull-pierre-wache-ben-hodgkinson-new-contracts",
    "title": "Red Bull secure futures of two key figures with major new deals",
@@ -5492,17 +5503,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
-   "title": "Check out the best photos from Antonelli’s Imola homecoming",
-   "link": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
-   "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mercedes/GettyImages-2309905315.webp",
-   "date": "2026-12-19T16:48:02.568Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
   }
  ]
 }
