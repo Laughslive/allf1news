@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-29T14:47:47.338Z",
+ "updated": "2026-12-29T15:17:48.891Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-driver-contract-statuses",
+   "title": "F1 driver contracts: What is the contract status of every driver on the F1 2027 grid?",
+   "link": "https://www.planetf1.com/news/f1-2027-driver-contract-statuses",
+   "summary": "F1 driver contracts are always a big talking point every year. Here is how the 2027 grid currently looks.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/29145234/lando-norris-lewis-hamilton-fernando-alonso-malaysia-planetf1-120x120.jpg",
+   "date": "2026-12-29T15:06:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=pzDQfewsGlo",
+   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
+   "link": "https://www.youtube.com/watch?v=pzDQfewsGlo",
+   "summary": "In the latest episode of Aramco’s F1 Car vs Road Car, Sam Collins takes a closer look at manufacturing processes. Find out more about key manufacturing differences between road cars and the bespoke nature of a Formula 1…",
+   "image": "https://i1.ytimg.com/vi/pzDQfewsGlo/hqdefault.jpg",
+   "date": "2026-12-29T15:00:13.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094724/f1-tv-legend-christian-danner-rtl-exit-scathing-attack/",
+   "title": "F1 TV legend hits out at broadcaster after shock exit: 'You are no longer needed'",
+   "link": "https://www.gpfans.com/en/f1-news/1094724/f1-tv-legend-christian-danner-rtl-exit-scathing-attack/",
+   "summary": "Former F1 driver turned broadcaster Christian Danner has hit out at German TV station RTL over the manner in which he was axed from its coverage.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/e460cab8116fddf3c926bd2ebc095ff9e28fbc93.jpg",
+   "date": "2026-12-29T14:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/580703-espresso-yourself-hamilton-pairs-nyc-coffee-run-with-ferrari-amalfi.html",
    "title": "Espresso yourself: Hamilton pairs NYC coffee run with Ferrari Amalfi",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-20T13:13:38.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 2027 pre-season testing: All dates, details and key information",
-   "link": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
-   "date": "2026-12-20T13:00:03.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
-   "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started. Sitting beside Max Verstappen one last time on Red Bull Racing’s Talking Bull podcast following their final race together in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
-   "date": "2026-12-20T13:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
-   "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
-   "date": "2026-12-20T13:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
