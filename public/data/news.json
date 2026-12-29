@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T13:47:49.279Z",
+ "updated": "2026-12-29T14:17:46.836Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+   "link": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again. Speaking at the World Sports Summit in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg",
+   "date": "2026-12-29T14:11:46.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T12:45:42.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/",
-   "title": "Former F1 driver warns ‘be careful what you wish for’ as Ferrari driver fallout continues",
-   "link": "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/",
-   "summary": "Former F1 driver David Coulthard has warned Ferrari fans to \"be careful what you wish for\", as the fallout from the team's warring drivers continues. The post Former F1 driver warns ‘be careful what you wish for’ as…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-2026-Abu-Dhabi-Grand-Prix-300x169.webp",
-   "date": "2026-12-20T12:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
