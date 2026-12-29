@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-29T07:17:46.400Z",
+ "updated": "2026-12-29T08:17:47.145Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094687/f1-christian-horner-ferrari-team-principal-everything-possible/",
+   "title": "Christian Horner doing 'everything possible' to become new Ferrari F1 team boss",
+   "link": "https://www.gpfans.com/en/f1-news/1094687/f1-christian-horner-ferrari-team-principal-everything-possible/",
+   "summary": "Christian Horner is reportedly doing everything he can to become Ferrari's new team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-29T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094684/f1-lewis-hamilton-ferrari-sf27-completed-loic-serra-before-break/",
    "title": "Lewis Hamilton boost as new Ferrari F1 car for 2027 is 'already finished'",
@@ -50,10 +60,21 @@
    "type": "news"
   },
   {
+   "id": "https://www.planetf1.com/news/michael-schumacher-accident-what-happened-condition",
+   "title": "Michael Schumacher accident: Separating facts from fiction",
+   "link": "https://www.planetf1.com/news/michael-schumacher-accident-what-happened-condition",
+   "summary": "Here are the known facts about Michael Schumacher's life and recovery from the severe injuries he suffered in a skiing accident.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2025/01/31193825/michael-schumacher-accident-facts-fiction-planetf1-120x120.jpg",
+   "date": "2026-12-29T05:00:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.planetf1.com/news/red-bull-pierre-wache-ben-hodgkinson-new-contracts",
    "title": "Red Bull secure futures of two key figures with major new deals",
    "link": "https://www.planetf1.com/news/red-bull-pierre-wache-ben-hodgkinson-new-contracts",
-   "summary": "Red Bull has moved to secure the futures of two key technical figures, with Pierre Waché and Ben Hodgkinson both agreeing long-term contract extensions...",
+   "summary": "Red Bull has moved to secure the futures of two key figures.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/29022827/red-bull-ben-hodgkinson-laurent-mekies-pierre-wache-2026-120x120.jpg",
    "date": "2026-12-29T02:32:04.000Z",
    "source": "PlanetF1",
@@ -5479,28 +5500,6 @@
    "summary": "Mercedes star Kimi Antonelli rounded out his year with an emotional last F1 outing in front of an adoring home crowd at Imola on Sunday, with reports suggesting as many as 20,000 people were present.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/22f9c954276ab988a370e006b55982761c66a8a1.jpg",
    "date": "2026-12-19T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
-   "title": "Ex-F1 star suggests radical idea for 12th team",
-   "link": "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
-   "summary": "Ralf Schumacher has suggested F1 to field its \"own junior team\" as discussions ramp up for the addition of a 12th Constructor on the grid. The post Ex-F1 star suggests radical idea for 12th team appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2024/08/BelgianGP-Schumacher-300x200.jpg",
-   "date": "2026-12-19T18:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/",
-   "title": "Hamilton and Leclerc warned to 'stop playing mind games' as Ferrari chief demands 'discipline'",
-   "link": "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/",
-   "summary": "F1 stars Lewis Hamilton and Charles Leclerc have been warned by the Italian media that their 'mind games' will not be tolerated under the leadership of Ferrari CEO Benedetto Vigna.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/96d901de7c6d6e891fd39809516def319db7e0f5.jpg",
-   "date": "2026-12-19T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
