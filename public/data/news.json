@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-29T18:47:54.181Z",
+ "updated": "2026-12-29T19:47:51.745Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/",
+   "title": "Ferrari's Christian Horner approach confirmed as BBC reveal stunning financial details",
+   "link": "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/",
+   "summary": "Ferrari's pursuit of Christian Horner to become their new team principal is very very real, and we now have the first sight of the intriguing financial details.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-29T19:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/",
    "title": "Max Verstappen reveals what he told partner Kelly Piquet during darkest F1 moment",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-20T16:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
-   "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans. Reflecting on a decade together during their farewell episode of Red Bull Racing’s Talking Bull podcast, outgoing race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
-   "date": "2026-12-20T16:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
