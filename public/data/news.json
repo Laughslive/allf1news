@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-30T12:18:00.385Z",
+ "updated": "2026-12-30T12:48:03.022Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team. The gift was confirmed on 27 December when Ferrari F1 team…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L438Y/s6/lewis-hamilton-ferrari-a10885591-b708-2.jpg",
+   "date": "2026-12-30T12:24:08.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/nico-rosberg-toto-wolff-reaction-2016-retirement",
    "title": "Nico Rosberg reveals true Toto Wolff reaction to shock 2016 retirement",
@@ -119,7 +129,7 @@
    "id": "https://racer.com/2026/12/29/the-racer-mailbag-december-30",
    "title": "The RACER Mailbag, December 30",
    "link": "https://racer.com/2026/12/29/the-racer-mailbag-december-30",
-   "summary": "Welcome to the RACER Mailbag. Questions for any of RACER’s writers can be sent to mailbag@racer.com. We love hearing your comments and opinions, but letters that include a question are more likely to be published…",
+   "summary": "The last RACER Mailbag of 2026 is stuffed with questions about declining race chassis variety and writers’ picks for the year’s top stories among other topics.",
    "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1cf241b64c513907/68115b6fc39b0fe676cbf81b/mailbag.jpg?environment=live",
    "date": "2026-12-30T10:00:00.000Z",
    "source": "RACER",
@@ -5492,17 +5502,6 @@
    "date": "2026-12-21T11:56:16.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
-   "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
-   "link": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
-   "summary": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
-   "date": "2026-12-21T11:45:52.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
