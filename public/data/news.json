@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T21:47:44.909Z",
+ "updated": "2026-12-30T22:47:48.444Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
+   "title": "Norris, Bairstow feature on King's New Year's Honours list",
+   "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
+   "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7444271.jpg?20261230100943",
+   "date": "2026-12-30T22:30:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094765/kelly-piquet-holiday-pictures-footage-max-verstappen-daughter-lily/",
    "title": "Kelly Piquet shares adorable holiday footage of Max Verstappen with daughter Lily",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-21T17:00:02.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/max-verstappen-lambiase-f1-abu-dhabi/",
-   "title": "Gianpiero Lambiase reveals ‘lost hope’ that turned to F1 glory for Max Verstappen at Abu Dhabi in 2021",
-   "link": "https://www.motorsportweek.com/2026/12/21/max-verstappen-lambiase-f1-abu-dhabi/",
-   "summary": "Max Verstappen's former race engineer, Gianpiero Lambiase has revealed that he had lost \"all hope\" of a maiden F1 title during the 2021 Abu Dhabi GP. The post Gianpiero Lambiase reveals ‘lost hope’ that turned to F1…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/07/Max-Verstappen-Gianpiero-Lambiase--300x169.webp",
-   "date": "2026-12-21T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
