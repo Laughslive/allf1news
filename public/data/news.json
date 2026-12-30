@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T16:17:45.619Z",
+ "updated": "2026-12-30T16:48:00.596Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/",
+   "title": "Hamilton vs Leclerc comparison thrown into doubt by shock Ferrari power revelation",
+   "link": "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/",
+   "summary": "Lewis Hamilton got the better of Ferrari team-mate and F1 rival Charles Leclerc in the closing rounds of the 2026 season, but a fresh revelation from Italy has suggested it was not a fair fight.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/dd4ab1e253e9a93ccc238394043330aa76cca8b7.jpg",
+   "date": "2026-12-30T16:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
    "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
@@ -74,7 +85,7 @@
    "id": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
    "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
    "link": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
-   "summary": "Alpine's new title sponsor calls customers 'cows' it 'milks'",
+   "summary": "Alpine's new title sponsor calls customers 'cows' that it 'milks'",
    "image": "https://www.racefans.net/wp-content/uploads/2024/06/racefansdotnet-7383845_HiRes.jpg",
    "date": "2026-12-30T14:31:42.000Z",
    "source": "RaceFans",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-21T14:28:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles",
-   "title": "Ferrari told Lewis Hamilton does not deserve number one status over Charles Leclerc",
-   "link": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles",
-   "summary": "Former Ferrari driver Eddie Irvine believes Lewis Hamilton has not done enough to warrant number one status ahead of Charles Leclerc",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460256_hires_0.jpg?width=1200",
-   "date": "2026-12-21T14:25:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
