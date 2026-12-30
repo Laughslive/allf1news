@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-30T07:47:48.172Z",
+ "updated": "2026-12-30T08:17:47.791Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580711-backmarker-blues-perez-on-keeping-motivation-alive-at-cadillac.html",
+   "title": "Backmarker blues: Perez on keeping motivation alive at Cadillac",
+   "link": "https://f1i.com/news/580711-backmarker-blues-perez-on-keeping-motivation-alive-at-cadillac.html",
+   "summary": "It takes a certain kind of psychological wiring to climb into a Formula 1 car knowing that your...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1450673_1200px.jpg",
+   "date": "2026-12-30T08:10:21.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+   "title": "The best sports photos of 2026 and the stories behind them",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+   "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Over the past 12 months we’ve received approximately 6…",
+   "image": "https://i.guim.co.uk/img/media/168a4896c16bd1e57bbd93b9e9676d6ea4e76985/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8aebd0db2475c37b1d82f952e0fc34b9",
+   "date": "2026-12-30T08:00:15.000Z",
+   "source": "The Guardian",
+   "sourceUrl": "https://www.theguardian.com/sport/formulaone",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094727/lewis-hamilton-f1-mercedes-exit-ferrari-signing-peter-windsor/",
+   "title": "'He would have got blown away': Brutal Lewis Hamilton verdict emerges",
+   "link": "https://www.gpfans.com/en/f1-news/1094727/lewis-hamilton-f1-mercedes-exit-ferrari-signing-peter-windsor/",
+   "summary": "We are now two seasons into the Lewis Hamilton project at Ferrari, and even now leading F1 pundits are still offering opinions on who won and who lost in the sport's deal of the century.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/9070a4ed7fa00f24dcf3e6d48bea4649bfbc0809.png",
+   "date": "2026-12-30T07:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-christian-horner-team-radio-upset",
    "title": "Revealed: The Max Verstappen team radio outburst that ‘upset’ GianPiero Lambiase",
@@ -5469,39 +5502,6 @@
    "date": "2026-12-20T23:55:12.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
-   "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
-   "link": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
-   "summary": "Former F1 driver and Sky Sports pundit Karun Chandhok has praised Racing Bulls chief Alan Permane for battling hard to keep Liam Lawson.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b03e858829f88fccf66c81cbc6802f470d09359c.jpg",
-   "date": "2026-12-20T21:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
-   "title": "F1 named its best-dressed drivers of 2026 - Lewis Hamilton and Max Verstappen made the list",
-   "link": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
-   "summary": "The 2026 F1 season might be over, but as we head into the festive period, the stars of the sport continue to occupy our timelines.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0eac9c975cf443a17ad6fd34af9a9f4591128df1.jpg",
-   "date": "2026-12-20T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
-   "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
-   "link": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
-   "summary": "\"It's not surprising that it's been a more challenging season.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20101543/oscar-piastri-mclaren-bogey-tracks-120x120.jpg",
-   "date": "2026-12-20T20:01:07.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
