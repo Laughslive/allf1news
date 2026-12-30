@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T10:17:46.369Z",
+ "updated": "2026-12-30T10:47:46.316Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/30/fia-president-outlines-desired-future-landscape-for-f1/",
+   "title": "FIA president outlines desired future landscape for F1",
+   "link": "https://www.motorsportweek.com/2026/12/30/fia-president-outlines-desired-future-landscape-for-f1/",
+   "summary": "Having spearheaded a shift towards a return to V8 engines, it appears a vibe of yesteryear is also on the Formula 1 agenda!",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/MonacoGP-MBS.jpg-300x200.webp",
+   "date": "2026-12-30T10:45:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2026-driver-poll-max-verstappen",
+   "title": "F1 2026 drivers choose best of the season in anonymous poll",
+   "link": "https://www.planetf1.com/news/f1-2026-driver-poll-max-verstappen",
+   "summary": "The F1 2026 drivers have voted amongst themselves for the best on the grid in the season just gone.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30095615/antonelli-verstappen-russell-las-vegas-gp-qualifying-planetf1-120x120.jpg",
+   "date": "2026-12-30T10:21:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
    "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T09:56:39.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
-   "title": "Max Verstappen’s former race engineer had ‘given up all hope’ at 2021 Abu Dhabi GP",
-   "link": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
-   "summary": "Gianpiero Lambiase has admitted he had given up hope of Max Verstappen securing his maiden F1 world championship for much of the 2021 Abu Dhabi Grand Prix",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1126276_hires.jpg?width=1200",
-   "date": "2026-12-21T09:30:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
-   "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-21T09:24:52.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
