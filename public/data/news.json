@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-30T14:17:44.238Z",
+ "updated": "2026-12-30T14:47:44.699Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+   "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
+   "link": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+   "summary": "Alpine's new title sponsor calls customers 'cows' it 'milks'",
+   "image": "https://www.racefans.net/wp-content/uploads/2024/06/racefansdotnet-7383845_HiRes.jpg",
+   "date": "2026-12-30T14:31:42.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094756/f1-las-vegas-gp-2023-class-action-lawsuit-payout-fans/",
+   "title": "F1 fans finally get payout three years after Las Vegas GP disaster",
+   "link": "https://www.gpfans.com/en/f1-news/1094756/f1-las-vegas-gp-2023-class-action-lawsuit-payout-fans/",
+   "summary": "F1 fans who missed two practice sessions during the 2023 Las Vegas F1 Grand Prix have finally received compensation.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d8a4b66d25905be720cf41da008276a1ca8ebf58.jpg",
+   "date": "2026-12-30T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/30/ferrari-academy-drivers-leave-f1-team/",
    "title": "Ferrari confirms driver exits ahead of respective new F1 roles",
@@ -328,7 +349,7 @@
    "id": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
    "title": "The best sports photos of 2026 and the stories behind them",
    "link": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
-   "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Over the past 12 months we’ve received approximately 6…",
+   "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Tom Jenkins’s best sport photographs of 2026 Over the…",
    "image": "https://i.guim.co.uk/img/media/168a4896c16bd1e57bbd93b9e9676d6ea4e76985/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8aebd0db2475c37b1d82f952e0fc34b9",
    "date": "2026-12-30T08:00:15.000Z",
    "source": "The Guardian",
@@ -5481,28 +5502,6 @@
    "date": "2026-12-21T13:40:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Cowell leaves Aston Martin as former Honda engineer joins",
-   "link": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
-   "date": "2026-12-21T13:38:29.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
-   "link": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
-   "date": "2026-12-21T13:33:23.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
