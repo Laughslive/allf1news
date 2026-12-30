@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T16:48:00.596Z",
+ "updated": "2026-12-30T17:19:13.659Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time. The Anglo-Italian team may not have scaled the dizzy heights of Isack…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
+   "date": "2026-12-30T17:00:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/30/christian-horner-f1-mark-webber-ego/",
+   "title": "Christian Horner recalls F1 title showdown with brutal Mark Webber ‘ego’ jibe",
+   "link": "https://www.motorsportweek.com/2026/12/30/christian-horner-f1-mark-webber-ego/",
+   "summary": "Mark Webber and Sebastian Vettel had a fairly terse time as Red Bull teammates. Christian Horner has given his own take on it. The post Christian Horner recalls F1 title showdown with brutal Mark Webber ‘ego’ jibe…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-Webber-300x169.webp",
+   "date": "2026-12-30T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/",
    "title": "Hamilton vs Leclerc comparison thrown into doubt by shock Ferrari power revelation",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T15:08:39.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/aston-martin-new-face-f1/",
-   "title": "Aston Martin adds new face in quest for F1 resurgence",
-   "link": "https://www.motorsportweek.com/2026/12/21/aston-martin-new-face-f1/",
-   "summary": "Aston Martin heralded its \"final piece of the jigsaw\" with the arrival of Jonathan Wheatley. Now, they are adding more.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Aston-Martin-David-George-300x169.webp",
-   "date": "2026-12-21T15:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094515/f1-kimi-antonelli-giogia-meloni-meeting-pope-leo-fan-controversy-toto-wolff/",
-   "title": "Kimi Antonelli's Giorgia Meloni meeting confirmed after political controversy",
-   "link": "https://www.gpfans.com/en/f1-news/1094515/f1-kimi-antonelli-giogia-meloni-meeting-pope-leo-fan-controversy-toto-wolff/",
-   "summary": "Kimi Antonelli has a meeting confirmed with Italian prime minister Giorgia Meloni just days after the new F1 world champion caused controversy online.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/22f9c954276ab988a370e006b55982761c66a8a1.jpg",
-   "date": "2026-12-21T14:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
