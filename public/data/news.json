@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T18:17:48.205Z",
+ "updated": "2026-12-30T18:47:44.849Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/",
+   "title": "Liam Lawson's Red Bull revenge: Kiwi star now ranked among F1's elite drivers",
+   "link": "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/",
+   "summary": "When it comes to F1 comeback stories, Liam Lawson in 2026 really should be a best seller.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/17ea3bc115cd0a41cc648dbdbea665b6b4c860a4.jpg",
+   "date": "2026-12-30T18:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/",
    "title": "Lando Norris-backed team confirms line-up to complete 2027 F2 grid",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-21T16:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
-   "title": "Guenther Steiner claims Fred Vasseur ‘regrets’ signing Lewis Hamilton for Ferrari",
-   "link": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
-   "summary": "Guenther Steiner believes Fred Vasseur had envisaged replicating the successful relationship between Michael Schumacher and Jean Todt when he brought Lewis Hamilton to Ferrari",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1418642_hires.jpg?width=1200",
-   "date": "2026-12-21T15:40:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
