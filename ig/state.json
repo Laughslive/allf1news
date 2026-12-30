@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
   "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -241,7 +242,7 @@
  "rotation": {
   "ferrari": 13,
   "mclaren": 6,
-  "generic": 14,
+  "generic": 15,
   "redbull": 9,
   "mercedes": 5,
   "cadillac": 4,
@@ -250,8 +251,17 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261229-1547",
+ "last_post": "20261229-1953",
  "posted_words": [
+  [
+   "christmas",
+   "drivers",
+   "during",
+   "how",
+   "shutdown",
+   "spent",
+   "winter"
+  ],
   [
    "2027",
    "before",
@@ -874,5 +884,5 @@
    "third"
   ]
  ],
- "last_post_time": "2026-12-29T20:48:06+00:00"
+ "last_post_time": "2026-12-30T00:53:23+00:00"
 }
