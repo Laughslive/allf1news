@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-30T12:48:03.022Z",
+ "updated": "2026-12-30T13:18:39.938Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
+   "link": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto. The Argentine ultimately…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
+   "date": "2026-12-30T13:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094742/aston-martin-dump-honda-former-f1-chief-warns-split-yasuyuki-asaki/",
+   "title": "Former boss warns Aston Martin could DUMP Honda in sensational split: 'If they don't get results in 2027'",
+   "link": "https://www.gpfans.com/en/f1-news/1094742/aston-martin-dump-honda-former-f1-chief-warns-split-yasuyuki-asaki/",
+   "summary": "A former Honda F1 power unit boss has claimed that Aston Martin could walk away from their partnership with the Japanese manufacturer after 2027 if their performance does not improve, warning that such a move could…",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/17e677d78b06fb3abba908f4b5061972e6fa49bd.png",
+   "date": "2026-12-30T12:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
@@ -5480,28 +5503,6 @@
    "date": "2026-12-21T12:28:08.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/images/580496-colapinto-lives-the-dream-alongside-messi-at-la-bombonera.html",
-   "title": "Colapinto lives the dream alongside Messi at La Bombonera",
-   "link": "https://f1i.com/images/580496-colapinto-lives-the-dream-alongside-messi-at-la-bombonera.html",
-   "summary": "From flat-out corners to sacred turf, Franco Colapinto lived out every Argentine kid’s wildest fantasy on Sunday night...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/POTD-colapinto-messi-2.jpg",
-   "date": "2026-12-21T12:15:28.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580491-verstappen-gets-the-ultimate-gift-for-his-daytona-24-debut.html",
-   "title": "Verstappen gets the ultimate gift for his Daytona 24 debut",
-   "link": "https://f1i.com/news/580491-verstappen-gets-the-ultimate-gift-for-his-daytona-24-debut.html",
-   "summary": "If everything goes to script under the Florida sun next month, the Rolex 24 at Daytona is going...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612011022-scaled.jpg",
-   "date": "2026-12-21T11:56:16.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
