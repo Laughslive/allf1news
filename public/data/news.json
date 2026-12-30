@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T09:47:46.352Z",
+ "updated": "2026-12-30T10:17:46.369Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
+   "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
+   "link": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
+   "summary": "Arvid Lindblad has reflected on the challenges of his maiden F1 season and identified the areas he needs to improve heading into his second year",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460075_hires.jpg?width=1200",
+   "date": "2026-12-30T10:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094709/max-verstappen-f1-red-bull-disaster-cost-world-championship-title/",
+   "title": "Max Verstappen reveals Red Bull 'disaster' that cost him F1 title",
+   "link": "https://www.gpfans.com/en/f1-news/1094709/max-verstappen-f1-red-bull-disaster-cost-world-championship-title/",
+   "summary": "Four-time F1 world champion Max Verstappen has suggested that Red Bull's 'disaster' start to the 2026 campaign cost him a shot at the world title.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8fc2423c5d70ba6f7bdf40acb627e5f2da2860f1.jpg",
+   "date": "2026-12-30T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fia-president-lewis-hamilton-max-verstappen",
    "title": "FIA president teases F1 salary limit that could affect Lewis Hamilton and Max Verstappen",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T09:24:52.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
-   "link": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
-   "date": "2026-12-21T09:24:17.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580485-irvine-on-why-magnificent-verstappen-stands-alone-in-f1.html",
-   "title": "Irvine on why ‘magnificent’ Verstappen stands alone in F1",
-   "link": "https://f1i.com/news/580485-irvine-on-why-magnificent-verstappen-stands-alone-in-f1.html",
-   "summary": "For former Grand Prix driver Eddie Irvine, the 2026 Formula 1 standings – which officially crowned Mercedes prodigy...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1450472_1200px.jpg",
-   "date": "2026-12-21T09:21:08.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
