@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-29T23:39:41.855Z",
+ "updated": "2026-12-30T06:17:46.621Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-f1-2027-season-evolution",
+   "title": "Lewis Hamilton submits Ferrari SF-27 request ahead of F1 2027 season",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-f1-2027-season-evolution",
+   "summary": "Lewis Hamilton says there is 'no small amount' for Ferrari to gain on its rivals.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/29104633/lewis-hamilton-ferrari-close-up-sepang-planetf1-120x120.jpg",
+   "date": "2026-12-30T06:14:20.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
@@ -5491,17 +5503,6 @@
    "date": "2026-12-20T17:43:14.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
-   "title": "Liam Lawson save in spotlight as Racing Bulls boss wins Sky F1 award",
-   "link": "https://www.planetf1.com/news/liam-lawson-support-alan-permane-sky-f1-award",
-   "summary": "Alan Permane was credited for playing a crucial role in keeping Liam Lawson on the grid.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/15144835/liam-lawson-racing-bulls-brazil-2026-planetf1-1-120x120.jpg",
-   "date": "2026-12-20T17:35:53.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
