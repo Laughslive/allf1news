@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T08:17:47.791Z",
+ "updated": "2026-12-30T08:47:51.854Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094728/renault-buy-alpine-f1-stake-otro-capital-christian-horner-intrigue/",
+   "title": "Renault's plan to buy back Alpine F1 stake sparks fresh Christian Horner intrigue",
+   "link": "https://www.gpfans.com/en/f1-news/1094728/renault-buy-alpine-f1-stake-otro-capital-christian-horner-intrigue/",
+   "summary": "Christian Horner's hopes of buying his way back into F1 via Alpine looked to have been dashed earlier this month, but now there has been a fresh twist in the Enstone-based outfit's ownership saga.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/2efd2dee2c0170150a16f3c255c31debeb8c7d3c.jpg",
+   "date": "2026-12-30T08:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/ferrari-oliver-bearman-rafael-camara-haas-shootout",
+   "title": "Ferrari ‘shootout’ theory under scrutiny as Haas makes position clear",
+   "link": "https://www.planetf1.com/news/ferrari-oliver-bearman-rafael-camara-haas-shootout",
+   "summary": "Haas will be fielding two Ferrari junior drivers in the F1 2027 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30081640/oliver-bearman-rafael-camara-haas-f1-2026-season-120x120.jpg",
+   "date": "2026-12-30T08:20:43.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580711-backmarker-blues-perez-on-keeping-motivation-alive-at-cadillac.html",
    "title": "Backmarker blues: Perez on keeping motivation alive at Cadillac",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T07:14:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
-   "title": "Who are pundits' F1 driver and team boss of the year?",
-   "link": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
-   "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-drivers-group_7436220.jpg?20261217234727",
-   "date": "2026-12-21T06:00:00.000Z",
-   "source": "Sky Sports",
-   "sourceUrl": "https://www.skysports.com/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
-   "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly matched in their second…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
-   "date": "2026-12-20T23:55:12.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
