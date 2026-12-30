@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T11:17:49.874Z",
+ "updated": "2026-12-30T11:47:47.109Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094735/f1-highest-paid-drivers-2026-forbes-hamilton-verstappen-antonelli/",
+   "title": "F1's highest-paid drivers of 2026 - The rich list for Verstappen, Hamilton and more",
+   "link": "https://www.gpfans.com/en/f1-news/1094735/f1-highest-paid-drivers-2026-forbes-hamilton-verstappen-antonelli/",
+   "summary": "Forbes has released its annual, eagerly-awaited list for the highest paid F1 drivers of 2026 and it makes for eye-watering reading.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f2be83ed02a157f526d958e4047eac59360e0bfb.jpg",
+   "date": "2026-12-30T11:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father. Photos posted on Instagram show the Monegasque with a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s6/charles-leclerc-ferrari-a10885568-b708-2.jpg",
+   "date": "2026-12-30T11:18:08.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580724-f1-veteran-praises-liberty-medias-boom-but-slams-crap-engines.html",
    "title": "F1 veteran praises Liberty Media’s boom – but slams ‘crap’ engines",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T10:47:58.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/max-verstappen-daytona-honour/",
-   "title": "Max Verstappen set to receive special honour during maiden Daytona 24 bow",
-   "link": "https://www.motorsportweek.com/2026/12/21/max-verstappen-daytona-honour/",
-   "summary": "According to one of his Daytona 24 Hour teammates, it will be \"the Max Verstappen show\"!",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Daytona-1-300x169.webp",
-   "date": "2026-12-21T10:46:24.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
-   "title": "Former F1 driver could face prison sentence over alleged luxury car fraud",
-   "link": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
-   "summary": "Adrian Sutil has gone on trial in Germany over fraud and embezzlement charges, with prosecutors alleging financial losses of at least €48 million in connection with his luxury car business",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_725385_hires.jpg?width=1200",
-   "date": "2026-12-21T10:25:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
