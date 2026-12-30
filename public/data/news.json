@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T09:17:46.556Z",
+ "updated": "2026-12-30T09:47:46.352Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/fia-president-lewis-hamilton-max-verstappen",
+   "title": "FIA president teases F1 salary limit that could affect Lewis Hamilton and Max Verstappen",
+   "link": "https://www.planetf1.com/news/fia-president-lewis-hamilton-max-verstappen",
+   "summary": "Max Verstappen, who topped the F1 2026 rich list, could be most affected if it becomes reality.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30091615/fia-mohammed-ben-sulayem-max-verstappen-red-bull-f1-2026-season-120x120.jpg",
+   "date": "2026-12-30T09:43:05.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580715-f1-team-bosses-deliver-their-verdict-on-top-10-best-drivers-of-2026.html",
+   "title": "F1 team bosses deliver their verdict on top 10 best drivers of 2026",
+   "link": "https://f1i.com/news/580715-f1-team-bosses-deliver-their-verdict-on-top-10-best-drivers-of-2026.html",
+   "summary": "Max Verstappen may have missed out on a fifth Formula 1 world championship in 2026, but there is...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1224509_1200px.jpg",
+   "date": "2026-12-30T09:37:55.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T09:21:08.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/isack-hadjar-red-bull-doubts-max-verstappen-promotion",
-   "title": "‘I’m not stupid’ – Isack Hadjar makes honest Red Bull promotion admission",
-   "link": "https://www.planetf1.com/news/isack-hadjar-red-bull-doubts-max-verstappen-promotion",
-   "summary": "Isack Hadjar has been characteristically honest about his thoughts upon stepping up to Red Bull.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/18155145/isack-hadjar-max-verstappen-foreground-red-bull-planetf1-120x120.jpg",
-   "date": "2026-12-21T08:59:07.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/",
-   "title": "Felipe Massa's £64m F1 legal battle over Lewis Hamilton title heads back to court",
-   "link": "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/",
-   "summary": "Felipe Massa's ongoing F1 legal battle regarding the 2008 world championship title is set to continue in 2027, with the next hearing in the UK Supreme Court confirmed.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/dfb8954c34d53a4f377be2247cc199c83339eed1.jpg",
-   "date": "2026-12-21T08:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
