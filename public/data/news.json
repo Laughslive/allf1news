@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-30T06:17:46.621Z",
+ "updated": "2026-12-30T06:29:44.523Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
+   "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
+   "summary": "The financial terms of Christian Horner joining Ferrari have been revealed in a blockbusting new report.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-30T06:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-f1-2027-season-evolution",
    "title": "Lewis Hamilton submits Ferrari SF-27 request ahead of F1 2027 season",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-20T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/20/fred-vasseur-ferrari-f1-unncecessary/",
-   "title": "Fred Vasseur rues ‘unnecessary’ F1 upgrade in final Ferrari duty",
-   "link": "https://www.motorsportweek.com/2026/12/20/fred-vasseur-ferrari-f1-unncecessary/",
-   "summary": "Before heading out of the exit door, Fred Vasseur expressed regret at what Ferrari produced that could hinder its 2027 season. Former Ferrari Team Principal Fred Vasseur rued what he described as a “not necessary”…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ferrari-26-300x169.webp",
-   "date": "2026-12-20T17:43:14.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
