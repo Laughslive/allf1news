@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-30T07:18:02.457Z",
+ "updated": "2026-12-30T07:47:48.172Z",
  "failed": [
-  "The Race",
-  "RaceFans",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-christian-horner-team-radio-upset",
+   "title": "Revealed: The Max Verstappen team radio outburst that ‘upset’ GianPiero Lambiase",
+   "link": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-christian-horner-team-radio-upset",
+   "summary": "\"GP had disappeared and was unimpressed by the treatment he'd received.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/03144403/gianpiero-lambiase-max-verstappen-red-bull-f1-2026-italian-grand-prix-120x120.jpg",
+   "date": "2026-12-30T07:40:09.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
+   "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions | Formula 1",
+   "link": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
+   "summary": "How accurately did our readers predict the 2026 season before it started? Here's what you got right and wrong about this year.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-21-14-54-19-2-2306273805.jpg",
+   "date": "2026-12-30T07:15:07.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/george-russell-mercedes-2027-warning-torrid-season",
    "title": "Red Bull catches George Russell’s eye as Mercedes receives F1 2027 warning",
@@ -5482,28 +5502,6 @@
    "date": "2026-12-20T20:01:07.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
-   "title": "Ferrari were stunned by Vasseur bombshell - now the clock is ticking",
-   "link": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
-   "summary": "Fred Vasseur's resignation leaves Ferrari facing another crisis ahead of the 2027 F1 season, according to reports from Italy.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6c85ecb13b02d40aea8c8b9e2130167a1c8ca9da.jpg",
-   "date": "2026-12-20T19:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/",
-   "title": "Ferrari facing major rejection as team principal target wants 'no involvement in F1'",
-   "link": "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/",
-   "summary": "Ferrari look set to miss out on one of their major targets to replace Fred Vasseur as team principal at Maranello.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
-   "date": "2026-12-20T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
