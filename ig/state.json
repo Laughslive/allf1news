@@ -1,5 +1,8 @@
 {
  "posted": [
+  "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
+  "https://www.planetf1.com/news/george-russell-mercedes-2027-warning-torrid-season",
+  "https://www.gpfans.com/en/f1-news/1094693/red-bull-f1-signings-pierre-wache-ben-hodgkinson-contract-extensions/",
   "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/",
   "https://f1i.com/news/580715-f1-team-bosses-deliver-their-verdict-on-top-10-best-drivers-of-2026.html",
   "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
@@ -247,7 +250,7 @@
   "ferrari": 14,
   "mclaren": 6,
   "generic": 16,
-  "redbull": 9,
+  "redbull": 10,
   "mercedes": 5,
   "cadillac": 4,
   "racingbulls": 2,
@@ -255,8 +258,20 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261230-1148",
+ "last_post": "20261230-1548",
  "posted_words": [
+  [
+   "2027",
+   "bull",
+   "catches",
+   "eye",
+   "george",
+   "mercedes",
+   "receives",
+   "red",
+   "russell",
+   "warning"
+  ],
   [
    "comparison",
    "doubt",
@@ -894,18 +909,7 @@
    "shock",
    "team",
    "vasseur"
-  ],
-  [
-   "bull",
-   "mclaren",
-   "red",
-   "rejected",
-   "retains",
-   "review",
-   "right",
-   "standings",
-   "third"
   ]
  ],
- "last_post_time": "2026-12-30T16:48:17+00:00"
+ "last_post_time": "2026-12-30T20:48:18+00:00"
 }

@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T20:17:46.881Z",
+ "updated": "2026-12-30T20:48:03.903Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
+   "title": "Mercedes set for huge FIA bill as Red Bull pay millions less for 2027",
+   "link": "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
+   "summary": "The 11 Formula 1 teams are expected to collectively pay over $27.6 million in entry fees to the FIA for the 2027 season with Mercedes left counting the cost of success.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/d490791ea800677b945410e8922712279e14bd04.jpg",
+   "date": "2026-12-30T20:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
@@ -5489,17 +5500,6 @@
    "link": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
    "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Cadillac/TEAM%20PREVIEWSHALF%20TERM%20REPORTS%20V1%20(36).webp",
-   "date": "2026-12-21T16:48:15.585Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
-   "title": "The best special liveries of the 2026 F1 season",
-   "link": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
-   "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/Haas%201%20liveries.webp",
    "date": "2026-12-21T16:48:15.585Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
