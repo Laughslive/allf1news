@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T10:47:46.316Z",
+ "updated": "2026-12-30T11:17:49.874Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580724-f1-veteran-praises-liberty-medias-boom-but-slams-crap-engines.html",
+   "title": "F1 veteran praises Liberty Media’s boom – but slams ‘crap’ engines",
+   "link": "https://f1i.com/news/580724-f1-veteran-praises-liberty-medias-boom-but-slams-crap-engines.html",
+   "summary": "Back when Christian Danner first strapped himself into a Formula 1 car at Brands Hatch in 1985, if...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1415412_1200px.jpg",
+   "date": "2026-12-30T10:52:47.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/30/fia-president-outlines-desired-future-landscape-for-f1/",
    "title": "FIA president outlines desired future landscape for F1",
@@ -35,6 +46,17 @@
    "date": "2026-12-30T10:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/29/the-racer-mailbag-december-30",
+   "title": "The RACER Mailbag, December 30",
+   "link": "https://racer.com/2026/12/29/the-racer-mailbag-december-30",
+   "summary": "Welcome to the RACER Mailbag. Questions for any of RACER’s writers can be sent to mailbag@racer.com. We love hearing your comments and opinions, but letters that include a question are more likely to be published…",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1cf241b64c513907/68115b6fc39b0fe676cbf81b/mailbag.jpg?environment=live",
+   "date": "2026-12-30T10:00:00.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5480,28 +5502,6 @@
    "date": "2026-12-21T10:25:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094473/f1-honda-aston-martin-2027-upgrades-orihara/",
-   "title": "Honda could accelerate Aston Martin F1 upgrades in major 2027 boost",
-   "link": "https://www.gpfans.com/en/f1-news/1094473/f1-honda-aston-martin-2027-upgrades-orihara/",
-   "summary": "Aston Martin need Honda to finally bring their A game to the party when F1 returns in 2027, and there are some positive noises coming out of Japan.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5b2d8180fea649b3cccc75d83827123dd09c02cf.jpg",
-   "date": "2026-12-21T09:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/facts-stats/how-to-become-f1-driver",
-   "title": "How to become an F1 driver: Money, dedication, talent and more",
-   "link": "https://www.planetf1.com/facts-stats/how-to-become-f1-driver",
-   "summary": "It takes a lot to become an F1 driver, and we have broken down exactly what prospective stars of the future need to get on the grid.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2023/05/11151930/charles-leclerc-max-verstappen-f1-karting-2012-planetf1-120x120.jpg",
-   "date": "2026-12-21T09:56:39.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
