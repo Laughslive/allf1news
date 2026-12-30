@@ -1,9 +1,32 @@
 {
- "updated": "2026-12-30T18:47:44.849Z",
+ "updated": "2026-12-30T19:17:46.068Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-helmut-marko-request",
+   "title": "Eye-opening Daniel Ricciardo request as Horner lifts lid on Helmut Marko theory",
+   "link": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-helmut-marko-request",
+   "summary": "\"Daniel sensed his time was coming to an end at Red Bull.\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30111719/daniel-ricciardo-red-bull-f1-2026-helmut-marko-monaco-grand-prix-2016-podium-120x120.jpg",
+   "date": "2026-12-30T19:03:19.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/30/max-verstappen-and-charles-leclerc-feature-in-the-best-f1-radios-of-2026/",
+   "title": "Max Verstappen and Charles Leclerc feature in the best F1 radios of 2026",
+   "link": "https://www.motorsportweek.com/2026/12/30/max-verstappen-and-charles-leclerc-feature-in-the-best-f1-radios-of-2026/",
+   "summary": "Some were captured on television and some were not, but Formula 1’s radio communications can throw up the dramatic and the hilarious. Max Verstappen and Charles Leclerc are just some of the drivers featured in Part 1 of…",
+   "image": "",
+   "date": "2026-12-30T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news",
+   "noImage": true
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/",
    "title": "Liam Lawson's Red Bull revenge: Kiwi star now ranked among F1's elite drivers",
@@ -5480,28 +5503,6 @@
    "date": "2026-12-21T16:31:32.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
-   "title": "Max Verstappen explains why new F1 race engineer doesn’t need to replicate Gianpiero Lambiase",
-   "link": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
-   "summary": "Max Verstappen has outlined his expectations for new race engineer Tom Hart as he prepares for life without Gianpiero Lambiase at Red Bull",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1446677_hires.jpg?width=1200",
-   "date": "2026-12-21T16:20:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/hadjar-verstappen-red-bull-f1/",
-   "title": "Isack Hadjar makes ‘not stupid’ assessment of his maiden F1 season with Red Bull",
-   "link": "https://www.motorsportweek.com/2026/12/21/hadjar-verstappen-red-bull-f1/",
-   "summary": "Isack Hadjar stepped up to partner Max Verstappen at Red Bull and fared better than his predecessors during the 2026 F1 season. The post Isack Hadjar makes ‘not stupid’ assessment of his maiden F1 season with Red Bull…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/08/Max-Verstappen-Isack-Hadjar-300x169.webp",
-   "date": "2026-12-21T16:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
