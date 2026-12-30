@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T14:47:44.699Z",
+ "updated": "2026-12-30T15:11:46.892Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/dino-beganovic-ferrari-reserve-driver",
+   "title": "Dino Beganovic next in line at Ferrari? Rising star reveals new role",
+   "link": "https://www.planetf1.com/news/dino-beganovic-ferrari-reserve-driver",
+   "summary": "Ferrari junior Dino Beganovic revealed that he will take on an exciting new role for the F1 2027 season.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30145721/dino-beganovic-ferrari-malaysia-2026-planetf1-120x120.jpg",
+   "date": "2026-12-30T15:00:07.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
    "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
@@ -5491,17 +5502,6 @@
    "date": "2026-12-21T13:47:44.475Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
-   "title": "Aston Martin announce two major F1 team changes after disaster 2026 season",
-   "link": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
-   "summary": "Aston Martin has confirmed the departure of Andy Cowell and announced a new senior technical appointment as they look to strengthen their partnership with Honda ahead of 2027",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459781_hires.jpg?width=1200",
-   "date": "2026-12-21T13:40:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
