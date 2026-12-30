@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-30T17:47:49.890Z",
+ "updated": "2026-12-30T18:17:48.205Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/",
+   "title": "Lando Norris-backed team confirms line-up to complete 2027 F2 grid",
+   "link": "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/",
+   "summary": "The new Formula 2 team backed by Lando Norris has finalised next year's exciting grid for 2027.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/HROvSz_XwAMQ2LW-300x169.webp",
+   "date": "2026-12-30T18:10:07.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-request-fia",
+   "title": "Lewis Hamilton makes Ferrari SF-27 request, FIA president floats F1 driver salary allowance – roundup",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-request-fia",
+   "summary": "Wednesday's fast-paced F1 news wrap is go, go, go!",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30102628/lewis-hamilton-ferrari-f1-2026-abu-dhabi-grand-prix-photocall-120x120.jpg",
+   "date": "2026-12-30T18:07:25.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
+   "link": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg",
+   "date": "2026-12-30T18:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094752/ferrari-f1-john-elkann-massive-mistakes-peter-windsor-analysis/",
    "title": "Ferrari boss Elkann slammed over 'two massive mistakes' as Horner decision looms",
@@ -5470,39 +5502,6 @@
    "date": "2026-12-21T15:40:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/toto-wolff-kimi-antonelli-generational-judgement-f1/",
-   "title": "Toto Wolff downplays early Kimi Antonelli judgements with ‘generational’ definition still far off",
-   "link": "https://www.motorsportweek.com/2026/12/21/toto-wolff-kimi-antonelli-generational-judgement-f1/",
-   "summary": "He took the world by surprise in 2026, but Kimi Antonelli still has a long way to go, according to his boss. The post Toto Wolff downplays early Kimi Antonelli judgements with ‘generational’ definition still far off…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Kimi-Antonelli-success-300x169.webp",
-   "date": "2026-12-21T15:37:01.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
-   "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
-   "summary": "Jeremy Clarkson has slammed Lewis Hamilton following the F1 star's comments on the super-rich.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/98de2019942b74a77380a981ecd7f9035e1c9ccf.jpg",
-   "date": "2026-12-21T15:32:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/franco-colapinto-carlos-tevez-football-testimonial",
-   "title": "Franco Colapinto ‘fulfils dream’ as Argentine football legend honoured",
-   "link": "https://www.planetf1.com/news/franco-colapinto-carlos-tevez-football-testimonial",
-   "summary": "Franco Colapinto was among a major sporting spectacle in Buenos Aires.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21112003/carlos-tevez-franco-colapinto-football-testimonial-planetf1-120x120.jpg",
-   "date": "2026-12-21T15:14:32.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
