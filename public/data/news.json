@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T19:17:46.068Z",
+ "updated": "2026-12-30T19:47:47.689Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094771/lewis-hamilton-shows-class-incredible-christmas-gesture-ferrari-workers/",
+   "title": "Lewis Hamilton shows his class with incredible Christmas gesture to Ferrari workers",
+   "link": "https://www.gpfans.com/en/f1-news/1094771/lewis-hamilton-shows-class-incredible-christmas-gesture-ferrari-workers/",
+   "summary": "The 2026 F1 season might not have ended the way Lewis Hamilton wanted, but the seven-time world champion still treated the hard-working Ferrari staff in Maranello to a touching gift this Christmas.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/23fb4cbd64dff63a5aa493b69e9d46ad659c1292.jpg",
+   "date": "2026-12-30T19:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/daniel-ricciardo-christian-horner-helmut-marko-request",
    "title": "Eye-opening Daniel Ricciardo request as Horner lifts lid on Helmut Marko theory",
@@ -26,6 +37,17 @@
    "sourceUrl": "https://www.motorsportweek.com",
    "type": "news",
    "noImage": true
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/30/max-verstappen-charles-leclerc-best-f1-radios-of-the-season/",
+   "title": "Max Verstappen and Charles Leclerc feature in the best F1 radios of 2026",
+   "link": "https://www.motorsportweek.com/2026/12/30/max-verstappen-charles-leclerc-best-f1-radios-of-the-season/",
+   "summary": "Some were captured on television and some were not, but Formula 1's radio communications can throw up the dramatic and the hilarious. The post Max Verstappen and Charles Leclerc feature in the best F1 radios of 2026…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/F1-radios-300x169.webp",
+   "date": "2026-12-30T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-21T16:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580509-formula-1-closes-2026-with-record-attendance-and-audience-numbers.html",
-   "title": "Formula 1 closes 2026 with record attendance and audience numbers",
-   "link": "https://f1i.com/news/580509-formula-1-closes-2026-with-record-attendance-and-audience-numbers.html",
-   "summary": "Formula 1 has capped off its 2026 campaign with an unprecedented commercial and audience boom, according to its...",
-   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1434633_1200px.jpg",
-   "date": "2026-12-21T16:44:24.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/charles-leclerc-dispels-popular-f1-myth-parenthood",
-   "title": "Charles Leclerc dispels popular F1 myth after huge life change",
-   "link": "https://www.planetf1.com/news/charles-leclerc-dispels-popular-f1-myth-parenthood",
-   "summary": "Charles Leclerc, a new father, was asked the age-old question of Formula 1 and parenthood.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21142657/charles-leclerc-pit-lane-exit-planetf1-120x120.jpg",
-   "date": "2026-12-21T16:31:32.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
