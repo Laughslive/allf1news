@@ -1,5 +1,11 @@
 {
  "posted": [
+  "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
+  "https://www.motorsportweek.com/2026/12/31/lando-norris-mbe-new-year-honours-list/",
+  "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+  "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
+  "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
   "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports",
   "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
   "https://www.planetf1.com/news/george-russell-mercedes-2027-warning-torrid-season",
@@ -249,7 +255,7 @@
  ],
  "rotation": {
   "ferrari": 14,
-  "mclaren": 7,
+  "mclaren": 8,
   "generic": 16,
   "redbull": 10,
   "mercedes": 5,
@@ -259,8 +265,16 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261230-1948",
+ "last_post": "20261231-0748",
  "posted_words": [
+  [
+   "appointed",
+   "honours",
+   "list",
+   "mbe",
+   "norris",
+   "year"
+  ],
   [
    "captain",
    "champion",
@@ -902,16 +916,7 @@
    "wolff",
    "world",
    "would"
-  ],
-  [
-   "announced",
-   "bull",
-   "confirm",
-   "departure",
-   "lambiase",
-   "red",
-   "structure"
   ]
  ],
- "last_post_time": "2026-12-31T00:48:11+00:00"
+ "last_post_time": "2026-12-31T12:48:14+00:00"
 }
