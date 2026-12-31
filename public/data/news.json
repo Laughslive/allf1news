@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-31T17:19:00.619Z",
+ "updated": "2026-12-31T18:17:50.632Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/",
+   "title": "Nico Rosberg opens up on Toto Wolff conversation about F1 retirement",
+   "link": "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/",
+   "summary": "Nico Rosberg has revealed how Toto Wolff reacted to his decision of stepping away from F1, days after winning the 2016 title. The post Nico Rosberg opens up on Toto Wolff conversation about F1 retirement appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2025/01/Nico-Rosberg-2016-300x169.webp",
+   "date": "2026-12-31T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094761/max-verstappen-gianpiero-f1-lambiase-fallout-christian-horner/",
+   "title": "Horner reveals explosive Verstappen vs 'GP' fallout - and the unlikely peace offering",
+   "link": "https://www.gpfans.com/en/f1-news/1094761/max-verstappen-gianpiero-f1-lambiase-fallout-christian-horner/",
+   "summary": "Former Red Bull team principal Christian Horner claims he had to step in several times to calm the tense relationship between Gianpiero Lambiase and Max Verstappen.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b1c1aa6a2b1423bb4331c903bef9817f2aa44743.png",
+   "date": "2026-12-31T17:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/",
    "title": "Max Verstappen helps break 24 Hours of Daytona record",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-22T13:21:43.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
-   "title": "Alonso’s Aston Martin Dakar beast breaks cover",
-   "link": "https://f1i.com/news/580526-alonsos-aston-martin-dakar-beast-breaks-cover.html",
-   "summary": "From the pixels of 'Call of Duty: Modern Warfare 4' straight to the dunes of Morocco – Aston...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/potd-aston-dakar-2.jpg",
-   "date": "2026-12-22T13:19:44.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/22/ferrari-ceo-vasseur-resignation-reaction/",
-   "title": "Ferrari CEO reveals reaction to Vasseur resignation: ‘You don’t ask questions’",
-   "link": "https://www.motorsportweek.com/2026/12/22/ferrari-ceo-vasseur-resignation-reaction/",
-   "summary": "Leaving Ferrari without a Team Principal just before Christmas might cause a fractious reaction - its CEO reveals all. The post Ferrari CEO reveals reaction to Vasseur resignation: ‘You don’t ask questions’ appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fred-Vasseur-Vigna-Ferrari-300x169.webp",
-   "date": "2026-12-22T13:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
