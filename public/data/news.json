@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-31T14:47:45.130Z",
+ "updated": "2026-12-31T15:18:18.278Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=sZzYLoUtH6g",
+   "title": "The Best Battles Of The 2026 Season!",
+   "link": "https://www.youtube.com/watch?v=sZzYLoUtH6g",
+   "summary": "From the first round to the last, 2026 blessed us with some epic wheel-to-wheel racing and trades of position. We've compiled some of the very best, from the back of the grid through to fights for the win! For more F1®…",
+   "image": "https://i4.ytimg.com/vi/sZzYLoUtH6g/hqdefault.jpg",
+   "date": "2026-12-31T15:00:03.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/31/martin-brundle-lewis-hamilton-f1-revelation/",
+   "title": "Martin Brundle makes key Lewis Hamilton revelation amid ‘shock’ Fred Vasseur Ferrari exit",
+   "link": "https://www.motorsportweek.com/2026/12/31/martin-brundle-lewis-hamilton-f1-revelation/",
+   "summary": "Lewis Hamilton may be sticking around Formula 1 for a little bit longer",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-2026-Ferrari-2-300x169.webp",
+   "date": "2026-12-31T15:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/31/max-verstappen-f1-quit-admission/",
    "title": "Max Verstappen reveals what got him ‘hooked’ again in extraordinary F1 retirement admission",
@@ -5482,28 +5504,6 @@
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/",
-   "title": "Ferrari timeline for Fred Vasseur replacement decision outlined as FIA rule delays process",
-   "link": "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/",
-   "summary": "Ferrari need a new team principal but the bad news for those of you who want this sorted by Christmas, it's probably not by happening then.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0e911ca24ec728a77f9b3a6002907c10720150c8.jpg",
-   "date": "2026-12-22T11:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=lMZk4Clv6RU",
-   "title": "The Story Of The 2026 F2 Season!",
-   "link": "https://www.youtube.com/watch?v=lMZk4Clv6RU",
-   "summary": "From the opening laps in Melbourne to the final chequered flag at Yas Marina, follow the twists and turns of the 2026 title fight as FIA Formula 2 celebrated its tenth season! For more F1® videos, visit…",
-   "image": "https://i1.ytimg.com/vi/lMZk4Clv6RU/hqdefault.jpg",
-   "date": "2026-12-22T11:00:04.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
