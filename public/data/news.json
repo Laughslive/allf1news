@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-31T18:17:50.632Z",
+ "updated": "2026-12-31T19:17:46.720Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/australias-greatest-f1-drivers-oscar-piastri-daniel-ricciardo",
+   "title": "Why Oscar Piastri misses the podium of Australia’s greatest F1 drivers",
+   "link": "https://www.planetf1.com/features/australias-greatest-f1-drivers-oscar-piastri-daniel-ricciardo",
+   "summary": "Where does Oscar Piastri figure in Australia's greatest F1 drivers?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/31144411/oscar-piastri-greatest-australian-f1-drivers-120x120.jpg",
+   "date": "2026-12-31T18:51:48.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/",
    "title": "Nico Rosberg opens up on Toto Wolff conversation about F1 retirement",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-22T14:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/22/new-ferrari-team-principal-will-retain-autonomy---vigna",
-   "title": "New Ferrari team principal will retain autonomy - Vigna",
-   "link": "https://racer.com/2026/12/22/new-ferrari-team-principal-will-retain-autonomy---vigna",
-   "summary": "Ferrari CEO Benedetto Vigna insists the team principal at the Scuderia will always have autonomy to ensure they are accountable, as the search for a replacement for Fred Vasseur continues.Vasseur resigned from his…",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltfc796418e27dd330/6b2a7a785150365ca2c34442/GettyImages-2264314976.jpg?environment=live",
-   "date": "2026-12-22T13:21:43.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
