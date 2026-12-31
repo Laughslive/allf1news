@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-31T06:18:02.315Z",
+ "updated": "2026-12-31T06:47:45.638Z",
  "failed": [
   "The Race",
-  "RaceFans",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/",
+   "title": "F1 journalist drops Horner hint as Hamilton given brutal verdict - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/",
+   "summary": "Red Bull tied two key stars down to major contract extensions this week, and leading Dutch F1 insider Erik van Haren believes the Christian Horner factor could well be at play.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8382dea0b7445cdd82ad12a75cee0183ddbf9780.jpg",
+   "date": "2026-12-31T06:30:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-ferrari-future-martin-brundle",
    "title": "Lewis Hamilton retirement called off by Martin Brundle in ‘shocked’ Ferrari theory",
@@ -5494,17 +5504,6 @@
    "date": "2026-12-21T17:44:26.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/",
-   "title": "Nico Rosberg pinpoints key reason for Lewis Hamilton F1 revival in 2026",
-   "link": "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/",
-   "summary": "Nico Rosberg knows Lewis Hamilton inside-out, and believes that one specific reason saw him improve in 2026.",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-2026-2-300x169.webp",
-   "date": "2026-12-21T17:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
