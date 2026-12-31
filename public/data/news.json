@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-31T06:47:45.638Z",
+ "updated": "2026-12-31T07:17:46.345Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+   "title": "What unmissable sporting moments are coming up in 2027?",
+   "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+   "summary": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top…",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-golf_7444033.jpg?20261229220915",
+   "date": "2026-12-31T07:00:00.000Z",
+   "source": "Sky Sports",
+   "sourceUrl": "https://www.skysports.com/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/",
    "title": "F1 journalist drops Horner hint as Hamilton given brutal verdict - F1 News Today",
@@ -5493,17 +5504,6 @@
    "date": "2026-12-21T17:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
-   "title": "F1 world champion Antonelli congratulated at Vatican by Pope Leo XIV",
-   "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
-   "summary": "Pope Leo XIV, a car aficionado known for taking lengthy road trips when he was younger and his love of all things automotive, met with Formula 1 champion Kimi Antonelli on Monday to congratulate him on his recent…",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1753219_1296x729_16%2D9.jpg",
-   "date": "2026-12-21T17:44:26.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
    "type": "news"
   }
  ]
