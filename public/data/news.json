@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-31T09:47:48.148Z",
+ "updated": "2026-12-31T10:17:45.192Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/",
+   "title": "Elkann to have final say on Christian Horner signing as Ferrari wrestle with huge decision",
+   "link": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/",
+   "summary": "Christian Horner remains very much in the running to become Ferrari's new team principal, and a fresh detail could be very good news for the former Red Bull boss.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
+   "date": "2026-12-31T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+   "link": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s 2027 New Year Honours…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5A4E7Y/s6/lando-norris-mclaren-a10885695-b708-3.jpg",
+   "date": "2026-12-31T09:53:53.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
    "title": "Lando Norris recognised in King’s New Year Honours list",
@@ -163,7 +185,7 @@
    "title": "Norris, Bairstow feature on King's New Year's Honours list",
    "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
    "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7444271.jpg?20261231092142",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-jonny-bairstow_7444961.jpg?20261231094635",
    "date": "2026-12-30T22:30:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-22T06:02:06.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
-   "title": "F1 champion Jacques Villeneuve secures full-time racing seat for 2027",
-   "link": "https://www.gpfans.com/en/f1-news/1094507/jacques-villeneuve-f1-champion-lechner-racing-2027-seat/",
-   "summary": "F1 champion Jacques Villeneuve will make a return to full-time racing action in 2027.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/460813a8ed5f42c361c051c1676056ab284aaa8a.jpg",
-   "date": "2026-12-21T21:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094517/f1-commentator-brutal-attack-rtl-exit-heiko-wasser/",
-   "title": "F1 commentator launches brutal attack after shock exit: 'Dumb and arrogant'",
-   "link": "https://www.gpfans.com/en/f1-news/1094517/f1-commentator-brutal-attack-rtl-exit-heiko-wasser/",
-   "summary": "F1 broadcasting legend Heiko Wasser has launched a brutal attack on his former employer after his shock exit from German TV giant RTL.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ab5ee33edf5d0b62ee266ea5d334ab42f4d9b168.png",
-   "date": "2026-12-21T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
