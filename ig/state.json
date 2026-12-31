@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports",
   "https://www.gpfans.com/en/f1-news/1094762/f1-entry-fees-2027-fia-mercedes-red-bull-gap/",
   "https://www.planetf1.com/news/george-russell-mercedes-2027-warning-torrid-season",
   "https://www.gpfans.com/en/f1-news/1094693/red-bull-f1-signings-pierre-wache-ben-hodgkinson-contract-extensions/",
@@ -248,7 +249,7 @@
  ],
  "rotation": {
   "ferrari": 14,
-  "mclaren": 6,
+  "mclaren": 7,
   "generic": 16,
   "redbull": 10,
   "mercedes": 5,
@@ -258,8 +259,18 @@
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261230-1548",
+ "last_post": "20261230-1948",
  "posted_words": [
+  [
+   "captain",
+   "champion",
+   "honours",
+   "lead",
+   "norris",
+   "ramsey",
+   "wales",
+   "year"
+  ],
   [
    "2027",
    "bull",
@@ -900,16 +911,7 @@
    "lambiase",
    "red",
    "structure"
-  ],
-  [
-   "announce",
-   "boss",
-   "ferrari",
-   "resignation",
-   "shock",
-   "team",
-   "vasseur"
   ]
  ],
- "last_post_time": "2026-12-30T20:48:18+00:00"
+ "last_post_time": "2026-12-31T00:48:11+00:00"
 }
