@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-31T07:17:46.345Z",
+ "updated": "2026-12-31T07:47:47.510Z",
  "failed": [
   "The Race",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
+   "title": "F1 champion Lando Norris handed major honour by King Charles",
+   "link": "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
+   "summary": "F1 champion Lando Norris will end 2026 on a massive high after being recognised in King Charles' New Year Honours List.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/658f18325ffaf83356079c1a33c9493809395743.jpg",
+   "date": "2026-12-31T07:45:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/carlos-sainz-williams-challenge-f1-2026-issues",
+   "title": "Carlos Sainz issues Williams challenge after F1 2026 concept ‘all went wrong’",
+   "link": "https://www.planetf1.com/news/carlos-sainz-williams-challenge-f1-2026-issues",
+   "summary": "Carlos Sainz hoped for a big step forward at Williams in 2026, only to score his lowest season-long points tally in Formula 1.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30142829/carlos-sainz-abu-dhabi-pit-lane-wave-planetf1-120x120.jpg",
+   "date": "2026-12-31T07:31:00.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/",
+   "title": "RaceFans’ end-of-year Formula 1 Awards 2026 | Formula 1",
+   "link": "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/",
+   "summary": "As we bid farewell to 2026, RaceFans names its award winners for Best Actor, Luckiest Marshal, Best Excuse for a Slow Lap and more.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-29-16-01-58-3-32-sunday-suzuka-2026.jpg",
+   "date": "2026-12-31T07:15:11.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
    "title": "What unmissable sporting moments are coming up in 2027?",
@@ -5471,39 +5504,6 @@
    "date": "2026-12-21T18:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/david-tremayne-f1-interview-part-1/",
-   "title": "Paddock ‘agony aunt’ to F1 veteran: An interview with David Tremayne",
-   "link": "https://www.motorsportweek.com/2026/12/21/david-tremayne-f1-interview-part-1/",
-   "summary": "In the first part of a special interview with Motorsport Week, veteran Formula 1 journalist David Tremayne reveals his early exposure to the sport and some key advice to anyone wishing to follow his path As a motorsport…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/David-Tremayne-1-300x169.webp",
-   "date": "2026-12-21T18:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-2027-cars-chassis-names",
-   "title": "F1 2027 cars: What name has each team given its chassis for the 2027 season?",
-   "link": "https://www.planetf1.com/news/f1-2027-cars-chassis-names",
-   "summary": "Several F1 2027 car chassis names have already been confirmed, as we look to the new year.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21162322/ferrari-front-wing-close-up-planetf1-120x120.jpg",
-   "date": "2026-12-21T17:48:19.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/",
-   "title": "Ferrari have a Christian Horner issue and there is nothing he can do about it",
-   "link": "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/",
-   "summary": "Christian Horner's chances of becoming Ferrari F1 team principal may already be damaged by factors well outside of his control.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b83ed21447c4ec36623bef1d25410feb8132e713.jpg",
-   "date": "2026-12-21T17:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
