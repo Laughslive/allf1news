@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
   "https://www.motorsportweek.com/2026/12/31/lando-norris-mbe-new-year-honours-list/",
   "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -259,14 +261,25 @@
   "generic": 16,
   "redbull": 10,
   "mercedes": 5,
-  "cadillac": 4,
+  "cadillac": 5,
   "racingbulls": 2,
   "aston": 5,
   "williams": 2,
   "alpine": 1
  },
- "last_post": "20261231-0748",
+ "last_post": "20261231-1148",
  "posted_words": [
+  [
+   "against",
+   "cadillac",
+   "had",
+   "long",
+   "stop",
+   "term",
+   "thinking",
+   "time",
+   "why"
+  ],
   [
    "appointed",
    "honours",
@@ -905,18 +918,7 @@
    "leave",
    "overhaul",
    "symonds"
-  ],
-  [
-   "2018",
-   "antonelli",
-   "become",
-   "believed",
-   "champion",
-   "when",
-   "wolff",
-   "world",
-   "would"
   ]
  ],
- "last_post_time": "2026-12-31T12:48:14+00:00"
+ "last_post_time": "2026-12-31T16:48:09+00:00"
 }
