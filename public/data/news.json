@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-31T14:18:19.154Z",
+ "updated": "2026-12-31T14:47:45.130Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/31/max-verstappen-f1-quit-admission/",
+   "title": "Max Verstappen reveals what got him ‘hooked’ again in extraordinary F1 retirement admission",
+   "link": "https://www.motorsportweek.com/2026/12/31/max-verstappen-f1-quit-admission/",
+   "summary": "Max Verstappen was set to walk away from Formula 1, but one particular race drew him back from the brink of retirement The post Max Verstappen reveals what got him ‘hooked’ again in extraordinary F1 retirement admission…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-quit-300x169.webp",
+   "date": "2026-12-31T14:30:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/shorts/OSmrtmId35U",
    "title": "From Australia to Abu Dhabi... The firsts and lasts of 2026 ↔️",
@@ -5493,17 +5504,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
-   "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
-   "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
-   "summary": "Dale Earnhardt Jr. believes Max Verstappen's Daytona 24 Hours entry could be the biggest for the event since his legendary father's appearance in 2001",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200",
-   "date": "2026-12-22T11:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
   }
  ]
 }
