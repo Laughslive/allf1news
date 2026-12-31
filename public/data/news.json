@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-31T15:47:52.212Z",
+ "updated": "2026-12-31T16:17:41.828Z",
  "failed": [
-  "The Race",
-  "F1i"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+   "link": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "LEGO may be about to add a wind tunnel to its growing Formula 1 range. LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind Tunnel with Audi F1 Race Car, although…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqAyOY/s6/nico-hulkenberg-audi-f1-team-a10885752-b708-2.jpg",
+   "date": "2026-12-31T16:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/",
+   "title": "Carlos Sainz reveals ‘clear understanding’ of how Williams ‘got it all wrong’ in F1 2026",
+   "link": "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/",
+   "summary": "Carlos Sainz was left languishing at the back of the field in 2026, but is looking ahead to 2027 The post Carlos Sainz reveals ‘clear understanding’ of how Williams ‘got it all wrong’ in F1 2026 appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Carlos-Sainz-Williams-27-300x169.webp",
+   "date": "2026-12-31T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094768/rare-michael-schumacher-owned-bugatti-heads-to-auction-huge-price-tag/",
+   "title": "Rare Michael Schumacher-owned Bugatti heads to auction with eye-watering price tag",
+   "link": "https://www.gpfans.com/en/f1-news/1094768/rare-michael-schumacher-owned-bugatti-heads-to-auction-huge-price-tag/",
+   "summary": "Have you ever wanted to own a super-rare 1990s supercar commissioned and owned by F1 legend Michael Schumacher? Got millions to spare? If you answered yes to both of those questions, you're in luck!",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/a4f35acaf1b014cc4a985020d79c31bad7274d8d.jpg",
+   "date": "2026-12-31T15:56:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/isack-hadjar-monaco-gp-podium-anecdote",
    "title": "Isack Hadjar kept Monaco GP item through ‘weird’ Alpine appeals process",
@@ -5471,39 +5503,6 @@
    "date": "2026-12-22T12:26:23.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/christian-horner-ferrari-team-principal-debate",
-   "title": "The big question Ferrari must answer before considering Christian Horner",
-   "link": "https://www.planetf1.com/features/christian-horner-ferrari-team-principal-debate",
-   "summary": "Should Ferrari choose Christian Horner as Fred Vasseur's replacement?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22095931/christian-horner-lewis-hamilton-ferrari-f1-2026-season-120x120.jpg",
-   "date": "2026-12-22T12:09:49.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580520-steiner-unloads-on-ferraris-hamilton-gamble-vasseur-regrets-it.html",
-   "title": "Steiner unloads on Ferrari’s Hamilton gamble: ‘Vasseur regrets it’",
-   "link": "https://f1i.com/news/580520-steiner-unloads-on-ferraris-hamilton-gamble-vasseur-regrets-it.html",
-   "summary": "When Fred Vasseur orchestrated the blockbuster coup that pried Lewis Hamilton away from Mercedes after twelve years, it... The post Steiner unloads on Ferrari’s Hamilton gamble: ‘Vasseur regrets it’ appeared first on…",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1266792_1200px.jpg",
-   "date": "2026-12-22T11:52:30.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
-   "link": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg",
-   "date": "2026-12-22T11:48:45.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
