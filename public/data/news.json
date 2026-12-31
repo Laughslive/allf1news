@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-31T16:48:00.898Z",
+ "updated": "2026-12-31T17:19:00.619Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/",
+   "title": "Max Verstappen helps break 24 Hours of Daytona record",
+   "link": "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/",
+   "summary": "F1 World Champion Max Verstappen will take part in his debut endurance race at Daytona with fans eager to catch a glimpse.",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Max-Verstappen-Daytona-300x169.webp",
+   "date": "2026-12-31T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-22T13:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094531/toto-wolff-responds-accusations-f1-champion-kimi-antonelli/",
-   "title": "Toto Wolff responds to accusations against F1 champion Kimi Antonelli",
-   "link": "https://www.gpfans.com/en/f1-news/1094531/toto-wolff-responds-accusations-f1-champion-kimi-antonelli/",
-   "summary": "Toto Wolff has come out publicly in defense of Kimi Antonelli following a wave of social media attacks on the 20-year-old F1 champion.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/9b2d078a6cde1dc806a745d4d2d77e95e65d3014.jpg",
-   "date": "2026-12-22T12:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
