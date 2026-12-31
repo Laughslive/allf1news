@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-31T07:47:47.510Z",
+ "updated": "2026-12-31T08:17:49.631Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580746-a-royal-upgrade-lando-norris-earns-mbe-for-racing-charity.html",
+   "title": "A royal upgrade: Lando Norris earns MBE for racing & charity!",
+   "link": "https://f1i.com/news/580746-a-royal-upgrade-lando-norris-earns-mbe-for-racing-charity.html",
+   "summary": "You can take the lad out of Somerset, hand him a 200-mph rocket ship, and watch him become...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/2307268520-1201x800-5b2df79.jpg",
+   "date": "2026-12-31T08:08:57.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/",
    "title": "F1 champion Lando Norris handed major honour by King Charles",
@@ -5493,17 +5503,6 @@
    "date": "2026-12-21T18:22:36.000Z",
    "source": "ESPN",
    "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-   "link": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team. The F1 Show’s review of the year, which was recorded…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s6/charles-leclerc-ferrari-lewis-a10884284-b704-2.jpg",
-   "date": "2026-12-21T18:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
