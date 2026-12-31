@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-31T15:18:18.278Z",
+ "updated": "2026-12-31T15:47:52.212Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "F1i"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/isack-hadjar-monaco-gp-podium-anecdote",
+   "title": "Isack Hadjar kept Monaco GP item through ‘weird’ Alpine appeals process",
+   "link": "https://www.planetf1.com/news/isack-hadjar-monaco-gp-podium-anecdote",
+   "summary": "Isack Hadjar and Pierre Gasly swapped places on and off the Monaco GP podium more than once before a final decision.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30165718/isack-hadjar-monaco-gp-podium-planetf1-120x120.jpg",
+   "date": "2026-12-31T15:40:35.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/watch?v=sZzYLoUtH6g",
    "title": "The Best Battles Of The 2026 Season!",
@@ -5492,17 +5504,6 @@
    "date": "2026-12-22T11:48:45.000Z",
    "source": "Autosport",
    "sourceUrl": "https://www.autosport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
-   "link": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5ynN0/s6/christian-horner-red-bull-raci.jpg",
-   "date": "2026-12-22T11:41:12.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
