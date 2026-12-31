@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-31T09:17:45.515Z",
+ "updated": "2026-12-31T09:47:48.148Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+   "title": "Lando Norris recognised in King’s New Year Honours list",
+   "link": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+   "summary": "Lando Norris has been recognised by the crown in the King's New Year Honours.",
+   "image": "https://www.crash.net/sites/default/files/2026-08/xpb_1431076_hires.jpg?width=1200",
+   "date": "2026-12-31T09:25:46.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580752-still-waiting-bruno-senna-backs-a-female-f1-champion-someday.html",
+   "title": "Still waiting: Bruno Senna backs a female F1 champion someday",
+   "link": "https://f1i.com/news/580752-still-waiting-bruno-senna-backs-a-female-f1-champion-someday.html",
+   "summary": "Ex-F1 driver Bruno Senna might be convinced a breakthrough is right around the corner, yet half a century...",
+   "image": "https://f1i.com/wp-content/uploads/2026/08/F1-Academy.jpg",
+   "date": "2026-12-31T09:23:30.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
    "title": "Why the winter break is the perfect time for F1 bettors",
@@ -141,7 +163,7 @@
    "title": "Norris, Bairstow feature on King's New Year's Honours list",
    "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
    "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7444271.jpg?20261230100943",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7444271.jpg?20261231092142",
    "date": "2026-12-30T22:30:00.000Z",
    "source": "Sky Sports",
    "sourceUrl": "https://www.skysports.com/f1",
@@ -3208,7 +3230,7 @@
   },
   {
    "id": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Oscar Piastri: First time in my career I had to adapt so much",
+   "title": "Piastri: First time in my career I had to adapt so much",
    "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-21T20:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/",
-   "title": "Komatsu to Ferrari: Haas F1 boss linked with shock Maranello move",
-   "link": "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/",
-   "summary": "Another day and another new name linked with the vacant team principal role at Ferrari, and this is one we definitely had not expected.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/21b6a5b38c351945b24e1760b3536f4004ff3ba5.jpg",
-   "date": "2026-12-21T19:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/mark-webber-helmut-marko-christian-horner-book",
-   "title": "‘I never knew you were so sensitive’ – Tense Mark Webber and Helmut Marko exchange in Horner book claim",
-   "link": "https://www.planetf1.com/news/mark-webber-helmut-marko-christian-horner-book",
-   "summary": "\"Sebastian nodded, but Mark stared out of the window.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/21083102/mark-webber-red-bull-f1-2026-german-grand-prix-2010-hockenheim-120x120.jpg",
-   "date": "2026-12-21T19:03:13.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
