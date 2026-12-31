@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-31T13:18:17.751Z",
+ "updated": "2026-12-31T13:47:48.784Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2026/12/31/f1-circuit-bomb-plot/",
+   "title": "Online personality charged in major alleged plot to blow up classic F1 circuit",
+   "link": "https://www.motorsportweek.com/2026/12/31/f1-circuit-bomb-plot/",
+   "summary": "An Australian internet celebrity has been charged after an alleged attempt to blow up classic but contentious former Formula 1 circuit. The post Online personality charged in major alleged plot to blow up classic F1…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Adelaide-F1-circuit-300x169.webp",
+   "date": "2026-12-31T13:38:35.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580762-its-not-gone-wache-reveals-red-bulls-hidden-rb22-flaw-in-2026.html",
+   "title": "'It's not gone': Waché reveals Red Bull's hidden RB22 flaw in 2026",
+   "link": "https://f1i.com/news/580762-its-not-gone-wache-reveals-red-bulls-hidden-rb22-flaw-in-2026.html",
+   "summary": "When Max Verstappen stopped publicly flagging the RB22’s mysterious mid-session drop-offs during the second half of 2026, it... The post 'It's not gone': Waché reveals Red Bull's hidden RB22 flaw in 2026 appeared first…",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202609060653-scaled.jpg",
+   "date": "2026-12-31T13:34:56.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 power units in 2026: The striking differences between manufacturers",
+   "link": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every other driver required at least one additional…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
+   "date": "2026-12-31T13:30:05.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-the-lucky-charm-that-never-leaves-his-pre-race-routine/10885737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
@@ -13,6 +46,17 @@
    "date": "2026-12-31T13:00:03.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://racer.com/2026/12/28/racers-we-lost-in-2026",
+   "title": "Racers we lost in 2026",
+   "link": "https://racer.com/2026/12/28/racers-we-lost-in-2026",
+   "summary": "As we prepare to usher in the new year, we take a moment to salute some of the key figures from the world of motorsport that we lost in 2026.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt2577515ba0a91647/6b32c0c51c365f1f9cd87bd1/GettyImages-72282347.jpg?environment=live",
+   "date": "2026-12-31T13:00:00.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   },
   {
@@ -5459,50 +5503,6 @@
    "date": "2026-12-22T10:27:06.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-   "title": "How the pecking order changed throughout 2026",
-   "link": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/16x9%20single%20image_datapeckingorder2026.webp",
-   "date": "2026-12-22T10:17:46.467Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
-   "title": "Which F1 team had the worst reliability in 2026?",
-   "link": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
-   "summary": "Which F1 team completed the fewest - and most - racing laps in 2026?",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200",
-   "date": "2026-12-22T10:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/",
-   "title": "'It was me or Max': Lambiase reveals extraordinary Red Bull departure decision",
-   "link": "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/",
-   "summary": "Gianpiero Lambiase has revealed his working relationship with Max Verstappen was always destined end with them splitting at Red Bull.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/136d394a338b2df5b41483bbaeab0a265ea52a7b.jpg",
-   "date": "2026-12-22T09:56:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/",
-   "title": "Jeremy Clarkson criticises Lewis Hamilton for ‘weird view of the world’",
-   "link": "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/",
-   "summary": "Jeremy Clarkson has criticised seven-time F1 world champion Lewis Hamilton for having what he believes is a \"weird view of the world\". The post Jeremy Clarkson criticises Lewis Hamilton for ‘weird view of the world’…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Jeremy-Clarkson-300x169.webp",
-   "date": "2026-12-22T09:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
