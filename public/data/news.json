@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-31T10:17:45.192Z",
+ "updated": "2026-12-31T10:47:45.795Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580757-emerson-fittipaldi-jr-completes-ln4-fusions-debut-f2-line-up.html",
+   "title": "Emerson Fittipaldi Jr. completes LN4 Fusion’s debut F2 line-up",
+   "link": "https://f1i.com/news/580757-emerson-fittipaldi-jr-completes-ln4-fusions-debut-f2-line-up.html",
+   "summary": "Emerson Fittipaldi Jr. is back for a second season in Formula 2, locking down the final seat on...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1438452_1200px.jpg",
+   "date": "2026-12-31T10:46:39.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/nico-rosberg-fred-vasseur-cheating-keke-rosberg",
+   "title": "How Nico Rosberg dispelled father’s Fred Vasseur ‘cheating’ theory",
+   "link": "https://www.planetf1.com/news/nico-rosberg-fred-vasseur-cheating-keke-rosberg",
+   "summary": "Nico Rosberg: \"My dad was like, 'They're just cheating. They can't be that good.'\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/31102803/fred-vasseur-qatar-2026-planetf1-120x120.jpg",
+   "date": "2026-12-31T10:29:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/",
    "title": "Elkann to have final say on Christian Horner signing as Ferrari wrestle with huge decision",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-22T07:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
-   "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
-   "link": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
-   "summary": "Some of the sport's greatest names didn't make the cut.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/15100637/max-verstappen-f1-greatest-driver-120x120.jpg",
-   "date": "2026-12-22T06:23:48.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/features/f1-greatest-teams-ranked-ferrari-mclaren-mercedes",
-   "title": "Mercedes crowned ahead of Schumacher-era Ferrari as F1’s greatest-ever team",
-   "link": "https://www.planetf1.com/features/f1-greatest-teams-ranked-ferrari-mclaren-mercedes",
-   "summary": "We've ranked the 10 greatest F1 teams of all time.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22062926/lewis-hamilton-mercedes-f1-2026-italian-grand-prix-2018-monza-original-120x120.jpg",
-   "date": "2026-12-22T06:02:06.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
