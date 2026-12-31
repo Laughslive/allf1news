@@ -1,10 +1,75 @@
 {
- "updated": "2026-12-31T11:47:52.719Z",
+ "updated": "2026-12-31T12:17:46.881Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-red-bull-theory-rejected",
+   "title": "Max Verstappen rejects F1 2026 theory in Red Bull title objective",
+   "link": "https://www.planetf1.com/news/max-verstappen-red-bull-theory-rejected",
+   "summary": "Max Verstappen recovered from a below-par start to F1 2026 to finish second in the Drivers' standings.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/30161026/max-verstappen-microphone-austin-paddock-planetf1-120x120.jpg",
+   "date": "2026-12-31T12:13:27.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/images/327094-ringing-in-the-new-year-the-night-before-f1s-curtain-raiser.html",
+   "title": "Partying like its 1968, the night before Formula 1's curtain raiser",
+   "link": "https://f1i.com/images/327094-ringing-in-the-new-year-the-night-before-f1s-curtain-raiser.html",
+   "summary": "It was certainly different times and a different era for Formula 1 fifty-eight years ago, a period when...",
+   "image": "https://f1i.com/wp-content/uploads/2018/12/1968-south-african-grand-prix-10800798.jpg",
+   "date": "2026-12-31T12:07:07.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+   "link": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg",
+   "date": "2026-12-31T12:00:03.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
+   "link": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg",
+   "date": "2026-12-31T12:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/",
+   "title": "Kimi Antonelli's bonus bonanza: How new F1 champion hit Mercedes jackpot",
+   "link": "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/",
+   "summary": "Kimi Antonelli may well have had one of the lowest basic salaries on the F1 grid in 2026, but fortunately for the young Italian, he appears to have been on a very generous bonus scheme at Mercedes.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f1d6f87b48377109d27af3b4b00c0fbc3e1ab792.jpg",
+   "date": "2026-12-31T11:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
+   "link": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”. While he is the only motorsport name on this…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq85G46/s6/lewis-hamilton-ferrari-a10885722-b708-2.jpg",
+   "date": "2026-12-31T11:50:40.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
    "title": "Norris appointed MBE in New Year Honours list",
@@ -5438,72 +5503,6 @@
    "date": "2026-12-22T09:25:32.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-versus-charles-leclerc-ferrari-rivalry",
-   "title": "Lewis Hamilton vs Charles Leclerc: Has Rosberg found Ferrari’s solution?",
-   "link": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-versus-charles-leclerc-ferrari-rivalry",
-   "summary": "Nico Rosberg has found it \"very entertaining\" to watch the Lewis Hamilton and Charles Leclerc dynamic at Ferrari.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/20114529/lewis-hamilton-charles-leclerc-ferrari-abu-dhabi-2026-planetf1-1-120x120.jpg",
-   "date": "2026-12-22T09:17:27.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580513-ferrari-boss-spells-out-what-the-scuderia-must-fix-to-win-again.html",
-   "title": "Ferrari boss spells out what the Scuderia must fix to win again",
-   "link": "https://f1i.com/news/580513-ferrari-boss-spells-out-what-the-scuderia-must-fix-to-win-again.html",
-   "summary": "Ferrari's next chapter in Formula 1 will require more than a change of command, insists interim team principal...",
-   "image": "https://f1i.com/wp-content/uploads/2026/09/XPB_1434084_1200px.jpg",
-   "date": "2026-12-22T09:11:08.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
-   "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
-   "link": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
-   "summary": "New F1 world champion Kimi Antonelli admits he is ready for a break.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200",
-   "date": "2026-12-22T09:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094518/f1-lewis-hamilton-elon-musk-joe-rogan-billionaire-world-hunger-comments/",
-   "title": "Lewis Hamilton brutally called out by Joe Rogan over Elon Musk criticism: 'Shut the f*** up, dude!'",
-   "link": "https://www.gpfans.com/en/f1-news/1094518/f1-lewis-hamilton-elon-musk-joe-rogan-billionaire-world-hunger-comments/",
-   "summary": "Lewis Hamilton has been told to stick to his F1 day job by Joe Rogan following his recent criticisms seemingly directed at Elon Musk.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f60cfeb408b901eea2f7371791804a324813b111.jpg",
-   "date": "2026-12-22T08:43:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/adrian-newey-christian-horner-red-bull-to-aston-martin",
-   "title": "Inside Adrian Newey’s Red Bull exit: Horner ‘blindsided’, Eddie Jordan bombshell, Aston Martin press conference",
-   "link": "https://www.planetf1.com/news/adrian-newey-christian-horner-red-bull-to-aston-martin",
-   "summary": "\"Eddie Jordan? I’d honestly thought he was joking.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22073821/adrian-newey-aston-martin-eddie-jordan-f1-2026-season-120x120.jpg",
-   "date": "2026-12-22T07:59:06.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094502/christian-horner-f1-return-threat-ferrari-elkann-rivola-talks/",
-   "title": "Christian Horner return threat as Ferrari target holds talks with Elkann",
-   "link": "https://www.gpfans.com/en/f1-news/1094502/christian-horner-f1-return-threat-ferrari-elkann-rivola-talks/",
-   "summary": "Christian Horner's hopes of returning to F1 as team principal at Ferrari face a major threat after the Scuderia held talks with a top target.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c228e97815f641964cbcc96a1d7167038952ef54.jpg",
-   "date": "2026-12-22T07:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
