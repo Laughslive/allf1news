@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-31T08:47:58.127Z",
+ "updated": "2026-12-31T09:17:45.515Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+   "title": "Why the winter break is the perfect time for F1 bettors",
+   "link": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+   "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/China/GettyImages-2266603847.webp",
+   "date": "2026-12-31T09:17:44.355Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-31T09:13:06.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+   "title": "Lewis Hamilton reveals lifestyle fix made him “two and a half years younger”",
+   "link": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+   "summary": "Lewis Hamilton shares his secret to dealing with increasingly-long F1 seasons as he gets older.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1451025_hires.jpg?width=1200",
+   "date": "2026-12-31T09:00:00.000Z",
+   "source": "Crash.net",
+   "sourceUrl": "https://www.crash.net/f1",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/kimi-antonelli-f1-2026-improvement-lewis-hamilton-max-verstappen-karun-chandhok",
    "title": "Kimi Antonelli F1 2026 surge draws Lewis Hamilton and Max Verstappen comparison",
@@ -5471,39 +5503,6 @@
    "date": "2026-12-21T19:03:13.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
-   "link": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone. The Woking outfit finished the 2026 season…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s6/lando-norris-mclaren-oscar-pia-a10884291-b706-2.jpg",
-   "date": "2026-12-21T19:00:04.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/",
-   "title": "BYD 'aims to buy an F1 team' as Red Bull-owned outfit targeted",
-   "link": "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/",
-   "summary": "BYD are reportedly plotting to join F1 in 2030 by taking over an existing team.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/8e17fff285bca3450edce4b1e5bb3399cbe91769.jpg",
-   "date": "2026-12-21T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/21/lando-norris-f1-mclaren-pride/",
-   "title": "Lando Norris details pride in vital F1 battle amid ‘McLaren adaptation’",
-   "link": "https://www.motorsportweek.com/2026/12/21/lando-norris-f1-mclaren-pride/",
-   "summary": "Lando Norris believes 2026 was his best year in Formula 1. Now he explained in a little more detail one crucial element to that. The post Lando Norris details pride in vital F1 battle amid ‘McLaren adaptation’ appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lando-Norris-2026-Macca-300x169.webp",
-   "date": "2026-12-21T18:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
