@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T18:47:42.636Z",
+ "updated": "2027-01-01T19:17:44.815Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2027/01/01/christian-horner-ferrari-f1-candidate/",
+   "title": "Is Christian Horner the front-runner for the Ferrari job? What we know so far",
+   "link": "https://www.motorsportweek.com/2027/01/01/christian-horner-ferrari-f1-candidate/",
+   "summary": "As we enter 2027, Motorsport Week gives you the lowdown on the latest with Christian Horner and the apparent competitors for the Ferrari top job. The post Is Christian Horner the front-runner for the Ferrari job? What…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2027/01/Christian-Horner-Ferrrari-300x169.webp",
+   "date": "2027-01-01T19:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T08:44:40.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/",
-   "title": "Christian Horner linked with Williams as report claims Vowles faces ultimatum",
-   "link": "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/",
-   "summary": "Williams could be a shock landing spot for Christian Horner with a new report claiming the struggling team could provide his next role in F1.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/ee9a8deeda5fe958192ed57d9fd661c3700fcd64.jpg",
-   "date": "2026-12-23T07:58:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
