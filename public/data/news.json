@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T10:47:44.477Z",
+ "updated": "2027-01-01T11:17:41.729Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive, not a lot of fun to be honest,” he said in Bahrain…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEo4aDY/s6/verstappen-at-abu-dhabi-3.jpg",
+   "date": "2027-01-01T11:01:40.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580775-the-unexpected-lifeline-that-stopped-verstappen-quitting-f1.html",
    "title": "The unexpected lifeline that stopped Verstappen quitting F1",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-22T17:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-   "title": "Our writers on the best drivers and stories from 2026",
-   "link": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/WritersOn2026header.webp",
-   "date": "2026-12-22T16:48:01.393Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
    "type": "news"
   }
  ]
