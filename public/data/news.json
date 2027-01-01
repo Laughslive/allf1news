@@ -1,9 +1,42 @@
 {
- "updated": "2027-01-01T17:19:52.726Z",
+ "updated": "2027-01-01T18:17:41.745Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/",
+   "title": "On this day: Clark leads Lotus 1-2 to ring in New Year with final F1 victory",
+   "link": "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/",
+   "summary": "On this day in 1968, Formula 1, for the only time in its history staged a World Championship race on New Year's Day. The post On this day: Clark leads Lotus 1-2 to ring in New Year with final F1 victory appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2027/01/Jim-Clark-F1-1968-SA-300x169.webp",
+   "date": "2027-01-01T18:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/liam-lawson-f1-2026-caa-obama-biden",
+   "title": "The US Presidential link that transformed Liam Lawson in 2026",
+   "link": "https://www.planetf1.com/news/liam-lawson-f1-2026-caa-obama-biden",
+   "summary": "Liam Lawson has a breakout season in F1 2026.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2027/01/01134556/liam-lawson-racing-bulls-120x120.jpg",
+   "date": "2027-01-01T17:58:29.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094798/max-verstappen-teammates-f1-red-bull-brainwashed-shinji-nakano-analysis/",
+   "title": "Max Verstappen's team-mates 'brainwashed', claims ex-F1 star",
+   "link": "https://www.gpfans.com/en/f1-news/1094798/max-verstappen-teammates-f1-red-bull-brainwashed-shinji-nakano-analysis/",
+   "summary": "Former F1 driver Shinji Nakano has claimed there is a sort of 'brainwashing' going on at Red Bull in relation to their second seat and Max Verstappen's team-mates.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/15ff2defe3aa6e328345bf3a3e09766f30ebcbcd.jpg",
+   "date": "2027-01-01T17:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/",
    "title": "Max Verstappen makes telling remarks on future with potential ‘last F1 contract’",
@@ -5470,39 +5503,6 @@
    "date": "2026-12-23T07:15:27.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094550/ferrari-f1-hamilton-vs-leclerc-eddie-irvine-analysis/",
-   "title": "'Neither deserves it': Hamilton and Leclerc handed worrying Ferrari F1 verdict",
-   "link": "https://www.gpfans.com/en/f1-news/1094550/ferrari-f1-hamilton-vs-leclerc-eddie-irvine-analysis/",
-   "summary": "Former Ferrari star Eddie Irvine has given his take on the Lewis Hamilton vs Charles Leclerc rivalry at Maranello, and it's worrying reading for the Tifosi.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/5a5767bd934d4d4589ee6852bfc72ae0f39540f2.jpg",
-   "date": "2026-12-23T07:14:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations",
-   "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
-   "link": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations",
-   "summary": "F1's 2026 rules had countless critics, and they'll be phased out in little more than three years, but did they contain a silver lining for the sport?",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0408%2Fr1640382_1296x729_16%2D9.jpg",
-   "date": "2026-12-23T07:12:02.000Z",
-   "source": "ESPN",
-   "sourceUrl": "https://www.espn.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/lewis-hamilton-reveals-ferrari-f1-2026-engine-deficit",
-   "title": "Lewis Hamilton reveals moment he knew of Ferrari engine deficit for F1 2026",
-   "link": "https://www.planetf1.com/news/lewis-hamilton-reveals-ferrari-f1-2026-engine-deficit",
-   "summary": "Ferrari struggled for straight-line speed throughout F1 2026...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22105331/Lewis-Hamilton-Ferrari-F1-2026-120x120.jpg",
-   "date": "2026-12-23T07:02:20.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
