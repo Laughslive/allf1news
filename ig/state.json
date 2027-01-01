@@ -1,5 +1,6 @@
 {
  "posted": [
+  "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/",
   "https://f1i.com/news/580767-hamilton-reveals-secret-that-has-made-him-two-and-a-half-years-younger.html",
   "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
   "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/",
@@ -264,7 +265,7 @@
  "rotation": {
   "ferrari": 15,
   "mclaren": 8,
-  "generic": 16,
+  "generic": 17,
   "redbull": 10,
   "mercedes": 6,
   "cadillac": 5,
@@ -273,8 +274,17 @@
   "williams": 3,
   "alpine": 1
  },
- "last_post": "20270101-0747",
+ "last_post": "20270101-1147",
  "posted_words": [
+  [
+   "fia",
+   "future",
+   "outlines",
+   "plans",
+   "president",
+   "problems",
+   "unacceptable"
+  ],
   [
    "fix",
    "half",
@@ -924,16 +934,7 @@
    "shock",
    "sparks",
    "vasseur"
-  ],
-  [
-   "antonelli",
-   "kimi",
-   "questions",
-   "quiz",
-   "season",
-   "title",
-   "winning"
   ]
  ],
- "last_post_time": "2027-01-01T12:48:07+00:00"
+ "last_post_time": "2027-01-01T16:48:06+00:00"
 }
