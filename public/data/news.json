@@ -1,9 +1,31 @@
 {
- "updated": "2027-01-01T11:47:41.055Z",
+ "updated": "2027-01-01T12:17:41.888Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/",
+   "title": "Ferrari's next F1 boss faces major problem as Montoya questions team leadership",
+   "link": "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/",
+   "summary": "Former F1 star Juan Pablo Montoya has highlighted a potential stumbling block for Ferrari in their search for a new team principal after Fred Vasseur's shock departure.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/421f5f485ba82af3bfa710dc5db91ea63b75f31a.jpg",
+   "date": "2027-01-01T11:59:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/magazine/38525-jim-clarks-last-f1-win.html",
+   "title": "The great Jim Clark's final F1 triumphs",
+   "link": "https://f1i.com/magazine/38525-jim-clarks-last-f1-win.html",
+   "summary": "The South African GP held on this day in 1968 was Jim Clark’s final win in the F1 World...",
+   "image": "https://f1i.com/wp-content/uploads/2016/01/lotus-49-clark-kyalami-1968-01.jpg",
+   "date": "2027-01-01T11:57:45.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/george-russell-driving-to-survive-mercedes-f1-2027",
    "title": "George Russell under microscope in ‘driving to survive’ F1 2027 claim",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-22T18:07:54.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/22/gianpiero-lambiase-reveals-how-max-verstappen-partnership-almost-didnt-happen/",
-   "title": "Gianpiero Lambiase reveals how Max Verstappen partnership almost didn’t happen",
-   "link": "https://www.motorsportweek.com/2026/12/22/gianpiero-lambiase-reveals-how-max-verstappen-partnership-almost-didnt-happen/",
-   "summary": "Gianpiero Lambiase has revealed how his famed F1 partnership with Max Verstappen almost didn't happen, with the Dutchman being the cause. The post Gianpiero Lambiase reveals how Max Verstappen partnership almost didn’t…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Gianpiero-Lambiase-Max-Verstappen-2026-F1-departure--300x169.webp",
-   "date": "2026-12-22T18:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/",
-   "title": "Ferrari 'start talks' with Christian Horner to become Lewis Hamilton's new F1 boss",
-   "link": "https://www.gpfans.com/en/f1-news/1094549/f1-christian-horner-lewis-hamilton-ferrari-team-principal-talks-started/",
-   "summary": "Ferrari have reportedly opened talks with Christian Horner about him becoming their new team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/0d63b9404c66255aca635eece98d2cd28e3a45c6.jpg",
-   "date": "2026-12-22T17:44:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
