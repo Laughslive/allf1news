@@ -1,9 +1,22 @@
 {
- "updated": "2026-12-31T19:17:46.720Z",
+ "updated": "2027-01-01T06:17:58.197Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "RaceFans",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-predictions",
+   "title": "Ferrari signs Christian Horner, Lewis Hamilton retires and more ridiculously early predictions for F1 2027",
+   "link": "https://www.planetf1.com/news/f1-2027-predictions",
+   "summary": "We just could not resist some crazy early F1 2027 predictions.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16150537/lewis-hamilton-ferrari-christian-horner-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2027-01-01T06:01:36.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/australias-greatest-f1-drivers-oscar-piastri-daniel-ricciardo",
    "title": "Why Oscar Piastri misses the podium of Australia’s greatest F1 drivers",
@@ -5492,17 +5505,6 @@
    "date": "2026-12-22T14:48:51.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/22/cadillac-former-f1-engine-base-reports/",
-   "title": "Cadillac seeks out former major F1 base as new engine facility – reports",
-   "link": "https://www.motorsportweek.com/2026/12/22/cadillac-former-f1-engine-base-reports/",
-   "summary": "Cadillac has opened its new power unit facility in the United States, but could a former engine base in Europe be another key element in its progress? The post Cadillac seeks out former major F1 base as new engine…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Cadillac-F1-paddock--300x169.webp",
-   "date": "2026-12-22T14:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
