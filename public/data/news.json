@@ -1,9 +1,31 @@
 {
- "updated": "2027-01-01T12:17:41.888Z",
+ "updated": "2027-01-01T13:18:24.066Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/images/289298-born-on-this-day-the-ickx-factor.html",
+   "title": "Born on this day, the 'Ickx factor'",
+   "link": "https://f1i.com/images/289298-born-on-this-day-the-ickx-factor.html",
+   "summary": "In the annals of motorsport history, Jacky Ickx – who celebrates his 82nd birthday on this first day of...",
+   "image": "https://f1i.com/wp-content/uploads/2023/01/Ickx_1973_Monaco_03_PHC.v2.jpg",
+   "date": "2027-01-01T13:09:12.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+   "title": "F1 2027 regulation changes: Race distance, engine tweaks and more",
+   "link": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+   "summary": "The F1 2027 regulations have been agreed, with changes on the sporting and technical side.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/11150511/3G9P3Y9-1-120x120.jpg",
+   "date": "2027-01-01T12:52:59.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/",
    "title": "Ferrari's next F1 boss faces major problem as Montoya questions team leadership",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-22T19:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094554/f1-adrian-sutil-nico-hulkenberg-alleged-fraud-trial-bugatti-veyron/",
-   "title": "F1 star reportedly left without €1.75m Bugatti after alleged fraud",
-   "link": "https://www.gpfans.com/en/f1-news/1094554/f1-adrian-sutil-nico-hulkenberg-alleged-fraud-trial-bugatti-veyron/",
-   "summary": "A Formula 1 star has reportedly been left without a €1.75million (£1.5m) Bugatti after becoming caught up in a major luxury car scandal involving former F1 driver Adrian Sutil.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/50f24fca2e1c9013ddeb684980a8c7e296df7f8f.jpg",
-   "date": "2026-12-22T18:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/aston-martin-sky-f1-ferrari-announcement",
-   "title": "Verstappen crowned best driver, Mercedes the best team, further Aston Martin changes – roundup",
-   "link": "https://www.planetf1.com/news/aston-martin-sky-f1-ferrari-announcement",
-   "summary": "Tuesday's fast-paced F1 news wrap is go, go, go!",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22124852/max-verstappen-red-bull-f1-2026-dutch-grand-prix-2023-podium-120x120.jpg",
-   "date": "2026-12-22T18:07:54.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
