@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T10:17:42.332Z",
+ "updated": "2027-01-01T10:47:44.477Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580775-the-unexpected-lifeline-that-stopped-verstappen-quitting-f1.html",
+   "title": "The unexpected lifeline that stopped Verstappen quitting F1",
+   "link": "https://f1i.com/news/580775-the-unexpected-lifeline-that-stopped-verstappen-quitting-f1.html",
+   "summary": "Max Verstappen has never been particularly fond of pretending that everything in Formula 1 is wonderful. And when...",
+   "image": "https://f1i.com/wp-content/uploads/2027/01/SI202607050459-1-scaled.jpg",
+   "date": "2027-01-01T10:42:17.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/lawrence-barrettos-5-bold-predictions-for-the-2027-season.4yfR2wuVaUifHgEl5qG3Xl",
    "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-22T16:48:01.393Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/adrian-sutil-trial-alleged-embezzlement",
-   "title": "Ex-F1 driver could face possible prison sentence as trial begins",
-   "link": "https://www.planetf1.com/news/adrian-sutil-trial-alleged-embezzlement",
-   "summary": "Former F1 driver, Adrian Sutil, has appeared in court.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22162843/adrian-sutil-court-appearance-planetf1-120x120.jpg",
-   "date": "2026-12-22T16:29:55.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
