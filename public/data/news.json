@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T18:17:41.745Z",
+ "updated": "2027-01-01T18:47:42.636Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+   "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+   "date": "2027-01-01T18:37:09.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/",
    "title": "On this day: Clark leads Lotus 1-2 to ring in New Year with final F1 victory",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T07:58:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
-   "title": "The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1",
-   "link": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
-   "summary": "Last year the whole field was covered by just 1.36% of lap time: this year only the top four was that close. Here's how all the teams compared.",
-   "image": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-08-04-30-25-10-SI202603080124.jpg",
-   "date": "2026-12-23T07:15:27.000Z",
-   "source": "RaceFans",
-   "sourceUrl": "https://www.racefans.net",
    "type": "news"
   }
  ]
