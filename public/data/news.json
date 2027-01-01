@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T14:17:42.516Z",
+ "updated": "2027-01-01T14:47:41.719Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580783-sainz-sees-big-uplift-for-williams-as-theres-no-other-option.html",
+   "title": "Sainz sees ‘big uplift’ for Williams as there’s ‘no other option’",
+   "link": "https://f1i.com/news/580783-sainz-sees-big-uplift-for-williams-as-theres-no-other-option.html",
+   "summary": "After a bruising 2026 Formula 1 campaign that dragged Williams down to ninth in the Constructors’ standings, Carlos...",
+   "image": "https://f1i.com/wp-content/uploads/2027/01/XPB_1459083_1200px.jpg",
+   "date": "2027-01-01T14:37:09.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2027/01/01/lando-norris-mclaren-mbe/",
    "title": "Lando Norris praised amid joining ‘illustrious McLaren list’ with Royal gong",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-22T19:55:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/liam-lawson-red-bull-christian-horner-uncomfortable",
-   "title": "Liam Lawson ‘shouldn’t have been promoted in the first place’ in ‘uncomfortable’ Horner claim",
-   "link": "https://www.planetf1.com/news/liam-lawson-red-bull-christian-horner-uncomfortable",
-   "summary": "\"The pressure on Liam was unfair.\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22092804/liam-lawson-christian-horner-red-bull-f1-2026-chinese-grand-prix-2025-shanghai-120x120.jpg",
-   "date": "2026-12-22T19:04:37.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
