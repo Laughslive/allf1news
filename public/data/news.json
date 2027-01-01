@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T11:17:41.729Z",
+ "updated": "2027-01-01T11:47:41.055Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/george-russell-driving-to-survive-mercedes-f1-2027",
+   "title": "George Russell under microscope in ‘driving to survive’ F1 2027 claim",
+   "link": "https://www.planetf1.com/news/george-russell-driving-to-survive-mercedes-f1-2027",
+   "summary": "George Russell has been told that he is \"driving to survive\" in F1 2027, and what he must do ahead of that mission.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/11/03160405/george-russell-mercedes-mexico-sunglasses-planetf1-120x120.jpg",
+   "date": "2027-01-01T11:25:09.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
@@ -14,6 +25,17 @@
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/Nh135_DyhmE",
+   "title": "New Year reset 🔄 Hello 2027!",
+   "link": "https://www.youtube.com/shorts/Nh135_DyhmE",
+   "summary": "New Year, New Season, New Grid - Welcome to F1 2027 For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®: https://www.instagram.com/F1…",
+   "image": "https://i3.ytimg.com/vi/Nh135_DyhmE/hqdefault.jpg",
+   "date": "2027-01-01T11:00:37.000Z",
+   "source": "Formula 1 (YouTube)",
+   "sourceUrl": "https://www.youtube.com/@Formula1",
+   "type": "video"
   },
   {
    "id": "https://f1i.com/news/580775-the-unexpected-lifeline-that-stopped-verstappen-quitting-f1.html",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-22T17:44:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
-   "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect of F1's newest team was compromised in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
-   "date": "2026-12-22T17:37:37.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/",
-   "title": "Fernando Alonso drops major F1 retirement hint",
-   "link": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/",
-   "summary": "Fernando Alonso has dropped his biggest hint yet as to when he will retire from F1 following a disastrous 2026 season for Aston Martin. The post Fernando Alonso drops major F1 retirement hint appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Fernando-Alonso-F1-Abu-Dhabi-GP-300x169.webp",
-   "date": "2026-12-22T17:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
