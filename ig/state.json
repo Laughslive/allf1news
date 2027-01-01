@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/",
   "https://f1i.com/news/580767-hamilton-reveals-secret-that-has-made-him-two-and-a-half-years-younger.html",
   "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
@@ -265,7 +267,7 @@
  "rotation": {
   "ferrari": 15,
   "mclaren": 8,
-  "generic": 17,
+  "generic": 18,
   "redbull": 10,
   "mercedes": 6,
   "cadillac": 5,
@@ -274,8 +276,17 @@
   "williams": 3,
   "alpine": 1
  },
- "last_post": "20270101-1147",
+ "last_post": "20270101-1548",
  "posted_words": [
+  [
+   "2027",
+   "difference",
+   "fia",
+   "make",
+   "noticeable",
+   "tweaks",
+   "will"
+  ],
   [
    "fia",
    "future",
@@ -922,19 +933,7 @@
    "room",
    "urged",
    "vasseur"
-  ],
-  [
-   "2027",
-   "car",
-   "exit",
-   "ferrari",
-   "fred",
-   "fresh",
-   "questions",
-   "shock",
-   "sparks",
-   "vasseur"
   ]
  ],
- "last_post_time": "2027-01-01T16:48:06+00:00"
+ "last_post_time": "2027-01-01T20:48:16+00:00"
 }

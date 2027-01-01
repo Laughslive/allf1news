@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T19:17:44.815Z",
+ "updated": "2027-01-01T20:48:05.644Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+   "link": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign. The Mercedes driver won five consecutive…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "date": "2027-01-01T20:37:31.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2027/01/01/christian-horner-ferrari-f1-candidate/",
    "title": "Is Christian Horner the front-runner for the Ferrari job? What we know so far",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T08:45:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/max-verstappen-red-bull-competitive-advantage-laurent-mekies",
-   "title": "Max Verstappen gives Red Bull ‘massive competitive advantage’ beyond speed",
-   "link": "https://www.planetf1.com/news/max-verstappen-red-bull-competitive-advantage-laurent-mekies",
-   "summary": "On top of his speed, Max Verstappen is giving Red Bull a \"massive competitive advantage\" through another route.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23101813/max-verstappen-red-bull-qatar-2026-planetf1-120x120.jpg",
-   "date": "2026-12-23T08:44:40.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
