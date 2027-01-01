@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T08:17:40.843Z",
+ "updated": "2027-01-01T08:47:41.418Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/",
+   "title": "What’s new in Formula 1 for the 2027 season | Formula 1",
+   "link": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/",
+   "summary": "The tracks are empty. The engines are silent. But the new season is not far away. Here's what to expect in the 2027 F1 season.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-30-11-18-18-1-SI202602190654.jpg",
+   "date": "2027-01-01T08:30:26.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/features/open-letter-2027-planetf1-readers",
    "title": "An open letter to PlanetF1.com readers",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-22T15:15:05.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
-   "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
-   "link": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain",
-   "summary": "The first F1 2027 car launch date has been announced, so here is a look at when each team is currently due to unveil its new machine.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/16105413/f1-car-silhouette-abu-dhabi-planetf1-120x120.jpg",
-   "date": "2026-12-22T15:14:51.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
