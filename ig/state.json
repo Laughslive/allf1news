@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://f1i.com/news/580767-hamilton-reveals-secret-that-has-made-him-two-and-a-half-years-younger.html",
+  "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
   "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/",
   "https://www.planetf1.com/news/carlos-sainz-williams-challenge-f1-2026-issues",
   "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/",
@@ -260,7 +262,7 @@
   "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/"
  ],
  "rotation": {
-  "ferrari": 14,
+  "ferrari": 15,
   "mclaren": 8,
   "generic": 16,
   "redbull": 10,
@@ -271,8 +273,21 @@
   "williams": 3,
   "alpine": 1
  },
- "last_post": "20261231-1947",
+ "last_post": "20270101-0747",
  "posted_words": [
+  [
+   "fix",
+   "half",
+   "hamilton",
+   "him",
+   "lewis",
+   "lifestyle",
+   "made",
+   "reveals",
+   "two",
+   "years",
+   "younger"
+  ],
   [
    "2026",
    "all",
@@ -918,16 +933,7 @@
    "season",
    "title",
    "winning"
-  ],
-  [
-   "2027",
-   "challenger",
-   "date",
-   "ferrari",
-   "launch",
-   "name",
-   "reveal"
   ]
  ],
- "last_post_time": "2027-01-01T00:48:08+00:00"
+ "last_post_time": "2027-01-01T12:48:07+00:00"
 }
