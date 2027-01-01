@@ -1,9 +1,31 @@
 {
- "updated": "2027-01-01T15:17:42.464Z",
+ "updated": "2027-01-01T16:17:42.870Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/",
+   "title": "FIA President outlines future plans for ‘unacceptable’ F1 problems",
+   "link": "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/",
+   "summary": "Mohammed Ben Sulayem has some radical ideas for F1, including driver salary caps, spec gearboxes and a shortened competition calendar. The post FIA President outlines future plans for ‘unacceptable’ F1 problems appeared…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Ben-Sulayem-Domenicali-F1-300x169.webp",
+   "date": "2027-01-01T16:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094797/max-verstappen-f1-retirement-u-turn-key-nurburgring-24-hours/",
+   "title": "Max Verstappen reveals key to stunning F1 retirement U-Turn",
+   "link": "https://www.gpfans.com/en/f1-news/1094797/max-verstappen-f1-retirement-u-turn-key-nurburgring-24-hours/",
+   "summary": "Four-time world champion Max Verstappen has revealed he had decided to quit F1 after the early part of the 2026 season, but says one key race reeled him back in.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/acdd87ec1c297e839d0f5ba64d0e1ebee88b304d.jpg",
+   "date": "2027-01-01T15:58:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2027/01/01/ferrari-f1-mercedes-engine-guru/",
    "title": "Ferrari lands crucial F1 coup with poaching of Mercedes engine guru",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-23T06:01:20.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094555/danica-patrick-indy500-reunion-women-drivers-2026/",
-   "title": "'We have ovaries': Danica Patrick's epic response to 240mph challenge",
-   "link": "https://www.gpfans.com/en/f1-news/1094555/danica-patrick-indy500-reunion-women-drivers-2026/",
-   "summary": "Danica Patrick has returned to one of her happiest hunting grounds for a very special reunion.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3d4c578af333ab1498a29b8c5eade93711cfd98d.jpg",
-   "date": "2026-12-22T21:30:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094563/f1-geely-lotus-fia-talks-12-teams-2030-mohammed-ben-sulayem/",
-   "title": "Lotus could make sensational F1 return as 12th team tipped to join grid",
-   "link": "https://www.gpfans.com/en/f1-news/1094563/f1-geely-lotus-fia-talks-12-teams-2030-mohammed-ben-sulayem/",
-   "summary": "There could be a shock entrant on the card to become F1's 12th team, and potentially with it the return of an iconic brand to the grid.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/9b2e316a285c17d51044200fc993ecd29b81845b.jpg",
-   "date": "2026-12-22T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
