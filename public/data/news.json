@@ -1,10 +1,31 @@
 {
- "updated": "2027-01-01T09:17:58.271Z",
+ "updated": "2027-01-01T09:47:42.487Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r",
+   "title": "Perez evaluates the success of his return to F1 with Cadillac",
+   "link": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r",
+   "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307370816.webp",
+   "date": "2027-01-01T09:47:41.184Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/zak-brown-reacts-lando-norris-mbe",
+   "title": "Zak Brown’s reaction is telling as Lando Norris receives MBE",
+   "link": "https://www.planetf1.com/news/zak-brown-reacts-lando-norris-mbe",
+   "summary": "Zak Brown has reacted after Lando Norris received his MBE.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2027/01/01084949/lando-norris-mclaren-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2027-01-01T09:39:24.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580767-hamilton-reveals-secret-that-has-made-him-two-and-a-half-years-younger.html",
    "title": "Hamilton reveals secret that has made him ‘two and a half years younger’",
@@ -5482,28 +5503,6 @@
    "date": "2026-12-22T16:17:49.433Z",
    "source": "Formula1.com",
    "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580539-alpine-confirms-milan-launch-date-for-striking-new-gucci-era.html",
-   "title": "Alpine confirms Milan launch date for striking new Gucci era",
-   "link": "https://f1i.com/news/580539-alpine-confirms-milan-launch-date-for-striking-new-gucci-era.html",
-   "summary": "Alpine has revealed that it will unveil its all-new 2027 livery on February 17 when Enstone’s finest step...",
-   "image": "https://pbs.twimg.com/media/HaJdOKnXUAA70Du?format=png&name=large",
-   "date": "2026-12-22T16:07:06.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/22/lewis-hamilton-ferrari-2027-f1-target/",
-   "title": "Lewis Hamilton identifies main Ferrari targets for 2027 F1 season",
-   "link": "https://www.motorsportweek.com/2026/12/22/lewis-hamilton-ferrari-2027-f1-target/",
-   "summary": "Ferrari saw drastic improvement on its 2025 season, but Lewis Hamilton wants to ensure it will go even further in 2027. The post Lewis Hamilton identifies main Ferrari targets for 2027 F1 season appeared first on…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Lewis-Hamilton-27-300x169.webp",
-   "date": "2026-12-22T16:06:47.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
