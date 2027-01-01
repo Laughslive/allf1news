@@ -1,9 +1,42 @@
 {
- "updated": "2027-01-01T14:47:41.719Z",
+ "updated": "2027-01-01T15:17:42.464Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2027/01/01/ferrari-f1-mercedes-engine-guru/",
+   "title": "Ferrari lands crucial F1 coup with poaching of Mercedes engine guru",
+   "link": "https://www.motorsportweek.com/2027/01/01/ferrari-f1-mercedes-engine-guru/",
+   "summary": "Ferrari suffered from an Achilles' heel with its power unit in 2026, whilst Mercedes flourished. Now the Scuderia and lured one of its team. The post Ferrari lands crucial F1 coup with poaching of Mercedes engine guru…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2027/01/Ferrari-paddock--300x169.webp",
+   "date": "2027-01-01T15:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2027 regulations: The key rule changes explained",
+   "link": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas. The sporting and technical regulations are primarily affected. But…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKkxOY/s6/george-russell-mercedes.jpg",
+   "date": "2027-01-01T14:52:08.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/max-verstappen-reasons-stopped-f1-2026-exit",
+   "title": "Two reasons stopped Max Verstappen F1 exit after ‘I’ll quit’ bombshell",
+   "link": "https://www.planetf1.com/news/max-verstappen-reasons-stopped-f1-2026-exit",
+   "summary": "Max Verstappen lifted the lid on just how real his thoughts of quitting Formula 1 became during 2026, and why he carried on.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/26023300/max-verstappen-austin-podium-2026-planetf1-120x120.jpg",
+   "date": "2027-01-01T14:45:52.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580783-sainz-sees-big-uplift-for-williams-as-theres-no-other-option.html",
    "title": "Sainz sees ‘big uplift’ for Williams as there’s ‘no other option’",
@@ -5468,39 +5501,6 @@
    "summary": "There could be a shock entrant on the card to become F1's 12th team, and potentially with it the return of an iconic brand to the grid.",
    "image": "https://sportsbase.io/images/gpfans/copy_704x396/9b2e316a285c17d51044200fc993ecd29b81845b.jpg",
    "date": "2026-12-22T20:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan",
-   "title": "Jack Doohan reveals next racing move as 2027 plan confirmed",
-   "link": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan",
-   "summary": "Jack Doohan will be back on track in the 2027 season.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/04/02155015/jack-doohan-haas-f1-2026-season-120x120.jpg",
-   "date": "2026-12-22T20:01:31.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
-   "link": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg",
-   "date": "2026-12-22T20:00:05.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094564/f1-ferrari-massimo-rivola-no-meeting-phone-john-elkann-benedetto-vigna/",
-   "title": "Ferrari change plans over Rivola as expected meeting fails to materialise",
-   "link": "https://www.gpfans.com/en/f1-news/1094564/f1-ferrari-massimo-rivola-no-meeting-phone-john-elkann-benedetto-vigna/",
-   "summary": "Ferrari have reportedly changed their plans over their pursuit of Massimo Rivola as their next team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1244020ebaa8d0845405447bdd940cd811c62fff.jpg",
-   "date": "2026-12-22T19:55:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
