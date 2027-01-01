@@ -1,9 +1,42 @@
 {
- "updated": "2027-01-01T16:17:42.870Z",
+ "updated": "2027-01-01T17:19:52.726Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/",
+   "title": "Max Verstappen makes telling remarks on future with potential ‘last F1 contract’",
+   "link": "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/",
+   "summary": "Max Verstappen looked halfway out of the door at Red Bull during the summer of 2026, but decided to stay, and it might be until the end of his career. The post Max Verstappen makes telling remarks on future with…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2027/01/Max-Verstappen-F1-2026-RB-300x169.webp",
+   "date": "2027-01-01T17:00:00.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+   "link": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+   "date": "2027-01-01T16:59:59.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+   "link": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+   "date": "2027-01-01T16:59:22.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/",
    "title": "FIA President outlines future plans for ‘unacceptable’ F1 problems",
@@ -5468,39 +5501,6 @@
    "summary": "Ferrari struggled for straight-line speed throughout F1 2026...",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22105331/Lewis-Hamilton-Ferrari-F1-2026-120x120.jpg",
    "date": "2026-12-23T07:02:20.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/",
-   "title": "Kimi Antonelli enjoys private audience with Pope Leo XIV",
-   "link": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/",
-   "summary": "2026 F1 world champion Kimi Antonelli had an audience with Pope Leo XIV at the Vatican as celebrations for achieving his maiden title continue. The post Kimi Antonelli enjoys private audience with Pope Leo XIV appeared…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/AntonelliPope-1-300x169.webp",
-   "date": "2026-12-23T07:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/",
-   "title": "Ferrari open Christian Horner talks as sensational grid return tipped - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094566/f1-news-today-ferrari-christian-horner-talks-lotus-return-tipped/",
-   "summary": "Ferrari have reportedly opened talks with Christian Horner about him becoming their new team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/1ad0d176cc3cc66ea4bf9df14bd7b9cc74c07dde.png",
-   "date": "2026-12-23T06:29:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/aston-martin-candid-honda-f1-2026-admission",
-   "title": "Aston Martin makes candid admission over Honda woes in F1 2026",
-   "link": "https://www.planetf1.com/news/aston-martin-candid-honda-f1-2026-admission",
-   "summary": "Aston Martin endured a disastrous maiden campaign with Honda in 2026",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/22132235/Aston-Martin-Honda-F1-2026-120x120.jpg",
-   "date": "2026-12-23T06:01:20.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
