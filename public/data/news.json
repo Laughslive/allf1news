@@ -1,10 +1,31 @@
 {
- "updated": "2027-01-01T07:17:43.868Z",
+ "updated": "2027-01-01T08:17:40.843Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/features/open-letter-2027-planetf1-readers",
+   "title": "An open letter to PlanetF1.com readers",
+   "link": "https://www.planetf1.com/features/open-letter-2027-planetf1-readers",
+   "summary": "Dear reader...",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/01/26121806/pf1-featured-image-120x120.png",
+   "date": "2027-01-01T08:00:45.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094772/brutal-honda-aston-martin-reality-check-shinji-nakano-painful-results-prediction/",
+   "title": "Brutal Honda-Aston Martin reality check as Japanese F1 star makes painful results prediction",
+   "link": "https://www.gpfans.com/en/f1-news/1094772/brutal-honda-aston-martin-reality-check-shinji-nakano-painful-results-prediction/",
+   "summary": "Former F1 driver Shinji Nakano has delivered a brutal reality check on just how long the Aston Martin and Honda partnership could take to yield success.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/250495729180f24fc55cc6bad20b7881114e9edb.jpg",
+   "date": "2027-01-01T07:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/fernando-alonso-honda-f1-2027-deployment-boost",
    "title": "Fernando Alonso sets Honda F1 2027 priorities amid engine breakthrough",
@@ -5483,28 +5504,6 @@
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Alpine sets date to reveal new 2027 Gucci livery",
-   "link": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74XNA2/s6/pierre-gasly-alpine.jpg",
-   "date": "2026-12-22T15:11:45.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/k8Z4FW5MMK0",
-   "title": "Secret Santa Is Back! 🎅",
-   "link": "https://www.youtube.com/shorts/k8Z4FW5MMK0",
-   "summary": "F1 Secret Santa returns for another year of gifting. It's time to find out who drew who... For more F1® videos, visit: https://www.Formula1.com Visit our store: https://f1store.formula1.com/ Follow F1®…",
-   "image": "https://i4.ytimg.com/vi/k8Z4FW5MMK0/hqdefault.jpg",
-   "date": "2026-12-22T15:10:14.000Z",
-   "source": "Formula 1 (YouTube)",
-   "sourceUrl": "https://www.youtube.com/@Formula1",
-   "type": "video"
   }
  ]
 }
