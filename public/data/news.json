@@ -1,9 +1,31 @@
 {
- "updated": "2027-01-02T09:47:41.414Z",
+ "updated": "2027-01-02T10:17:42.091Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094802/lando-norris-signs-emmerson-fittipaldi-junior-f2-team-ln4-fusion/",
+   "title": "Lando Norris signs two-time F1 champion's son to new F2 team",
+   "link": "https://www.gpfans.com/en/f1-news/1094802/lando-norris-signs-emmerson-fittipaldi-junior-f2-team-ln4-fusion/",
+   "summary": "Lando Norris' new F2 team have completed their driver line-up for the 2027 season, snapping up the son of a two-time F1 world champion to drive one of their cars.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3819079029db9097ad233212615e016ae43367e4.jpg",
+   "date": "2027-01-02T09:57:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/michael-schumacher-talent-not-hard-work-eddie-irvine",
+   "title": "The Michael Schumacher theory which has Eddie Irvine calling ‘bulls**t’",
+   "link": "https://www.planetf1.com/news/michael-schumacher-talent-not-hard-work-eddie-irvine",
+   "summary": "Eddie Irvine, the former teammate to Michael Schumacher, has called \"bulls**t\" on a leading theory from their time at Ferrari.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/04/12151020/michael-schumacher-ferrari-indianapolis-2003-planetf1-120x120.jpg",
+   "date": "2027-01-02T09:48:39.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-23T11:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580549-verstappen-brushes-off-superstar-billing-ahead-of-daytona-debut.html",
-   "title": "Verstappen brushes off superstar billing ahead of Daytona debut",
-   "link": "https://f1i.com/news/580549-verstappen-brushes-off-superstar-billing-ahead-of-daytona-debut.html",
-   "summary": "When a NASCAR icon compares your upcoming race at Daytona to one of the most hallowed moments in...",
-   "image": "https://f1i.com/wp-content/uploads/2026/12/SI202612090006-scaled.jpg",
-   "date": "2026-12-23T10:43:48.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/23/fernando-alonso-includes-himself-in-current-f1-grid-top-four-driver-reveal/",
-   "title": "Fernando Alonso includes himself in current F1 grid top four driver reveal",
-   "link": "https://www.motorsportweek.com/2026/12/23/fernando-alonso-includes-himself-in-current-f1-grid-top-four-driver-reveal/",
-   "summary": "Two-time Formula 1 world champion Fernando Alonso has confirmed his top four driver lineup, with inclusion of himself. The post Fernando Alonso includes himself in current F1 grid top four driver reveal appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/10/Fernando-Alonso-F1-300x169.webp",
-   "date": "2026-12-23T10:30:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
