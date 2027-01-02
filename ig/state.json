@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+  "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/",
@@ -268,7 +270,7 @@
   "ferrari": 15,
   "mclaren": 8,
   "generic": 18,
-  "redbull": 10,
+  "redbull": 11,
   "mercedes": 6,
   "cadillac": 5,
   "racingbulls": 2,
@@ -276,8 +278,19 @@
   "williams": 3,
   "alpine": 1
  },
- "last_post": "20270101-1548",
+ "last_post": "20270101-1948",
  "posted_words": [
+  [
+   "dream",
+   "drive",
+   "ferrari",
+   "mateschitz",
+   "may",
+   "never",
+   "shared",
+   "verstappen",
+   "why"
+  ],
   [
    "2027",
    "difference",
@@ -920,20 +933,7 @@
    "radio",
    "regrets",
    "verstappen"
-  ],
-  [
-   "ferrari",
-   "fred",
-   "hamilton",
-   "lewis",
-   "pick",
-   "pundit",
-   "put",
-   "replacement",
-   "room",
-   "urged",
-   "vasseur"
   ]
  ],
- "last_post_time": "2027-01-01T20:48:16+00:00"
+ "last_post_time": "2027-01-02T00:48:10+00:00"
 }
