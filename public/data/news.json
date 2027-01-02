@@ -1,10 +1,31 @@
 {
- "updated": "2027-01-02T09:17:40.582Z",
+ "updated": "2027-01-02T09:47:41.414Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Innovative but flawed, is one way of summing up Ferrari's 2026 Formula 1 season. The past campaign was a crucial one for the Scuderia to demonstrate tangible progress under Fred Vasseur and his technical director…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjNwzY/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2027-01-02T09:35:00.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580788-rosberg-recalls-how-ignoring-his-dads-advice-paved-way-to-f1.html",
+   "title": "Rosberg recalls how ignoring his dad’s advice paved way to F1",
+   "link": "https://f1i.com/news/580788-rosberg-recalls-how-ignoring-his-dads-advice-paved-way-to-f1.html",
+   "summary": "Retired F1 driver Nico Rosberg remembers how his route to motorsport’s biggest stage was a narrow one, paved...",
+   "image": "https://f1i.com/wp-content/uploads/2027/01/XPB_22931_1200px-1.jpg",
+   "date": "2027-01-02T09:21:08.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
   {
    "id": "https://www.crash.net/f1/feature/1112403/1/f1-drivers-under-most-pressure-heading-crucial-2027-season",
    "title": "The F1 drivers under the most pressure heading into crucial 2027 season",
@@ -1273,7 +1294,7 @@
   },
   {
    "id": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+   "title": "F1 2026 recap: Racing Bulls leads the midfield after best-ever season",
    "link": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "summary": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time. The Anglo-Italian team may not have scaled the dizzy heights of Isack…",
    "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
@@ -5482,28 +5503,6 @@
    "date": "2026-12-23T10:30:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
-   "title": "Alpine announce 2027 season launch date",
-   "link": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
-   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308372514.webp",
-   "date": "2026-12-23T10:17:48.128Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes",
-   "link": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Nearly half a century after delivering Enzo Ferrari’s final drivers’ championship, Jody Scheckter still believes Scuderia harmony requires an iron hand. Asked on the Road To Success podcast how the company’s founder…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmA3v10/s6/lewis-hamilton-ferrari-a10884487-b704-2.jpg",
-   "date": "2026-12-23T10:12:21.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
