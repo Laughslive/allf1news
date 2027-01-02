@@ -1,9 +1,42 @@
 {
- "updated": "2027-01-02T14:17:41.670Z",
+ "updated": "2027-01-02T14:29:05.153Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094803/f1-2027-calendar-team-launches-milan-event-pre-season-testing/",
+   "title": "F1 2027 calendar: Team launches, Milan event and pre-season testing - all you need to know",
+   "link": "https://www.gpfans.com/en/f1-news/1094803/f1-2027-calendar-team-launches-milan-event-pre-season-testing/",
+   "summary": "The 2027 F1 season promises a spectacular calendar which is bigger and (we hope) better than ever, with 24 Grands Prix and 10 Sprint races.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/32e93bc12e1a44f201282ee92ed7674e03c11f6d.jpg",
+   "date": "2027-01-02T14:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-driver-numbers-explained",
+   "title": "F1 driver numbers: Which numbers will the drivers be using in 2027 and why?",
+   "link": "https://www.planetf1.com/news/f1-driver-numbers-explained",
+   "summary": "The F1 2027 drivers have confirmed their race numbers, and we looked at the back story behind each one.",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/10/02122809/max-verstappen-monza-ascari-chicane-planetf1-120x120.jpg",
+   "date": "2027-01-02T14:20:09.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2027/01/02/charles-leclerc-ferrari-f1-weaknesses/",
+   "title": "Charles Leclerc notes ‘clear vision’ of Ferrari weaknesses amid 2027 optimism",
+   "link": "https://www.motorsportweek.com/2027/01/02/charles-leclerc-ferrari-f1-weaknesses/",
+   "summary": "2026 saw Ferrari return to winning ways, but were a long way off Mercedes. However, Charles Leclerc is confident. The post Charles Leclerc notes ‘clear vision’ of Ferrari weaknesses amid 2027 optimism appeared first on…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2027/01/Charles-Leclerc-2026-Ferrari-300x169.webp",
+   "date": "2027-01-02T14:18:25.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/the-lego-room-every-f1-fan-will-want-to-walk-into/10885992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "The Lego room every F1 fan will want to walk into",
@@ -5471,39 +5504,6 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner",
-   "link": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri. On The Red Flags Podcast, Steiner did not hesitate to endorse the Australian leaving McLaren…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884293-b706-2.jpg",
-   "date": "2026-12-23T15:00:03.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/carlos-sainz-uncovers-drastic-williams-action-f1-2026",
-   "title": "Carlos Sainz uncovers drastic Williams action after challenging F1 2026",
-   "link": "https://www.planetf1.com/news/carlos-sainz-uncovers-drastic-williams-action-f1-2026",
-   "summary": "Williams has taken drastic measures to avoid a repeat of a dismal 2026.",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23125614/Carlos-Sainz-Williams-120x120.jpg",
-   "date": "2026-12-23T14:33:18.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094606/f1-franco-colapinto-lionel-messi-carlos-tevez-tribute-football-argentina/",
-   "title": "F1 star Colapinto shows off his speed alongside Messi before classy Tevez gesture",
-   "link": "https://www.gpfans.com/en/f1-news/1094606/f1-franco-colapinto-lionel-messi-carlos-tevez-tribute-football-argentina/",
-   "summary": "With the F1 season well and truly wrapped up, it's time for drivers to go sidequesting all over the world.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/6ed8eba36d5d73af802f571abeb8a200990f240f.jpg",
-   "date": "2026-12-23T14:27:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
   }
  ]
 }
