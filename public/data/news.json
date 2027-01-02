@@ -1,9 +1,31 @@
 {
- "updated": "2027-01-02T08:17:43.267Z",
+ "updated": "2027-01-02T08:47:42.453Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.racefans.net/2027/01/02/spotlight-fresh-strikes-on-bahrain-and-saudi-arabia-as-iran-war-escalates/",
+   "title": "Spotlight: Fresh strikes on Bahrain and Saudi Arabia as Iran war escalates | Formula 1",
+   "link": "https://www.racefans.net/2027/01/02/spotlight-fresh-strikes-on-bahrain-and-saudi-arabia-as-iran-war-escalates/",
+   "summary": "Bahrain and Saudi Arabia hit in major Iran war escalation",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/02/racefansdotnet-24-02-11-15-20-04-3-260211_BAHRAIN_TEST_DP_VA2_7522.jpg",
+   "date": "2027-01-02T08:33:53.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.planetf1.com/news/f1-jock-clear-ferrari-exit",
+   "title": "Legendary F1 race engineer ‘certainly not done’ after Ferrari exit",
+   "link": "https://www.planetf1.com/news/f1-jock-clear-ferrari-exit",
+   "summary": "\"If the right opportunity arises back in the pit lane, then I may get to add to the 560 GPs...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2027/01/02080438/jock-clear-ferrari-f1-2025-dutch-grand-prix-zandvoort-120x120.jpg",
+   "date": "2027-01-02T08:17:46.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
    "title": "5 things to be excited for in the 2027 F1 season",
@@ -50,10 +72,10 @@
   },
   {
    "id": "https://www.planetf1.com/news/lewis-hamilton-told-lie-nico-rosberg-mercedes-rivalry",
-   "title": "Lewis Hamilton told lie as Nico Rosberg reveals when Mercedes rivalry ‘spiralled’",
+   "title": "Nico Rosberg reveals lie to Lewis Hamilton which really triggered Mercedes rivalry",
    "link": "https://www.planetf1.com/news/lewis-hamilton-told-lie-nico-rosberg-mercedes-rivalry",
    "summary": "Nico Rosberg: \"I didn't do it on purpose. It got relayed to him that I did it on purpose, and it just spirals...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2022/04/29182801/nico-rosberg-looks-at-lewis-hamilton-planetf1-120x120.jpg",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2027/01/02081626/lewis-hamilton-nico-rosberg-mercedes-australia-2016-planetf1-120x120.jpg",
    "date": "2027-01-02T06:05:17.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
@@ -5481,28 +5503,6 @@
    "date": "2026-12-23T10:09:12.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
-   "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
-   "link": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
-   "summary": "Guenther Steiner believes George Russell would be better off leaving Mercedes.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200",
-   "date": "2026-12-23T10:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://racer.com/2026/12/22/the-racer-mailbag-23-december",
-   "title": "The RACER Mailbag, December 23",
-   "link": "https://racer.com/2026/12/22/the-racer-mailbag-23-december",
-   "summary": "What’s next for Bryan Herta, writers’ memories of Zanardi and how a young biochemist could get involved in racing among topics in the RACER Mailbag this week.",
-   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1cf241b64c513907/68115b6fc39b0fe676cbf81b/mailbag.jpg?environment=live",
-   "date": "2026-12-23T10:00:00.000Z",
-   "source": "RACER",
-   "sourceUrl": "https://racer.com/f1/",
    "type": "news"
   }
  ]
