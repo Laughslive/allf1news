@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-02T13:18:20.786Z",
+ "updated": "2027-01-02T13:47:41.955Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/the-lego-room-every-f1-fan-will-want-to-walk-into/10885992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The Lego room every F1 fan will want to walk into",
+   "link": "https://www.motorsport.com/f1/news/the-lego-room-every-f1-fan-will-want-to-walk-into/10885992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "A LEGO collector known online as Bricks Within has shown off a room full of iconic Formula 1 cars and other racing and road-going legends recreated with LEGO bricks. The 16-second tour, captioned simply “New LEGO room…",
+   "image": "https://cdn-1.motorsport.com/images/amp/254MwmQ0/s6/full-size-lego-f1-cars-a10885992-b708-2.jpg",
+   "date": "2027-01-02T13:35:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/images/289360-love-fails-prevail-kyalami.html",
    "title": "The day Love failed in Kyalami",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T14:18:26.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-targeting-time-for-myself-after-intense-year/",
-   "title": "Kimi Antonelli targeting ‘time for myself’ after ‘intense’ year",
-   "link": "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-targeting-time-for-myself-after-intense-year/",
-   "summary": "2026 F1 world champion Kimi Antonelli is targeting relaxation time following a whirlwind of duties after securing his maiden title. The post Kimi Antonelli targeting ‘time for myself’ after ‘intense’ year appeared first…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/11/Kimi-Antonelli-300x169.webp",
-   "date": "2026-12-23T14:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
