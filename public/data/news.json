@@ -1,10 +1,42 @@
 {
- "updated": "2027-01-02T07:17:41.706Z",
+ "updated": "2027-01-02T08:17:43.267Z",
  "failed": [
-  "The Race",
-  "Formula 1 (YouTube)"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+   "title": "5 things to be excited for in the 2027 F1 season",
+   "link": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+   "summary": "A new Formula 1 season beckons, with fresh faces, a new-look calendar and exhilarating championship battle all in store…",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308523575.webp",
+   "date": "2027-01-02T08:17:42.592Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.racefans.net/2027/01/02/building-own-power-unit-for-2030-is-not-an-option-for-mclaren-brown/",
+   "title": "Building own power unit for 2030 is not an option for McLaren – Brown | Formula 1",
+   "link": "https://www.racefans.net/2027/01/02/building-own-power-unit-for-2030-is-not-an-option-for-mclaren-brown/",
+   "summary": "McLaren won't emulate Red Bull by building its own power unit for the next set of regulations despite doubt over the future of its Mercedes supply.",
+   "image": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-06-16-46-21-5-SB2_9796_932n45SU_20260306050851.jpg",
+   "date": "2027-01-02T08:00:27.000Z",
+   "source": "RaceFans",
+   "sourceUrl": "https://www.racefans.net",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/",
+   "title": "Christian Horner gets Ferrari boost as Antonelli hits $24m jackpot - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/",
+   "summary": "Christian Horner has received what appears to be very good news thanks to a crucial detail in the hiring process to be the next Ferrari team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4f59deedab518610fd08b459595721ba1d3ffcf2.jpg",
+   "date": "2027-01-02T07:55:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.planetf1.com/news/max-verstappen-f1-contract-retirement-hint",
    "title": "Max Verstappen offers fresh F1 retirement hint",
@@ -5471,39 +5503,6 @@
    "date": "2026-12-23T10:00:00.000Z",
    "source": "RACER",
    "sourceUrl": "https://racer.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094560/sky-f1-matteo-bobbi-kimi-antonelli-team/",
-   "title": "Sky F1 pundit has unusual double life as part of Kimi Antonelli's inner circle",
-   "link": "https://www.gpfans.com/en/f1-news/1094560/sky-f1-matteo-bobbi-kimi-antonelli-team/",
-   "summary": "Kimi Antonelli's backroom team did a pretty spectacular job in 2026 as they supported the young Italian to a brilliant first world title success.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/f1d6f87b48377109d27af3b4b00c0fbc3e1ab792.jpg",
-   "date": "2026-12-23T09:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-   "link": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-23T09:28:49.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-   "link": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-23T09:26:38.000Z",
-   "source": "Autosport",
-   "sourceUrl": "https://www.autosport.com/f1/",
    "type": "news"
   }
  ]
