@@ -1,10 +1,22 @@
 {
- "updated": "2027-01-02T03:17:46.712Z",
+ "updated": "2027-01-02T06:17:52.369Z",
  "failed": [
   "The Race",
+  "F1i",
   "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/lewis-hamilton-told-lie-nico-rosberg-mercedes-rivalry",
+   "title": "Lewis Hamilton told lie as Nico Rosberg reveals when Mercedes rivalry ‘spiralled’",
+   "link": "https://www.planetf1.com/news/lewis-hamilton-told-lie-nico-rosberg-mercedes-rivalry",
+   "summary": "Nico Rosberg: \"I didn't do it on purpose. It got relayed to him that I did it on purpose, and it just spirals...\"",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2022/04/29182801/nico-rosberg-looks-at-lewis-hamilton-planetf1-120x120.jpg",
+   "date": "2027-01-02T06:05:17.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
@@ -5493,17 +5505,6 @@
    "date": "2026-12-23T09:21:09.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
-   "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
-   "link": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
-   "summary": "Fernando Alonso ranks his top four F1 drivers on the current grid.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200",
-   "date": "2026-12-23T09:00:00.000Z",
-   "source": "Crash.net",
-   "sourceUrl": "https://www.crash.net/f1",
    "type": "news"
   }
  ]
