@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:47:41.955Z",
+ "updated": "2027-01-02T14:17:41.670Z",
  "failed": [
   "The Race"
  ],
@@ -36,6 +36,17 @@
    "source": "Formula 1 (YouTube)",
    "sourceUrl": "https://www.youtube.com/@Formula1",
    "type": "video"
+  },
+  {
+   "id": "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-two-mercedes-to-racing-bulls",
+   "title": "2026 Formula 1 team ratings, part two: Mercedes to Racing Bulls",
+   "link": "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-two-mercedes-to-racing-bulls",
+   "summary": "F1 editor Chris Medland rates the performance of the series' top five teams across the 2026 season.",
+   "image": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blte3aa999a6ddd9682/6b3573f71c365f157cd882bf/GettyImages-2304145926.jpg?environment=live",
+   "date": "2027-01-02T13:00:02.000Z",
+   "source": "RACER",
+   "sourceUrl": "https://racer.com/f1/",
+   "type": "news"
   },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094808/f1-gucci-alpine-sponsorship-ceo-comments-luca-de-meo/",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T14:27:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580560-why-laurent-mekies-stands-by-red-bulls-brutal-2026-hangover.html",
-   "title": "Why Laurent Mekies stands by Red Bull’s brutal 2026 hangover",
-   "link": "https://f1i.com/news/580560-why-laurent-mekies-stands-by-red-bulls-brutal-2026-hangover.html",
-   "summary": "Chasing immortality in Formula 1 rarely comes cheap, and Red Bull team boss Laurent Mekies admits that, in...",
-   "image": "https://f1i.com/wp-content/uploads/2025/12/XPB_1391990_1200px-1.jpg",
-   "date": "2026-12-23T14:18:26.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
