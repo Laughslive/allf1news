@@ -1,10 +1,20 @@
 {
- "updated": "2027-01-02T11:17:53.893Z",
+ "updated": "2027-01-02T11:47:41.601Z",
  "failed": [
-  "The Race",
-  "RaceFans"
+  "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094810/ferrari-f1-poach-mercedes-engineer-ettore-musu-2027-signing/",
+   "title": "Ferrari F1 ‘poach’ key figure from Mercedes ahead of 2027 season",
+   "link": "https://www.gpfans.com/en/f1-news/1094810/ferrari-f1-poach-mercedes-engineer-ettore-musu-2027-signing/",
+   "summary": "Ferrari's top priority right now is signing up a new boss to replace Fred Vasseur and lead the team into the 2027 season, but that hasn't stopped them reportedly making moves elsewhere.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/c00b307a8549bf25f486742642c5c6e59764b408.jpg",
+   "date": "2027-01-02T11:27:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.formula1.com/en/latest/article/betting-stats-you-can-learn-from-ahead-of-the-2027-season.4ZS3tWOTkMj8cvu8jmzZ6b",
    "title": "Betting stats to learn from before the 2027 season",
@@ -58,6 +68,17 @@
    "date": "2027-01-02T10:46:48.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
+   "id": "https://f1i.com/news/580794-the-f1-grid-votes-for-2026s-best-and-one-driver-still-owns-the-room.html",
+   "title": "The F1 grid votes for 2026's best – and one driver still owns the room",
+   "link": "https://f1i.com/news/580794-the-f1-grid-votes-for-2026s-best-and-one-driver-still-owns-the-room.html",
+   "summary": "While F1’s team principals recently had their say on the drivers’ top ten pecking order, it is time...",
+   "image": "https://f1i.com/wp-content/uploads/2026/12/XPB_1460669_1200px.jpg",
+   "date": "2027-01-02T10:43:56.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
    "type": "news"
   },
   {
@@ -5482,28 +5503,6 @@
    "date": "2026-12-23T12:46:20.000Z",
    "source": "PlanetF1",
    "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s switch to Maranello a mistake - even after…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg",
-   "date": "2026-12-23T12:00:02.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://f1i.com/news/580555-scheckters-blunt-fix-for-ferraris-civil-war-i-would-fire-one-of-them.html",
-   "title": "Scheckter’s blunt fix for Ferrari’s civil war: ‘I would fire one of them’",
-   "link": "https://f1i.com/news/580555-scheckters-blunt-fix-for-ferraris-civil-war-i-would-fire-one-of-them.html",
-   "summary": "Jody Scheckter knows a thing or two about winning in red, and the last man to ever deliver...",
-   "image": "https://f1i.com/wp-content/uploads/2026/11/hamilton.jpg",
-   "date": "2026-12-23T11:56:49.000Z",
-   "source": "F1i",
-   "sourceUrl": "https://f1i.com",
    "type": "news"
   }
  ]
