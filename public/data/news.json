@@ -1,9 +1,31 @@
 {
- "updated": "2027-01-02T11:47:41.601Z",
+ "updated": "2027-01-02T12:17:48.414Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://f1i.com/news/580799-lindblad-names-his-f1-rookie-highlight-and-where-he-must-improv.html",
+   "title": "Lindblad names his F1 rookie highlight – and where he must improv",
+   "link": "https://f1i.com/news/580799-lindblad-names-his-f1-rookie-highlight-and-where-he-must-improv.html",
+   "summary": "Fresh off his maiden campaign in Formula 1, Arvid Lindblad has plenty to smile about – along with...",
+   "image": "https://f1i.com/wp-content/uploads/2026/11/XPB_1452509_1200px.jpg",
+   "date": "2027-01-02T12:06:56.000Z",
+   "source": "F1i",
+   "sourceUrl": "https://f1i.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/",
+   "title": "Christian Horner gets Ferrari boost as Antonelli hits $24m jackpot - F1 News Today",
+   "link": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/",
+   "summary": "Christian Horner has received what appears to be very good news thanks to a crucial detail in the hiring process to be the next Ferrari team principal.",
+   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4f59deedab518610fd08b459595721ba1d3ffcf2.jpg",
+   "date": "2027-01-02T11:49:00.000Z",
+   "source": "GPFans",
+   "sourceUrl": "https://www.gpfans.com/en/",
+   "type": "news"
+  },
   {
    "id": "https://www.gpfans.com/en/f1-news/1094810/ferrari-f1-poach-mercedes-engineer-ettore-musu-2027-signing/",
    "title": "Ferrari F1 ‘poach’ key figure from Mercedes ahead of 2027 season",
@@ -189,17 +211,6 @@
    "date": "2027-01-02T08:00:27.000Z",
    "source": "RaceFans",
    "sourceUrl": "https://www.racefans.net",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/",
-   "title": "Christian Horner gets Ferrari boost as Antonelli hits $24m jackpot - F1 News Today",
-   "link": "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/",
-   "summary": "Christian Horner has received what appears to be very good news thanks to a crucial detail in the hiring process to be the next Ferrari team principal.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/4f59deedab518610fd08b459595721ba1d3ffcf2.jpg",
-   "date": "2027-01-02T07:55:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   },
   {
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T12:57:00.000Z",
    "source": "GPFans",
    "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/george-russell-reveals-breakthrough-kimi-antonelli-observation",
-   "title": "George Russell winter boost revealed after breakthrough Kimi Antonelli observation",
-   "link": "https://www.planetf1.com/news/george-russell-reveals-breakthrough-kimi-antonelli-observation",
-   "summary": "Does George Russell have reason for optimism after a gruelling 2026?",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23105105/George-Russell-Kimi-Antonelli-Mercedes-120x120.jpg",
-   "date": "2026-12-23T12:46:20.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
    "type": "news"
   }
  ]
