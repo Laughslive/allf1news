@@ -1,9 +1,21 @@
 {
- "updated": "2027-01-02T01:18:24.931Z",
+ "updated": "2027-01-02T03:17:46.712Z",
  "failed": [
-  "The Race"
+  "The Race",
+  "Formula 1 (YouTube)"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+   "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver Academy director Massimo Rivola - who…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg",
+   "date": "2027-01-02T03:00:03.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
@@ -5492,17 +5504,6 @@
    "date": "2026-12-23T09:00:00.000Z",
    "source": "Crash.net",
    "sourceUrl": "https://www.crash.net/f1",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsportweek.com/2026/12/23/tense-mark-webber-and-helmut-marko-f1-exchange-revealed-in-christian-horner-memoir/",
-   "title": "Tense Mark Webber and Helmut Marko F1 exchange revealed in Christian Horner memoir",
-   "link": "https://www.motorsportweek.com/2026/12/23/tense-mark-webber-and-helmut-marko-f1-exchange-revealed-in-christian-horner-memoir/",
-   "summary": "Ex-Red Bull team principal Christian Horner has detailed a tense exchange that took place between Mark Webber and Helmut Marko during the 2010 Formula 1 season. The post Tense Mark Webber and Helmut Marko F1 exchange…",
-   "image": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Christian-Horner-Mark-Webber-300x169.webp",
-   "date": "2026-12-23T09:00:00.000Z",
-   "source": "Motorsport Week",
-   "sourceUrl": "https://www.motorsportweek.com",
    "type": "news"
   }
  ]
