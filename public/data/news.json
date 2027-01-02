@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-01T20:48:05.644Z",
+ "updated": "2027-01-02T01:18:24.931Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton, Charles Leclerc is drawing a clear line between…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg",
+   "date": "2027-01-02T01:00:02.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
   {
    "id": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "How winning the F1 title early affected Kimi Antonelli's focus",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T09:00:00.000Z",
    "source": "Motorsport Week",
    "sourceUrl": "https://www.motorsportweek.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094553/mclaren-f1-financial-blow-risk-t-mobile-cadillac-switch/",
-   "title": "McLaren face fresh financial blow after losing out to Red Bull",
-   "link": "https://www.gpfans.com/en/f1-news/1094553/mclaren-f1-financial-blow-risk-t-mobile-cadillac-switch/",
-   "summary": "McLaren, still reeling from the $10million blow of losing third place to Red Bull in the 2026 Constructors' standings, are facing the threat of another financial gut punch.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/b9d32dedd352bf1ca9bdd2c12dc165b2cf80cdad.jpg",
-   "date": "2026-12-23T08:45:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
