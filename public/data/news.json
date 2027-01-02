@@ -1,13 +1,68 @@
 {
- "updated": "2027-01-02T10:47:57.706Z",
+ "updated": "2027-01-02T11:17:53.893Z",
  "failed": [
   "The Race",
   "RaceFans"
  ],
  "items": [
   {
+   "id": "https://www.formula1.com/en/latest/article/betting-stats-you-can-learn-from-ahead-of-the-2027-season.4ZS3tWOTkMj8cvu8jmzZ6b",
+   "title": "Betting stats to learn from before the 2027 season",
+   "link": "https://www.formula1.com/en/latest/article/betting-stats-you-can-learn-from-ahead-of-the-2027-season.4ZS3tWOTkMj8cvu8jmzZ6b",
+   "summary": "We look back at the important betting lessons to learn from the 2026 season.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308369962.webp",
+   "date": "2027-01-02T11:17:52.647Z",
+   "source": "Formula1.com",
+   "sourceUrl": "https://www.formula1.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
+   "link": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "TAG Heuer has opened 2027 with a new theme, Heroes of Speed while also making a rather large claim about its place in Formula 1 history. Of the 77 F1 world championships awarded so far, the watchmaker says 56 were won…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1pP2/s6/max-verstappen-red-bull-racing-a10885974-b708-2.jpg",
+   "date": "2027-01-02T11:08:40.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+   "link": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "summary": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8kaM6/s6/valtteri-bottas-cadillac-racin.jpg",
+   "date": "2027-01-02T11:00:16.000Z",
+   "source": "Motorsport.com",
+   "sourceUrl": "https://www.motorsport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+   "link": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "summary": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kwX2/s6/valtteri-bottas-cadillac-racin-2.jpg",
+   "date": "2027-01-02T11:00:11.000Z",
+   "source": "Autosport",
+   "sourceUrl": "https://www.autosport.com/f1/",
+   "type": "news"
+  },
+  {
+   "id": "https://www.motorsportweek.com/2027/01/02/gabriel-bortoleto-audi-f1-ambitions/",
+   "title": "Gabriel Bortoleto outlines improvements needed for ‘ambitious’ Audi in F1 2027",
+   "link": "https://www.motorsportweek.com/2027/01/02/gabriel-bortoleto-audi-f1-ambitions/",
+   "summary": "Audi's maiden season in Formula 1 drew some impressive results, but Gabriel Bortoleto is clear: They're aiming big. The post Gabriel Bortoleto outlines improvements needed for ‘ambitious’ Audi in F1 2027 appeared first…",
+   "image": "https://www.motorsportweek.com/wp-content/uploads/2027/01/Gabriel-Bortoleto-2026-2-300x169.webp",
+   "date": "2027-01-02T10:46:48.000Z",
+   "source": "Motorsport Week",
+   "sourceUrl": "https://www.motorsportweek.com",
+   "type": "news"
+  },
+  {
    "id": "https://www.planetf1.com/news/first-f1-2027-power-unit-driver-feedback-fia",
-   "title": "First F1 2027 driver feedback emerges in FIA update on power unit tweaks",
+   "title": "First F1 2027 driver feedback emerges in new FIA update",
    "link": "https://www.planetf1.com/news/first-f1-2027-power-unit-driver-feedback-fia",
    "summary": "Drivers have got a first feel for the updated F1 2027 power units, and have given their feedback to the FIA.",
    "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/02102837/IMAGE-WITH-COLOUR-NEON-4-120x120.jpg",
@@ -5449,61 +5504,6 @@
    "date": "2026-12-23T11:56:49.000Z",
    "source": "F1i",
    "sourceUrl": "https://f1i.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.planetf1.com/news/christian-horner-ferrari-update-massimo-rivola-demands",
-   "title": "Christian Horner receives Ferrari boost after demands of rival candidate emerge – report",
-   "link": "https://www.planetf1.com/news/christian-horner-ferrari-update-massimo-rivola-demands",
-   "summary": "Christian Horner appears to be back in the game as a Ferrari team principal contender...",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/23113625/christian-horner-ferrari-logo-london-2026-planetf1-120x120.jpg",
-   "date": "2026-12-23T11:49:36.000Z",
-   "source": "PlanetF1",
-   "sourceUrl": "https://www.planetf1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Official 2027 F1 entry list: What's new?",
-   "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season. Although there are no driver changes compared to the 2026 season finale in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-23T11:42:12.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094568/f1-ferrari-team-principal-lewis-hamilton-christian-horner-massimo-rivola-need-to-know/",
-   "title": "Ferrari's search for Lewis Hamilton's new F1 boss: Everything you need to know",
-   "link": "https://www.gpfans.com/en/f1-news/1094568/f1-ferrari-team-principal-lewis-hamilton-christian-horner-massimo-rivola-need-to-know/",
-   "summary": "It's been just over a week but Ferrari's search to replace Fred Vasseur as their team principal has already raised many questions, and already quite a few answers.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/3fc588522ea207fd04604519dfc5f324a9ab5e4c.jpg",
-   "date": "2026-12-23T11:28:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
-   "title": "5 of the most dramatic intra-team battle moments of 2026",
-   "link": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
-   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Las_Vegas/2306297114.webp",
-   "date": "2026-12-23T11:17:47.226Z",
-   "source": "Formula1.com",
-   "sourceUrl": "https://www.formula1.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title",
-   "link": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "summary": "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his farewell appearance on Red Bull Racing’s Talking Bull…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqA1vb6/s6/max-verstappen-red-bull-racing-a10883596-b707-2.jpg",
-   "date": "2026-12-23T11:00:05.000Z",
-   "source": "Motorsport.com",
-   "sourceUrl": "https://www.motorsport.com/f1/",
    "type": "news"
   }
  ]
