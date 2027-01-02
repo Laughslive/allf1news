@@ -1,5 +1,7 @@
 {
  "posted": [
+  "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+  "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
   "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
   "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -272,14 +274,23 @@
   "generic": 18,
   "redbull": 11,
   "mercedes": 6,
-  "cadillac": 5,
+  "cadillac": 6,
   "racingbulls": 2,
   "aston": 5,
   "williams": 3,
   "alpine": 1
  },
- "last_post": "20270101-1948",
+ "last_post": "20270102-0748",
  "posted_words": [
+  [
+   "2026",
+   "bottas",
+   "cadillac",
+   "cost",
+   "reliability",
+   "season",
+   "woes"
+  ],
   [
    "dream",
    "drive",
@@ -923,17 +934,7 @@
    "our",
    "struggles",
    "year"
-  ],
-  [
-   "call",
-   "gianpiero",
-   "lambiase",
-   "max",
-   "names",
-   "radio",
-   "regrets",
-   "verstappen"
   ]
  ],
- "last_post_time": "2027-01-02T00:48:10+00:00"
+ "last_post_time": "2027-01-02T12:48:18+00:00"
 }

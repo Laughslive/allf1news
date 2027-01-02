@@ -1,9 +1,20 @@
 {
- "updated": "2027-01-02T12:17:48.414Z",
+ "updated": "2027-01-02T12:48:08.205Z",
  "failed": [
   "The Race"
  ],
  "items": [
+  {
+   "id": "https://www.planetf1.com/news/toto-wolff-world-champion-team-orders",
+   "title": "Toto Wolff makes feelings clear on world champions after ‘constant team orders’",
+   "link": "https://www.planetf1.com/news/toto-wolff-world-champion-team-orders",
+   "summary": "Do regular team orders leave a \"shadow\" over a world champion?",
+   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/12/04125651/toto-wolff-mercedes-abu-dhabi-2026-planetf1-120x120.jpg",
+   "date": "2027-01-02T12:36:13.000Z",
+   "source": "PlanetF1",
+   "sourceUrl": "https://www.planetf1.com",
+   "type": "news"
+  },
   {
    "id": "https://f1i.com/news/580799-lindblad-names-his-f1-rookie-highlight-and-where-he-must-improv.html",
    "title": "Lindblad names his F1 rookie highlight – and where he must improv",
@@ -5492,17 +5503,6 @@
    "date": "2026-12-23T13:00:02.000Z",
    "source": "Motorsport.com",
    "sourceUrl": "https://www.motorsport.com/f1/",
-   "type": "news"
-  },
-  {
-   "id": "https://www.gpfans.com/en/f1-news/1094586/f1-audi-2027-plans-sacrifice-championship-fight-2030/",
-   "title": "Audi make major admission over 2027 F1 season with 'sacrifice' warning",
-   "link": "https://www.gpfans.com/en/f1-news/1094586/f1-audi-2027-plans-sacrifice-championship-fight-2030/",
-   "summary": "Audi have taken some time to look back on their first year in F1, as the 2026 season fades into memory and 2027 comes into sharper focus.",
-   "image": "https://sportsbase.io/images/gpfans/copy_704x396/cd269c298a55454f13a2974ecaa142bf222cefce.jpg",
-   "date": "2026-12-23T12:57:00.000Z",
-   "source": "GPFans",
-   "sourceUrl": "https://www.gpfans.com/en/",
    "type": "news"
   }
  ]
